@@ -237,16 +237,16 @@ UI_TOOLTIP_DST_MASTRY_WATER,Mastery: Water,精通: 水
 UI_TOOLTIP_DST_MASTRY_ELECTRICITY,Mastery: Electricity,精通: 雷
 UI_TOOLTIP_DST_MASTRY_WIND,Mastery: Wind,精通: 风
 UI_TOOLTIP_DST_MASTRY_ALL,All Elements Mastery,全元素属性精通
-UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,Fire Attack
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,Water Attack
-UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,Electricity Attack
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,Wind Attack
-UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,Earth Attack
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,Fire Defense
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,Water Defense
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,Electricity Defense
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,Wind Defense
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,Earth Defense
+UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,风攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,土攻击
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,风防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,土防御
 UI_TOOLTIP_DST_REFLECT_DAMAGE,Reflect Damage,反弹伤害
 UI_TOOLTIP_DST_MP_DEC_RATE,MP Consumption Decrease,MP消耗降低
 UI_TOOLTIP_DST_FP_DEC_RATE,FP Consumption Decrease,FP消耗降低
@@ -326,7 +326,7 @@ UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,确认把单幕剧团升级�
 UI_PARTY_CHANGEPARTY,Upgrade Party,剧团转型
 UI_PARTYNAME_ENTER,Enter party name:,请输入要改变的巡回剧团名称
 UI_PARTYNAME_TITLE,Change Party Name,改变名称
-UI_PARTY_TEAMFINDER_SETTINGS,Settings,Settings
+UI_PARTY_TEAMFINDER_SETTINGS,Settings,设置
 UI_FRIEND_CONFIRM,Confirm Friend Request,确认添加好友
 UI_FRIEND_INVITEQUESTION,%s wants to add you as a friend. Accept the request?,%s对您提出加为好友的请求，您要接受吗
 UI_MESSENGER_ONLINE,Online,在线
@@ -358,8 +358,8 @@ UI_SENDMEMO_TITLE,Send Memo,消息发送窗口
 UI_POST_TITLE,Mailbox,邮件
 UI_POST_TAB_SEND,Send Mail,发送邮件
 UI_POST_TAB_RECEIVE,Inbox,收件箱
-UI_POST_ATTACHMENTS,Attachments,Attachments
-UI_POST_MORE_ATTACHMENTS,+%d more,+%d more
+UI_POST_ATTACHMENTS,Attachments,附件
+UI_POST_MORE_ATTACHMENTS,+%d more,及其他%d项
 UI_OPTION_UISCALE,Scale,界面比例
 UI_OPTION_TEXTSCALE,Font Size,字体大小
 UI_IGNORELIST_TITLE,Ignore List,黑名单
@@ -393,8 +393,8 @@ UI_POSTREAD_DELETETITLE,Delete Mail,删除邮件
 UI_POSTREAD_DELETECONFIRM,Delete this mail? Any attached items and Penya will also be deleted.,要删除邮件吗？删除邮件的同时，里面的物品、金币与邮件会同时被删除。
 UI_POSTREAD_MAILEXPIRED,Mail Expired,过期邮件
 UI_POSTREAD_KEEP_PAY,This mail expired %d days ago. You must pay %s Penya to retrieve it.,该邮件已过期 %d 天。你必须支付 %s 金币以取回。
-UI_POSTREAD_TAKEALL,Take all,Take all
-UI_POSTREAD_KEEP_PAY_ALL,This mail expired %d days ago. You must pay %s Penya to retrieve all items. Continue?,This mail expired %d days ago. You must pay %s Penya to retrieve all items. Continue?
+UI_POSTREAD_TAKEALL,Take all,全部取出
+UI_POSTREAD_KEEP_PAY_ALL,This mail expired %d days ago. You must pay %s Penya to retrieve all items. Continue?,该邮件已在%d天前过期。支付%s金币可取回所有物品。是否继续？
 UI_QUEST_CANCEL,Remove quest,删除任务
 UI_QUEST_CANCEL_TIP,Cancel Quest in Progress,取消进行中的任务
 UI_QUEST_ALLQUESTS,All Quests,全部
@@ -879,7 +879,7 @@ UI_APP_TIPS_TIP,View gameplay tips.,小提示
 UI_APP_HELP_TIP,Open the help window.,帮助
 UI_APP_GUILD_TIP,View and manage your guild.,管理您的公会
 UI_APP_PARTY_TIP,View and manage your party.,管理您的剧团
-UI_APP_SEARCHPARTY_TIP,Find a party to join or browse Team Finder listings.,Find a party to join or browse Team Finder listings.
+UI_APP_SEARCHPARTY_TIP,Find a party to join or browse Team Finder listings.,浏览列表中的剧团，搜寻可以加入的队列。
 UI_APP_COUPLE_TIP,View and manage your couple.,管理您的情侣
 UI_APP_MESSENGER_TIP,View and manage your friends list.,管理好友列表
 UI_APP_ITEMDURATION_TIP,View the remaining duration of your active premium items.,显示收费道具的持续时间。
@@ -975,27 +975,27 @@ UI_GUILDCOMBAT_RESULT_TITLE,Guild Siege Results,公会&成员排名
 UI_GUILDCOMBAT_RESULT_GUILD,Guild Rankings,公会排名
 UI_GUILDCOMBAT_RESULT_MEMBER,Player Rankings,成员排名
 UI_GUILDCOMBAT_RESULT_RANK,Rankings,总排名
-UI_GUILDCOMBAT_RESULT_LOG,Battle Log,对战纪录
-UI_GUILDCOMBAT_RESULT_STATS,Statistics,Statistics
-UI_STATS_TITLE,Statistics,Statistics
-UI_STATS_CATEGORY_COMBAT,Combat,Combat
-UI_STATS_CATEGORY_DAMAGE,Damage,Damage
-UI_STATS_CATEGORY_SUPPORT,Support,Support
-UI_STATS_CATEGORY_ITEMS,Items,Items
-UI_STAT_COLLECTED_0,Points,Points
-UI_STAT_COLLECTED_1,Damage Dealt,Damage Dealt
-UI_STAT_COLLECTED_2,Damage Taken,Damage Taken
-UI_STAT_COLLECTED_3,Kills,Kills
-UI_STAT_COLLECTED_4,Deaths,Deaths
-UI_STAT_COLLECTED_5,Barrier of Life Negation,Barrier of Life Negation
-UI_STAT_COLLECTED_6,Healing Dealt,Healing Dealt
-UI_STAT_COLLECTED_7,Healing Received,Healing Received
-UI_STAT_COLLECTED_8,Item Healing,Item Healing
-UI_STAT_COLLECTED_9,Scroll of Holies Used,Scroll of Holies Used
-UI_STAT_COLLECTED_10,Damage Amplified,Damage Amplified
-UI_STAT_COLLECTED_11,Damage Blocked,Damage Blocked
-UI_STAT_COLLECTED_12,Damage Reflected,Damage Reflected
-UI_STAT_COLLECTED_13,Damage Redirected,Damage Redirected
+UI_GUILDCOMBAT_RESULT_LOG,Battle Log,对战记录
+UI_GUILDCOMBAT_RESULT_STATS,Statistics,数据统计
+UI_STATS_TITLE,Statistics,数据统计
+UI_STATS_CATEGORY_COMBAT,Combat,战斗
+UI_STATS_CATEGORY_DAMAGE,Damage,伤害
+UI_STATS_CATEGORY_SUPPORT,Support,辅助
+UI_STATS_CATEGORY_ITEMS,Items,道具
+UI_STAT_COLLECTED_0,Points,积分
+UI_STAT_COLLECTED_1,Damage Dealt,造成伤害
+UI_STAT_COLLECTED_2,Damage Taken,承受伤害
+UI_STAT_COLLECTED_3,Kills,击杀
+UI_STAT_COLLECTED_4,Deaths,死亡
+UI_STAT_COLLECTED_5,Barrier of Life Negation,生命屏障免伤
+UI_STAT_COLLECTED_6,Healing Dealt,治疗量
+UI_STAT_COLLECTED_7,Healing Received,受治疗量
+UI_STAT_COLLECTED_8,Item Healing,道具治疗量
+UI_STAT_COLLECTED_9,Scroll of Holies Used,神圣卷轴消耗
+UI_STAT_COLLECTED_10,Damage Amplified,增幅的伤害
+UI_STAT_COLLECTED_11,Damage Blocked,格挡的伤害
+UI_STAT_COLLECTED_12,Damage Reflected,反弹的伤害
+UI_STAT_COLLECTED_13,Damage Redirected,转移的伤害
 UI_GUILDCOMBAT_LOG_GUILD,[%s],[%s]
 UI_GUILDCOMBAT_LOG1,Basic Point +2,基本点数 +2
 UI_GUILDCOMBAT_LOG2,Guild Master Bonus +1,公会会长的追加点数 +1
@@ -1206,7 +1206,7 @@ UI_SEARCHPARTY_TITLE,Search Party,搜索剧团
 UI_SEARCHGUILD_TITLE,Search Guild,搜索公会
 UI_GROUPSEARCH,Search,搜索
 UI_TOOLTIP_TRANSMUTE,Transmutation:,幻化: 
-UI_TOOLTIP_TRANSMUTE_EXPIRED,Transmutation expired,Transmutation expired
+UI_TOOLTIP_TRANSMUTE_EXPIRED,Transmutation expired,已过期
 UI_TOOLTIP_RARITY,Rarity:,品质: 
 UI_TOOLTIP_RARITY_NORMAL,Common,普通
 UI_TOOLTIP_RARITY_RARE,Uncommon,精良
@@ -1234,20 +1234,20 @@ UI_UPGRADESAFE_CURRENT,~Current Value~,~当前精炼等级~
 UI_SEARCHGROUP_MODE_NO,Not Listed,不可查找
 UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,团长批准
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,自由加入
-UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,Team Finder
+UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,队列搜寻
 UI_GROUPSEARCH_REFRESH,Refresh,刷新
 UI_GROUPSEARCH_FILTER,Filter:,筛选：
 UI_GROUPSEARCH_SORT,Sort:,分类：
 UI_GROUPSEARCH_PARTYNAME,Party Name,名称
 UI_GROUPSEARCH_GUILDNAME,Guild Name,公会名称
 UI_GROUPSEARCH_LEADER,Leader,剧团团长
-UI_GROUPSEARCH_MASTER,Master,大师
+UI_GROUPSEARCH_MASTER,Master,会长
 UI_GROUPSEARCH_LEVEL,Level,等级
 UI_GROUPSEARCH_MEMBERS,Members,成员
 UI_GROUPSEARCH_BUFFS,Buffs,增益
 UI_GROUPSEARCH_LEADERLEVEL,Leader Level,剧团团长等级
 UI_GROUPSEARCH_LEADERNAME,Leader Name,剧团团长名称
-UI_GROUPSEARCH_MASTERLEVEL,Master Level,大师等级
+UI_GROUPSEARCH_MASTERLEVEL,Master Level,会长等级
 UI_GROUPSEARCH_MASTERNAME,Master Name,会长名称
 UI_GROUPSEARCH_ALL,All,全部
 UI_GROUPSEARCH_FRIENDS,Friend Leaders,团长为好友
@@ -1258,8 +1258,8 @@ UI_GROUPSEARCH_JOIN,Join,加入
 UI_GROUPSEARCH_LEADERAPPROVAL,Your request must be approved by the leader.,您的申请必须通过剧团团长的批准
 UI_GROUPSEARCH_MASTERAPPROVAL,Your request must be approved by the master.,您的申请必须通过公会会长的批准
 UI_PARTY_JOINQUESTION,%s wants to join your party. Accept the request?,%s 想加入你的剧团。是否接受？
-UI_TEAMFINDER_JOINQUESTION,%s (%s Lv.%d) wants to join your team as a %s. Accept the request?,%s (%s Lv.%d) wants to join your team as a %s. Accept the request?
-UI_GUILD_SEARCHNOTICE,Advertisement,搜索通知
+UI_TEAMFINDER_JOINQUESTION,%s (%s Lv.%d) wants to join your team as a %s. Accept the request?,%s (%s Lv.%d) 想以%s的身份加入您的队伍。是否同意？
+UI_GUILD_SEARCHNOTICE,Advertisement,设置对外宣传
 UI_GUILD_SEARCHNOTICE_TIP,Setup your guild's notice in the Guild Finder,在公会搜索中设置通知
 UI_DAMAGEMETER_RESET,Reset Damage Statistics,重置伤害统计
 UI_DAMAGEMETER_TITLE,Damage Stats %d/%d,伤害统计 %d/%d
@@ -1311,7 +1311,7 @@ UI_TOOLTIP_DST_DEFPHYS_RATE,Physical Resistance,物理抵抗
 UI_TOOLTIP_DST_PVP_DMG,PvP Damage,PvP伤害
 UI_TOOLTIP_DST_PVE_DMG,PvE Damage,PvE伤害
 UI_TOOLTIP_DST_ASAL,Asalraalaikum Damage,Asalraalaikum 伤害
-UI_TOOLTIP_WALL_LIVES,Number of lives: %d,机会: %d
+UI_TOOLTIP_WALL_LIVES,Number of lives: %d,机会数: %d
 UI_BUFF_REMOVE_TITLE,Cancel Buff,取消增益状态
 UI_BUFF_REMOVE_QUESTION,Remove the buff #b%s#nb? This action cannot be undone.,你是否确定删除增益效果 #b%s#nb? 这一行为不可撤销。
 UI_TOOLTIP_REFLEX_HIT,Reflected Damage: %d%% / %d%% (PvP),反射伤害: %d%% / %d%% (PvP)
@@ -1351,12 +1351,12 @@ UI_INVENTORY_TAB_GENERAL,General,一般
 UI_INVENTORY_TAB_PET,Pet,宠物
 UI_INVENTORY_TAB_CLOTH,Cloth,衣服
 UI_INVENTORY_TAB_QUEST,Quest,任务
-UI_INVENTORY_DROP,Drop,掉落
+UI_INVENTORY_DROP,Drop,丢弃
 UI_INVENTORY_DELETE_BTN,Delete,删除
 UI_INVENTORY_ACTION_USE,Use,使用
 UI_INVENTORY_ACTION_EQUIP,Equip,穿戴
 UI_TOOLTIP_UNSELLABLE,Cannot be sold to NPCs.,无法出售给NPC。
-UI_UPGRADE_PROB,Success: #b%s#nb,成功: #b%s#nb
+UI_UPGRADE_PROB,Success: #b%s#nb,成功率: #b%s#nb
 UI_OPTION_ADVANCEDSHADERS,Advanced Shaders,高级着色器
 UI_OPTION_BLOOM,Bloom,泛光
 UI_OPTION_DOF,Depth of Field,景深
@@ -1708,13 +1708,13 @@ UI_DUNGEON_TITLE,Dungeon,副本
 UI_DUNGEON_EASY,Easy,简单
 UI_DUNGEON_MEDIUM,Medium,中等
 UI_DUNGEON_HARD,Hard,困难
-UI_DUNGEON_VERY_HARD,Very Hard,Very Hard
-UI_DUNGEON_NIGHTMARE,Nightmare,Nightmare
-UI_DUNGEON_LOW_DROPS,Low Drop Rate,低掉落率
-UI_DUNGEON_NORMAL_DROPS,Normal Drop Rate,正常掉落率
-UI_DUNGEON_HIGH_DROPS,Increased Drop Rate,提升的掉落率
-UI_DUNGEON_VERY_HIGH_DROPS,Highly Increased Drop Rate,Highly Increased Drop Rate
-UI_DUNGEON_EXTREME_DROPS,Extremely Increased Drop Rate,Extremely Increased Drop Rate
+UI_DUNGEON_VERY_HARD,Very Hard,非常难
+UI_DUNGEON_NIGHTMARE,Nightmare,噩梦
+UI_DUNGEON_LOW_DROPS,Low Drop Rate,低掉率
+UI_DUNGEON_NORMAL_DROPS,Normal Drop Rate,常规掉率
+UI_DUNGEON_HIGH_DROPS,Increased Drop Rate,额外掉率
+UI_DUNGEON_VERY_HIGH_DROPS,Highly Increased Drop Rate,高额外掉率
+UI_DUNGEON_EXTREME_DROPS,Extremely Increased Drop Rate,极高额外掉率
 UI_DUNGEON_DEFEAT_BOSS,Defeat the boss!,击杀boss！
 UI_DUNGEON_ENTRANCE_SOLO,Solo Only,单人
 UI_DUNGEON_ENTRANCE_PARTY_SOLO,Party or Solo,剧团或单人
@@ -1757,51 +1757,51 @@ UI_APP_LOTTERY_TIP,View the lottery menu.,显示幸运轮盘菜单
 UI_APP_LOTTERY_NEEDEDCOUNT,You need %dx %s to spin the wheel.,你需要%d个 %s来转动轮盘
 UI_APP_LOTTERY_FREESPINTIMER,Next free spin in: %s,下次免费转动: %s秒
 UI_APP_LOTTERY_FREESPINTIMER_READY,Your free spin is ready!,开始转动吧！！
-UI_APP_PREMIUMGACHA,Fortune Pang's Roulette,Fortune Pang's Roulette
-UI_APP_PREMIUMGACHA_TIP,Open the Fortune Pang's Roulette.,Open the Fortune Pang's Roulette.
-UI_APP_PREMIUMGACHA_MAINPRIZE,1st Prize,1st Prize
-UI_APP_PREMIUMGACHA_OBTAINED,Obtained,Obtained
+UI_APP_PREMIUMGACHA,Fortune Pang's Roulette,幸运胖胖轮盘
+UI_APP_PREMIUMGACHA_TIP,Open the Fortune Pang's Roulette.,打开幸运胖胖轮盘。
+UI_APP_PREMIUMGACHA_MAINPRIZE,1st Prize,一等奖
+UI_APP_PREMIUMGACHA_OBTAINED,Obtained,已获得
 UI_APP_PREMIUMGACHA_COUNT,x%d,x%d
-UI_APP_PREMIUMGACHA_RULES_TITLE,Event Rules and Important Notices,Event Rules and Important Notices
-UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.","Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities."
-UI_APP_PREMIUMGACHA_PROBABILITY,Probability Info,Probability Info
-UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,Remaining Reset Attempts\n%d / %d
-UI_APP_PREMIUMGACHA_RESET,Reset,Reset
-UI_APP_PREMIUMGACHA_SKIP,Skip,Skip
-UI_APP_PREMIUMGACHA_DRAW,Current draw: %d / %d,Current draw: %d / %d
-UI_APP_PREMIUMGACHA_START,Start!,Start!
-UI_APP_PREMIUMGACHA_RESULT_TITLE,Result,Result
-UI_APP_PREMIUMGACHA_RESULT,You obtained %s x%d.,You obtained %s x%d.
-UI_APP_PREMIUMGACHA_PICK_TITLE,1st Prize,1st Prize
-UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,1st Prize! Choose your reward:
-UI_APP_PREMIUMGACHA_CONFIRM,Confirm,Confirm
-UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,Roulette Reset
-UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.
-UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.","You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards."
-UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.","Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw."
-UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,You do not have enough Fortune Pang's Roulette Tickets.
-UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,Fortune Pang's Roulette tickets were not found in the Premium Shop.
-UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,You do not have enough Penya.
-UI_APP_PREMIUMGACHA_ERR_INACTIVE,The Fortune Pang's Roulette event is not running.,The Fortune Pang's Roulette event is not running.
-UI_APP_PREMIUMGACHA_ERR_PICK,Claim your reward first.,Claim your reward first.
-UI_APP_PREMIUMGACHA_ERR_RESET,The roulette cannot be reset right now.,The roulette cannot be reset right now.
-UI_APP_PREMIUMGACHA_ERR_COMPLETED,You have obtained every reward of this event.,You have obtained every reward of this event.
-UI_APP_PREMIUMGACHA_ERR_RESET_REQUIRED,You have obtained every reward of this cycle.\nReset the roulette to start a new cycle.,You have obtained every reward of this cycle.\nReset the roulette to start a new cycle.
-UI_APP_PREMIUMGACHA_ERR_REFUSED,You cannot use the Fortune Pang's Roulette right now.,You cannot use the Fortune Pang's Roulette right now.
-UI_APP_PREMIUMGACHA_PROB_DRAW,Draw %d / %d,Draw %d / %d
-UI_APP_PREMIUMGACHA_PROB_ALL,All remaining prizes can be drawn.,All remaining prizes can be drawn.
-UI_APP_PREMIUMGACHA_PROB_MAIN_LOCKED,The 1st Prize cannot be drawn on this draw.,The 1st Prize cannot be drawn on this draw.
-UI_APP_PREMIUMGACHA_PROB_LOCKED,1st Prize to %s cannot be drawn on this draw.,1st Prize to %s cannot be drawn on this draw.
-UI_APP_PREMIUMGACHA_PROB_GUARANTEED,The 1st Prize is guaranteed on this draw.,The 1st Prize is guaranteed on this draw.
-UI_APP_PREMIUMGACHA_PROB_COMPLETE,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.
-UI_APP_PREMIUMGACHA_PROB_TIER,Tier,Tier
-UI_APP_PREMIUMGACHA_PROB_ITEM,Item,Item
-UI_APP_PREMIUMGACHA_PROB_CHANCE,Chance,Chance
-UI_APP_PREMIUMGACHA_TIER1,1st Prize,1st Prize
-UI_APP_PREMIUMGACHA_TIER2,2nd Prize,2nd Prize
-UI_APP_PREMIUMGACHA_TIER3,3rd Prize,3rd Prize
-UI_APP_PREMIUMGACHA_TIER4,4th Prize,4th Prize
-UI_APP_PREMIUMGACHA_TIER5,5th Prize,5th Prize
+UI_APP_PREMIUMGACHA_RULES_TITLE,Event Rules and Important Notices,活动规则 & 重要须知
+UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.","首次抽取仅可获得四等奖和五等奖，一等奖将从第五抽开始解锁。\n已获得的奖励会从奖池中移除。与此同时，概率会相应调整。请在""概率""中查看概率的变动。"
+UI_APP_PREMIUMGACHA_PROBABILITY,Probability Info,概率
+UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,轮盘奖池\n可重置次数\n%d / %d
+UI_APP_PREMIUMGACHA_RESET,Reset,重置
+UI_APP_PREMIUMGACHA_SKIP,Skip,跳过
+UI_APP_PREMIUMGACHA_DRAW,Current draw: %d / %d,已抽取：%d / %d
+UI_APP_PREMIUMGACHA_START,Start!,开始!
+UI_APP_PREMIUMGACHA_RESULT_TITLE,Result,结果
+UI_APP_PREMIUMGACHA_RESULT,You obtained %s x%d.,您获得了%s x%d。
+UI_APP_PREMIUMGACHA_PICK_TITLE,1st Prize,一等奖
+UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,一等奖！请选择您的奖励：
+UI_APP_PREMIUMGACHA_CONFIRM,Confirm,确认
+UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,轮盘重置
+UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,您已获得本轮次的所有奖励。\n重置轮盘可开始新的一轮。
+UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",您已获得一等奖。\n您现在可以旋转重置轮盘，也可继续抽奖以获得剩余奖励。
+UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.",确认重置轮盘将重置您的抽奖进度和奖励获取状态，让您可以从第1抽重新开始。
+UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,您的胖胖轮盘券不足。
+UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,在商城中未找到胖胖轮盘券。
+UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,金币不足。
+UI_APP_PREMIUMGACHA_ERR_INACTIVE,The Fortune Pang's Roulette event is not running.,现在不是轮盘开放期。
+UI_APP_PREMIUMGACHA_ERR_PICK,Claim your reward first.,请先领取您的奖励。
+UI_APP_PREMIUMGACHA_ERR_RESET,The roulette cannot be reset right now.,轮盘目前无法重置。
+UI_APP_PREMIUMGACHA_ERR_COMPLETED,You have obtained every reward of this event.,您已获得此活动的全部奖励。
+UI_APP_PREMIUMGACHA_ERR_RESET_REQUIRED,You have obtained every reward of this cycle.\nReset the roulette to start a new cycle.,您已获得本轮次的所有奖励。\n重置轮盘以开始新轮次。
+UI_APP_PREMIUMGACHA_ERR_REFUSED,You cannot use the Fortune Pang's Roulette right now.,您目前无法使用幸运胖胖轮盘。
+UI_APP_PREMIUMGACHA_PROB_DRAW,Draw %d / %d,抽取 %d / %d
+UI_APP_PREMIUMGACHA_PROB_ALL,All remaining prizes can be drawn.,所有剩余奖品均可抽取。
+UI_APP_PREMIUMGACHA_PROB_MAIN_LOCKED,The 1st Prize cannot be drawn on this draw.,本次抽奖无法抽取一等奖。
+UI_APP_PREMIUMGACHA_PROB_LOCKED,1st Prize to %s cannot be drawn on this draw.,本次抽奖无法抽到一等奖 - %s。
+UI_APP_PREMIUMGACHA_PROB_GUARANTEED,The 1st Prize is guaranteed on this draw.,本次抽取保底为一等奖。
+UI_APP_PREMIUMGACHA_PROB_COMPLETE,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.,本轮所有奖励均已获得。重置轮盘以开始新一轮。
+UI_APP_PREMIUMGACHA_PROB_TIER,Tier,奖项
+UI_APP_PREMIUMGACHA_PROB_ITEM,Item,物品
+UI_APP_PREMIUMGACHA_PROB_CHANCE,Chance,概率
+UI_APP_PREMIUMGACHA_TIER1,1st Prize,一等奖
+UI_APP_PREMIUMGACHA_TIER2,2nd Prize,二等奖
+UI_APP_PREMIUMGACHA_TIER3,3rd Prize,三等奖
+UI_APP_PREMIUMGACHA_TIER4,4th Prize,四等奖
+UI_APP_PREMIUMGACHA_TIER5,5th Prize,五等奖
 UI_LUCKYROULETTE,Lucky Roulette,幸运轮盘
 UI_LUCKYROULETTE_ATTENDANCE,Play for 24 hours to earn 120 lottery coins to spend on the Lottery Wheel!,在线24小时即可获得120枚幸运轮盘币！
 UI_LUNAR_NEW_YEAR,Lunar New Year,中国春节
@@ -2759,7 +2759,7 @@ UI_PRODUCTION_REFRESHER,Refreshers,MP恢复品
 UI_PRODUCTION_PILL,Pills,药丸
 UI_PRODUCTION_FURNITURE,Furniture,家具
 UI_PRODUCTION_ACCESSORY,Accessories,首饰
-UI_PRODUCTION_COUPLERING,Couple Ring,恋人戒指(15天)
+UI_PRODUCTION_COUPLERING,Couple Ring,恋人戒指
 UI_TOOLTIP_PRODUCTION_CREATOR,Creator: %s,制作者: %s
 UI_TOOLTIP_PRODUCTION_QUALITY,Quality: %s,品质:%s
 UI_TOOLTIP_BUFF_STACKABLE,Stackable: %dx,可叠加: %dx
@@ -2890,14 +2890,14 @@ UI_NEWYEARPASS_2025,2025 New Year Pass,2025 新年通行证
 UI_QUEST_GATHERING,Gather %s #cffc32f07#b%d/%d#nb#nc,收集 %s #cffc32f07#b%d/%d#nb#nc
 UI_QUEST_GATHERING_YEAROFSNAKE2025,"Gather Resources (Herbs, Logs, Ore, Berries) #cffc32f07#b%d/%d#nb#nc",收集资源（草药、原木、矿石、浆果） #cffc32f07#b%d/%d#nb#nc
 UI_GENERALAWAKE_NOMATERIAL,You ran out of blessings.,可用祝福次数已耗尽。
-UI_GENERALAWAKE_AUTO,Auto-roll,Auto-roll
-UI_GENERALAWAKE_USEMAX,Use at most,Use at most
-UI_GENERALAWAKE_AND,and,and
-UI_GENERALAWAKE_ADDAND,+ Stat,+ Stat
-UI_GENERALAWAKE_ADD,Add,Add
-UI_GENERALAWAKE_AUTOSTART,Start Auto,Start Auto
-UI_GENERALAWAKE_AUTOSTOP,Stop,Stop
-UI_GENERALAWAKE_REMOVE,Remove,Remove
+UI_GENERALAWAKE_AUTO,Auto-roll,自动随机
+UI_GENERALAWAKE_USEMAX,Use at most,最多尝试次数
+UI_GENERALAWAKE_AND,and,和
+UI_GENERALAWAKE_ADDAND,+ Stat,新增条件
+UI_GENERALAWAKE_ADD,Add,加入方案
+UI_GENERALAWAKE_AUTOSTART,Start Auto,自动唤醒
+UI_GENERALAWAKE_AUTOSTOP,Stop,停止
+UI_GENERALAWAKE_REMOVE,Remove,移除方案
 UI_LIFE_MASTERY_RANKING_TABWEEKLY,Weekly Ranking,周排行榜
 UI_LIFE_MASTERY_RANKING_TABPERMANENT,Permanent Ranking,长期排行榜
 UI_LIFE_MASTERY_RANKINGREWARD_TITLE,Title:,称号:
@@ -3584,8 +3584,8 @@ UI_WAVEDEFENSE_STATUS_IMMORTAL,Immortal Sailors Enabled,水手无敌已启用
 UI_WAVEDEFENSE_STATUS_LEAVE,Leave,离开
 UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?,确定要离开比赛吗？
 UI_FWC_PASS_2026,2026 FWC Championship Pass,2026 FWC锦标赛通行证
-UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,2026 Christmas Pass
-UI_NEWYEARPASS_2027,2027 New Year Pass,2027 New Year Pass
+UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,2026圣诞通行证
+UI_NEWYEARPASS_2027,2027 New Year Pass,2027新年通行证
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today,每日奖励: %d / 今日已领取 %d 
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass,2026 PvP 纪念通行证
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026.",此物品将于 2026年10月29日 维护后移除。
@@ -3603,54 +3603,54 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,防守成功！
 UI_ZD_DEFENSE_FAILED,Defense Failed!,防守失败！
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,拾取奖励!
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,%d 秒后返回城镇
-UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,Guild Contribution: %d
-UI_16UPDATE_PASS,1.6 Update Pass,1.6 Update Pass
-UI_VENDORSALESLOG_TITLE,Sales History,Sales History
-UI_VENDORSALESLOG_BUTTON,Sales,Sales
-UI_VENDORSALESLOG_DATE,Date,Date
-UI_VENDORSALESLOG_ITEM,Item,Item
-UI_VENDORSALESLOG_TOTAL,Total,Total
-UI_VENDORSALESLOG_BUYER,Buyer,Buyer
-UI_VENDORSALESLOG_VIA,Via,Via
-UI_VENDORSALESLOG_VIA_VENDOR,Vendor,Vendor
-UI_VENDORSALESLOG_VIA_SHOP,Shop,Shop
-UI_VENDORSALESLOG_REFRESH,Refresh,Refresh
-UI_OPTION_FARM_TRACKER,Farm Tracker,Farm Tracker
-UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,Add Item to Farm Tracker
-UI_FARMTRACKER_TIME,Time : %s,Time : %s
-UI_FARMTRACKER_RESET,Reset Farm Tracker,Reset Farm Tracker
-UI_FARMTRACKER_KILLS,Kills: %s,Kills: %s
-UI_FARMTRACKER_PENYA,Penyas: %s,Penyas: %s
-UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,Farm Tracker
-UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,Farm Tracker Filter Settings
-UI_TEAMFINDER_TITLE,Team Finder,Team Finder
-UI_TEAMFINDER_DUNGEON,Dungeon,Dungeon
-UI_TEAMFINDER_PLAYERS,Amount of players,Amount of players
-UI_TEAMFINDER_ROLES,Roles,Roles
-UI_TEAMFINDER_CLASSES,Classes,Classes
-UI_TEAMFINDER_LANGUAGES,Languages,Languages
-UI_TEAMFINDER_DESCRIPTION,Description,Description
-UI_TEAMFINDER_ROLE_HEALER,Healer,Healer
-UI_TEAMFINDER_ROLE_TANK,Tank,Tank
-UI_TEAMFINDER_ROLE_DPSSINGLE,DPS (1v1),DPS (1v1)
-UI_TEAMFINDER_ROLE_DPSAOE,DPS (AoE),DPS (AoE)
-UI_TEAMFINDER_ANYCLASS,Any Class,Any Class
-UI_TEAMFINDER_CONFIRM,Confirm,Confirm
-UI_TEAMFINDER_CANCEL,Cancel,Cancel
-UI_TEAMFINDER_ALLDUNGEONS,All Dungeons,All Dungeons
-UI_TEAMFINDER_LEVEL,Required Level,Required Level
-UI_SEARCHPARTY_TAB_SEARCH,Party,Party
-UI_SEARCHPARTY_TAB_TEAMFINDER,Dungeon Team,Dungeon Team
-UI_TEAMFINDER_DETAILS_TITLE,Team Finder Details,Team Finder Details
-UI_TEAMFINDER_YOURROLE,Your Role,Your Role
-UI_TEAMFINDER_MESSAGELEADER,Message Leader,Message Leader
-UI_TEAMFINDER_EXPIRY,Remaining time:,Remaining time:
-UI_TEAMFINDER_PRESETS,Presets,Presets
-UI_TEAMFINDER_PRESET_SAVE,Save,Save
-UI_TEAMFINDER_PRESET_APPLY,Apply,Apply
-UI_TEAMFINDER_PRESET_REMOVE,Remove,Remove
-UI_TEAMFINDER_PRESET_NAME,Name,Name
-UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,Save Preset
-UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,Enter a name for the preset. Setting an existing name overwrites it.
-UI_TEAMFINDER_DELETE,Delete,Delete
-UI_APP_CONTENT_GUIDE_TIP,Open the guide about in game content.,Open the guide about in game content.
+UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,贡献度价值：%d
+UI_16UPDATE_PASS,1.6 Update Pass,1.6版本通行证
+UI_VENDORSALESLOG_TITLE,Sales History,售出历史记录
+UI_VENDORSALESLOG_BUTTON,Sales,历史
+UI_VENDORSALESLOG_DATE,Date,时间
+UI_VENDORSALESLOG_ITEM,Item,物品
+UI_VENDORSALESLOG_TOTAL,Total,总计
+UI_VENDORSALESLOG_BUYER,Buyer,买家
+UI_VENDORSALESLOG_VIA,Via,渠道
+UI_VENDORSALESLOG_VIA_VENDOR,Vendor,替身商店
+UI_VENDORSALESLOG_VIA_SHOP,Shop,个人商店
+UI_VENDORSALESLOG_REFRESH,Refresh,刷新
+UI_OPTION_FARM_TRACKER,Farm Tracker,狩猎统计
+UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,设置物品获取的统计清单
+UI_FARMTRACKER_TIME,Time : %s,耗时：%s
+UI_FARMTRACKER_RESET,Reset Farm Tracker,重置狩猎统计
+UI_FARMTRACKER_KILLS,Kills: %s,击杀：%s
+UI_FARMTRACKER_PENYA,Penyas: %s,金币：%s
+UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,狩猎统计
+UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,狩猎统计过滤
+UI_TEAMFINDER_TITLE,Team Finder,队列搜寻
+UI_TEAMFINDER_DUNGEON,Dungeon,地牢
+UI_TEAMFINDER_PLAYERS,Amount of players,玩家数目
+UI_TEAMFINDER_ROLES,Roles,职责
+UI_TEAMFINDER_CLASSES,Classes,职业
+UI_TEAMFINDER_LANGUAGES,Languages,语言
+UI_TEAMFINDER_DESCRIPTION,Description,描述
+UI_TEAMFINDER_ROLE_HEALER,Healer,治疗
+UI_TEAMFINDER_ROLE_TANK,Tank,前排
+UI_TEAMFINDER_ROLE_DPSSINGLE,DPS (1v1),输出(1v1)
+UI_TEAMFINDER_ROLE_DPSAOE,DPS (AoE),输出(AoE)
+UI_TEAMFINDER_ANYCLASS,Any Class,不限
+UI_TEAMFINDER_CONFIRM,Confirm,确认
+UI_TEAMFINDER_CANCEL,Cancel,取消
+UI_TEAMFINDER_ALLDUNGEONS,All Dungeons,全部
+UI_TEAMFINDER_LEVEL,Required Level,等级限制
+UI_SEARCHPARTY_TAB_SEARCH,Party,剧团
+UI_SEARCHPARTY_TAB_TEAMFINDER,Dungeon Team,副本队伍
+UI_TEAMFINDER_DETAILS_TITLE,Team Finder Details,详情
+UI_TEAMFINDER_YOURROLE,Your Role,你的职责
+UI_TEAMFINDER_MESSAGELEADER,Message Leader,讯息
+UI_TEAMFINDER_EXPIRY,Remaining time:,剩余时间： 
+UI_TEAMFINDER_PRESETS,Presets,预设
+UI_TEAMFINDER_PRESET_SAVE,Save,保存
+UI_TEAMFINDER_PRESET_APPLY,Apply,应用
+UI_TEAMFINDER_PRESET_REMOVE,Remove,移除
+UI_TEAMFINDER_PRESET_NAME,Name,名称
+UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,保存预设
+UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,输入预设的名称，将以现有名称覆盖。
+UI_TEAMFINDER_DELETE,Delete,删除
+UI_APP_CONTENT_GUIDE_TIP,Open the guide about in game content.,打开有关游戏内容的指南。

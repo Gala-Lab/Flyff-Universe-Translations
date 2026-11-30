@@ -125,7 +125,7 @@ TEXTCLIENT_HELPER,Helper,助手
 TEXTCLIENT_APP_ITEM_DURATION,Duration,持续时间
 TEXTCLIENT_APP_MESSENGER,Messenger,好友
 TEXTCLIENT_APP_PARTY,Party,剧团
-TEXTCLIENT_APP_SEARCHPARTY,Search Party,Search Party
+TEXTCLIENT_APP_SEARCHPARTY,Search Party,搜寻剧团
 TEXTCLIENT_APP_GUILD,Guild,公会
 TEXTCLIENT_APP_COUPLE,Couple,情侣
 TEXTCLIENT_APP_HELP,Help,帮助
@@ -298,7 +298,7 @@ TEXTCLIENT_COMNOEXCOM,That guild does not exist.,此公会不存在
 TEXTCLIENT_GUILDWARNOINVATE,Cannot join a guild during a guild duel.,[公会战]公会战中无法加入公会。
 TEXTCLIENT_COMHAVECOM,You are already in a guild.,您已经有所属公会，所以无法加入
 TEXTCLIENT_COMOVERMEMBER,The guild is full.,公会已超过上限人数
-TEXTCLIENT_COMACCEPTWELCOME,%s has joined the guild.,%s加入了工会。
+TEXTCLIENT_COMACCEPTWELCOME,%s has joined the guild.,%s加入了公会。
 TEXTCLIENT_GUILDNOTHINGNAME,Unable to make a contribution. Ask your Guild Leader to set the guild name first.,没有公会名称就无法对公会贡献。请公会首领指定公会名称
 TEXTCLIENT_GUILDMERITMAXLEVEL,Unable to make a contribution. The guild has reached its maximum level.,公会已达到最高等级，无法再进行贡献。
 TEXTCLIENT_GUILDLEVELUP,Guild level has increased.,公会等级上升
@@ -521,7 +521,7 @@ TEXTCLIENT_CASHSHOP_INVALIDPRODUCT,This product is invalid.,该产品已无效�
 TEXTCLIENT_CASHSHOP_SERVEROFFLINE,Cannot use Flyff Shop because the server is offline.,无法使用飞飞商城因为服务器已经离线
 TEXTCLIENT_CASHSHOP_LACKCASH,You don't have enough money to purchase the item. Reload your account before purchasing.,您没有足够的钱购买该物品，购买前请刷新您的帐户。
 TEXTCLIENT_CASHSHOP_PURCHASEEXCEED,You reached the maximum amount of purchases per character for this product.,此物品每个角色限量购买，你已达到最大购买量
-TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,You have obtained all rewards and can no longer purchase tickets.
+TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,无法继续购买，因为您已获得全部奖励。
 TEXTCLIENT_CASHSHOP_UNKNOWNERROR,"Unknown error, please try again.",哎呀，发生了一点预期之外的错误，请再试一次哦^^
 TEXTCLIENT_CASHSHOP_PURCHASESUCCESS,Thank you for your purchase! If the inventory is full please make room and login again to receive the item.,感谢您的购买！如果库存已满，请腾出空间并再次登录来接收物品。
 TEXTCLIENT_CASHSHOP_INVALIDPLAYER,The player is invalid and cannot use Flyff Shop.,该玩家已无效，无法使用 Flyff 商店。
@@ -764,7 +764,7 @@ TEXTCLIENT_FLY_NOSKILL,Cannot use this skill while flying.,飞行时无法使用
 TEXTCLIENT_BOSS_METEONYKER_MSG1,Fools! I will melt you all!,蠢货！我会融化你们所有人！！
 TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,这就是地狱的滋味！
 TEXTCLIENT_BOSS_METEONYKER_MSG3,%s! Come closer! Face me! Burn!,%s！靠近我！面对我！燃烧吧！
-TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,Your embers are mine! Burn for me!
+TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,你的余烬归我了！给我燃烧吧！
 TEXTCLIENT_BOSS_CLONE,You thought I was alone?!,你认为我只有一个人?!
 TEXTCLIENT_BUFF_CANCEL_NO,Cannot remove the Buff now.,现在不能移除这个BUFF。
 TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,这个BUFF已经被移除。
@@ -823,7 +823,7 @@ TEXTCLIENT_SECRETBOOST_RECEIVE,You just found a %s!,你刚刚发现了一个 %s!
 TEXTCLIENT_SECRETBOOST_TROUPERECEIVE,%s just found a %s!,%s 刚刚发现了一个 %s!
 TEXTCLIENT_BLESSEDNESS_INVALID,That item cannot be Blessed.,该物品无法被祝福。
 TEXTCLIENT_AWAKE_SUCCESS,Item has been awakened.,物品唤醒成功。
-TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,Some auto-roll targets were lowered to match this blessing.
+TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,为匹配这项祝福，有部分自动随机目标已降低。
 TEXTCLIENT_BLESSING_CANCELNO,This feature can only be used on blessed items.,只能用在被祝福的物品上。
 TEXTCLIENT_BLESSING_CANCEL,Blessing of the Goddess has been removed.,女神的祝福已被移除。
 TEXTCLIENT_RETURNING_REWARD,Here is a gift since you haven't logged in for a long time!,这里是送给你的回归礼物！
@@ -992,7 +992,7 @@ TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_5,Costume is already used.,该服装已�
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_6,Achievement collection error 06.,成就收集错误06.
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_7,Achievement collection error 07.,成就收集错误07.
 TEXTCLIENT_ACHIEVEMENT_COLLECTIONSUCCESS,Costumes successfully submitted.,时装已成功登记。
-TEXTCLIENT_ACHIEVEMENT_LEVEL,"You reached %d of ""%s""","你已达到第 %d 阶段 - ""%s"""
+TEXTCLIENT_ACHIEVEMENT_LEVEL,"You reached %d of ""%s""","你已达成第 %d 阶段 - ""%s"""
 TEXTCLIENT_MESSAGE_TOO_LONG,Your message exceeds the maximum length.,您的消息超过了最大长度限制。
 TEXTCLIENT_FREEZE_NOTUSE,You cannot teleport if you're frozen.,你无法在角色被固定时传送。
 TEXTCLIENT_MINLVLTRADE,You must reach level %d to trade premium items.,您必须达到 %d 级才能交易高级道具。
@@ -1634,17 +1634,17 @@ TEXTCLIENT_WAVEDEFENSE_SKIPDISABLED,Skipping is no longer available from round %
 TEXTCLIENT_WAVEDEFENSE_WAVESTART,Monsters are approaching...,怪物正在接近……
 TEXTCLIENT_WAVEDEFENSE_BOSSSPAWN,A boss is coming!,BOSS来了！
 TEXTCLIENT_WAVEDEFENSE_CLEARREWARD,Congratulations on clearing the match! You have received your rewards.,恭喜您完成比赛！您已收到奖励。
-TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s Lv.%d) has joined the team as a %s.
-TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,The team has been filled.
-TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,The Team Finder listing has been updated.
-TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,You were blocked from joining the party.
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,You were kicked from this party and cannot rejoin via search.
-TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,You can apply after leaving your party.
-TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,This role is no longer available.
-TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,Your level does not match the joining criteria.
-TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,The Team Finder listing has closed.
-TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.
-TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,The description contains forbidden words.
-TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,The required level must be between %d and %d.
-TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,The minimum level cannot be higher than the maximum level.
-TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,Content Guide
+TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s(%s Lv.%d) - %s 已加入队列。
+TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,队列已满。
+TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,队列搜寻列表已更新。
+TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,加入剧团的申请被拒绝。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,你被踢出该剧团，无法通过搜索重新加入。
+TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,离开当前剧团后，你可以重新申请。
+TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,队列不需要该职责身份。
+TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,你的等级不符合加入条件。
+TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,队列搜寻列表已关闭。
+TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,队列搜寻列表的时效为5分钟，如有需要请刷新。
+TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,包含违禁词。
+TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,等级必须在%d到%d之间。
+TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低等级不能高于最高等级。
+TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,玩法介绍
