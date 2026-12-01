@@ -125,7 +125,7 @@ TEXTCLIENT_HELPER,Helper,ヘルパー
 TEXTCLIENT_APP_ITEM_DURATION,Duration,期限
 TEXTCLIENT_APP_MESSENGER,Messenger,メッセンジャー
 TEXTCLIENT_APP_PARTY,Party,パーティー
-TEXTCLIENT_APP_SEARCHPARTY,Search Party,Search Party
+TEXTCLIENT_APP_SEARCHPARTY,Search Party,パーティー検索
 TEXTCLIENT_APP_GUILD,Guild,ギルド
 TEXTCLIENT_APP_COUPLE,Couple,カップル
 TEXTCLIENT_APP_HELP,Help,ヘルプ
@@ -521,7 +521,7 @@ TEXTCLIENT_CASHSHOP_INVALIDPRODUCT,This product is invalid.,このアイテム�
 TEXTCLIENT_CASHSHOP_SERVEROFFLINE,Cannot use Flyff Shop because the server is offline.,サーバーがオフラインのため、FlyffShopを使用できません。
 TEXTCLIENT_CASHSHOP_LACKCASH,You don't have enough money to purchase the item. Reload your account before purchasing.,アイテムを購入するのに十分なキャッシュがありません。購入する前にアカウントをリロードしてください。
 TEXTCLIENT_CASHSHOP_PURCHASEEXCEED,You reached the maximum amount of purchases per character for this product.,この商品のキャラクターあたりの購入上限数に達しました。
-TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,You have obtained all rewards and can no longer purchase tickets.
+TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,すべての報酬を獲得済みのため、これ以上チケットを購入することはできません。
 TEXTCLIENT_CASHSHOP_UNKNOWNERROR,"Unknown error, please try again.",不明なエラーです。もう一度お試しください。
 TEXTCLIENT_CASHSHOP_PURCHASESUCCESS,Thank you for your purchase! If the inventory is full please make room and login again to receive the item.,ご購入いただきありがとうございます！インベントリがいっぱいの場合は空きを作ってから再度ログインするとアイテムが表示されます。
 TEXTCLIENT_CASHSHOP_INVALIDPLAYER,The player is invalid and cannot use Flyff Shop.,プレイヤーは無効であり、フリフショップを使用することはできません。
@@ -739,11 +739,11 @@ TEXTCLIENT_SOULLINKCONVERT_SUCCESS,Convert Successful!,変換に成功!
 TEXTCLIENT_GUILD_ADDSUPPM,%s increased the amount of members you can have in the guild by 5!,%s がギルドメンバーの上限数を5人増やしました！
 TEXTCLIENT_REPORT_SUCCESS,Successfully sent report.,レポートは正常に送信されました。
 TEXTCLIENT_REPORT_WAIT,You must wait before reporting the same player.,同じプレーヤーを報告する前に待つ必要があります。
-TEXTCLIENT_APP_ACHIEVEMENTS,Achievements,業績
+TEXTCLIENT_APP_ACHIEVEMENTS,Achievements,実績
 TEXTCLIENT_ACHIEVEMENT_CLAIMSUCCESS,Successfully claimed,実績が受領されました。
 TEXTCLIENT_ACHIEVEMENT_CLAIMNOTHING,You have nothing to claim,受け取れるものがありません。
 TEXTCLIENT_ACHIEVEMENT_LEVELREACH,"You reached level %d of achievement ""%s""",レベル%dへ到達しました！実績「%s」
-TEXTCLIENT_ACHIEVEMENT_COMPLETE,"You completed ""%s""",業績「%s」を完了しました
+TEXTCLIENT_ACHIEVEMENT_COMPLETE,"You completed ""%s""",実績「%s」を完了しました
 TEXTCLIENT_ACHIEVEMENT_TITLEUNLOCK,You unlocked title [%s],称号のロックを解除しました[%s]
 TEXTCLIENT_PARTYMESSAGEERROR3,Your party is already level 40. You cannot use this item.,パーティーレベルが40以上の場合は使用できません。
 TEXTCLIENT_PARTYALREADYPERMANENT,The party is already permanent.,すでに永続パーティです。
@@ -764,7 +764,7 @@ TEXTCLIENT_FLY_NOSKILL,Cannot use this skill while flying.,飛行中はこのス
 TEXTCLIENT_BOSS_METEONYKER_MSG1,Fools! I will melt you all!,我に逆らう愚かな奴らめ！溶かしつくしてやらあぁ！！
 TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,地獄の苦痛を味うがいい！燃えろ！
 TEXTCLIENT_BOSS_METEONYKER_MSG3,%s! Come closer! Face me! Burn!,%s！！ 逃げんのか？！消し炭にしてやる！
-TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,Your embers are mine! Burn for me!
+TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,誇れ！我が炎の糧となれることを！燃え尽きろ！！
 TEXTCLIENT_BOSS_CLONE,You thought I was alone?!,1人だと思った？！
 TEXTCLIENT_BUFF_CANCEL_NO,Cannot remove the Buff now.,今はバフを削除できません。
 TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,バフが削除されました。
@@ -823,7 +823,7 @@ TEXTCLIENT_SECRETBOOST_RECEIVE,You just found a %s!,%s を見つけました！
 TEXTCLIENT_SECRETBOOST_TROUPERECEIVE,%s just found a %s!,%s が %s を見つけました！
 TEXTCLIENT_BLESSEDNESS_INVALID,That item cannot be Blessed.,祝福が出来ないアイテムか、既に祝福されているアイテムです。
 TEXTCLIENT_AWAKE_SUCCESS,Item has been awakened.,アイテムに秘められた力が覚醒しました。
-TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,Some auto-roll targets were lowered to match this blessing.
+TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,使用する祝福に合わせて、自動再抽選の一部の目標値が引き下げられました。
 TEXTCLIENT_BLESSING_CANCELNO,This feature can only be used on blessed items.,女神の祝福によってオプションが付与されたアイテムだけに使用可能です。
 TEXTCLIENT_BLESSING_CANCEL,Blessing of the Goddess has been removed.,女神の祝福によるオプションが除去されました。
 TEXTCLIENT_RETURNING_REWARD,Here is a gift since you haven't logged in for a long time!,おかえりなさい！プレゼントをお贈りしました！
@@ -1634,17 +1634,17 @@ TEXTCLIENT_WAVEDEFENSE_SKIPDISABLED,Skipping is no longer available from round %
 TEXTCLIENT_WAVEDEFENSE_WAVESTART,Monsters are approaching...,モンスターが接近しています……
 TEXTCLIENT_WAVEDEFENSE_BOSSSPAWN,A boss is coming!,ボスが出現します!
 TEXTCLIENT_WAVEDEFENSE_CLEARREWARD,Congratulations on clearing the match! You have received your rewards.,マッチクリアおめでとうございます!報酬を受け取りました。
-TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s Lv.%d) has joined the team as a %s.
-TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,The team has been filled.
-TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,The Team Finder listing has been updated.
-TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,You were blocked from joining the party.
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,You were kicked from this party and cannot rejoin via search.
-TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,You can apply after leaving your party.
-TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,This role is no longer available.
-TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,Your level does not match the joining criteria.
-TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,The Team Finder listing has closed.
-TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.
-TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,The description contains forbidden words.
-TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,The required level must be between %d and %d.
-TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,The minimum level cannot be higher than the maximum level.
-TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,Content Guide
+TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s Lv.%d) が%sとしてチームに参加しました。
+TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,チームの募集枠がすべて埋まりました。
+TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,チーム募集情報が更新されました。
+TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,このパーティーへの参加がブロックされています。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,このパーティーから除名されたため、検索機能から再参加することはできません。
+TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,現在のパーティーから脱退すると参加申請ができます。
+TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,このロールの募集枠は現在利用できません。
+TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,あなたのレベルが参加条件を満たしていません。
+TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,チームの募集が終了しました。
+TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,チームの募集はあと5分で終了します。募集を継続するには、募集情報を更新してください。
+TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,募集内容に禁止ワードが含まれています。
+TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,参加レベルは%d～%dの範囲で設定してください。
+TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低レベルを最高レベルより高く設定することはできません。
+TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,コンテンツガイド
