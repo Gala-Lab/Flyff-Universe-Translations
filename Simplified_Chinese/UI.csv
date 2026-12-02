@@ -1777,7 +1777,7 @@ UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,一等奖！请选择您
 UI_APP_PREMIUMGACHA_CONFIRM,Confirm,确认
 UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,轮盘重置
 UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,您已获得本轮次的所有奖励。\n重置轮盘可开始新的一轮。
-UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",您已获得一等奖。\n您现在可以旋转重置轮盘，也可继续抽奖以获得剩余奖励。
+UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",您已获得一等奖。\n您现在可以点击重置按钮重置轮盘，也可继续抽奖以获得剩余奖励。
 UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.",确认重置轮盘将重置您的抽奖进度和奖励获取状态，让您可以从第1抽重新开始。
 UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,您的胖胖轮盘券不足。
 UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,在商城中未找到胖胖轮盘券。
@@ -3624,7 +3624,7 @@ UI_FARMTRACKER_PENYA,Penyas: %s,金币：%s
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,狩猎统计
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,狩猎统计过滤
 UI_TEAMFINDER_TITLE,Team Finder,队列搜寻
-UI_TEAMFINDER_DUNGEON,Dungeon,地牢
+UI_TEAMFINDER_DUNGEON,Dungeon,副本
 UI_TEAMFINDER_PLAYERS,Amount of players,玩家数目
 UI_TEAMFINDER_ROLES,Roles,职责
 UI_TEAMFINDER_CLASSES,Classes,职业
