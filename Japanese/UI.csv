@@ -983,8 +983,8 @@ UI_STATS_CATEGORY_DAMAGE,Damage,ダメージ
 UI_STATS_CATEGORY_SUPPORT,Support,サポート
 UI_STATS_CATEGORY_ITEMS,Items,アイテム
 UI_STAT_COLLECTED_0,Points,獲得ポイント
-UI_STAT_COLLECTED_1,Damage Dealt,与えたダメージ
-UI_STAT_COLLECTED_2,Damage Taken,受けたダメージ
+UI_STAT_COLLECTED_1,Damage Dealt,与ダメージ
+UI_STAT_COLLECTED_2,Damage Taken,被ダメージ
 UI_STAT_COLLECTED_3,Kills,キル数
 UI_STAT_COLLECTED_4,Deaths,デス数
 UI_STAT_COLLECTED_5,Barrier of Life Negation,生命の障壁 [無効化]
