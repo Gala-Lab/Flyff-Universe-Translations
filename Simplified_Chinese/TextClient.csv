@@ -1638,8 +1638,9 @@ TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s(%s Lv
 TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,队列已满。
 TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,队列搜寻列表已更新。
 TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,加入剧团的申请被拒绝。
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,你被踢出该剧团，无法通过搜索重新加入。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,你被踢出该剧团，无法通过搜索重新加入。
 TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,离开当前剧团后，你可以重新申请。
+TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,The party leader is on channel %d.
 TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,队列不需要该职责身份。
 TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,你的等级不符合加入条件。
 TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,队列搜寻列表已关闭。
@@ -1648,3 +1649,9 @@ TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,包含�
 TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,等级必须在%d到%d之间。
 TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低等级不能高于最高等级。
 TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,玩法介绍
+TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,The Left or Right game is closed for the daily ranking settlement. Please try again later.
+TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,You need to be at least level %d to play Left or Right.
+TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,You have used all your Left or Right plays for today.
+TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,A Left or Right play is already running.
+TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,The Left or Right game is not available right now.
+TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,The Left or Right event is not running right now.

@@ -320,6 +320,7 @@ UI_PARTY_CONFIRM_TIP,Upgrade the party to an Advanced Party.,Évoluer en groupe 
 UI_PARTY_LEAVE_CONFIRM,Confirm Party Leave,Confirmez le départ du groupe.
 UI_PARTY_LEAVE_QUESTION,Leave the party?,Quitter
 UI_PARTY_LEAVE_OTHER,Kick this player from the party?,Voulez-vous vraiment expulser ce joueur du groupe ?
+UI_PARTY_KICK_BLOCK,Block,Block
 UI_PARTY_QUICK_TIP,View basic party information,Veuillez cliquer sur le bouton pour afficher les informations de base sur le groupe.
 UI_PARTY_DETAIL_TIP,View detailed party information,Veuillez cliquer sur le bouton pour obtenir des informations détaillées sur le groupe.
 UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,Voulez-vous passer à un groupe avancé ?
@@ -1236,6 +1237,7 @@ UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,Sur acceptation
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,Ouvert à tous
 UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,Recherche d’équipe
 UI_GROUPSEARCH_REFRESH,Refresh,Rafraîchir
+UI_GROUPSEARCH_ALLCHANNELS,Show all channels,Show all channels
 UI_GROUPSEARCH_FILTER,Filter:,Filtrer :
 UI_GROUPSEARCH_SORT,Sort:,Trier :
 UI_GROUPSEARCH_PARTYNAME,Party Name,Nom de groupe
@@ -1763,7 +1765,7 @@ UI_APP_PREMIUMGACHA_MAINPRIZE,1st Prize,1er prix
 UI_APP_PREMIUMGACHA_OBTAINED,Obtained,Obtenu
 UI_APP_PREMIUMGACHA_COUNT,x%d,x%d
 UI_APP_PREMIUMGACHA_RULES_TITLE,Event Rules and Important Notices,Règles de l'événement et informations importantes
-UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.","Seuls les 4e et 5e prix peuvent être obtenus lors du premier tirage. Le 1er prix devient disponible à partir du 5e tirage. Les récompenses déjà obtenues sont retirées de la liste des lots disponibles et les probabilités sont ajustées en conséquence. Consultez les informations sur les probabilités pour connaître les chances d'obtention actualisées."
+UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.",Seuls les 4e et 5e prix peuvent être obtenus lors du premier tirage. Le 1er prix devient disponible à partir du 5e tirage. Les récompenses déjà obtenues sont retirées de la liste des lots disponibles et les probabilités sont ajustées en conséquence. Consultez les informations sur les probabilités pour connaître les chances d'obtention actualisées.
 UI_APP_PREMIUMGACHA_PROBABILITY,Probability Info,Informations sur les probabilités
 UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,Réinitialisations restantes\n%d / %d
 UI_APP_PREMIUMGACHA_RESET,Reset,Réinitialiser
@@ -1777,7 +1779,7 @@ UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,1er prix ! Choisissez vo
 UI_APP_PREMIUMGACHA_CONFIRM,Confirm,Confirmer
 UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,Réinitialisation de la roulette
 UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,Vous avez obtenu toutes les récompenses de ce cycle.\nCliquez sur le bouton Réinitialiser pour commencer un nouveau cycle.
-UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.","Vous avez obtenu le 1er prix.\nVous pouvez désormais réinitialiser la roulette à l'aide du bouton Réinitialiser ou poursuivre les tirages pour obtenir les récompenses restantes."
+UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",Vous avez obtenu le 1er prix.\nVous pouvez désormais réinitialiser la roulette à l'aide du bouton Réinitialiser ou poursuivre les tirages pour obtenir les récompenses restantes.
 UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.","La réinitialisation de la roulette remettra à zéro votre progression dans les tirages ainsi que le statut d'obtention des récompenses, vous permettant ainsi de recommencer dès le premier tirage."
 UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,Vous ne possédez pas suffisamment de tickets de la roulette de Pang la Fortune.
 UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,Les tickets de la roulette de Pang la Fortune sont introuvables dans la boutique premium.
@@ -3603,6 +3605,41 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,Défense réussie !
 UI_ZD_DEFENSE_FAILED,Defense Failed!,Défense échouée !
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,Récupérez votre récompense à la maison !
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,Retour en ville dans : %d seconde(s)
+UI_MINIGAMES_TAB,Minigame,Minigame
+UI_MINIGAMES_WAITING,Waiting for the server...,Waiting for the server...
+UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Daily ranking settlement in progress (%s left)
+UI_MINIGAMES_NONE,No minigame event is running right now.,No minigame event is running right now.
+UI_LEFTORRIGHT_TITLE,Left or Right,Left or Right
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.
+UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Plays left today: %d / %d
+UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,My best score today: %d
+UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Minimum level: %d
+UI_LEFTORRIGHT_RANKING,Ranking,Ranking
+UI_LEFTORRIGHT_SCORE,Score: %d,Score: %d
+UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
+UI_LEFTORRIGHT_COMBO,Combo: %d,Combo: %d
+UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
+UI_LEFTORRIGHT_OOPS,OOPS!,OOPS!
+UI_LEFTORRIGHT_GO,Start!!,Start!!
+UI_LEFTORRIGHT_WAITING,Waiting for the server...,Waiting for the server...
+UI_LEFTORRIGHT_TIMEOVER,Time over!,Time over!
+UI_LEFTORRIGHT_FAILED,The play could not start.,The play could not start.
+UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),My Ranking: %d (Top %d%%)
+UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,My Ranking: -
+UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,My Best Score: %d
+UI_LEFTORRIGHT_CLOSE,Close,Close
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,Left or Right Ranking
+UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,Last update: %s
+UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,No participant yet today.
+UI_LEFTORRIGHT_TIME_TITLE,Time:,Time:
+UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
+UI_LEFTORRIGHT_RESULT_TITLE,Result,Result
+UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d points
+UI_LEFTORRIGHT_COL_MYRANK,My Rank,My Rank
+UI_LEFTORRIGHT_COL_RANK,Rank,Rank
+UI_LEFTORRIGHT_COL_NAME,Character,Character
+UI_LEFTORRIGHT_COL_SCORE,Score (%),Score (%)
+UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,Contribution à la guilde : %d
 UI_16UPDATE_PASS,1.6 Update Pass,Pass de la mise à jour 1.6
 UI_VENDORSALESLOG_TITLE,Sales History,Historique des ventes
@@ -3619,10 +3656,13 @@ UI_OPTION_FARM_TRACKER,Farm Tracker,Suivi du farming
 UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,Ajouter un objet au suivi du farming
 UI_FARMTRACKER_TIME,Time : %s,Temps : %s
 UI_FARMTRACKER_RESET,Reset Farm Tracker,Réinitialiser le suivi du farming
-UI_FARMTRACKER_KILLS,Kills: %s,Monstres vaincus : %s
-UI_FARMTRACKER_PENYA,Penyas: %s,Penyas : %s
+UI_FARMTRACKER_KILLS_LABEL,Kills,Kills
+UI_FARMTRACKER_PENYA_LABEL,Penyas,Penyas
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,Suivi du farming
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,Paramètres de filtrage du suivi du farming
+UI_FARMTRACKER_EXP_LABEL,Exp,Exp
+UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,Toggle Per-Hour Rates
+UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/h
 UI_TEAMFINDER_TITLE,Team Finder,Recherche d'équipe
 UI_TEAMFINDER_DUNGEON,Dungeon,Donjon
 UI_TEAMFINDER_PLAYERS,Amount of players,Nombre de joueurs

@@ -320,6 +320,7 @@ UI_PARTY_CONFIRM_TIP,Upgrade the party to an Advanced Party.,Cambia il Gruppo in
 UI_PARTY_LEAVE_CONFIRM,Confirm Party Leave,Conferma l'uscita del gruppo.
 UI_PARTY_LEAVE_QUESTION,Leave the party?,Hai intenzione di lasciare il gruppo?
 UI_PARTY_LEAVE_OTHER,Kick this player from the party?,Sei sicuro di voler rimuovere questo giocatore dal gruppo?
+UI_PARTY_KICK_BLOCK,Block,Block
 UI_PARTY_QUICK_TIP,View basic party information,Clicca sul pulsante per visualizzare le informazioni di base sul partito.
 UI_PARTY_DETAIL_TIP,View detailed party information,Clicca sul pulsante per visualizzare le informazioni dettagliate sul partito.
 UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,Vuoi cambiare al Gruppo Avanzato?
@@ -1236,6 +1237,7 @@ UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,Approvazione del leader
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,Partecipa liberamente
 UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,Team Finder
 UI_GROUPSEARCH_REFRESH,Refresh,Aggiorna
+UI_GROUPSEARCH_ALLCHANNELS,Show all channels,Show all channels
 UI_GROUPSEARCH_FILTER,Filter:,Filtro:
 UI_GROUPSEARCH_SORT,Sort:,Ordina:
 UI_GROUPSEARCH_PARTYNAME,Party Name,Nome del Gruppo
@@ -3603,6 +3605,41 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,Defense Successful!
 UI_ZD_DEFENSE_FAILED,Defense Failed!,Defense Failed!
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,Pick up your reward at the house!
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,Returning to town in: %d seconds
+UI_MINIGAMES_TAB,Minigame,Minigame
+UI_MINIGAMES_WAITING,Waiting for the server...,Waiting for the server...
+UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Daily ranking settlement in progress (%s left)
+UI_MINIGAMES_NONE,No minigame event is running right now.,No minigame event is running right now.
+UI_LEFTORRIGHT_TITLE,Left or Right,Left or Right
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.
+UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Plays left today: %d / %d
+UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,My best score today: %d
+UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Minimum level: %d
+UI_LEFTORRIGHT_RANKING,Ranking,Ranking
+UI_LEFTORRIGHT_SCORE,Score: %d,Score: %d
+UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
+UI_LEFTORRIGHT_COMBO,Combo: %d,Combo: %d
+UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
+UI_LEFTORRIGHT_OOPS,OOPS!,OOPS!
+UI_LEFTORRIGHT_GO,Start!!,Start!!
+UI_LEFTORRIGHT_WAITING,Waiting for the server...,Waiting for the server...
+UI_LEFTORRIGHT_TIMEOVER,Time over!,Time over!
+UI_LEFTORRIGHT_FAILED,The play could not start.,The play could not start.
+UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),My Ranking: %d (Top %d%%)
+UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,My Ranking: -
+UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,My Best Score: %d
+UI_LEFTORRIGHT_CLOSE,Close,Close
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,Left or Right Ranking
+UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,Last update: %s
+UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,No participant yet today.
+UI_LEFTORRIGHT_TIME_TITLE,Time:,Time:
+UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
+UI_LEFTORRIGHT_RESULT_TITLE,Result,Result
+UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d points
+UI_LEFTORRIGHT_COL_MYRANK,My Rank,My Rank
+UI_LEFTORRIGHT_COL_RANK,Rank,Rank
+UI_LEFTORRIGHT_COL_NAME,Character,Character
+UI_LEFTORRIGHT_COL_SCORE,Score (%),Score (%)
+UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,Guild Contribution: %d
 UI_16UPDATE_PASS,1.6 Update Pass,1.6 Update Pass
 UI_VENDORSALESLOG_TITLE,Sales History,Sales History
@@ -3619,10 +3656,13 @@ UI_OPTION_FARM_TRACKER,Farm Tracker,Farm Tracker
 UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,Add Item to Farm Tracker
 UI_FARMTRACKER_TIME,Time : %s,Time : %s
 UI_FARMTRACKER_RESET,Reset Farm Tracker,Reset Farm Tracker
-UI_FARMTRACKER_KILLS,Kills: %s,Kills: %s
-UI_FARMTRACKER_PENYA,Penyas: %s,Penyas: %s
+UI_FARMTRACKER_KILLS_LABEL,Kills,Kills
+UI_FARMTRACKER_PENYA_LABEL,Penyas,Penyas
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,Farm Tracker
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,Farm Tracker Filter Settings
+UI_FARMTRACKER_EXP_LABEL,Exp,Exp
+UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,Toggle Per-Hour Rates
+UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/h
 UI_TEAMFINDER_TITLE,Team Finder,Team Finder
 UI_TEAMFINDER_DUNGEON,Dungeon,Dungeon
 UI_TEAMFINDER_PLAYERS,Amount of players,Amount of players

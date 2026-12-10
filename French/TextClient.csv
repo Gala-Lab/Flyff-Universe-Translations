@@ -1638,13 +1638,20 @@ TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s N
 TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,L'équipe est désormais complète.
 TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,L'annonce de recherche d'équipe a été mise à jour.
 TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,Vous n'êtes pas autorisé à rejoindre ce groupe.
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were kicked from this party and cannot rejoin via search.,Vous avez été expulsé de ce groupe et ne pouvez pas le rejoindre via la recherche.
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,Vous avez été expulsé de ce groupe et ne pouvez pas le rejoindre via la recherche.
 TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,Vous pourrez postuler après avoir quitté votre groupe actuel.
+TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,The party leader is on channel %d.
 TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,Ce rôle n'est plus disponible.
 TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,Votre niveau ne correspond pas aux critères de recrutement.
-TEXTCLIENT_TEAM_FINDER_CLOSED,The Team Finder listing has closed.,L'annonce de recherche d'équipe a été clôturée.
+TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,The Team Finder listing has closed.
 TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,L'annonce de recherche d'équipe expirera dans 5 minutes. Mettez-la à jour pour prolonger sa durée de publication.
 TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,La description contient des mots interdits.
 TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,Le niveau requis doit être compris entre %d et %d.
 TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,Le niveau minimum ne peut pas être supérieur au niveau maximum.
 TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,Guide du contenu
+TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,The Left or Right game is closed for the daily ranking settlement. Please try again later.
+TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,You need to be at least level %d to play Left or Right.
+TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,You have used all your Left or Right plays for today.
+TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,A Left or Right play is already running.
+TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,The Left or Right game is not available right now.
+TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,The Left or Right event is not running right now.
