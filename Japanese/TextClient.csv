@@ -620,8 +620,8 @@ TEXTCLIENT_GUILDCOMBAT_REQUEST_BASEPENYA,It will cost you at least %d Penya to a
 TEXTCLIENT_GUILDCOMBAT_REQUEST_PENYA,It will cost you %d Penya to apply to the siege.,ギルドコンバットへ適用するには%dペニャが必要です。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_NOTPENYA,You can apply to the guild siege if you have the required Penya.,入札額を所持していないと、ギルドコンバットへ申請できません。
 TEXTCLIENT_GUILDCOMBAT_APP_CONFIRM,Your previous bid was %d Penya. You have added %d Penya to increase your bid.,現在の入札額%dペニャから、追加で%dペニャを入札しました。
-TEXTCLIENT_GUILDCOMBAT_REQUEST_GUILDCOMBAT,You have successfully applied to the Guild Siege.,ギルドコンバットの申請が受理されました。
-TEXTCLIENT_GUILDCOMBAT_APP,Registration for Guild Siege has finished.,参加確定ギルドは、毎週土曜日17：00から参加メンバーの構成ができます。
+TEXTCLIENT_GUILDCOMBAT_REQUEST_GUILDCOMBAT,You have successfully applied to the Guild Siege.,ギルドコンバットの参加申請が受理されました。
+TEXTCLIENT_GUILDCOMBAT_APP,Registration for Guild Siege has finished.,ギルドコンバットの参加申請が完了しました。
 TEXTCLIENT_GUILDCOMBAT_NOT_USE,You cannot use it right now.,ただ今、使用できません。
 TEXTCLIENT_GUILDCOMBAT_NOTAPP,You did not apply for the Guild Siege.,ギルドコンバットへ申請していません。
 TEXTCLIENT_GUILDCOMBAT_EXPENSE_RETURN,The application fee has been refunded.,ギルドコンバットに参加できなかった場合、ギルドコンバット終了後、入札金の一部が払い戻されます。
@@ -1638,9 +1638,9 @@ TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s L
 TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,チームの募集枠がすべて埋まりました。
 TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,チーム募集情報が更新されました。
 TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,このパーティーへの参加がブロックされています。
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,このパーティーから除名されたため、検索機能から再参加することはできません。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,このパーティーへの参加がブロックされているため、検索機能から再参加することはできません。
 TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,現在のパーティーから脱退すると参加申請ができます。
-TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,The party leader is on channel %d.
+TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,パーティーリーダーはチャンネル%dにいます。
 TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,このロールの募集枠は現在利用できません。
 TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,あなたのレベルが参加条件を満たしていません。
 TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,チームの募集が終了しました。
@@ -1649,9 +1649,9 @@ TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,募集�
 TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,参加レベルは%d～%dの範囲で設定してください。
 TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低レベルを最高レベルより高く設定することはできません。
 TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,コンテンツガイド
-TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,The Left or Right game is closed for the daily ranking settlement. Please try again later.
-TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,You need to be at least level %d to play Left or Right.
-TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,You have used all your Left or Right plays for today.
-TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,A Left or Right play is already running.
-TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,The Left or Right game is not available right now.
-TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,The Left or Right event is not running right now.
+TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,デイリーランキング集計中のため、レフト・オア・ライトは一時休止中です。しばらくしてから再度お試しください。
+TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,レフト・オア・ライトに参加するにはレベル%d以上が必要です。
+TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,本日のレフト・オア・ライトのプレイ回数を使い切りました。
+TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,レフト・オア・ライトはすでにプレイ中です。
+TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,現在、レフト・オア・ライトをプレイすることはできません。
+TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,現在、レフト・オア・ライトイベントは開催されていません。

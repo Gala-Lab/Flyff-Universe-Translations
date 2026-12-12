@@ -320,7 +320,7 @@ UI_PARTY_CONFIRM_TIP,Upgrade the party to an Advanced Party.,アドバンスパ�
 UI_PARTY_LEAVE_CONFIRM,Confirm Party Leave,脱退の確認
 UI_PARTY_LEAVE_QUESTION,Leave the party?,パーティーから脱退しますか？
 UI_PARTY_LEAVE_OTHER,Kick this player from the party?,このプレーヤーをパーティーから追い出してもよろしいですか？
-UI_PARTY_KICK_BLOCK,Block,Block
+UI_PARTY_KICK_BLOCK,Block,ブロック
 UI_PARTY_QUICK_TIP,View basic party information,パーティーの基本情報が表示されます。
 UI_PARTY_DETAIL_TIP,View detailed party information,パーティーの詳細情報が表示されます。
 UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,アドバンスパーティへ変更しますか？
@@ -375,7 +375,7 @@ UI_CHATFILTER_RESET_COLORS,Reset to Default,デフォルトをリセット
 UI_POSTSEND_TO,Recipient,To.
 UI_POSTSEND_TITLE,Title,タイトル
 UI_POSTSEND_GOLD,Penya,ペニャ
-UI_POSTSEND_PRICE,Mailing Fee: %d Penya,送信料：%d ペニャ
+UI_POSTSEND_PRICE,Mailing Fee: %d Penya,送信料：%dペニャ
 UI_POSTSEND_SEND,Send,転送
 UI_ITEMSLOT_TITLE,Confirm Item Selection,アイテムの確認
 UI_ITEMSLOT_QUESTION,How many items?,何個？
@@ -1237,9 +1237,9 @@ UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,リーダーの承認制
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,参加自由
 UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,チーム募集
 UI_GROUPSEARCH_REFRESH,Refresh,更新
-UI_GROUPSEARCH_ALLCHANNELS,Show all channels,Show all channels
+UI_GROUPSEARCH_ALLCHANNELS,Show all channels,全チャンネルを表示
 UI_GROUPSEARCH_FILTER,Filter:,フィルター：
-UI_GROUPSEARCH_SORT,Sort:,並べ替え:
+UI_GROUPSEARCH_SORT,Sort:,並べ替え：
 UI_GROUPSEARCH_PARTYNAME,Party Name,パーティー名
 UI_GROUPSEARCH_GUILDNAME,Guild Name,ギルド名
 UI_GROUPSEARCH_LEADER,Leader,リーダー
@@ -3605,40 +3605,40 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,防衛成功！
 UI_ZD_DEFENSE_FAILED,Defense Failed!,防衛失敗！
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,拠点で報酬を回収せよ！
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,%d秒後に街へ戻ります
-UI_MINIGAMES_TAB,Minigame,Minigame
-UI_MINIGAMES_WAITING,Waiting for the server...,Waiting for the server...
-UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Daily ranking settlement in progress (%s left)
-UI_MINIGAMES_NONE,No minigame event is running right now.,No minigame event is running right now.
-UI_LEFTORRIGHT_TITLE,Left or Right,Left or Right
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.
-UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Plays left today: %d / %d
-UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,My best score today: %d
-UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Minimum level: %d
-UI_LEFTORRIGHT_RANKING,Ranking,Ranking
-UI_LEFTORRIGHT_SCORE,Score: %d,Score: %d
+UI_MINIGAMES_TAB,Minigame,ミニゲーム
+UI_MINIGAMES_WAITING,Waiting for the server...,サーバーの応答を待っています...
+UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),デイリーランキング集計中 (残り%s)
+UI_MINIGAMES_NONE,No minigame event is running right now.,現在開催中のミニゲームイベントはありません。
+UI_LEFTORRIGHT_TITLE,Left or Right,レフト・オア・ライト
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,先頭のアイバットの色に合わせて、左か右を選ぼう！\n正解：+10ポイント、不正解：ミス！残り時間-2秒。\n20コンボ達成でフィーバー突入！10秒間、獲得ポイントが2倍になります。\n報酬は毎日午前0時(サーバー時間)に配布されます。ベストスコアが100以上のプレイヤーのみが報酬ランキングの対象となります。\nゲーム内に表示される上位%は、その日の全参加者を対象に算出されます。
+UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,本日の残りプレイ回数：%d / %d
+UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,本日のベストスコア：%d
+UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,参加可能レベル：%d以上
+UI_LEFTORRIGHT_RANKING,Ranking,ランキング
+UI_LEFTORRIGHT_SCORE,Score: %d,スコア：%d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
-UI_LEFTORRIGHT_COMBO,Combo: %d,Combo: %d
+UI_LEFTORRIGHT_COMBO,Combo: %d,コンボ：%d
 UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
-UI_LEFTORRIGHT_OOPS,OOPS!,OOPS!
-UI_LEFTORRIGHT_GO,Start!!,Start!!
-UI_LEFTORRIGHT_WAITING,Waiting for the server...,Waiting for the server...
-UI_LEFTORRIGHT_TIMEOVER,Time over!,Time over!
-UI_LEFTORRIGHT_FAILED,The play could not start.,The play could not start.
-UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),My Ranking: %d (Top %d%%)
-UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,My Ranking: -
-UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,My Best Score: %d
-UI_LEFTORRIGHT_CLOSE,Close,Close
-UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,Left or Right Ranking
-UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,Last update: %s
-UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,No participant yet today.
-UI_LEFTORRIGHT_TIME_TITLE,Time:,Time:
-UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
-UI_LEFTORRIGHT_RESULT_TITLE,Result,Result
-UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d points
-UI_LEFTORRIGHT_COL_MYRANK,My Rank,My Rank
-UI_LEFTORRIGHT_COL_RANK,Rank,Rank
-UI_LEFTORRIGHT_COL_NAME,Character,Character
-UI_LEFTORRIGHT_COL_SCORE,Score (%),Score (%)
+UI_LEFTORRIGHT_OOPS,OOPS!,ミス！
+UI_LEFTORRIGHT_GO,Start!!,スタート！！
+UI_LEFTORRIGHT_WAITING,Waiting for the server...,サーバーの応答を待っています...
+UI_LEFTORRIGHT_TIMEOVER,Time over!,タイムアップ！
+UI_LEFTORRIGHT_FAILED,The play could not start.,ゲームを開始できませんでした。
+UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),自分の順位：%d位 (上位%d%%)
+UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,自分の順位：-
+UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,ベストスコア：%d
+UI_LEFTORRIGHT_CLOSE,Close,閉じる
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,レフト・オア・ライト ランキング
+UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最終更新：%s
+UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,本日はまだ参加者がいません。
+UI_LEFTORRIGHT_TIME_TITLE,Time:,残り時間：
+UI_LEFTORRIGHT_FEVER_TITLE,FEVER,フィーバー
+UI_LEFTORRIGHT_RESULT_TITLE,Result,結果
+UI_LEFTORRIGHT_RESULT_POINTS,%d points,%dポイント
+UI_LEFTORRIGHT_COL_MYRANK,My Rank,自分の順位
+UI_LEFTORRIGHT_COL_RANK,Rank,順位
+UI_LEFTORRIGHT_COL_NAME,Character,キャラクター
+UI_LEFTORRIGHT_COL_SCORE,Score (%),スコア (%)
 UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,ギルド貢献度：%d
 UI_16UPDATE_PASS,1.6 Update Pass,1.6アップデートパス
@@ -3656,12 +3656,12 @@ UI_OPTION_FARM_TRACKER,Farm Tracker,戦果ログ表示
 UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,戦果ログにアイテムを追加
 UI_FARMTRACKER_TIME,Time : %s,経過時間：%s
 UI_FARMTRACKER_RESET,Reset Farm Tracker,戦果ログをリセット
-UI_FARMTRACKER_KILLS_LABEL,Kills,Kills
-UI_FARMTRACKER_PENYA_LABEL,Penyas,Penyas
+UI_FARMTRACKER_KILLS_LABEL,Kills,討伐数
+UI_FARMTRACKER_PENYA_LABEL,Penyas,獲得ペニャ
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,戦果ログ
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,戦果ログに表示するアイテムを設定します。
-UI_FARMTRACKER_EXP_LABEL,Exp,Exp
-UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,Toggle Per-Hour Rates
+UI_FARMTRACKER_EXP_LABEL,Exp,獲得経験値
+UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,時給表示に切り替え
 UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/h
 UI_TEAMFINDER_TITLE,Team Finder,チーム募集
 UI_TEAMFINDER_DUNGEON,Dungeon,ダンジョン
