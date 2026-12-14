@@ -883,10 +883,10 @@ TEXTCLIENT_ADDWARDROBE,The item has been added to your wardrobe.,该物品已被
 TEXTCLIENT_GUILDWARCHANNEL,Unable to declare war in this channel.,无法在此频道宣战。
 TEXTCLIENT_APP_BATTLEPASS,Flyff Pass,Flyff通行证
 TEXTCLIENT_BATTLEPASS_MISSIONCOMPLETE,%s mission %s completed.,%s任务 - %s 已完成。
-TEXTCLIENT_BATTLEPASS_GETPOINTS,You received %d %s points.,你获得了%d点%s的活跃点数。
+TEXTCLIENT_BATTLEPASS_GETPOINTS,You received %d %s points.,你获得了 %d点 %s的活跃点数。
 TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s赛季已重置！
-TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,您的%s达到了等级%d!
-TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,您的%s达到了额外奖励等级%d+%d!
+TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,您的%s达到了等级 %d!
+TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,您的%s达到了额外奖励等级 %d+%d!
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,没有开放的Flyffyff通行证。
 TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,感谢您购买通行证扩展！
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买商城在售的扩展通行证以获得更多的奖励!
@@ -1455,7 +1455,7 @@ TEXTCLIENT_FISHING_FAIL_NOROD,You need to equip a fishing rod.,你需要装备�
 TEXTCLIENT_FISHING_FAIL_BROKENROD,Your fishing rod must be repaired.,你的钓竿需要修理。
 TEXTCLIENT_FISHING_FAIL_BAIT,Not enough bait.,鱼饵不足
 TEXTCLIENT_FISHING_FAIL,You are unable to fish.,你无法钓鱼。
-TEXTCLIENT_LIFEMASTERY_NEED_SKILL,You do not have the %s skill. You must complete the quest from [Life Master] Livi.,你没有相应的生活技能( %s )。必须完成[生活大师] 莉薇的任务。
+TEXTCLIENT_LIFEMASTERY_NEED_SKILL,You do not have the %s skill. You must complete the quest from [Life Master] Livi.,你没有相应的生活技能( %s )。必须先完成[生活大师] 莉薇发布的相关任务。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_MASTERYPOINTS,You lack enough mastery points.,你的精通点数不足。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_TITLE,You cannot produce this item without the required title.,没有所需称号，无法生产该物品。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_INGREDIENT,You need to add the correct ingredients.,你需要添加正确的材料。
