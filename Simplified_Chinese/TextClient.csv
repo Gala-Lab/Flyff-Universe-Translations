@@ -973,7 +973,7 @@ TEXTCLIENT_DUNGEON_MAXINSTANCE,You already have %d dungeon running. Please wait.
 TEXTCLIENT_DUNGEON_RATELIMIT,Too many players are starting dungeons. Please try again soon.,当前开启副本玩家太多，请重试。
 TEXTCLIENT_DUNGEON_FAILMASTER,You cannot enter dungeons while on a Master quest.,大师任务过程中无法进入副本。
 TEXTCLIENT_ITEM_PK,This item is only usable on a PK Channel.,该物品仅在PK频道可用。
-TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你在%s中获得第%d名！
+TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你获得第%d名（%s）
 TEXTCLIENT_DUNGEON_WINNER,This week's winner of the %s is %s Guild,本周 %s 的胜者是 %s 公会！
 TEXTCLIENT_DUNGEON_NOWINNER,There is no winning Guild of the %s,本周的 %s 没有公会取得胜利。
 TEXTCLIENT_CHANNELPK,You cannot teleport on a non-PK channel while using a PK ticket,使用PK门票时你无法传送到非PK频道。
