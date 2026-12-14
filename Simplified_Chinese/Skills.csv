@@ -94,7 +94,7 @@ PROPSKILL_TXT_000091,Grants all attacks a chance to stun.,用圣力攻击对方�
 PROPSKILL_TXT_000092,Quick Step,天马行空
 PROPSKILL_TXT_000093,Increases the target's movement speed.,暂时提高施法对象的移动速度。
 PROPSKILL_TXT_000094,Cat's Reflex,躲避术
-PROPSKILL_TXT_000095,Increases the target's block rate.,暂时提高施法对象的躲避率。
+PROPSKILL_TXT_000095,Increases the target's block rate.,暂时提高施法对象的格挡率。
 PROPSKILL_TXT_000096,Accuracy,命中术
 PROPSKILL_TXT_000097,Increases the target's accuracy.,暂时提高施法对象的命中率。
 PROPSKILL_TXT_000098,Power Fist,神光破
@@ -223,7 +223,7 @@ PROPSKILL_TXT_000225,Increases damage dealt with bows.,暂时提高弓箭的攻�
 PROPSKILL_TXT_000226,Dark Illusion,潜行
 PROPSKILL_TXT_000227,Turns you invisible for a short time.,暂时进入隐身状态。
 PROPSKILL_TXT_000228,Junk Arrow,乱箭射击
-PROPSKILL_TXT_000229,"Fires multiple volleys of arrows wildly at the enemy, some of which may miss.",无目标地随意乱射。
+PROPSKILL_TXT_000229,"Fires multiple volleys of arrows wildly at the enemy, some of which may miss.",向敌人疯狂射出多轮箭矢，其中一些可能会射偏。
 PROPSKILL_TXT_000230,Fast Walker,疾行
 PROPSKILL_TXT_000231,Increases movement speed for a short time.,短时间内提高移动速度。
 PROPSKILL_TXT_000232,Aimed Shot,精准射击
@@ -233,7 +233,7 @@ PROPSKILL_TXT_000235,An attack that may reduce the enemy's movement speed.,用�
 PROPSKILL_TXT_000236,Silent Shot,伏击
 PROPSKILL_TXT_000237,A surprise attack that deals increased damage during Dark Illusion.,偷袭对方，在潜行状态下威力更大，施展技能后潜行状态会被解除。
 PROPSKILL_TXT_000238,Perfect Block,绝对闪避
-PROPSKILL_TXT_000239,Increases your Block.,提高回避对方攻击的能力。
+PROPSKILL_TXT_000239,Increases your Block.,提高格挡敌人攻击的能力。
 PROPSKILL_TXT_000240,Arrow Rain,箭雨
 PROPSKILL_TXT_000241,"Rains down arrows on the target enemy and surrounding enemies, dealing damage over time.",向空中射出箭雨，落在周围的敌人身上
 PROPSKILL_TXT_000242,Cross Line,十字震荡
