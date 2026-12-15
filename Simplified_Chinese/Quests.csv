@@ -69,7 +69,7 @@ PROPQUEST_INC_000512,Why have you come to see me? Did Tucani send you?,找我有
 PROPQUEST_INC_000513,There is a creature named Shuraiture in the north of Flarine. I want you to go there and put an end to him. Bring news of your victory to Tailer the Acrobat Instructor in Flarine.,帕里北部有一只名叫休赖扎的生物。我要你去那里了结它。把胜利的消息带给帕里的弓箭手教官塔利尔。
 PROPQUEST_INC_000515,Successor of the Hero - Master,英雄的足迹 - 大师
 PROPQUEST_INC_000516,You think you have what it takes to be a successor of the Jester Hero? We will see…,你认为你有能力成为暗杀者英雄的继承者吗？我们拭目以待…
-PROPQUEST_INC_000517,"Fine, I'll humor you. Slay $QUEST_END_KILL_COUNT$ $QUEST_END_KILL_NAME$s southwest of the Gouthan Mountains. They must be regular $QUEST_END_KILL_NAME$s, not the small or captain variety.",好吧，就随你的意思。请去杀死$QUEST_END_KILL_COUNT$个在永恒森林西南部的中型$QUEST_END_KILL_NAME$。请注意不能是小型的或者大型的种类。
+PROPQUEST_INC_000517,"Fine, I'll humor you. Slay $QUEST_END_KILL_COUNT$ $QUEST_END_KILL_NAME$s southwest of the Gouthan Mountains. They must be regular $QUEST_END_KILL_NAME$s, not the small or captain variety.",好吧，就随你的意思。请去杀死$QUEST_END_KILL_COUNT$个在永恒森林西南部的中型$QUEST_END_KILL_NAME$。请注意不能是小型的或者大型$QUEST_END_KILL_NAME$。
 PROPQUEST_INC_000518,Show me what you can do and I might consider allowing you to continue on the path of the Jester Hero.,让我看到你的实力吧，我会考虑让你继续走暗杀者英雄的道路。
 PROPQUEST_INC_000519,That's too bad because I sense potential in you. You must not be ready for the challenges that lie ahead. Come see me again if you change your mind.,那太可惜了，因为我感觉到了你的潜力。如果你改变主意，请再来找我。
 PROPQUEST_INC_000520,"Not bad, Acrobat. Not bad at all. You may have something to offer. I'll allow your training.",不错，弓箭手。 你有点东西。 我会允许你来训练。
@@ -698,11 +698,11 @@ PROPQUEST_INC_001251,Hmm... We are in big trouble now. Do you know what happened
 PROPQUEST_INC_001252,"Are you asking why I am making a big deal about the stockings? Are you serious? These are not normal stockings, these are the Christmas stockings which have the wishes of children!",你说什么袜子那么重要啊?这不是一般的话子呢~那个袜子里面拥有很多孩子们的希望。
 PROPQUEST_INC_001253,"A few days ago, every stocking was stolen in Madrigal. I figured out that Masquerpets did it. Now we are in big trouble.",前阵子我在瑞加大陆弄丢了袜子，后来才知道，是魔域怪物偷走了我的袜子。
 PROPQUEST_INC_001254,Would you please help me make a Merry Christmas in Madrigal?,你可以为了瑞加大陆的圣诞节，帮我找袜子回来吗?
-PROPQUEST_INC_001255,Thank you. Please hunt every Masquerpet in Madrigal and bring me $QUEST_END_ITEM_COUNT$ stockings. I will definitely reward you.,真的谢谢你啊，不管是什么样的怪物都可以，帮我找500双袜子回来好吗?
+PROPQUEST_INC_001255,Thank you. Please hunt every Masquerpet in Madrigal and bring me $QUEST_END_ITEM_COUNT$ stockings. I will definitely reward you.,真的谢谢你啊，不管是什么样的怪物都可以，帮我找$QUEST_END_ITEM_COUNT$双袜子回来好吗?
 PROPQUEST_INC_001256,"No, no... This Christmas will be tragic without the stockings... Oh...",不，不……没有袜子，这个圣诞节会是一场悲剧……哦……
 PROPQUEST_INC_001257,Ha ha ha! I knew you would! Thank you so much! But... We still lack enough stockings... Hmm...,哈哈哈！我就知道你会的！太感谢你了！可是……袜子还是不够……嗯……
 PROPQUEST_INC_001258,"Hey... I told you I need 500 stockings. I know 500 stockings are a lot, but it is not that difficult to get.",喂……我说了我要500双袜子。我知道500双很多，但也没那么难弄到。
-PROPQUEST_INC_001259,Please hunt every Masquerpet in Madrigal and bring me $QUEST_END_ITEM_COUNT$ stockings. I will definitely reward you.,猎杀瑞加大陆的任何怪物，找500双袜子给我，我一定会报答你的!
+PROPQUEST_INC_001259,Please hunt every Masquerpet in Madrigal and bring me $QUEST_END_ITEM_COUNT$ stockings. I will definitely reward you.,猎杀瑞加大陆的任何怪物，找$QUEST_END_ITEM_COUNT$双袜子给我，我一定会报答你的!
 PROPQUEST_INC_001261,Christmas Nightmare,恐怖的圣诞节
 PROPQUEST_INC_001262,"Hey, you! Yes, you! Come here. Come! Coooome!",喂，你！对，就是你！过来。过来！快过——来！
 PROPQUEST_INC_001263,"You know about the Christmas stockings, right? Well, they disappeared!. Maybe you do not understand, but this is a very big accident. Are you listening?!",你知道圣诞袜的事吧？嗯，它们全都不见了！也许你不明白，但这是一起非常严重的事故。你在听吗？！
@@ -779,7 +779,7 @@ PROPQUEST_INC_001359,Collect 12 Doridoma Keratins and 5 Mushpang Secretion from 
 PROPQUEST_INC_001361,Successor of Hero -Master-,英雄的足迹 -大师-
 PROPQUEST_INC_001362,"So you think you're ready to become a Knight? It isn't easy, but since you've made it this far I think you're up to the challenge.",你是要当骑士英雄的继承者吗？不简单喔~不过，我想应该你已经心理准备好了！
 PROPQUEST_INC_001363,"First, a simple test of your skills in combat to see if you are qualified.",首先，测试下你的战斗技巧及能力，看你是否合格
-PROPQUEST_INC_001364,"Go to KhipRa and hunt down $QUEST_END_KILL_COUNT$ $QUEST_END_KILL_NAME$s. Not the Small ones, or the Giants, just regular $QUEST_END_KILL_NAME$s. That should be easy enough.",请去到开发区猎杀$QUEST_END_KILL_COUNT$个中型$QUEST_END_KILL_NAME$。请注意不是小型的也不是大型的。这个测试足够简单了。
+PROPQUEST_INC_001364,"Go to KhipRa and hunt down $QUEST_END_KILL_COUNT$ $QUEST_END_KILL_NAME$s. Not the Small ones, or the Giants, just regular $QUEST_END_KILL_NAME$s. That should be easy enough.",去开发区猎杀$QUEST_END_KILL_COUNT$个中型$QUEST_END_KILL_NAME$。请注意不是小型也不是大型$QUEST_END_KILL_NAME$。这个测试足够简单了。
 PROPQUEST_INC_001365,"Good luck, my friend. I'll be watching.",那么加油吧！！
 PROPQUEST_INC_001366,Giving up already? But this is the easy part.,这就放弃了？这可是最简单的部分。
 PROPQUEST_INC_001367,"Excellent work, Mercenary! Now you're on your way to becoming a Knight.",辛苦你了！我果然没看错人，你已经具备成为骑士英雄继承者的资格了！
@@ -993,7 +993,7 @@ PROPQUEST_INC_001637,"Don't give up now, Magician. You're so close!",我非常�
 PROPQUEST_INC_001638,"I am grateful that you've brought the Trace of Offerep, Magician. I have been searching for this for a very long time.",终于找到了，这是我最尊敬的人的遗物！好高兴喔！真是的，我高兴的眼泪都流出来了…
 PROPQUEST_INC_001639,"You possess great potential, young Magician. Keep working hard and you will realize your dream.",真的谢谢你喔！真的好幸福喔！可以找回这遗物(哭泣声)
 PROPQUEST_INC_001640,"This is the alter where the Souls of Heroes are protected. What can I do for you, young one?",这里是守护欧布华灵魂的祭坛，你怎么会到这里来呢？
-PROPQUEST_INC_001641,"Locate the $QUEST_END_ITEM_NAME$, and present it to Pereb, the Psykeeper Priest at the Altar of Psykeeper in Darkon 3.",请到达肯第2区爱安芙凯博找到欧布华矿石，再去达肯第三区域海乐伊地区找精神使者祭司安得利尔。
+PROPQUEST_INC_001641,"Locate the $QUEST_END_ITEM_NAME$, and present it to Pereb, the Psykeeper Priest at the Altar of Psykeeper in Darkon 3.",请到达肯第2区找到$QUEST_END_ITEM_NAME$，再去达肯第3区找精神使者祭司安得利尔。
 PROPQUEST_INC_001644,This is the Symbol of the Hero. There is only one more task to complete before you can be named a Successor of the Psykeeper Hero.,这是英雄的象征。你只需再完成一项任务，就能被授予精神使者英雄继承者的名号。
 PROPQUEST_INC_001645,"There is a place called the Room of the Guardian. You'll find it in Guardiane. There, the Will of the Heroes is protected.",有一个地方叫守卫之室，在圣堂附近。去击败那个灵魂吧
 PROPQUEST_INC_001646,"You must confront the $QUEST_END_KILL_NAME$, who resides there, and retrieve his heart.",你必须打败驻守在那的$QUEST_END_KILL_NAME$，并且夺取他的心脏。
@@ -1031,7 +1031,7 @@ PROPQUEST_INC_001692,You… won't? Why not? It would be a shame to let someone a
 PROPQUEST_INC_001693,"Ah yes, the Perfume of Lillip. I have been looking for this for a very long time.",谢谢你，找回这东西，我才能对其他人交代！
 PROPQUEST_INC_001694,"Thank you very much, Magician. Now the relics of the Elementor Hero are safe.",总之~谢谢你啦！
 PROPQUEST_INC_001695,"This is the altar where we protect the Souls of the Heroes. What can I do for you, my friend?",这里是守护黎利灵魂的祭坛，你来这里有什么事情呢？
-PROPQUEST_INC_001696,Find the $QUEST_END_ITEM_NAME$ and deliver the Stamped Scroll to Priest Condram at the Altar of Elementor in Darkon 3.,在达肯3海乐伊地区找到黎利香水，再拿去给阴森林的元素使者祭司柯登皮斯。
+PROPQUEST_INC_001696,Find the $QUEST_END_ITEM_NAME$ and deliver the Stamped Scroll to Priest Condram at the Altar of Elementor in Darkon 3.,在达肯3区找到$QUEST_END_ITEM_NAME$，再拿去给元素使者祭司柯登皮斯。
 PROPQUEST_INC_001699,This is the Symbol of the Hero. There is only one more task to complete before you can be named a Successor of the Elementor Hero.,这是英雄的象征。你只需再完成一项任务，就能被授予元素使者英雄继承者的名号。
 PROPQUEST_INC_001702,"Deliver the Venel Heart to Wendien, the Elementor Guardian in Guardiane.",完成试验后，请你心脏拿给圣堂的元素使者护侍【文嫡凌】，知道了吗？
 PROPQUEST_INC_001703,"Maybe the wisdom of the Heroes guide you, my friend.",一切保重~

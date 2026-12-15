@@ -160,7 +160,7 @@ UI_OPTION_TAB_AUDIO,Audio,声音
 UI_OPTION_PM,Whispers and Messages,密语和消息
 UI_OPTION_PARTY,Party and Guild Invites,剧团和公会邀请
 UI_OPTION_FRIEND,Friend Invites,好友请求
-UI_OPTION_SIEGE_CAPTION,Guild Siege Captions,公会战
+UI_OPTION_SIEGE_CAPTION,Guild Siege Captions,公会混战
 UI_OPTION_DISABLE_PANG,Disable Tutorial Pang,关闭教程弹窗
 UI_OPTION_COUPLE,Couple Proposals,伴侣请求
 UI_INSTANTMSG_TITLE,Message,私信
@@ -224,11 +224,11 @@ UI_TOOLTIP_ATKPOWER,Attack,攻击力
 UI_TOOLTIP_JUMPING,Jump Height,跳跃高度
 UI_TOOLTIP_BLOCKRANGE,Ranged Block,远距离格挡
 UI_TOOLTIP_ALLSTAT,All Stats,全属性
-UI_TOOLTIP_DST_HP_MAX_RATE,HP,增加HP
+UI_TOOLTIP_DST_HP_MAX_RATE,HP,HP上限
 UI_TOOLTIP_CONDITIONRATE,Magical Power,魔法攻击力
 UI_TOOLTIP_DST_ADJDEF_RATE,Defense,防御力
-UI_TOOLTIP_DST_MP_MAX_RATE,MP,增加MP
-UI_TOOLTIP_DST_FP_RATE,FP,增加FP
+UI_TOOLTIP_DST_MP_MAX_RATE,MP,MP上限
+UI_TOOLTIP_DST_FP_RATE,FP,FP上限
 UI_TOOLTIP_DST_CRITICAL_RATE,Critical Chance,暴击率
 UI_TOOLTIP_DST_CHR_WEAKATKCHANGE,Attribute Attack,属性攻击
 UI_TOOLTIP_DST_MASTRY_EARTH,Mastery: Earth,精通: 土
@@ -237,16 +237,16 @@ UI_TOOLTIP_DST_MASTRY_WATER,Mastery: Water,精通: 水
 UI_TOOLTIP_DST_MASTRY_ELECTRICITY,Mastery: Electricity,精通: 雷
 UI_TOOLTIP_DST_MASTRY_WIND,Mastery: Wind,精通: 风
 UI_TOOLTIP_DST_MASTRY_ALL,All Elements Mastery,全元素属性精通
-UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火攻击
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水攻击
-UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷攻击
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,风攻击
-UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,土攻击
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火防御
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水防御
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷防御
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,风防御
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,土防御
+UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火属性攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水属性攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷属性攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,风属性攻击
+UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,土属性攻击
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火属性防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水属性防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷属性防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,风属性防御
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,土属性防御
 UI_TOOLTIP_DST_REFLECT_DAMAGE,Reflect Damage,反弹伤害
 UI_TOOLTIP_DST_MP_DEC_RATE,MP Consumption Decrease,MP消耗降低
 UI_TOOLTIP_DST_FP_DEC_RATE,FP Consumption Decrease,FP消耗降低
@@ -320,7 +320,7 @@ UI_PARTY_CONFIRM_TIP,Upgrade the party to an Advanced Party.,转换成巡回剧�
 UI_PARTY_LEAVE_CONFIRM,Confirm Party Leave,确认离开剧团
 UI_PARTY_LEAVE_QUESTION,Leave the party?,要退出剧团吗
 UI_PARTY_LEAVE_OTHER,Kick this player from the party?,您确定要把这名玩家踢出剧团吗？
-UI_PARTY_KICK_BLOCK,Block,Block
+UI_PARTY_KICK_BLOCK,Block,拉黑
 UI_PARTY_QUICK_TIP,View basic party information,请点击按钮以显示剧团的基本信息
 UI_PARTY_DETAIL_TIP,View detailed party information,请点击按钮以获得剧团的详细信息
 UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,确认把单幕剧团升级为巡回剧团吗？
@@ -458,7 +458,7 @@ UI_QUESTGOAL,Quest Goal,任务目标
 UI_GUILD_TAB_INFO,Info,信息
 UI_GUILD_TAB_MEMBER,Members,成员
 UI_GUILD_TAB_GRADE,Titles,称谓
-UI_GUILD_TAB_WAR,Guild Duel,公会战
+UI_GUILD_TAB_WAR,Guild Duel,公会对决
 UI_GUILD_NAME,Name:,名称:
 UI_GUILD_NAME_BUTTON,Change Name,设置公会名称
 UI_GUILD_MASTER,Guild Master:,会长:
@@ -493,12 +493,12 @@ UI_GUILD_POWERS,Privileges,权力
 UI_GUILD_POWER_TITLE,Promote/Demote,称谓调整
 UI_GUILD_POWER_RANK,Adjust Rank,职级调整
 UI_GUILD_POWER_JOIN,Invite,邀请入会
-UI_GUILD_POWER_ITEM,Take Items,公会物品调度
-UI_GUILD_POWER_PENYA,Take Penya,公会金币调度
+UI_GUILD_POWER_ITEM,Take Items,物品
+UI_GUILD_POWER_PENYA,Take Penya,金币调度
 UI_GUILD_POWER_SPECTATE,Spectate,观战
 UI_GUILD_POWER_TIP,Save changes,应用设置
 UI_GUILD_POWER_SAVE,Save,保存
-UI_GUILD_PAY_TIP,Set %s salary. (Paid automatically at 00:00),设置 %s 支付.(将在00：00自动支付)
+UI_GUILD_PAY_TIP,Set %s salary. (Paid automatically at 00:00),设置%s的薪资，薪资将在服务器零点钟自动发放。
 UI_GUILDPAY_TITLE,Set Pay by Title,称谓薪水设定
 UI_GUILDPAY_MESSAGE,How much would you like to set as the payment?,要将薪水设定为多少呢
 UI_GUILDPAY_AMOUNT,Amount,缴付金额
@@ -523,7 +523,7 @@ UI_GUILDBANK_ITEM,Items,物品
 UI_GUILDMERIT_TITLE,Guild Donation,公会贡献
 UI_GUILDMERIT_QUESTITEMS,Quest Items,战利品
 UI_GUILDMERIT_PENYA,Penya,金币
-UI_GUILDCOMBATBOARD_TITLE,Guild Siege Information,公会战的情报
+UI_GUILDCOMBATBOARD_TITLE,Guild Siege Information,公会混战的情报
 UI_GUILDBANKLOG_TITLE,Guild Bank Log,公会仓库日志
 UI_GUILDBANKLOG_ADDITEM,Item Deposits,道具入库
 UI_GUILDBANKLOG_REMOVEITEM,Item Withdrawals,道具取出
@@ -538,7 +538,7 @@ UI_MOVEPENYA_QUESTION,How much would you like to transfer?,请问要移动多少
 UI_MOVEPENYA_INPUT,Penya:,金币：
 UI_GUILDRANK_TITLE_GUILD,Guild Ranking,公会排名
 UI_GUILDRANK_TITLE_INFO,Other Ranking,其他排名
-UI_GUILDRANK_TITLE_WAR,Guild Duel Ranking,公会战排名
+UI_GUILDRANK_TITLE_WAR,Guild Duel Ranking,公会对决排名
 UI_GUILDRANK_TAB_WAR_WIN,Most Wins,最多胜场
 UI_GUILDRANK_TAB_WAR_LOSE,Most Losses,最多败场
 UI_GUILDRANK_TAB_WAR_GIVEUP,Most Surrenders,最多投降
@@ -557,9 +557,9 @@ UI_GUILD_WAR_PEACE,Truce,休战
 UI_GUILD_WAR_GIVEUP,Surrender,投降
 UI_GUILD_WAR_NAME,Enemy Guild Name:,敌方公会名称：
 UI_GUILD_WAR_LOGO,Enemy Guild Logo:,敌方公会徽标：
-UI_GUILD_WAR_WON,Wins:,公会战胜利次数：
-UI_GUILD_WAR_LOST,Losses:,公会战失败次数：
-UI_GUILD_WAR_GAVEUP,Surrenders:,公会战投降次数：
+UI_GUILD_WAR_WON,Wins:,胜利次数：
+UI_GUILD_WAR_LOST,Losses:,失败次数：
+UI_GUILD_WAR_GAVEUP,Surrenders:,投降次数：
 UI_GUILD_WAR_TIMELEFT,Time Left:,剩余时间：
 UI_OPTION_THEME,Theme,主题
 UI_HOME_PROLOGUE,Prologue,序言
@@ -784,10 +784,10 @@ UI_CASHSHOP_SUPP_ITEM_OFFER,Get %d additional item(s) per unit purchase!,买1赠
 UI_CASHSHOP_PRODUCT_ID,Product ID:,物品 ID:
 UI_OPTION_POSTPROCESSING,Post-processing,后期处理
 UI_CASHSHOP_PURCHASEPROCESSING,"Processing the purchase, please wait...",正在处理购买请求，请稍等...
-UI_GUILD_WAR_DECLARE_TITLE,Declare Guild Duel,宣战公会战
+UI_GUILD_WAR_DECLARE_TITLE,Declare Guild Duel,向一家公会宣战对决
 UI_GUILD_WAR_DECLARE_INPUT,Target Guild,对方公会
-UI_GUILD_WAR_REQUEST_TITLE,Guild Duel Request,请求开始公会战
-UI_GUILD_WAR_REQUEST_MSG,"The guild leader of %s, %s, has declared a guild duel. Do you accept?","公会会长 %s, %s, 宣布进行公会对战. 你是否接受?"
+UI_GUILD_WAR_REQUEST_TITLE,Guild Duel Request,请求开始公会对决
+UI_GUILD_WAR_REQUEST_MSG,"The guild leader of %s, %s, has declared a guild duel. Do you accept?","公会会长 %s, %s, 宣布进行公会对决. 你是否接受?"
 UI_INDIRECTTALK_TITLE,Indirect conversation,间接对话
 UI_INDIRECTTALK_MOVER,Mover ID,生物 ID
 UI_CREATEITEM_TITLE,Create Item,制作物品
@@ -803,7 +803,7 @@ UI_GUILD_WAR_GIVEUP_MSG,Surrender the guild duel?,您要投降吗
 UI_GUILD_WAR_PEACE_TITLE,Truce,休战
 UI_GUILD_WAR_PEACE_MSG,Propose a truce to the enemy guild?,要提出休战申请吗
 UI_GUILD_WAR_PEACE_CONFIRM_TITLE,Truce Approval,批准休战
-UI_GUILD_WAR_PEACE_CONFIRM_MSG,The opposing guild has proposed a truce. Do you accept?,对立的公会已提议公会战休战，您同意休战吗？
+UI_GUILD_WAR_PEACE_CONFIRM_MSG,The opposing guild has proposed a truce. Do you accept?,敌对公会已提议休战，您同意休战吗？
 UI_TOOLTIP_ATKPOWER_VALUE,Attack,攻击力
 UI_RANDOM_SCROLL_TITLE,Random Option,随机选项
 UI_SUMMON_FRIEND_TITLE,Summon,召唤
@@ -868,7 +868,7 @@ UI_CHAT_GUILD_TIP,Send messages to your guild members,对公会人员传送讯�
 UI_CHAT_SYSTEM_TIP,Show/Hide System Messages,开启系统消息窗口
 UI_CHAT_FILTER_TIP,Filter function which allows you to filter the chatting.,过滤功能能让你过滤掉一些聊天信息。
 UI_MESSENGER_MEMO_TIP,Check messages received while offline.,离线时收到邮件信息。
-UI_GUILD_WAR_DECLARE_TIP,Request a guild duel,邀请公会对战
+UI_GUILD_WAR_DECLARE_TIP,Request a guild duel,邀请公会对决
 UI_GUILD_WAR_PEACE_TIP,Propose a truce to end the guild duel in a draw,提议休战，以平局结束本场对战
 UI_GUILDBANK_SUPPORT_TIP,Donate Penya and quest items to your guild,为您的公会做出贡献。
 UI_GUILDBANK_CLOAK_TIP,Create a guild cloak with your guild logo on it (requires guild level 4),用你选择的会徽制作一件公会披风。公会需达到4级
@@ -902,7 +902,7 @@ UI_APP_MAP_TIP,View the world map.,可以看到全世界的地图
 UI_APP_NAVIGATOR_TIP,Open the mini-map widget.,提供地图、道路指南等旅行所必需的基本功能。
 UI_APP_NOTICE_TIP,Notice,公告
 UI_OPTION_OLD_KEYBOARD_MODE,Basic Keyboard Mode,基础键盘模式
-UI_GUILDCOMBAT_OFFER_TITLE,Apply for Guild Siege,申请公会战
+UI_GUILDCOMBAT_OFFER_TITLE,Apply for Guild Siege,申请公会混战
 UI_GUILDCOMBAT_OFFER_TOTALAPPLICATION,Total Bid Amount,总累计金额
 UI_GUILDCOMBAT_OFFER_TOTALAPPLICATION_TIP,Total bid amount from all guilds that applied. The winning guild receives 35% of the total bids from the top 10 guilds.,所有报名公会的总竞标金额。获胜公会将获得排名前 10 公会总竞标金额的 35%。
 UI_GUILDCOMBAT_OFFER_CURRENTAPPLICATION,Your Current Bid,当前的申请费
@@ -910,25 +910,25 @@ UI_GUILDCOMBAT_OFFER_CURRENTAPPLICATION_TIP,Enter your bid amount here,请在窗
 UI_GUILDCOMBAT_OFFER_PRIZEDETAIL,Reward Details,奖励说明
 UI_GUILDCOMBAT_OFFER_PRESENT,1 Win: Dragon Cloak of the Initiate\n2 Consecutive Wins: Dragon Cloak of the Adept\n3 Consecutive Wins: Dragon Cloak of the Master\n4 Consecutive Wins: Dragon Cloak of the Hero,胜一场: 初级龙纹披风\n两连胜: 进阶龙纹披风\n三连胜: 大师龙纹披风\n四连胜: 英雄龙纹披风
 UI_GUILDCOMBAT_OFFER_CONFIRM,Current bid: %d Penya. You are about to add %d Penya. Proceed?,你已经支付了%d金币，你想额外支付%d金币吗?
-UI_GUILDCOMBAT_OFFER_ACCEPT_TIP,Submit your Guild Siege application,申请公会战
+UI_GUILDCOMBAT_OFFER_ACCEPT_TIP,Submit your Guild Siege application,申请公会混战
 UI_GUILDCOMBAT_OFFER_PRESENT_TIP,"For more information on Guild Siege rewards, please speak with [Guild Siege Manager] Donaris.",奖励的详细说明请向NPC多拿里斯咨询
-UI_GUILDCOMBAT_STATE_TITLE,Guild Siege Application Status,当前公会战申请条件
+UI_GUILDCOMBAT_STATE_TITLE,Guild Siege Application Status,当前公会混战申请条件
 UI_GUILDCOMBAT_STATE_TIMELEFT,Time Left,剩余时间
-UI_GUILDCOMBAT_STATE_TIMELEFT_TIP,Time until the next Guild Siege,距离下次公会战时间还有
+UI_GUILDCOMBAT_STATE_TIMELEFT_TIP,Time until the next Guild Siege,距离下次公会混战时间还有
 UI_GUILDCOMBAT_STATE_TOTALBID,Total Bid Amount:,竞价总额：
 UI_GUILDCOMBAT_STATE_TOTALBID_TIP,35% of the combined bids from the top 10 guilds is awarded to the winning guild.,排名前 10 公会的竞标总额的 35%，将作为奖励发放给获胜公会。
 UI_GUILDCOMBAT_STATE_BIDRANKING,Your Guild's Bid Rank,竞价排名
-UI_GUILDCOMBAT_STATE_BIDRANKING_TIP,"Only the top 10 guilds can join the Guild Siege. If your guild isn't in the top 10, you can't participate.",您的公会竞价未达到前10名，无法参加公会战。请调整后再试。
+UI_GUILDCOMBAT_STATE_BIDRANKING_TIP,"Only the top 10 guilds can join the Guild Siege. If your guild isn't in the top 10, you can't participate.",您的公会竞价未达到前10名，无法参加公会混战。请调整后再试。
 UI_GUILDCOMBAT_STATE_CURRENTMINIMUM,Your Guild's Current Bid,当前最低出价
 UI_GUILDCOMBAT_STATE_CURRENTMINIMUM_TIP,The amount your guild has currently bid to participate in the Guild Siege.,您的公会当前所出示的申请金:
 UI_GUILDCOMBAT_STATE_APPLY,Apply,应用
-UI_GUILDCOMBAT_STATE_APPLY_TIP,Open the Guild Siege application window,显示公会战的申请列表。
+UI_GUILDCOMBAT_STATE_APPLY_TIP,Open the Guild Siege application window,显示公会混战的申请列表。
 UI_GUILDCOMBAT_STATE_REFRESH,Refresh,刷新
-UI_GUILDCOMBAT_STATE_REFRESH_TIP,Refresh the current application status,查看当前公会战的申请要求。
-UI_GUILDCOMBAT_STATE_LIST_TIP,Shows all applicants and their bid ranks,出价最高的10个公会可以参加公会战。
-UI_GUILDCOMBAT_CANCEL_TITLE,Cancel Guild Siege Application,公会战 - 取消申请
-UI_GUILDCOMBAT_CANCEL_MSG,Withdraw your application for the Guild Siege?,你想要退出公会战吗？
-UI_GUILDCOMBAT_SELECT_TITLE,Guild Siege Lineup,设定公会战参赛名单
+UI_GUILDCOMBAT_STATE_REFRESH_TIP,Refresh the current application status,查看当前公会混战的申请要求。
+UI_GUILDCOMBAT_STATE_LIST_TIP,Shows all applicants and their bid ranks,出价最高的10个公会可以参加公会混战。
+UI_GUILDCOMBAT_CANCEL_TITLE,Cancel Guild Siege Application,公会混战 - 取消申请
+UI_GUILDCOMBAT_CANCEL_MSG,Withdraw your application for the Guild Siege?,你想要退出公会混战吗？
+UI_GUILDCOMBAT_SELECT_TITLE,Guild Siege Lineup,设定公会混战参赛名单
 UI_GUILDCOMBAT_SELECT_CONNECTED,Online Guild Members,在线的公会人数
 UI_GUILDCOMBAT_SELECT_ENTRANT,Lineup,参赛者名单
 UI_GUILDCOMBAT_SELECT_RIGHT_TIP,Add the selected member to the lineup,将在线的公会成员添加到参赛名单中。
@@ -943,12 +943,12 @@ UI_GUILDCOMBAT_SELECT_REMAKE,Reset,重置
 UI_GUILDCOMBAT_SELECT_REMAKE_TIP,Reset the lineup,重新配置阵容
 UI_GUILDCOMBAT_SELECT_DEFENDER_TIP2,Opponents gain 1 bonus point when your guild's Defender is killed.,当您的公会防守人员被杀死后，对手将获得1分。
 UI_GUILDCOMBAT_SELECT_INFO,Register your team. Starting team: %d members (Max participants: %d),登记你的队伍. 开始有 %d 成员 (最多有 %d)
-UI_GUILDCOMBAT_SELECT_ENTRANT_TIP,Set your lineup here. The first 6 members in the lineup will enter the Guild Siege combat area first.,6位被选中的成员会首先加入公会战。请选择入场名单。
-UI_GUILDCOMBAT_SELECT_REMAKE_MAKEUP,Reset your lineup and start over?,要重新组织公会战的参赛人员吗?
-UI_GUILDCOMBAT_TELE_TITLE,Guild Siege Entry,公会战介绍
-UI_GUILDCOMBAT_TELE_MSG,Guild Siege entry is now open. Teleport to the entry NPC?,入口已经开放。你想传送到公会战场吗？
-UI_GUILDCOMBAT_JOIN_TITLE,Enter Guild Siege Arena,进入公会战场
-UI_GUILDCOMBAT_JOIN_MSG,Enter the Guild Siege Arena now?,要加入公会战吗？
+UI_GUILDCOMBAT_SELECT_ENTRANT_TIP,Set your lineup here. The first 6 members in the lineup will enter the Guild Siege combat area first.,6位被选中的成员会首先加入公会混战。请选择入场名单。
+UI_GUILDCOMBAT_SELECT_REMAKE_MAKEUP,Reset your lineup and start over?,要重新组织公会混战的参赛人员吗?
+UI_GUILDCOMBAT_TELE_TITLE,Guild Siege Entry,公会混战进入
+UI_GUILDCOMBAT_TELE_MSG,Guild Siege entry is now open. Teleport to the entry NPC?,入口已经开放。你想传送到公会混战场吗？
+UI_GUILDCOMBAT_JOIN_TITLE,Enter Guild Siege Arena,进入战场
+UI_GUILDCOMBAT_JOIN_MSG,Enter the Guild Siege Arena now?,要进入战场吗？
 UI_NETWORK_ERROR_TITLE,Network Error,网络错误
 UI_NETWORK_ERROR_MSG,"A network error happened, please check your connection and login again.",网络错误，请检查您的连接并重新登录。
 UI_GUILDCOMBAT_JOINWAR_TITLE,Select Entry Zone,选择落地区域
@@ -1006,7 +1006,7 @@ UI_GUILDCOMBAT_LOG5,Resurrecting Bonus +1,复活点数的追加点数 +1
 UI_GUILDCOMBAT_LOG6,Killing streak Bonus +%d,连续击杀奖励 +%d
 UI_GUILDCOMBAT_LOG_POINT,(%d grade),(%d点)
 UI_GUILDCOMBAT_LOG_ATTACK,Attack,攻击力
-UI_GUILDBANK_GUILDCOMBAT_CLOAK_TIP,Create a Dragon Cloak (Requires winning the Guild Siege),制作龙纹披风 (条件: 在公会战中获胜的公会)。
+UI_GUILDBANK_GUILDCOMBAT_CLOAK_TIP,Create a Dragon Cloak (Requires winning the Guild Siege),制作龙纹披风 (条件: 在公会混战中获胜的公会)。
 UI_GUILDBANK_GUILDCOMBAT_CREATE_CLOAK,"Creating a Dragon Cloak costs 10,000 Penya. Create it now?","制作龙纹披风需要花费10,000金币，你想制造它吗？"
 UI_GUILDCOMBAT_RANKING_TITLE,Guild Siege Player Rankings,公会成员排名
 UI_GUILDCOMBAT_RANKING_RANK,Rank,排名
@@ -1213,7 +1213,7 @@ UI_TOOLTIP_RARITY_NORMAL,Common,普通
 UI_TOOLTIP_RARITY_RARE,Uncommon,精良
 UI_TOOLTIP_RARITY_STRONG,Rare,稀有
 UI_TOOLTIP_RARITY_UNIQUE,Unique,史诗
-UI_TOOLTIP_RARITY_VERYRARE,Very Rare,传说
+UI_TOOLTIP_RARITY_VERYRARE,Very Rare,珍稀
 UI_TOOLTIP_RARITY_ULTIMATE,Ultimate,终极
 UI_WORLD_CASTING,Casting,施法
 UI_WORLD_HARVESTING,Harvesting,采集
@@ -1233,11 +1233,11 @@ UI_UPGRADESAFE_TARGET,Upgrade Goal,目标精炼值
 UI_UPGRADESAFE_CURRENT_PIERCING,~Piercings~,~穿洞精炼~
 UI_UPGRADESAFE_CURRENT,~Current Value~,~当前精炼等级~
 UI_SEARCHGROUP_MODE_NO,Not Listed,不可查找
-UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,团长批准
+UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,手动批准
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,自由加入
 UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,队列搜寻
 UI_GROUPSEARCH_REFRESH,Refresh,刷新
-UI_GROUPSEARCH_ALLCHANNELS,Show all channels,Show all channels
+UI_GROUPSEARCH_ALLCHANNELS,Show all channels,不限频道
 UI_GROUPSEARCH_FILTER,Filter:,筛选：
 UI_GROUPSEARCH_SORT,Sort:,分类：
 UI_GROUPSEARCH_PARTYNAME,Party Name,名称
@@ -1262,7 +1262,7 @@ UI_GROUPSEARCH_MASTERAPPROVAL,Your request must be approved by the master.,您�
 UI_PARTY_JOINQUESTION,%s wants to join your party. Accept the request?,%s 想加入你的剧团。是否接受？
 UI_TEAMFINDER_JOINQUESTION,%s (%s Lv.%d) wants to join your team as a %s. Accept the request?,%s (%s Lv.%d) 想以%s的身份加入您的队伍。是否同意？
 UI_GUILD_SEARCHNOTICE,Advertisement,设置对外宣传
-UI_GUILD_SEARCHNOTICE_TIP,Setup your guild's notice in the Guild Finder,在公会搜索中设置通知
+UI_GUILD_SEARCHNOTICE_TIP,Setup your guild's notice in the Guild Finder,设置在搜索公会时展示给搜索者的公告。
 UI_DAMAGEMETER_RESET,Reset Damage Statistics,重置伤害统计
 UI_DAMAGEMETER_TITLE,Damage Stats %d/%d,伤害统计 %d/%d
 UI_TOOLTIP_SKILL_NOFLY,Flying: No,该技能无法在飞行时使用
@@ -1603,9 +1603,9 @@ UI_BATTLEPASS_MISSION_LOGIN,Log In for a Certain Number of Days,累计登录指�
 UI_BATTLEPASS_MISSION_KILLSUPER,Defeat Boss Monsters,猎杀boss怪物
 UI_BATTLEPASS_MISSION_SPENDGOLD,Spend Penya,花费金币
 UI_BATTLEPASS_MISSION_SAFETYSMELT,Attempt Safe Upgrade,尝试安全精炼
-UI_BATTLEPASS_MISSION_GUILDCOMBAT,Participate in a Guild Siege,参加公会战
+UI_BATTLEPASS_MISSION_GUILDCOMBAT,Participate in a Guild Siege,参加公会混战
 UI_BATTLEPASS_MISSION_DUEL,Duel Another Player,进行对战
-UI_BATTLEPASS_MISSION_GUILDWAR,Participate in a Guild Duel,进行公会对战
+UI_BATTLEPASS_MISSION_GUILDWAR,Participate in a Guild Duel,进行公会对决
 UI_BATTLEPASS_MISSION_ARENA,Defeat an Opponent or Be Defeated in the Arena,在竞技场里击杀或死亡
 UI_BATTLEPASS_MISSION_HARVEST,Harvest Berries,采集浆果
 UI_BATTLEPASS_MISSION_RAISEPET,Raise a Pet to %s,把宠物提升到 %s
@@ -1617,34 +1617,34 @@ UI_BATTLEPASS_CLAIM,Claim Rewards,领取奖励
 UI_BATTLEPASS_TIP_BASICREWARDS,Basic rewards for everyone!,每个人的基本奖励！
 UI_BATTLEPASS_TIP_PAIDREWARDS,Additional rewards available with the Extended Flyff Pass!,战斗通行证扩展包可提供额外的奖励！
 UI_BATTLEPASS_COMPLETED,Congratulations for completing the Flyff Pass!,恭喜您完成了战斗通行证！
-UI_GUILDCOMBAT80_CANCEL_TITLE,Cancel Lv.80 GS Application,Lv80公会战 - 取消申请
-UI_GUILDCOMBAT80_CANCEL_MSG,Withdraw your application for the Lv.80 Guild Siege?,你是否想退出80级公会战？
-UI_GUILDCOMBAT80_JOIN_MSG,Enter the Lv.80 Guild Siege Arena now?,你要加入80级公会战吗？
-UI_GUILDCOMBAT60_CANCEL_TITLE,Cancel Lv.60 GS Application,Lv60公会战 - 取消申请
-UI_GUILDCOMBAT60_CANCEL_MSG,Withdraw your application for the Lv.60 Guild Siege?,你是否想退出60级公会战？
-UI_GUILDCOMBAT60_JOIN_MSG,Enter the Lv.60 Guild Siege Arena now?,你要加入60级公会战吗？
-UI_GUILDCOMBATBOARD_TITLE1,Lv.80 Guild Siege Information,80级公会战信息
-UI_GUILDCOMBATBOARD_TITLE2,Lv.60 Guild Siege Information,60级公会战信息
-UI_GUILDCOMBAT_OFFER_TITLE1,Apply for Lv.80 Guild Siege,申请80级公会战
-UI_GUILDCOMBAT_OFFER_TITLE2,Apply for Lv.60 Guild Siege,申请60级公会战
-UI_GUILDCOMBAT165_CANCEL_TITLE,Lv165 GS - Cancel Application,Lv165公会战 - 取消申请
-UI_GUILDCOMBAT165_CANCEL_MSG,Do you want to withdraw from the Level 165 Guild Siege?,你是否想退出165级公会战？
-UI_GUILDCOMBAT165_JOIN_MSG,Do you join the Level 165 Guild Siege?,你要加入165级公会战吗？
-UI_GUILDCOMBATBOARD_TITLE3,Level 165 GS Information,165级公会战信息
-UI_GUILDCOMBAT_OFFER_TITLE3,Apply for Level 165 GS,申请165级公会战
+UI_GUILDCOMBAT80_CANCEL_TITLE,Cancel Lv.80 GS Application,Lv80公会混战 - 取消申请
+UI_GUILDCOMBAT80_CANCEL_MSG,Withdraw your application for the Lv.80 Guild Siege?,你是否想退出80级公会混战？
+UI_GUILDCOMBAT80_JOIN_MSG,Enter the Lv.80 Guild Siege Arena now?,你要加入80级公会混战吗？
+UI_GUILDCOMBAT60_CANCEL_TITLE,Cancel Lv.60 GS Application,Lv60公会混战 - 取消申请
+UI_GUILDCOMBAT60_CANCEL_MSG,Withdraw your application for the Lv.60 Guild Siege?,你是否想退出60级公会混战？
+UI_GUILDCOMBAT60_JOIN_MSG,Enter the Lv.60 Guild Siege Arena now?,你要加入60级公会混战吗？
+UI_GUILDCOMBATBOARD_TITLE1,Lv.80 Guild Siege Information,80级公会混战信息
+UI_GUILDCOMBATBOARD_TITLE2,Lv.60 Guild Siege Information,60级公会混战信息
+UI_GUILDCOMBAT_OFFER_TITLE1,Apply for Lv.80 Guild Siege,申请80级公会混战
+UI_GUILDCOMBAT_OFFER_TITLE2,Apply for Lv.60 Guild Siege,申请60级公会混战
+UI_GUILDCOMBAT165_CANCEL_TITLE,Lv165 GS - Cancel Application,Lv165公会混战 - 取消申请
+UI_GUILDCOMBAT165_CANCEL_MSG,Do you want to withdraw from the Level 165 Guild Siege?,你是否想退出165级公会混战？
+UI_GUILDCOMBAT165_JOIN_MSG,Do you join the Level 165 Guild Siege?,你要加入165级公会混战吗？
+UI_GUILDCOMBATBOARD_TITLE3,Level 165 GS Information,165级公会混战信息
+UI_GUILDCOMBAT_OFFER_TITLE3,Apply for Level 165 GS,申请165级公会混战
 UI_GUILDCOMBAT_OFFER_PRESENT1,Blue Chips\n- Winning Guild: 34 x number of participating guilds\n- Second Guild: 24 x number of participating guilds\n- Third Guild: 14 x number of participating guilds\n- Fourth Guild: 8 x number of participating guilds\n- Fifth Guild: 4 x number of participating guilds,蓝色纸片\n- 获胜的公会：34张 x 参赛公会的数量\n- 第二名公会：24张 x 参赛公会的数量\n- 第三名公会：14张 x 参赛公会的数量\n- 第四名公会：8张 x 参赛公会的数量\n- 第五名公会：4张 x 参赛公会的数量
 UI_GUILDCOMBAT_OFFER_PRESENT2,Blue Chips\n- Winning Guild: 32 x number of participating guilds\n- Second Guild: 22 x number of participating guilds\n- Third Guild: 12 x number of participating guilds\n- Fourth Guild: 7 x number of participating guilds\n- Fifth Guild: 3 x number of participating guilds,蓝色纸片\n- 获胜的公会：32张 x 参赛公会的数量\n- 第二名公会：22张 x 参赛公会的数量\n- 第三名公会：12张 x 参赛公会的数量\n- 第四名公会：7张 x 参赛公会的数量\n- 第五名公会：3张 x 参赛公会的数量
-UI_GUILDCOMBAT_STATE_TITLE1,Lv.80 Guild Siege Application Status,80级公会战申请
-UI_GUILDCOMBAT_STATE_TITLE2,Lv.60 Guild Siege Application Status,60级公会战申请
-UI_GUILDCOMBAT_SELECT_TITLE1,Lv.80 Guild Siege Lineup,80级公会战参赛阵容
-UI_GUILDCOMBAT_SELECT_TITLE2,Lv.60 Guild Siege Lineup,60级公会战参赛阵容
+UI_GUILDCOMBAT_STATE_TITLE1,Lv.80 Guild Siege Application Status,80级公会混战申请
+UI_GUILDCOMBAT_STATE_TITLE2,Lv.60 Guild Siege Application Status,60级公会混战申请
+UI_GUILDCOMBAT_SELECT_TITLE1,Lv.80 Guild Siege Lineup,80级公会混战参赛阵容
+UI_GUILDCOMBAT_SELECT_TITLE2,Lv.60 Guild Siege Lineup,60级公会混战参赛阵容
 UI_GUILDCOMBAT_RESULT_TITLE1,Lv.80 Guild Siege Results,80级 公会和成员排名
 UI_GUILDCOMBAT_RESULT_TITLE2,Lv.60 Guild Siege Results,60级 公会和成员排名
 UI_GUILDCOMBAT_RANKING_TITLE1,Lv.80 Guild Siege Player Rankings,80级公会成员排名
 UI_GUILDCOMBAT_RANKING_TITLE2,Lv.60 Guild Siege Player Rankings,60级公会成员排名
 UI_GUILDCOMBAT_OFFER_PRESENT3,Blue Chips\n- Winning Guild: 40 x number of participating guilds\n- Second Guild: 30 x number of participating guilds\n- Third Guild: 20 x number of participating guilds\n- Fourth Guild: 10 x number of participating guilds\n- Fifth Guild: 6 x number of participating guilds,蓝色纸片\n- 获胜的公会: 40 x 参赛公会数量\n- 第二名公会: 30 x 参赛公会数量\n- 第三名公会: 20 x 参赛公会数量\n- 第四名公会: 10 x 参赛公会数量\n- 第五名公会: 6 x 参赛公会数量
-UI_GUILDCOMBAT_STATE_TITLE3,Level 165 GS Applications,165级公会战申请
-UI_GUILDCOMBAT_SELECT_TITLE3,Level 165 GS Line Up,165级公会战参赛阵容
+UI_GUILDCOMBAT_STATE_TITLE3,Level 165 GS Applications,165级公会混战申请
+UI_GUILDCOMBAT_SELECT_TITLE3,Level 165 GS Line Up,165级公会混战参赛阵容
 UI_GUILDCOMBAT_RESULT_TITLE3,Level 165 Guild & Member Ranking,165级 公会和成员排名
 UI_GUILDCOMBAT_RANKING_TITLE3,Level 165 Guild Member Ranking,165级公会成员排名
 UI_OPTION_EVENTLIGHT,Event Light,活动氛围照明
@@ -1748,11 +1748,11 @@ UI_ACHIEVEMENTS_NOBADGE_DESCRIPTION,Hide your badge.,不展示任何徽章。
 UI_ACHIEVEMENTS_BADGEREWARD,Unlocked Badge,解锁徽章
 UI_ACHIEVEMENTS_BADGE,Badge: #b%s#nb,徽章: #b%s#nb
 TEXTCLIENT_EXCHANGELIMIT,Out of stock - no items are available to trade!,没有更多的物品可以交易了！库存已经空了！
-UI_THIEFSANTAHUNT_RANKING_TITLE,Thief Santa Hunt Ranking,圣诞小偷猎杀排名
+UI_THIEFSANTAHUNT_RANKING_TITLE,Thief Santa Hunt Ranking,圣诞老贼猎杀排名
 UI_BATTLEPASS_MISSION_PLAYTIME,Stay Online for %s Minutes,在线 %s 分钟
 UI_CHRISTMAS_ATTENDANCE,Christmas Daily Quests,圣诞节签到
 UI_CHRISTMAS_ATTEND_DESC,"Complete Santa's quest each day! Available only during the Christmas holidays, so don't miss a day!",每天完成圣诞老人的任务！仅在圣诞节假日期间，所以一天都不要错过哦！
-UI_CATCH_THIEF_SANTA,Catch the Thief Santa!,抓住圣诞小偷！
+UI_CATCH_THIEF_SANTA,Catch the Thief Santa!,抓住圣诞老贼！
 UI_APP_LOTTERY_START,Spin!,转动！
 UI_APP_LOTTERY,Lottery,幸运轮盘
 UI_APP_LOTTERY_TIP,View the lottery menu.,显示幸运轮盘菜单
@@ -3605,40 +3605,40 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,防守成功！
 UI_ZD_DEFENSE_FAILED,Defense Failed!,防守失败！
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,拾取奖励!
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,%d 秒后返回城镇
-UI_MINIGAMES_TAB,Minigame,Minigame
-UI_MINIGAMES_WAITING,Waiting for the server...,Waiting for the server...
-UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Daily ranking settlement in progress (%s left)
-UI_MINIGAMES_NONE,No minigame event is running right now.,No minigame event is running right now.
-UI_LEFTORRIGHT_TITLE,Left or Right,Left or Right
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.
-UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Plays left today: %d / %d
-UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,My best score today: %d
-UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Minimum level: %d
-UI_LEFTORRIGHT_RANKING,Ranking,Ranking
-UI_LEFTORRIGHT_SCORE,Score: %d,Score: %d
+UI_MINIGAMES_TAB,Minigame,小游戏
+UI_MINIGAMES_WAITING,Waiting for the server...,请稍后...
+UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),每日排名结算中（还剩%s）
+UI_MINIGAMES_NONE,No minigame event is running right now.,目前没有开放中的小游戏活动。
+UI_LEFTORRIGHT_TITLE,Left or Right,左还是右？
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,"选择与为首的独眼蝠颜色相同的一侧！\n答对:+10分\n答错:记作""OOPS!"" 并扣2秒\n连对20题:进入10秒狂暴(FEVER)，期间得分翻倍。\n每日零点结算并发放奖励。排行榜仅统计当日最高分达到100分及以上的玩家。\n游戏内显示的前X%，以当日全部玩家为基数计算。"
+UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,剩余次数：%d/%d
+UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,我的纪录(今日): %d
+UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,最低等级: %d
+UI_LEFTORRIGHT_RANKING,Ranking,排行
+UI_LEFTORRIGHT_SCORE,Score: %d,得分: %d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
-UI_LEFTORRIGHT_COMBO,Combo: %d,Combo: %d
+UI_LEFTORRIGHT_COMBO,Combo: %d,连击: %d
 UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
 UI_LEFTORRIGHT_OOPS,OOPS!,OOPS!
-UI_LEFTORRIGHT_GO,Start!!,Start!!
-UI_LEFTORRIGHT_WAITING,Waiting for the server...,Waiting for the server...
-UI_LEFTORRIGHT_TIMEOVER,Time over!,Time over!
-UI_LEFTORRIGHT_FAILED,The play could not start.,The play could not start.
-UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),My Ranking: %d (Top %d%%)
-UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,My Ranking: -
-UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,My Best Score: %d
-UI_LEFTORRIGHT_CLOSE,Close,Close
-UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,Left or Right Ranking
-UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,Last update: %s
-UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,No participant yet today.
-UI_LEFTORRIGHT_TIME_TITLE,Time:,Time:
+UI_LEFTORRIGHT_GO,Start!!,开始!!
+UI_LEFTORRIGHT_WAITING,Waiting for the server...,请稍后...
+UI_LEFTORRIGHT_TIMEOVER,Time over!,时间到了！
+UI_LEFTORRIGHT_FAILED,The play could not start.,无法开始。
+UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),我的排名：%d（前%d%%）
+UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,我的排名: -
+UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,我的纪录: %d
+UI_LEFTORRIGHT_CLOSE,Close,关闭
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,[左还是右]排行
+UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最近更新: %s
+UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,今日尚无参与者。
+UI_LEFTORRIGHT_TIME_TITLE,Time:,时间：
 UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
-UI_LEFTORRIGHT_RESULT_TITLE,Result,Result
-UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d points
-UI_LEFTORRIGHT_COL_MYRANK,My Rank,My Rank
-UI_LEFTORRIGHT_COL_RANK,Rank,Rank
-UI_LEFTORRIGHT_COL_NAME,Character,Character
-UI_LEFTORRIGHT_COL_SCORE,Score (%),Score (%)
+UI_LEFTORRIGHT_RESULT_TITLE,Result,结果
+UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d 分
+UI_LEFTORRIGHT_COL_MYRANK,My Rank,我的排名
+UI_LEFTORRIGHT_COL_RANK,Rank,排名
+UI_LEFTORRIGHT_COL_NAME,Character,名称
+UI_LEFTORRIGHT_COL_SCORE,Score (%),得分 (%)
 UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,贡献度价值：%d
 UI_16UPDATE_PASS,1.6 Update Pass,1.6版本通行证
@@ -3653,23 +3653,23 @@ UI_VENDORSALESLOG_VIA_VENDOR,Vendor,替身商店
 UI_VENDORSALESLOG_VIA_SHOP,Shop,个人商店
 UI_VENDORSALESLOG_REFRESH,Refresh,刷新
 UI_OPTION_FARM_TRACKER,Farm Tracker,狩猎统计
-UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,设置物品获取的统计清单
+UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,设置纳入统计的物品。
 UI_FARMTRACKER_TIME,Time : %s,耗时：%s
 UI_FARMTRACKER_RESET,Reset Farm Tracker,重置狩猎统计
-UI_FARMTRACKER_KILLS_LABEL,Kills,Kills
-UI_FARMTRACKER_PENYA_LABEL,Penyas,Penyas
+UI_FARMTRACKER_KILLS_LABEL,Kills,击杀
+UI_FARMTRACKER_PENYA_LABEL,Penyas,金币
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,狩猎统计
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,狩猎统计过滤
-UI_FARMTRACKER_EXP_LABEL,Exp,Exp
-UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,Toggle Per-Hour Rates
-UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/h
+UI_FARMTRACKER_EXP_LABEL,Exp,经验
+UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,切换到[每小时速率]估算
+UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/小时
 UI_TEAMFINDER_TITLE,Team Finder,队列搜寻
 UI_TEAMFINDER_DUNGEON,Dungeon,副本
 UI_TEAMFINDER_PLAYERS,Amount of players,玩家数目
 UI_TEAMFINDER_ROLES,Roles,职责
 UI_TEAMFINDER_CLASSES,Classes,职业
 UI_TEAMFINDER_LANGUAGES,Languages,语言
-UI_TEAMFINDER_DESCRIPTION,Description,描述
+UI_TEAMFINDER_DESCRIPTION,Description,简介
 UI_TEAMFINDER_ROLE_HEALER,Healer,治疗
 UI_TEAMFINDER_ROLE_TANK,Tank,前排
 UI_TEAMFINDER_ROLE_DPSSINGLE,DPS (1v1),输出(1v1)
