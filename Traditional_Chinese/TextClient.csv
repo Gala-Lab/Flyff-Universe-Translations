@@ -521,7 +521,7 @@ TEXTCLIENT_CASHSHOP_INVALIDPRODUCT,This product is invalid.,此產品無效。
 TEXTCLIENT_CASHSHOP_SERVEROFFLINE,Cannot use Flyff Shop because the server is offline.,因為伺服器離線，無法使用 Flyff 商店。
 TEXTCLIENT_CASHSHOP_LACKCASH,You don't have enough money to purchase the item. Reload your account before purchasing.,你的帳號餘額不足，無法購買此商品。請先儲值再購買。
 TEXTCLIENT_CASHSHOP_PURCHASEEXCEED,You reached the maximum amount of purchases per character for this product.,你的角色已達到此商品的最大購買次數。
-TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,You have obtained all rewards and can no longer purchase tickets.
+TEXTCLIENT_CASHSHOP_GACHACOMPLETE,You have obtained all rewards and can no longer purchase tickets.,你已獲得所有獎勵，無法再購買輪盤券。
 TEXTCLIENT_CASHSHOP_UNKNOWNERROR,"Unknown error, please try again.",未知錯誤，請重試。
 TEXTCLIENT_CASHSHOP_PURCHASESUCCESS,Thank you for your purchase! If the inventory is full please make room and login again to receive the item.,感謝你的購買！如果背包已滿，請騰出空間並重新登入以領取物品。
 TEXTCLIENT_CASHSHOP_INVALIDPLAYER,The player is invalid and cannot use Flyff Shop.,角色無效，無法使用 Flyff 商店。
@@ -764,7 +764,7 @@ TEXTCLIENT_FLY_NOSKILL,Cannot use this skill while flying.,飛行中，無法使
 TEXTCLIENT_BOSS_METEONYKER_MSG1,Fools! I will melt you all!,愚蠢的人們！我要把你們全部融化！
 TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,這就是地獄的滋味！燃燒吧！
 TEXTCLIENT_BOSS_METEONYKER_MSG3,%s! Come closer! Face me! Burn!,%s！靠近我！面對我！燃燒吧！
-TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,Your embers are mine! Burn for me!
+TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,你的餘燼是我的了！為我燃燒吧！
 TEXTCLIENT_BOSS_CLONE,You thought I was alone?!,你以為只有我一個？！
 TEXTCLIENT_BUFF_CANCEL_NO,Cannot remove the Buff now.,現在無法移除增益效果。
 TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,增益效果已經被移除。
@@ -823,7 +823,7 @@ TEXTCLIENT_SECRETBOOST_RECEIVE,You just found a %s!,你剛剛發現了一個 %s�
 TEXTCLIENT_SECRETBOOST_TROUPERECEIVE,%s just found a %s!,%s 剛剛發現了一個 %s！
 TEXTCLIENT_BLESSEDNESS_INVALID,That item cannot be Blessed.,該物品無法被祝福。
 TEXTCLIENT_AWAKE_SUCCESS,Item has been awakened.,物品已被覺醒。
-TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,Some auto-roll targets were lowered to match this blessing.
+TEXTCLIENT_AWAKE_AUTOREDUCED,Some auto-roll targets were lowered to match this blessing.,部分自動擲骰的目標值已調降，以符合此祝福。
 TEXTCLIENT_BLESSING_CANCELNO,This feature can only be used on blessed items.,此功能只能用於已祝福的道具。
 TEXTCLIENT_BLESSING_CANCEL,Blessing of the Goddess has been removed.,女神祝福已被移除。
 TEXTCLIENT_RETURNING_REWARD,Here is a gift since you haven't logged in for a long time!,因為你好久沒登入了，所以送你一份禮物吧！
@@ -925,17 +925,17 @@ TEXTCLIENT_DUNGEON_CLOSING,The previous instance is closing. Please wait a momen
 TEXTCLIENT_DUNGEON_GROUP_FULL,This dungeon does not allow more than %d group members.,此副本最多允許 %d 名劇團成員。
 TEXTCLIENT_DUNGEON_NOENTRY,Entrance is not allowed for now.,目前無法進入。
 TEXTCLIENT_DUNGEON_KILL_TIMER,%d minute(s) remaining to clear %d monsters,剩餘 %d 分鐘清除 %d 個怪物
-TEXTCLIENT_DUNGEON_PROGRESS_SEC,%s for %d seconds,%s for %d seconds
-TEXTCLIENT_DUNGEON_PROGRESS_MIN,%s for %d minute(s),%s for %d minute(s)
-TEXTCLIENT_DUNGEON_PROGRESS_MINSEC,%s for %d minute(s) %d seconds,%s for %d minute(s) %d seconds
+TEXTCLIENT_DUNGEON_PROGRESS_SEC,%s for %d seconds,%s，持續 %d 秒
+TEXTCLIENT_DUNGEON_PROGRESS_MIN,%s for %d minute(s),%s，持續 %d 分鐘
+TEXTCLIENT_DUNGEON_PROGRESS_MINSEC,%s for %d minute(s) %d seconds,%s，持續 %d 分 %d 秒
 TEXTCLIENT_DUNGEON_TIMEOUT,"Time is up, you failed the dungeon...",時間到了，你挑戰副本失敗了…
-TEXTCLIENT_ZD_HOUSE_DESTROYED,Defense failed — the house has been destroyed.,Defense failed — the house has been destroyed.
-TEXTCLIENT_ZD_DEFENSE_SUCCESS,Defense successful — pick up your reward at the house!,Defense successful — pick up your reward at the house!
-TEXTCLIENT_ZD_INTRO_1,Defeat the zombies and rescue the village!,Defeat the zombies and rescue the village!
-TEXTCLIENT_ZD_INTRO_2,Defeat enough zombies and a special statue that grants a skill will appear.,Defeat enough zombies and a special statue that grants a skill will appear.
-TEXTCLIENT_ZD_INTRO_3,Use the statue's skill to fight — but the skill is lost if the statue is destroyed.,Use the statue's skill to fight — but the skill is lost if the statue is destroyed.
-TEXTCLIENT_ZD_ADDITIONAL_REWARD,House HP at %d%% — earned %d additional reward(s)!,House HP at %d%% — earned %d additional reward(s)!
-TEXTCLIENT_ZD_NEXT_WAVE,The next wave starts in %d seconds!,The next wave starts in %d seconds!
+TEXTCLIENT_ZD_HOUSE_DESTROYED,Defense failed — the house has been destroyed.,防守失敗——房屋已被摧毀。
+TEXTCLIENT_ZD_DEFENSE_SUCCESS,Defense successful — pick up your reward at the house!,防守成功——前往房屋領取你的獎勵！
+TEXTCLIENT_ZD_INTRO_1,Defeat the zombies and rescue the village!,擊敗殭屍，拯救村莊！
+TEXTCLIENT_ZD_INTRO_2,Defeat enough zombies and a special statue that grants a skill will appear.,擊敗足夠的殭屍後，將出現可賦予技能的特殊雕像。
+TEXTCLIENT_ZD_INTRO_3,Use the statue's skill to fight — but the skill is lost if the statue is destroyed.,使用雕像的技能戰鬥——但雕像被摧毀後，技能也會隨之消失。
+TEXTCLIENT_ZD_ADDITIONAL_REWARD,House HP at %d%% — earned %d additional reward(s)!,房屋生命剩餘 %d%%——獲得 %d 個額外獎勵！
+TEXTCLIENT_ZD_NEXT_WAVE,The next wave starts in %d seconds!,下一波將於 %d 秒後開始！
 TEXTCLIENT_LACKITEM,You do not have the required items.,你沒有所需的物品。
 TEXTCLIENT_DUNGEON_ENTER,Prepare yourself!,做好準備！
 TEXTCLIENT_DUNGEON_CHANNEL,Your dungeon is running on another channel.,你的副本正在另一個頻道上進行。
@@ -1446,7 +1446,7 @@ TEXTCLIENT_PRODUCTIONREDUCTION_FAIL,Failed to use the production reduction item.
 TEXTCLIENT_PRODUCTION_FAIL_INGREDIENT_COUNT,You do not have enough ingredients.,你的材料不足。
 TEXTCLIENT_PRODUCTION_FAIL_CHECK_ITEM,Unable to check your ingredients.,無法檢查你的材料。
 TEXTCLIENT_PRODUCTION_FAIL_ALREADY,You are already producing this item.,你已經在生產此物品。
-TEXTCLIENT_PRODUCTION_FAIL_CANCEL_LEGACY,This production was started before the crafting update and cannot be stopped. It will complete normally.,This production was started before the crafting update and cannot be stopped. It will complete normally.
+TEXTCLIENT_PRODUCTION_FAIL_CANCEL_LEGACY,This production was started before the crafting update and cannot be stopped. It will complete normally.,此生產是在製作系統更新前開始的，無法停止，將會正常完成。
 TEXTCLIENT_PROUCTIONREDUCTION_SUCCESS,The production time has been reduced by %d minutes.,生產時間已縮短 %d 分鐘。
 TEXTCLIENT_WANDERINGSHOPRENEWAL_SUCCESS,Wondering shop inventory renewed successfully.,流浪商店庫存已成功更新。
 TEXTCLIENT_LIFEMASTERYRANKINGREWARD_FAIL_INVENTORY,"No space in inventory, %d empty slots needed.",背包空間不足，需要 %d 個空欄位。
@@ -1634,24 +1634,24 @@ TEXTCLIENT_WAVEDEFENSE_SKIPDISABLED,Skipping is no longer available from round %
 TEXTCLIENT_WAVEDEFENSE_WAVESTART,Monsters are approaching...,怪物正在逼近…
 TEXTCLIENT_WAVEDEFENSE_BOSSSPAWN,A boss is coming!,頭目即將出現！
 TEXTCLIENT_WAVEDEFENSE_CLEARREWARD,Congratulations on clearing the match! You have received your rewards.,恭喜成功通關！獎勵已發放。
-TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s Lv.%d) has joined the team as a %s.
-TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,The team has been filled.
-TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,The Team Finder listing has been updated.
-TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,You were blocked from joining the party.
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,You were blocked from this party and cannot rejoin via search.
-TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,You can apply after leaving your party.
-TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,The party leader is on channel %d.
-TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,This role is no longer available.
-TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,Your level does not match the joining criteria.
-TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,The Team Finder listing has closed.
-TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.
-TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,The description contains forbidden words.
-TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,The required level must be between %d and %d.
-TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,The minimum level cannot be higher than the maximum level.
-TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,Content Guide
-TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,The Left or Right game is closed for the daily ranking settlement. Please try again later.
-TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,You need to be at least level %d to play Left or Right.
-TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,You have used all your Left or Right plays for today.
-TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,A Left or Right play is already running.
-TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,The Left or Right game is not available right now.
-TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,The Left or Right event is not running right now.
+TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s (%s Lv.%d) 已加入隊伍，擔任%s。
+TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,隊伍已滿。
+TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,隊伍搜尋的招募資訊已更新。
+TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,你已被封鎖，無法加入該劇團。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,你已被此劇團封鎖，無法透過搜尋重新加入。
+TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,離開目前的劇團後才能申請。
+TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,劇團團長位於頻道 %d。
+TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,此定位已無空缺。
+TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,你的等級不符合加入條件。
+TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,隊伍搜尋的招募資訊已關閉。
+TEXTCLIENT_TEAMFINDER_REMINDER,The Team Finder listing will expire in 5 minutes. Refresh it by updating the listing again.,隊伍搜尋的招募資訊將於 5 分鐘後到期。再次更新招募資訊即可延長。
+TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,說明中含有禁止使用的字詞。
+TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,需要的等級必須介於 %d 至 %d 之間。
+TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低等級不能高於最高等級。
+TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,內容指南
+TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,「左或右」遊戲正在進行每日排名結算，暫時關閉，請稍後再試。
+TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,你需要達到 %d 級才能遊玩「左或右」。
+TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,你今天的「左或右」遊玩次數已用完。
+TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,「左或右」遊戲已在進行中。
+TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,「左或右」遊戲目前無法使用。
+TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,「左或右」活動目前未舉行。
