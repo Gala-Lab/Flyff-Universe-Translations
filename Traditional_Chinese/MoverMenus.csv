@@ -22,10 +22,10 @@ MMI_21,Register Bounty,登記懸賞金
 MMI_22,Bounty List,懸賞名單
 MMI_24,View equipment,查看裝備
 MMI_25,Mailbox,信箱
-MMI_26,Apply,套用
+MMI_26,Apply,申請
 MMI_27,Status,狀態
 MMI_28,Cancel,取消
-MMI_29,Enter,加入
+MMI_29,Enter,進入
 MMI_30,Ranking,排名
 MMI_31,Cheer,鼓勵
 MMI_32,Remove piercing card,移除穿洞卡
@@ -66,18 +66,18 @@ MMI_310,Weapon Socket Card Reshuffle,重洗武器穿洞卡
 MMI_311,Couple proposal,情侶求婚
 MMI_312,Copy Name,Copy Name
 MMI_1000,Drop Filter,掉落物品篩選
-MMI_1001,Report,回報
+MMI_1001,Report,檢舉
 MMI_1002,Inspect,檢查
 MMI_1003,Unbinding,解除綁定
 MMI_1004,Exchange,交換
 MMI_1005,Combat Power Ranking,戰鬥力排名
 MMI_1006,Giant Hunt Ranking ,首領擊殺排名
 MMI_1007,Accessory Upgrade,飾品精煉
-MMI_1008,Mute,靜音
-MMI_1009,Unmute,解除靜音
+MMI_1008,Mute,禁言
+MMI_1009,Unmute,解除禁言
 MMI_1010,Freeze,禁止移動
 MMI_1011,Unfreeze,解除禁止移動
-MMI_1012,Shadow Mute,靜音 (不提示)
+MMI_1012,Shadow Mute,禁言 (不提示)
 MMI_1013,Pet Candy Crafting,寵物糖果製作
 MMI_1014,Exchange Dice,交換骰子
 MMI_1015,Pet Sacrificing,寵物犧牲
@@ -86,23 +86,23 @@ MMI_1017,Cosmetic Wardrobe,外觀衣櫥
 MMI_1018,Lv80 GS Apply,Lv.80 公會戰申請
 MMI_1019,Lv80 GS Status,Lv.80 公會戰狀態
 MMI_1020,Lv80 GS Cancel,Lv.80 公會戰取消
-MMI_1021,Lv80 GS Enter,加入 Lv.80 公會戰
+MMI_1021,Lv80 GS Enter,進入 Lv.80 公會戰
 MMI_1022,Lv80 GS Lineup Setup,Lv.80 公會戰名單
 MMI_1023,Lv80 GS Ranking,Lv.80 公會戰排名
 MMI_1024,Lv80 GS Information,Lv.80 公會戰資訊
 MMI_1025,Lv60 GS Apply,Lv.60 公會戰申請
 MMI_1026,Lv60 GS Status,Lv.60 公會戰狀態
 MMI_1027,Lv60 GS Cancel,Lv.60 公會戰取消
-MMI_1028,Lv60 GS Enter,加入 Lv.60 公會戰
+MMI_1028,Lv60 GS Enter,進入 Lv.60 公會戰
 MMI_1029,Lv60 GS Lineup Setup,Lv.60 公會戰名單
 MMI_1030,Lv60 GS Ranking,Lv.60 公會戰排名
 MMI_1031,Lv60 GS Information,Lv.60 公會戰資訊
-MMI_1032,Blue Chip Shop,藍籌碼商店
+MMI_1032,Blue Chip Shop,藍色籌碼商店
 MMI_1033,Valentine's Letter Exchange,情人節情書交換
 MMI_1034,Dungeon,副本
 MMI_1035,PK Chip Shop,PK 籌碼商店
 MMI_1036,Exchange,交換
-MMI_1037,Green Chip Shop,綠籌碼商店
+MMI_1037,Green Chip Shop,綠色籌碼商店
 MMI_1038,FWC Gear Exchange,FWC 裝備交換
 MMI_1039,FWC Jewel Exchange,FWC 寶石交換
 MMI_1040,Use Capsule Coins,使用膠囊幣
@@ -120,7 +120,7 @@ MMI_1055,Dismantle Item,分解物品
 MMI_1056,Purchase Guild Ship,購買公會飛船
 MMI_1057,Enter Guild Ship,進入公會飛船
 MMI_1058,Enter Your House,進入你的小屋
-MMI_1059,Select House Template,選擇小屋範本
+MMI_1059,Select House Template,選擇小屋模板
 MMI_1060,Visit Friend's House,拜訪好友的小屋
 MMI_1061,Edit,編輯
 MMI_1062,Remove,移除
@@ -191,9 +191,9 @@ MMI_1118,The Last Beacon,最後的烽火
 MMI_1119,Re-join Last Beacon match,重新加入最後的烽火比賽
 MMI_1122,Lv165 GS Apply,Lv.165 公會戰申請
 MMI_1123,Lv165 GS Status,Lv.165 公會戰狀態
-MMI_1124,Lv165 GS Cancel,Lv.165 公會戰取消申請
+MMI_1124,Lv165 GS Cancel,Lv.165 公會戰取消
 MMI_1125,Lv165 GS Join,Lv.165 公會戰入場
-MMI_1126,Lv165 GS Line Up,Lv.165 公會戰陣容
+MMI_1126,Lv165 GS Line Up,Lv.165 公會戰名單
 MMI_1127,Lv165 GS Ranking,Lv.165 公會戰排名
 MMI_1128,Lv165 GS Information,Lv.165 公會戰資訊
 MMI_1129,Yellow Chip Shop 2,黃色籌碼商店 2

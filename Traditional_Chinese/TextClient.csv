@@ -48,11 +48,11 @@ TEXTCLIENT_INVALIDAUTHTOKEN,Authentication failed. Please try again.,身份驗�
 TEXTCLIENT_NOWPOSITION,"Position: x = %f, y = %f, z = %f, angle = %f",位置：x = %f，y = %f，z = %f，角度 = %f
 TEXTCLIENT_NOTTRANSSELF,You cannot send a PM to yourself.,你無法傳送訊息給自己。
 TEXTCLIENT_PLAYERNOTEXIST,%s does not exist or is offline.,%s 不存在或離線。
-TEXTCLIENT_APP_NOTICE,Notice,通知
+TEXTCLIENT_APP_NOTICE,Notice,公告
 TEXTCLIENT_APP_STATUS,Status,狀態
 TEXTCLIENT_PLAYERINFORMATION,%s - Lv: %d,%s (等級 %d)
 TEXTCLIENT_BLINK_LIMIT,You cannot use it during skill motion.,技能施展中，無法使用。
-TEXTCLIENT_NOTSIT_BLINK,You cannot use a Blinkwing while sitting.,坐下時，無法使用傳送卷軸。
+TEXTCLIENT_NOTSIT_BLINK,You cannot use a Blinkwing while sitting.,坐下時，無法使用傳送翅膀。
 TEXTCLIENT_STAND_LIMIT,You can use it when you stand up.,必須站立才可使用。
 TEXTCLIENT_FLIGHT_NOUSE,Unable to use while flying.,飛行中時，無法使用。
 TEXTCLIENT_ERROR_NOFLY,You cannot fly here.,你無法在這裡飛行。
@@ -243,7 +243,7 @@ TEXTCLIENT_ALREADY_BLOCKED,That character is already on your Ignore List.,該玩
 TEXTCLIENT_USER_CHATTING_BLOCKING,%s has been ignored. Type /unignore <NAME> to remove them from your Ignore List.,已封鎖 %s 的聊天。輸入 /unignore <NAME> 可將對方從你的封鎖清單中移除。
 TEXTCLIENT_USER_CHATTING_UNBLOCKING,%s is now unignored.,解除了對 %s 封鎖。
 TEXTCLIENT_THERE_IS_NO_BLOCKED_TARGET,That character is not on your Ignore List.,該玩家不在你的封鎖清單中。
-TEXTCLIENT_EQUIPPUT,Please unequip the item first.,請先卸下該裝備。
+TEXTCLIENT_EQUIPPUT,Please unequip the item first.,請先卸下裝備。
 TEXTCLIENT_CHARGED_NOTUSE,You can not use the premium items.,你無法使用商城物品。
 TEXTCLIENT_MSGSELFSENDERERROR,"You cannot send a message to yourself, silly.",無法對自己傳送訊息。
 TEXTCLIENT_MAILBOX_FULL,%s's mail box is full.,%s 的信箱已滿。
@@ -286,7 +286,7 @@ TEXTCLIENT_GUILDPOWERCHANGED,Authority for each title has been changed.,公會�
 TEXTCLIENT_GUILDWARNOMEMBER,Unable to use the member management function during a guild duel.,在公會決鬥中，無法使用公會管理功能。
 TEXTCLIENT_GUILDMEMBER_PROMOTED,%s has been promoted.,已提升 %s 的職稱。
 TEXTCLIENT_GUILDMEMBER_DEMOTED,%s has been demoted.,已調降 %s 的職稱。
-TEXTCLIENT_GUILD_TRANSFERLEADER,%s has become the guild master.,%s 已成為公會會長。
+TEXTCLIENT_GUILD_TRANSFERLEADER,%s has become the guild master.,%s 已成為公會長。
 TEXTCLIENT_GUILD_MEMBERLEAVE,%s has left the guild.,%s 已離開公會。
 TEXTCLIENT_COMACCEPTHAVECOM,%s is already in a guild.,%s 已經是公會成員。
 TEXTCLIENT_BATTLE_NOTGUILD,You cannot invite others to join your guild during a battle.,在戰鬥中無法邀請其他人加入公會。
@@ -299,7 +299,7 @@ TEXTCLIENT_GUILDWARNOINVATE,Cannot join a guild during a guild duel.,在公會�
 TEXTCLIENT_COMHAVECOM,You are already in a guild.,你已經有所屬公會，所以無法加入。
 TEXTCLIENT_COMOVERMEMBER,The guild is full.,公會已到達人數上限。
 TEXTCLIENT_COMACCEPTWELCOME,%s has joined the guild.,%s 已加入公會。
-TEXTCLIENT_GUILDNOTHINGNAME,Unable to make a contribution. Ask your Guild Leader to set the guild name first.,無法進行貢獻，請先請公會會長設定公會稱號。
+TEXTCLIENT_GUILDNOTHINGNAME,Unable to make a contribution. Ask your Guild Leader to set the guild name first.,無法進行貢獻，請先請公會長設定公會稱號。
 TEXTCLIENT_GUILDMERITMAXLEVEL,Unable to make a contribution. The guild has reached its maximum level.,無法進行貢獻，公會已達到最高等級。
 TEXTCLIENT_GUILDLEVELUP,Guild level has increased.,公會等級上升！
 TEXTCLIENT_GUILDCLOAK,%s Guild Cloak,%s 公會披風
@@ -471,9 +471,9 @@ TEXTCLIENT_SKILLINIT,This item resets your skills. Do you want to use this item?
 TEXTCLIENT_ERROR_SKILLRECCURENCE,Your skill has already been reset.,你的技能已重置。
 TEXTCLIENT_NOTUSEVAG,You can use this item after your 1st job change.,你可以在第一次轉職後使用此物品。
 TEXTCLIENT_CHECKEQUIP,Please unequip the item first.,請先卸下裝備。
-TEXTCLIENT_PK_BLINK_NO,You cannot use a blinkwing at Kebaras.,你無法在卡巴拉斯使用傳送卷軸。
-TEXTCLIENT_BLINK_EVENT_NO,You cannot use a blinkwing during event.,你無法在活動區域使用傳送卷軸。
-TEXTCLIENT_GUILDCOMBAT_NO_OUTWAR,You cannot use Blinkwings to escape the Guild Siege arena.,你無法在公會戰場中使用傳送卷軸。
+TEXTCLIENT_PK_BLINK_NO,You cannot use a blinkwing at Kebaras.,你無法在卡巴拉斯使用傳送翅膀。
+TEXTCLIENT_BLINK_EVENT_NO,You cannot use a blinkwing during event.,你無法在活動區域使用傳送翅膀。
+TEXTCLIENT_GUILDCOMBAT_NO_OUTWAR,You cannot use Blinkwings to escape the Guild Siege arena.,你無法在公會戰場中使用傳送翅膀。
 TEXTCLIENT_ARENA_BLINKPOOL,You cannot use Blinkpool in the Arena.,你無法在競技場中使用風之傳送。
 TEXTCLIENT_WARNINGCCLS,Your stats will reset after you change your job. Do you want to change your job?,轉職後，你的能力值將會重置。你確定要轉職嗎？
 TEXTCLIENT_CHANGECLASS,You successfully changed your Job to %s.,你已成功轉職為 %s。
@@ -529,15 +529,15 @@ TEXTCLIENT_CASHSHOP_TIMEOVER,The operation is taking too much time. Please try a
 TEXTCLIENT_FATHER,#cff0000ff I am your father!#nc,#cff0000ff我是你老爸啦！#nc
 TEXTCLIENT_MOTHER,#cff0000ff I am your mother!#nc,#cff0000ff我是你老媽啦！#nc
 TEXTCLIENT_COMNOHAVECOM,Cannot cancel because you do not belong to a guild.,因為你不屬於任何公會，所以沒有可解散的公會。
-TEXTCLIENT_COMDELNOKINGPIN,Only the guild leader can disband the guild.,只有公會會長才能解散公會。
+TEXTCLIENT_COMDELNOKINGPIN,Only the guild leader can disband the guild.,只有公會長才能解散公會。
 TEXTCLIENT_GUILDWARREQLV6,Your guild level has to be higher than 5 to declare a guild duel.,你的公會等級必須高於 5 級才能發起公會決鬥。
 TEXTCLIENT_GUILDWARSTILLNOWAR,Unable to declare war during guild duel.,公會決鬥中，無法宣戰。
 TEXTCLIENT_GUILDWARNOTHINGGUILD,That Guild does not exist.,該公會不存在。
 TEXTCLIENT_GUILDWAROTHERLV6,Unable to declare a guild duel. Opposing guild level is below 6.,因為對方的公會等級未到達 6 級，所以無法發起公會決鬥。
-TEXTCLIENT_GUILDWARMASTEROFF,The opposing Guild Leader is offline.,對方公會會長已離線。
+TEXTCLIENT_GUILDWARMASTEROFF,The opposing Guild Leader is offline.,對方公會長已離線。
 TEXTCLIENT_GUILDWARMEMBER10,The opposing guild must have at least 10 members.,對方公會必須至少有 10 名成員。
 TEXTCLIENT_GUILDWAROTHERWAR,The other guild is already participating in a guild duel.,對方公會正在進行公會決鬥。
-TEXTCLIENT_GUILDWARDECLINED,Opposing guild leader declined the duel.,對方公會會長拒絕了決鬥。
+TEXTCLIENT_GUILDWARDECLINED,Opposing guild leader declined the duel.,對方公會長拒絕了決鬥。
 TEXTCLIENT_GUILDWARNOFINDGUILD,Cannot find the guild that declared a guild duel.,無法找到宣戰的公會。
 TEXTCLIENT_PK_NOFLIGHT_DURING,You cannot duel when only one player is flying.,當其中一名玩家飛行時，你無法進行決鬥。
 TEXTCLIENT_GUILDWARERRORDUEL,You cannot duel during a guild duel.,公會決鬥中，無法進行決鬥。
@@ -546,7 +546,7 @@ TEXTCLIENT_GUILDWARSTILL,A guild duel between %s Guild and %s Guild is in progre
 TEXTCLIENT_GUILDWARDOING,You are at war with another guild.,你正在與其他公會交戰。
 TEXTCLIENT_SHOUTAGREE,Shout messages allowed,允許大喊
 TEXTCLIENT_SHOUTREFUSE,Shout messages refused,不允許大喊
-TEXTCLIENT_GUILDWARWIN_MASTER,A Guild Leader has been killed!,公會會長已被擊殺！
+TEXTCLIENT_GUILDWARWIN_MASTER,A Guild Leader has been killed!,公會長已被擊殺！
 TEXTCLIENT_GUILDWARWIN_GIVEUP,Victory! Opponent guild has conceded.,勝利！對方公會認輸了。
 TEXTCLIENT_GUILDWARWIN_TIMEUP,Victory by default!,勝利！時間結束。
 TEXTCLIENT_GUILDWARWIN_KILLNUM,Victory due to number of opponents killed!,勝利！因擊殺敵方人數過多而獲勝！
@@ -600,7 +600,7 @@ TEXTCLIENT_TROUPECREATE,Only the party leader can use this function.,只有劇�
 TEXTCLIENT_ITEM_TRANSY,This item is not available. Please input another item.,此物品無法變更，請選擇其他物品。
 TEXTCLIENT_ITEM_TRANSY_NOT_LEVEL,Only %d-%d level items are usable.,只有 %d-%d 等級的物品才可使用。
 TEXTCLIENT_ITEM_TRANSY_SUCCESS,The change from %s to %s was successful.,已成功將 %s 變更為 %s。
-TEXTCLIENT_GUILDCREATE,Only the guild master can use this function.,只有公會會長才能使用此功能。
+TEXTCLIENT_GUILDCREATE,Only the guild master can use this function.,只有公會長才能使用此功能。
 TEXTCLIENT_CHANGENAME,Player name successfully changed.,玩家名稱已成功更改。
 TEXTCLIENT_MAP_MARK_MAX_NUMBER,You can't save your position any more. Please arrange your saved postion first and try again.,無法再標記位置了，請整理原有的標記後再新增。
 TEXTCLIENT_UPGRADE_ERROR_NOUNICK,You cannot upgrade a unique item.,你無法精煉特殊物品。
@@ -613,8 +613,8 @@ TEXTCLIENT_ERROR_CHATTING_1,The last message could not be transmitted due to cha
 TEXTCLIENT_ERROR_CHATTING_3,Currently your chat has been blocked.(Remaining: %d minute %d second),目前你已被禁止發言 (剩餘時間：%d 分 %d 秒)
 TEXTCLIENT_LIMIT_SHOUT,Shouting is only allowed 5 times per 60 seconds.,大喊在 60 秒內只允許使用 5 次。
 TEXTCLIENT_LIMIT_FULL_SHOUT,Shouting with Full Shout is only allowed once every 2 minutes.,只允許每 2 分鐘使用大聲公一次。
-TEXTCLIENT_GUILDCOMBAT_NOT_GUILD_LEADER,You are not in a guild or are not the Guild Master.,你沒有公會或不是公會會長。
-TEXTCLIENT_GUILDCOMBAT_REQUESTEND,Guild Siege is closed.,申請公會對戰的時間已結束。
+TEXTCLIENT_GUILDCOMBAT_NOT_GUILD_LEADER,You are not in a guild or are not the Guild Master.,你沒有公會或不是公會長。
+TEXTCLIENT_GUILDCOMBAT_REQUESTEND,Guild Siege is closed.,申請公會戰的時間已結束。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_LEVEL,Your guild must be at least level %d to apply for the Guild Siege.,你的公會必須至少到達 %d 級才能申請公會戰。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_BASEPENYA,It will cost you at least %d Penya to apply to the siege.,參加公會戰至少需要花費 %d 金幣。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_PENYA,It will cost you %d Penya to apply to the siege.,申請公會戰需要花費 %d 金幣。
@@ -645,8 +645,8 @@ TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP_FAIL,Your guild did not apply for the Guild
 TEXTCLIENT_GUILDCOMBAT_SELECTION_MAX,The number %d of people was exceeded.,人數超過了 %d。
 TEXTCLIENT_GUILDCOMBAT_LIMIT_LEVEL_NOTICE,You should be over level %d for an entry.,你必須超過 %d 級才能進入。
 TEXTCLIENT_GUILDCOMBAT_ALREADY_ENTRY,Be registered. Register again.,已經註冊好了，請重新註冊。
-TEXTCLIENT_GUILDCOMBAT_MASTER_NOT_ASSIGN_DEFENDER,The Guild Master cannot be assigned as the Defender.,公會會長無法被指定為關鍵人物。
-TEXTCLIENT_GUILDCOMBAT_HAVENOT_MASTER,There is no Guild Master or Kingpin in the lineup.,公會戰參加人員名單中，沒有公會會長或副會長。
+TEXTCLIENT_GUILDCOMBAT_MASTER_NOT_ASSIGN_DEFENDER,The Guild Master cannot be assigned as the Defender.,公會長無法被指定為關鍵人物。
+TEXTCLIENT_GUILDCOMBAT_HAVENOT_MASTER,There is no Guild Master or Kingpin in the lineup.,公會戰參加人員名單中，沒有公會長或副會長。
 TEXTCLIENT_GUILDCOMBAT_NOT_ASSIGN_DEFENDER,No Defender has been assigned. Please select a Defender.,尚未決定關鍵人物，請選擇關鍵人物。
 TEXTCLIENT_GUILDCOMBAT_HAVENOT_PLAYER,No participants have been selected. Please select participants.,尚未決定任何參加人員，請選擇參加人員。
 TEXTCLIENT_GUILDCOMBAT_ENTER,The Guild Siege is now open.,公會戰現已開啟。
@@ -656,15 +656,15 @@ TEXTCLIENT_GUILDCOMBAT_NOTENTER_VAGRANT,Vagrants are not eligible for the Guild 
 TEXTCLIENT_GUILDCOMBAT_NOTENTER_SPECIALIST,A character with third class is not eligible for Lv165 guild siege.,已完成第三次轉職的角色無法參加 Lv.165 公會戰。
 TEXTCLIENT_GUILDCOMBAT_WELCOME,Welcome to the Guild Siege.,歡迎來到公會戰。
 TEXTCLIENT_GUILDCOMBAT_ZOOM_USE,You can zoom the camera using the [Scroll Lock] key.,你可以使用 [Scroll Lock] 鍵縮放相機。
-TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_MASTER,You are the Guild Master! Defeating the Defender grants 1 bonus point.,你是公會會長！擊敗關鍵人物可獲得 1 點加分。
+TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_MASTER,You are the Guild Master! Defeating the Defender grants 1 bonus point.,你是公會長！擊敗關鍵人物可獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_DEFENDER,"You are the Defender! If you are defeated, the enemy gains 1 bonus point.",你是關鍵人物！如果你被擊敗，敵方將獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_GENERAL,Defeat your opponents for the glory of your guild! Defeating the Defender grants 1 bonus point.,為了公會的榮耀，打敗你的對手吧！擊殺關鍵人物可獲得 1 點獎勵分數。
 TEXTCLIENT_GUILDCOMBAT_MASTER_MAP,You have entered the Guild Siege combat area!,你已進入公會戰場地區！
 TEXTCLIENT_GUILDCOMBAT_MAINTENANCE2,Combat will begin after the Preparation Phase. Prepare for battle!,戰鬥將在準備階段結束後開始。準備戰鬥！
 TEXTCLIENT_GUILDCOMBAT_WAR,Start Combat,戰鬥開始
-TEXTCLIENT_GUILDCOMBAT_POINT_MASTER,The Guild Master has gained %d points!,公會會長獲得了 %d 點分數！
+TEXTCLIENT_GUILDCOMBAT_POINT_MASTER,The Guild Master has gained %d points!,公會長獲得了 %d 點分數！
 TEXTCLIENT_GUILDCOMBAT_POINT_GENERAL,Your guild has gained %d points!,你的公會獲得了 %d 點分數！
-TEXTCLIENT_GUILDCOMBAT_POINT_DEFENDER,Your defender is dead! %s guild has gained an extra point!,關鍵人物陣亡了！%s 公會獲得額外積分！
+TEXTCLIENT_GUILDCOMBAT_POINT_DEFENDER,Your defender is dead! %s guild has gained an extra point!,關鍵人物陣亡了！%s 公會獲得額外分數！
 TEXTCLIENT_GUILDCOMBAT_POINT_REVIVAL,You gained %d resurrection points!,你獲得了 %d 點復活分數！
 TEXTCLIENT_GUILDCOMBAT_WRONG_CHANNEL,You must be connected on Channel 1 to enter the Guild Siege.,你必須連接到第一頻道才能進入公會戰。
 TEXTCLIENT_GUILDCOMBAT_END,The Guild Siege has ended.,公會戰結束了。
@@ -703,7 +703,7 @@ TEXTCLIENT_MINIGAME_USING,You are playing a game now!,你正在遊戲進行中�
 TEXTCLIENT_MINIGAME_ITEM_POST,Item / Penya was sent to your mailbox.,物品/金幣已發送到你的信箱。
 TEXTCLIENT_ERROR_TRYLATER,Please try again later,請稍後再嘗試。
 TEXTCLIENT_ERROR_LACKITEM,You don't have the right item.,你沒有符合條件的道具。
-TEXTCLIENT_EXCHANGE_SUCCESS,You have received %s x%d.,你已收到 %s x%d。
+TEXTCLIENT_EXCHANGE_SUCCESS,You have received %s x%d.,你獲得了 %s x%d。
 TEXTCLIENT_REAPITEM_EVENT,You have received %s as a reward!,你領取了獎勵：%s。
 TEXTCLIENT_DISCONNECTED_CHEAT,"You have been disconnected from server due to abnormal detected activity. A GM will analyse the report and may decide to ban your account. If you think this is an error, please fill out a bug report indicating exactly what you were doing in game before this message. Thank you.",由於偵測到異常活動，你已與伺服器斷線。GM 將分析此報告，並可能決定封鎖你的帳號。若你認為這是誤判，請提交錯誤回報，並詳述在此訊息出現前你在遊戲中的操作。謝謝你。
 TEXTCLIENT_DISCONNECTED_HACK,Your character has been banned because the system detected a cheating software. A partial copy of your client memory has been stored as legal proof. You can create a new character and stop using any external tool. Thank you.,由於系統偵測到你使用了外掛程式，你的角色已被封鎖。部分客戶端記憶體內容已被保存作為法律證據。你可以建立一個新角色，並停止使用任何外部工具。感謝你的配合。
@@ -818,7 +818,7 @@ TEXTCLIENT_EXPSTOP_RELOAD,Your Experience Lock gauge is now %d.,你的經驗值�
 TEXTCLIENT_ARENA_RANKING_LOADING,The arena ranking is currently loading. Please refresh in a few seconds.,競技場排名目前正在加載中，請再幾秒後刷新。
 TEXTCLIENT_ARENA_RANKING_WINNER,The best player of the Arena this week is %s!,本週競技場最佳玩家是 %s！
 TEXTCLIENT_ARENA_RANKING_MAIL,Congratulations for your rank %d in the PvP Arena this week!,恭喜你本週在 PvP 競技場中獲得排名：%d！
-TEXTCLIENT_QUEST_NOTELEPORT,Blinkwings are not allowed during the quest %s.,在任務：%s 期間不允許使用傳送卷軸。
+TEXTCLIENT_QUEST_NOTELEPORT,Blinkwings are not allowed during the quest %s.,在任務：%s 期間不允許使用傳送翅膀。
 TEXTCLIENT_SECRETBOOST_RECEIVE,You just found a %s!,你剛剛發現了一個 %s！
 TEXTCLIENT_SECRETBOOST_TROUPERECEIVE,%s just found a %s!,%s 剛剛發現了一個 %s！
 TEXTCLIENT_BLESSEDNESS_INVALID,That item cannot be Blessed.,該物品無法被祝福。
@@ -863,7 +863,7 @@ UI_CASHSHOP_MAXPURCHASE,Maximum amount of purchases per character: %d,每個角�
 TEXTCLIENT_LEADERSHIPOFF,Cannot transfer Leadership to offline player.,無法將管理權限移轉給離線的玩家。
 TEXTCLIENT_PET_NOTFOUND,You do not have a summoned pet.,你沒有召喚寵物。
 TEXTCLIENT_PET_USEFEED,You have used %d pet candy.,你已使用 %d 個寵物糖果。
-TEXTCLIENT_PET_HATCH,Bring your Pet to the Pet Tamer to upgrade it!,把你的寵物帶到寵物訓練師那裡升級它！
+TEXTCLIENT_PET_HATCH,Bring your Pet to the Pet Tamer to upgrade it!,把你的寵物帶到召喚獸訓練師那裡升級它！
 TEXTCLIENT_PET_WRONGCANDY,You must use the correct Pet Candy to feed your pet.,你必須使用正確的寵物糖果來餵養你的寵物。
 TEXTCLIENT_PET_HATCH_CONF,Turns an egg into a D Level pet. Pet class will be decided at random.,將蛋孵化為 D 階寵物，寵物種類將隨機決定。
 TEXTCLIENT_PET_REQEGG,Use on your egg.,使用在你的寵物蛋上。
@@ -890,27 +890,27 @@ TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,你獲�
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,Flyff 通行證已失效。
 TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,感謝你購買延長 %s！
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,購買延長 %s 可獲得更多獎勵！
-TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有 80 級或以下的角色才能申請本次的 Lv80 公會戰。
-TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,只有未完成第二次轉職的角色才能申請本次的 Lv60 公會戰。
-TEXTCLIENT_GUILDCOMBAT165_MAXLEVEL,Only characters who did not complete the third class change can apply to this Lv165 Guild Siege.,只有尚未完成第三次轉職的角色可以申請 Lv.165 公會戰。
-TEXTCLIENT_GUILDCOMBAT_ENTER1,The Lv80 Guild Siege is held for this week.,本週將舉行 Lv80 公會戰。
-TEXTCLIENT_GUILDCOMBAT_ENTER2,The Lv60 Guild Siege is held for this week.,本週將舉行 Lv60 公會戰。
+TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有 80 級或以下的角色才能申請本次的 Lv.80 公會戰。
+TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,只有未完成第二次轉職的角色才能申請本次的 Lv.60 公會戰。
+TEXTCLIENT_GUILDCOMBAT165_MAXLEVEL,Only characters who did not complete the third class change can apply to this Lv165 Guild Siege.,只有未完成第三次轉職的角色才能申請本次的 Lv.165 公會戰。
+TEXTCLIENT_GUILDCOMBAT_ENTER1,The Lv80 Guild Siege is held for this week.,本週將舉行 Lv.80 公會戰。
+TEXTCLIENT_GUILDCOMBAT_ENTER2,The Lv60 Guild Siege is held for this week.,本週將舉行 Lv.60 公會戰。
 TEXTCLIENT_GUILDCOMBAT_ENTER3,The Lv165 Guild Siege is held for this week.,本週將舉行 Lv.165 公會戰。
 TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT1,Today's Lv80 Guild Siege will not be held due to lack of participants.,因為參與人數不足，今天的 Lv.80 公會戰將取消。
 TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT2,Today's Lv60 Guild Siege will not be held due to lack of participants.,因為參與人數不足，今天的 Lv.60 公會戰將取消。
 TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT3,Today's Lv165 Guild Siege will not be held due to lack of participants.,因為參與人數不足，今天的 Lv.165 公會戰將取消。
 TEXTCLIENT_GUILDCOMBAT_END1,The Level 80 Guild Siege has ended.,Lv.80 公會戰已經結束。
 TEXTCLIENT_GUILDCOMBAT_END2,The Level 60 Guild Siege has ended.,Lv.60 公會戰已經結束。
-TEXTCLIENT_GUILDCOMBAT_END3,The Level 165 Guild Siege has ended.,Lv.165 公會戰已結束。
+TEXTCLIENT_GUILDCOMBAT_END3,The Level 165 Guild Siege has ended.,Lv.165 公會戰已經結束。
 TEXTCLIENT_GUILDCOMBAT_CHIPS,%d %s have been sent to your inventory or mail box.,%d %s 已發送到你的背包或信箱。
 TEXTCLIENT_GUILDCOMBAT_OPEN_MSG1,"From now on, Atlas in Flarine can let you into the Lv80 Guild Siege arena.",現在起可透過布拉里斯的阿特拉斯進入 Lv.80 公會戰場。
-TEXTCLIENT_GUILDCOMBAT_OPEN_MSG2,"From now on, Olivia in Flarine can let you into the Lv60 Guild Siege arena.",現在起可透過布拉里斯的奧莉薇亞進入 Lv.60 公會戰場。
+TEXTCLIENT_GUILDCOMBAT_OPEN_MSG2,"From now on, Olivia in Flarine can let you into the Lv60 Guild Siege arena.",現在起可透過布拉里斯的奧利維亞進入 Lv.60 公會戰場。
 TEXTCLIENT_GUILDCOMBAT_OPEN_MSG3,"From now on, Prune in Flarine can let you into the Lv165 Guild Siege arena.",現在起可透過布拉里斯的普倫進入 Lv.165 公會戰場。
 TEXTCLIENT_GUILDCOMBAT_ANOTHER,Another Guild Siege is happening.,另一場公會戰正在進行。
 TEXTCLIENT_SKILL_ROOT,You cannot move right now.,你現在無法移動。
 TEXTCLIENT_WORLDBOSS_KILLED,%s has fallen!,%s 倒下了！
 TEXTCLIENT_EVENT_REQGUILD,You should join a Guild to participate to the event!,你應該加入一個公會來參與活動！
-TEXTCLIENT_GUILD_WORLDCUP_POINTS,%s brought %d GET'EM B'ALL points to the Guild (Total: %d)!,%s 為公會帶來了 %d GET'EM B'ALL 分數 (總計：%d)！
+TEXTCLIENT_GUILD_WORLDCUP_POINTS,%s brought %d GET'EM B'ALL points to the Guild (Total: %d)!,%s 為公會帶來了 %d GET'EM B'ALL 積分 (總計：%d)！
 TEXTCLIENT_WORLDCUP_RANKING_MAIL,Congratulations for your rank %d in the GET'EM B'ALL ranking!,恭喜你在 GET'EM B'ALL 排名中獲得第 %d 名！
 TEXTCLIENT_REMOVEPIERCING_NOSELECTION,You need to select a card to remove !,你需要選擇一張要移除的卡片！
 TEXTCLIENT_REMOVEPIERCING_NOCARD,The slot you selected has no card in it !,你選擇的槽位上沒有卡片！
@@ -944,9 +944,9 @@ TEXTCLIENT_DUNGEON_PARTY_REQ,You must be in a Party to enter this dungeon.,你�
 TEXTCLIENT_DUNGEON_GUILD_REQ,You must be in a Guild to enter this dungeon.,你必須加入公會才能進入這個副本。
 TEXTCLIENT_GUILDCOMBAT_NOMASTERS,You cannot join a Lv80 Guild Siege or Lv60 Guild Siege when doing a master quest!,進行大師任務時，無法參加 Lv.80 或 Lv.60 公會戰！
 TEXTCLIENT_ACHIEVEMENT_SKILLUNLOCK,You unlocked skill [%s] lv.%d!,你解鎖了技能 [%s] lv.%d！
-TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL,Congratulations for your rank %d in the Thief Santa Hunt ranking!,恭喜！你在獵殺聖誕老人小偷活動排名中位列 %d 名！
-TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Thief Santa Hunt ranking!,恭喜！你在獵殺聖誕老人小偷活動排名中獲得 %d 點分數！
-TEXTCLIENT_THIEFSANTAHUNT_RECEIVE,You received %d Thief Santa Hunting Points (Total %d)!,你獲得了 %d 點獵殺聖誕老人小偷分數 (總計 %d)！
+TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL,Congratulations for your rank %d in the Thief Santa Hunt ranking!,恭喜！你在獵殺聖誕小偷活動排名中位列 %d 名！
+TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Thief Santa Hunt ranking!,恭喜！你在獵殺聖誕小偷活動排名中獲得 %d 點積分！
+TEXTCLIENT_THIEFSANTAHUNT_RECEIVE,You received %d Thief Santa Hunting Points (Total %d)!,你獲得了 %d 點獵殺聖誕小偷積分 (總計 %d)！
 TEXTCLIENT_APP_LOTTERY,Lottery,樂透
 TEXTCLIENT_LOTTERY_LOWLEVEL,"Your level is too low, you must be level %d minimum to start this lottery!",因為你的等級太低，你必須至少到達 %d 級才能參加抽獎！
 TEXTCLIENT_LOTTERY_HIGHLEVEL,"Your level is too high, you must be level %d maximum to start this lottery!",因為你的等級太高，你必須至少低於 %d 級才能參加抽獎！
@@ -1023,7 +1023,7 @@ TEXTCLIENT_PVPCONTEST_HAVENOT_PLAYER,You need to select players to participate t
 TEXTCLIENT_PVPCONTEST_SELECTION_MAX,You can only select %d players maximum!,你最多只能選擇 %d 名玩家！
 TEXTCLIENT_PVPCONTEST_LIMIT_LEVEL_NOTICE,Selected player must be at least level %d!,所選玩家必須至少到達等級 %d！
 TEXTCLIENT_PVPCONTEST_ALREADY_ENTRY,That player is already selected! Please pick another.,該玩家已被選中！請選擇其他玩家。
-TEXTCLIENT_PVPCONTEST_HAVENOT_MASTER,Guild leader has to participate to the FWC PVP Contest!,公會會長必須參加 FWC PVP 大賽！
+TEXTCLIENT_PVPCONTEST_HAVENOT_MASTER,Guild leader has to participate to the FWC PVP Contest!,公會長必須參加 FWC PVP 大賽！
 TEXTCLIENT_PVPCONTEST_PRESTATE_PRELIMINARY,Registrations for FWC PVP Contest will end in an hour! Make sure you registered your guild to participate!,FWC PVP 比賽報名將在一小時後截止！請確保你的公會已報名參賽！
 TEXTCLIENT_PVPCONTEST_SELECTEDPLAYERS_EMPTY,There was an error with fetching your selected players list. Please try again.,取得你選擇的參賽清單時出錯，請重試。
 TEXTCLIENT_PVPCONTEST_SELECTEDMATCH_ERROR,You need to select a match.,你必須選擇一場比賽。
@@ -1034,16 +1034,16 @@ TEXTCLIENT_PVPCONTEST_NOT_CHANGE_LOGO,You cannot change your guild logo during F
 TEXTCLIENT_PVPCONTEST_NOT_WAR,Unable to declare war during FWC PVP Contest.,在 FWC PVP 比賽中，無法宣戰。
 TEXTCLIENT_PVPCONTEST_CANNOT_FRIENDADD,You cannot add friends in the FWC PVP Contest.,你無法在 FWC PVP 比賽中添加好友。
 TEXTCLIENT_PVPCONTEST_CANNOT_PARTY,You cannot make a party in the FWC PVP Contest.,你無法在 FWC PVP 比賽中發起劇團邀請。
-TEXTCLIENT_PVPCONTEST_NO_OUTWAR,You cannot use Blinkwings to escape the FWC PVP Contest.,你無法在 FWC PVP 比賽中使用傳送卷軸。
+TEXTCLIENT_PVPCONTEST_NO_OUTWAR,You cannot use Blinkwings to escape the FWC PVP Contest.,你無法在 FWC PVP 比賽中使用傳送翅膀。
 TEXTCLIENT_PVPCONTEST_MATCHEND_WINNER,Match has ended! Winner is %s!,比賽結束！獲勝者是 %s！
 TEXTCLIENT_PVPCONTEST_MATCHEND_NOWINNER,Match has ended! There was no winner this time!,比賽結束！本次沒有勝利者！
-TEXTCLIENT_PVPCONTEST_CAPTION_WAITINGOPPONENT,Waiting for opponent.. ,等待對手…
+TEXTCLIENT_PVPCONTEST_CAPTION_WAITINGOPPONENT,Waiting for opponent.. ,等待對手中…
 TEXTCLIENT_PVPCONTEST_CAPTION_PREPARE,Preparation phase. Match will start in: ,戰鬥將在準備階段結束後開始：
-TEXTCLIENT_PVPCONTEST_CAPTION_FIGHT,End combat  ,結束戰鬥
+TEXTCLIENT_PVPCONTEST_CAPTION_FIGHT,End combat  ,戰鬥結束
 TEXTCLIENT_PVPCONTEST_CAPTION_ENDING,Match has ended! You will be teleported on Madrigal in ,比賽結束！你將被傳送至瑪德利賈，剩餘：
 TEXTCLIENT_PVPCONTEST_SCHEDULES_LEADER,Only the leader can select match schedules!,只有劇團團長才能選擇比賽排程！
 TEXTCLIENT_PVPCONTEST_ALREADYPLAYEDTODAY,You already played a match today! You can't select another schedule.,你今天已經參加過一場比賽了！你不能選擇其他比賽。
-TEXTCLIENT_PVPCONTEST_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,你無法在比賽中傳送。比賽已經開始。
+TEXTCLIENT_PVPCONTEST_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,比賽已開始，你已無法在比賽中傳送。
 TEXTCLIENT_PVPCONTEST_TELEPORTNOMATCH,Teleportation is not possible since there is no match waiting for you.,因為沒有等待中的比賽，無法進行傳送。
 TEXTCLIENT_PVPCONTEST_NOOPPONENT,"No opponent joined! Match will then end, giving you the victory!",沒有對手加入！比賽將直接結束，並判定你獲勝！
 TEXTCLIENT_PVPCONTEST_NOOPPONENTWIN,No opponent was found for your match! We then considered your match as won!,未找到你的比賽對手！系統將判定你本場獲勝！
@@ -1051,14 +1051,14 @@ TEXTCLIENT_PVPCONTEST_KILLNOTIFICATION,[%s] %s killed [%s] %s!,[%s] %s 擊殺了
 TEXTCLIENT_PVPCONTEST_KILLNOTIFICATION_KILLINGSPREE_STOP,[%s] %s killed [%s] %s and stopped their killing spree!,[%s] %s 擊殺了 [%s] %s，並終結了對方的大開殺戒！
 TEXTCLIENT_PVPCONTEST_KILLNOTIFICATION_KILLINGSPREE,[%s] %s is on a killing spree!,[%s] %s 正在大開殺戒！
 TEXTCLIENT_PVPCONTEST_MATCHSOON,You can't change your participation now. Matches are starting soon!,你現在無法更改參賽資格。比賽即將開始！
-TEXTCLIENT_PVPCONTEST_PLAYERNOTJOINED_LIVES,A player has not joined or has left the match! Total guild remaining lives have been decreased by %d!,一名玩家未加入或已退出比賽！公會剩餘生命值總數減少了 %d！
+TEXTCLIENT_PVPCONTEST_PLAYERNOTJOINED_LIVES,A player has not joined or has left the match! Total guild remaining lives have been decreased by %d!,有玩家未加入或已離開比賽！公會剩餘總生命數已減少 %d！
 TEXTCLIENT_PVPCONTEST_PRELIMINARYMATCHESENDANNOUNCEMENT,The FWC PVP Contest Preliminary %d:%d UTC matches have ended! The next matches will start at %d:%d UTC!,FWC PVP 比賽預賽 %d:%d UTC 的比賽已經結束！下一場比賽將於 %d:%d UTC 開始！
 TEXTCLIENT_TRANSITEM_TRANSY,Your transmuted item does not have an equivalent item for the other gender. Please consider removing the transmutation or trying a different item.,你轉換的物品沒有對應性別的物品，請考慮移除轉換或嘗試其他物品。
 TEXTCLIENT_PVPCONTEST_WINNER_GUILD,The FWC PVP Contest has ended! The winner is: %s! Congratulations!,FWC PVP 比賽結束！獲勝者是：%s！恭喜！
 TEXTCLIENT_PVPCONTEST_WINNER_NOGUILD,The FWC PVP Contest has ended on a draw! Congratulations!,FWC PVP 比賽以平手結束！恭喜！
 TEXTCLIENT_PVPCONTEST_NOMATCHS,There is no match to spectate.,沒有比賽可供觀看。
 TEXTCLIENT_PVPCONTEST_SPECT_ERROR_1,You can't spectate if you're already participating in a match.,如果你已參加比賽，就不能觀看其他比賽。
-TEXTCLIENT_PVPCONTEST_SPECT_ERROR_2,The match you're trying to spectate is ending. Please select another one.,你目前觀看的比賽即將結束，請選擇其他比賽。
+TEXTCLIENT_PVPCONTEST_SPECT_ERROR_2,The match you're trying to spectate is ending. Please select another one.,你想觀戰的比賽即將結束，請選擇其他場次。
 TEXTCLIENT_PVPCONTEST_RANK34,"You lost that match, but you will have the opportunity to compete in a final match for the 3rd rank against the other losing guild when the final match takes place. Best of luck!",你輸掉了比賽，但你將有機會在決賽中與另一支落敗的公會爭奪第三名。祝你好運！
 TEXTCLIENT_SERVERTRANSFER,You have requested a server transfer to %s.,你已要求將伺服器轉移到 %s。
 TEXTCLIENT_RPS_DAILYLIMITOVER,You've used all the chances for today.,你今天的機會已經用完了。
@@ -1113,7 +1113,7 @@ TEXTCLIENT_ITEM_TARGET_NOT_AVAILABLE,This item cannot be used for the target.,�
 TEXTCLIENT_USE_ULTIMATE_MENU,You can use this item with Create Ultimate Weapon menu at Weapon shop,你可以在武器店的「製作究極武器」選單中使用此物品。
 TEXTCLIENT_PLACE_ITEM_FIRST,You must set the target item first.,你必須先選擇目標物品。
 TEXTCLIENT_GUILDHOUSING_NOGUILD,You must be part of a guild to bid for a guild ship.,你必須是公會成員才能競標公會飛船。
-TEXTCLIENT_GUILDHOUSING_NOTMASTER,Only the guild leader can buy a guild ship.,只有公會會長才能購買公會飛船。
+TEXTCLIENT_GUILDHOUSING_NOTMASTER,Only the guild leader can buy a guild ship.,只有公會長才能購買公會飛船。
 TEXTCLIENT_GUILDHOUSING_ALREADYOWN,Your guild already owns a guild ship.,你的公會已經擁有一艘公會飛船。
 TEXTCLIENT_GUILDHOUSING_BIDSUCCESS,You successfully placed a bid on this guild ship!,你成功競標了這艘公會飛船！
 TEXTCLIENT_GUILDHOUSING_ALREADYBELONG,This guild ship already belongs to another guild. You can't place a bid on it.,這艘公會飛船已經屬於另一個公會了，你無法參與競標。
@@ -1133,19 +1133,19 @@ TEXTCLIENT_PLAYERHOUSING_VISITORREMOVE,You successfully removed that player from
 TEXTCLIENT_PLAYERHOUSING_VISITORREMOVENOTEXIST,That player is not in your visitor list.,該玩家不在你的允許參觀小屋清單中。
 TEXTCLIENT_PLAYERHOUSING_NOTOWN,You do not currently own a house.,你目前沒有擁有小屋。
 TEXTCLIENT_PLAYERHOUSING_BUYSUCCESS,You successfully setup your house.,你已成功佈置好你的小屋。
-TEXTCLIENT_HOUSING_PACKOWNED,You already unlocked that housing pack!,你已經擁有此房屋模板了！
+TEXTCLIENT_HOUSING_PACKOWNED,You already unlocked that housing pack!,你已經擁有此房屋包了！
 TEXTCLIENT_HOUSING_PACKSUCCESS,You successfully unlocked %s!,你已成功解鎖 %s！
 TEXTCLIENT_PLAYERHOUSING_VISIT_EMPTY,There are currently no available houses to visit from your friends list.,目前你的好友清單中沒有可供參觀的小屋。
 TEXTCLIENT_PLAYERHOUSING_VISIT_OFFLINE,The owner of that house is currently offline.,小屋主人目前離線。
 TEXTCLIENT_PLAYERHOUSING_VISIT_NOHOUSE,That player has no house to visit.,該角色沒有小屋可以參觀。
 TEXTCLIENT_HOUSEOBJECTS_RESET_NOTOWNER,Only the owner can reset the house decorations!,只有主人才能重置小屋佈置！
-TEXTCLIENT_HOUSEOBJECTS_RESET_SUCCESS,You successfully reset the house decorations.,你已成功重置房屋佈置。
+TEXTCLIENT_HOUSEOBJECTS_RESET_SUCCESS,You successfully reset the house decorations.,你已成功重置小屋佈置。
 TEXTCLIENT_HOUSEOBJECTS_NOPACKS,You do not have any unlocked decoration packs.,你沒有任何已解鎖的裝飾包。
 TEXTCLIENT_HOUSEOBJECTS_NOTUNLOCKED,You do not have that decoration unlocked.,你還沒有解鎖該裝飾品。
 TEXTCLIENT_HOUSEOBJECTS_NPCEXIST,This NPC already exists in the house.,該 NPC 已經存在於小屋裡了。
 TEXTCLIENT_PLAYERHOUSINGWND_BUYNOTEMPLATES,There are currently no house templates available. ,目前沒有可用的小屋模板。
 TEXTCLIENT_HOUSINGTEMPLATE_EXPIRED,The house template %s has expired! Purchase the template again or set a different one to access your house.,小屋模板 %s 已過期！請重新購買該模板或設定其他模板以訪問你的小屋。
-TEXTCLIENT_HOUSINGTEMPLATE_ALREADYOWNED,You already own this house template.,你已擁有此房屋模板。
+TEXTCLIENT_HOUSINGTEMPLATE_ALREADYOWNED,You already own this house template.,你已擁有此小屋模板。
 TEXTCLIENT_HOUSINGTEMPLATE_UNLOCKSUCCESS,"You successfully unlocked house template ""%s""!","你已成功解鎖小屋模板 ""%s""！"
 TEXTCLIENT_PLAYERHOUSING_BUYTEMPLATENOTOWNED,You need to unlock that housing template first.,你必須先解鎖該小屋模板。
 TEXTCLIENT_GUILDHOUSING_NOOWNER,This guild ship does not belong to anyone. Place a bid if you want it!,這艘公會飛船目前不屬於任何公會，想要就出價吧！
@@ -1230,21 +1230,21 @@ TEXTCLIENT_KALGASASSAULT_FAIL,Registration failed.,註冊失敗。
 TEXTCLIENT_KALGASASSAULT_FAIL_LEVEL,The registration is not possible due to low level.,因為等級過低，無法註冊。
 TEXTCLIENT_KALGASASSAULT_SUCCESS,You have successfully registered.,你已成功註冊。
 TEXTCLIENT_KALGASASSAULT_ENTRY_FAILURE,Entry failed.,進入失敗。
-TEXTCLIENT_KALGASASSAULT_CANNOT_FRIENDADD,You cannot add friends in the Kalgas Assault.,你無法在卡爾加斯突擊中添加好友。
-TEXTCLIENT_KALGASASSAULT_CANNOT_PARTY,You cannot make a party in the Kalgas Assault.,你無法在卡爾加斯突擊中發起劇團邀請。
-TEXTCLIENT_KALGASASSAULT_CANNOT_TRADE,You cannot trade in the Kalgas Assault.,你無法在卡爾加斯突擊中交易。
-TEXTCLIENT_KALGASASSAULT_NOTUSEITEM,You cannot use items in the Kalgas Assault.,你無法在卡爾加斯突擊中使用物品。
-TEXTCLIENT_TRANS_LOTTERY_KALGASASSAULT,You can't use the roulette in the Kalgas Assault.,你無法在卡爾加斯突擊中使用轉盤。
-TEXTCLIENT_KALGASASSAULT_NO_OUTWAR,You cannot use Blinkwings to escape the Kalgas Assault.,你無法在卡爾加斯突擊中使用傳送卷軸。
-TEXTCLIENT_GAME_KALGASASSAULT_NOTUSE,In Kalgas Assault,卡爾加斯突擊
+TEXTCLIENT_KALGASASSAULT_CANNOT_FRIENDADD,You cannot add friends in the Kalgas Assault.,你無法在卡爾加斯突擊戰中添加好友。
+TEXTCLIENT_KALGASASSAULT_CANNOT_PARTY,You cannot make a party in the Kalgas Assault.,你無法在卡爾加斯突擊戰中發起劇團邀請。
+TEXTCLIENT_KALGASASSAULT_CANNOT_TRADE,You cannot trade in the Kalgas Assault.,你無法在卡爾加斯突擊戰中交易。
+TEXTCLIENT_KALGASASSAULT_NOTUSEITEM,You cannot use items in the Kalgas Assault.,你無法在卡爾加斯突擊戰中使用物品。
+TEXTCLIENT_TRANS_LOTTERY_KALGASASSAULT,You can't use the roulette in the Kalgas Assault.,你無法在卡爾加斯突擊戰中使用轉盤。
+TEXTCLIENT_KALGASASSAULT_NO_OUTWAR,You cannot use Blinkwings to escape the Kalgas Assault.,你無法在卡爾加斯突擊戰中使用傳送翅膀。
+TEXTCLIENT_GAME_KALGASASSAULT_NOTUSE,In Kalgas Assault,卡爾加斯突擊戰
 TEXTCLIENT_KALGAS_REVIVAL_USED_SILVERCOIN,You already use Silver Coin this game.,你使用了卡爾加斯銀幣。
 TEXTCLIENT_KALGAS_REVIVAL_REQUIRE_SILVERCOIN,You require a Silver Coin.,你需要一枚卡爾加斯銀幣。
 TEXTCLIENT_KALGAS_REVIVAL_REQUIRE_GOLDCOIN,You require Gold Coins.,你需要一枚卡爾加斯金幣。
 TEXTCLIENT_KALGAS_REVIVAL_NOTENOUGH_GOLDCOIN,Not enough Gold Coins.,卡爾加斯金幣不足。
-TEXTCLIENT_KALGAS_PLAY_SOON,The Kalgas Assault match will start soon.,卡爾加斯突擊即將開始。
-TEXTCLIENT_KALGAS_FAIL_ENTER,Unable to enter the Kalgas Assault.,無法進入卡爾加斯突襲。
-TEXTCLIENT_KALGAS_REGISTRATION_NOTIFICATION,The Kalgas Assault is scheduled to take place. Register now!!,卡爾加斯突擊即將開始，立即報名！！
-TEXTCLIENT_KALGAS_ENTER_NOTRANS,You cannot enter an Kalgas Assault while you are using a Trans item.,你無法在變身的狀態下進入卡爾加斯突擊。
+TEXTCLIENT_KALGAS_PLAY_SOON,The Kalgas Assault match will start soon.,卡爾加斯突擊戰即將開始。
+TEXTCLIENT_KALGAS_FAIL_ENTER,Unable to enter the Kalgas Assault.,無法進入卡爾加斯突擊戰。
+TEXTCLIENT_KALGAS_REGISTRATION_NOTIFICATION,The Kalgas Assault is scheduled to take place. Register now!!,卡爾加斯突擊戰即將開始，立即報名！！
+TEXTCLIENT_KALGAS_ENTER_NOTRANS,You cannot enter an Kalgas Assault while you are using a Trans item.,你無法在變身的狀態下進入卡爾加斯突擊戰。
 TEXTCLIENT_PARTYSKILL_NOTUSE,You cannot use party skills in this area.,你無法使用劇團技能。
 TEXTCLIENT_HOUSINGGUESTBOOK_COOLDOWN,Please wait a little before posting another guest book message.,請稍後再寫下一則留言。
 TEXTCLIENT_HOUSINGTEMPLATE_PLAYERSIN,There are still some players in your house. You can't change the template until there's nobody left inside.,你的小屋裡還有其他玩家。只有當小屋裡沒有其他玩家時，你才能更改模板。
@@ -1260,7 +1260,7 @@ TEXTCLIENT_RAINBOWRACE_CANNOT_APPLY,It's currently not possible to apply.,目前
 TEXTCLIENT_RAINBOWRACE_INVITATION_OFFLINE,You can only invite users who are online.,你只能邀請線上角色。
 TEXTCLIENT_RAINBOWRACE_INVITATION_CANCELED,The Rainbow Race team invitation has been canceled.,彩虹競賽團隊的邀請已被取消。
 TEXTCLIENT_RAINBOWRACE_INVITATION_REFUSED,%s has refused to invite.,%s 拒絕邀請。
-TEXTCLIENT_KALGASASSAULT_FAIL_MASTER,You cannot play Kalgas Assault during the master quest.,你無法在進行大師任務時加入卡爾加斯突擊。
+TEXTCLIENT_KALGASASSAULT_FAIL_MASTER,You cannot play Kalgas Assault during the master quest.,你無法在進行大師任務時加入卡爾加斯突擊戰。
 TEXTCLIENT_ITEMOTHERPLAYER,The %s belongs to another player.,%s 屬於其他玩家。
 TEXTCLIENT_CHAT_NO_TEAM,You are not a member of a team.,你不是團隊的成員。
 TEXTCLIENT_LOOTDISABLED,You cannot loot this item.,你無法拾取此物品。
@@ -1288,7 +1288,7 @@ TEXTCLIENT_COUPON_LIMITREACHED,The coupon usage limit has been reached.,優惠�
 TEXTCLIENT_COUPON_NOTFOUND,No coupon found with this code. Please try again.,未找到使用此代碼的優惠券，請稍後再試。
 TEXTCLIENT_COUPON_INVALIDCODE,Invalid coupon code. Please try again.,優惠券號碼無效，請重試。
 TEXTCLIENT_COUPON_LEVELTOOLOW,You need a higher level to redeem this coupon.,你需要更高的等級才能兌換此優惠券。
-TEXTCLIENT_COUPONGIFT_MAIL_TITLE,Coupon Gift,優惠券禮品
+TEXTCLIENT_COUPONGIFT_MAIL_TITLE,Coupon Gift,優惠券禮物
 TEXTCLIENT_COMBAT_NOTTRADE,You cannot trade during combat.,戰鬥中無法進行交易。
 TEXTCLIENT_EVENT_PREFIX,[Event],[活動]
 TEXTCLIENT_ACCOUNTDISCONNECTED,Account %d disconnected.,帳號 %d 已中斷連線。
@@ -1313,10 +1313,10 @@ TEXTCLIENT_PVPMATCH_KILLNOTIFICATION,[%s] %s killed [%s] %s!,[%s] %s 擊殺了 [
 TEXTCLIENT_PVPMATCH_KILLNOTIFICATION_KILLINGSPREE_STOP,[%s] %s killed [%s] %s and stopped his killing spree!,[%s] %s 擊殺了 [%s] %s，並終結了對方的連殺！
 TEXTCLIENT_PVPMATCH_KILLNOTIFICATION_KILLINGSPREE,[%s] %s is in a killing spree!,[%s] %s 正在大殺特殺！
 TEXTCLIENT_PVPMATCH_PLAYERNOTJOINED_LIVES,A player has not joined or has left the match! Total guild remaining lives have been decreased by %d!,有玩家未加入或已離開比賽！公會剩餘總生命數已減少 %d！
-TEXTCLIENT_PVPMATCH_SPECT_ERROR_2,The match you're trying to spectate is ending. Please select another one.,你正在觀戰的比賽即將結束，請選擇其他場次。
+TEXTCLIENT_PVPMATCH_SPECT_ERROR_2,The match you're trying to spectate is ending. Please select another one.,你想觀戰的比賽即將結束，請選擇其他場次。
 TEXTCLIENT_PVPMATCH_CANNOT_FRIENDADD,You cannot add friends in a PVP Match.,你無法在 PvP 對戰中新增好友。
 TEXTCLIENT_PVPMATCH_CANNOT_PARTY,You cannot make a party in a PVP Match.,你無法在 PvP 對戰中建立劇團。
-TEXTCLIENT_PVPMATCH_NO_OUTWAR,You cannot use Blinkwings to escape a PVP Match.,你無法使用傳送卷軸逃離 PvP 對戰。
+TEXTCLIENT_PVPMATCH_NO_OUTWAR,You cannot use Blinkwings to escape a PVP Match.,你無法使用傳送翅膀逃離 PvP 對戰。
 TEXTCLIENT_PVPMATCH_MANUAL_ALREADYIN,This player is already in a team.,該玩家已經在某個隊伍中。
 TEXTCLIENT_PVPMATCH_MANUAL_NOTGM,You can only add gamemasters to the observers team.,你只能將遊戲管理員加入觀察者隊伍。
 TEXTCLIENT_PVPMATCH_MANUAL_NOTONLINE,This character is needs to be online.,該角色必須處於線上狀態。
@@ -1324,7 +1324,7 @@ TEXTCLIENT_PVPMATCH_MANUAL_NOTYOURSELF,You can't invite yourself in a match.,你
 TEXTCLIENT_PVPMATCH_MANUAL_NOTALLREADY,"All players are not ready, you can't start the match yet.",尚有玩家未準備完成，你目前無法開始比賽。
 TEXTCLIENT_PVPMATCH_MANUAL_MAXPLAYERS,You can't add more than %d players in the same team!,同一隊伍中無法加入超過 %d 名玩家！
 TEXTCLIENT_GAME_MATOURNAMENT_NOTUSE,In Madrigal Tournament,在瑪德利賈錦標賽中
-TEXTCLIENT_MATOURNAMENT_NO_OUTWAR,You cannot use Blinkwings to escape the Madrigal Tournament.,你無法使用傳送卷軸逃離瑪德利賈錦標賽。
+TEXTCLIENT_MATOURNAMENT_NO_OUTWAR,You cannot use Blinkwings to escape the Madrigal Tournament.,你無法使用傳送翅膀逃離瑪德利賈錦標賽。
 TEXTCLIENT_MATOURNAMENT_NOTUSEITEM,You cannot use items in the Madrigal Tournament.,你無法在瑪德利賈錦標賽中使用物品。
 TEXTCLIENT_TRANS_LOTTERY_MATOURNAMENT,You can't use the roulette in the Madrigal Tournament.,你無法在瑪德利賈錦標賽中使用輪盤。
 TEXTCLIENT_MATOURNAMENT_CANNOT_TRADE,You cannot trade in the Madrigal Tournament.,你無法在瑪德利賈錦標賽中交易。
@@ -1503,7 +1503,7 @@ TEXTCLIENT_STATUE_RANGER,"Elusive hunters, guided by the spirits of nature.",飄
 TEXTCLIENT_STATUE_KNIGHT,"Noble defenders, bound by honor and unbreakable resolve.",高貴的守護者，受榮耀與不屈意志所束縛。
 TEXTCLIENT_STATUE_BLADE,"Agile warriors, masters of swift, lethal strikes.",敏捷的戰士，精通迅捷而致命的斬擊。
 TEXTCLIENT_STATUE_ELE,"Powerful sorcerers, commanding the raw forces of nature.",強大的術士，掌控自然最原始的力量。
-TEXTCLIENT_STATUE_PSY,"Enigmatic mystics, harnessing the power of the mind.",神祕的秘法使，駕馭心靈之力。
+TEXTCLIENT_STATUE_PSY,"Enigmatic mystics, harnessing the power of the mind.",神秘的秘法使，駕馭心靈之力。
 TEXTCLIENT_STATUE_VAGRANT,The start of all. You are Vagrant.,一切的起點。你是見習生。
 TEXTCLIENT_PRODUCTION_RECIPE_UNLOCK_FAIL,Failed to reveal a recipe.,揭示配方失敗。
 TEXTCLIENT_ARENA_LIMITED,You cannot use that in the arena.,你無法在競技場中使用該物品。
@@ -1546,7 +1546,7 @@ TEXTCLIENT_TRADE_BLOCKED,Item or Penya has been removed. Please wait.,物品或�
 TEXTCLIENT_MAIL_LEVEL,You must reach level %d to send a mail.,你必須到達 %d 級才能發送郵件。
 TEXTCLIENT_MAILBOX_FAILED,Mail delivery failed due to recipient settings.,由於收件人的設定為不允許接受，發送失敗。
 TEXTCLIENT_MAILBOX_BLOCKED,Mail delivery failed due to messenger settings.,由於收件人的設定為不允許接收，發送失敗。
-TEXTCLIENT_ITEM_RECEIVED,You have received %s x%d.,你已獲得了 %s x%d。
+TEXTCLIENT_ITEM_RECEIVED,You have received %s x%d.,你獲得了 %s x%d。
 TEXTCLIENT_ADD_ATTRIBUTE_SUCCESS,Item has been upgraded.,物品已升級。
 TEXTCLIENT_ADD_ATTRIBUTE_INVALID,This item is not upgradeable.,此物品不可升級。
 TEXTCLIENT_REQSKILLSTACKS,You do not have the required skill stacks to use this skill.,你沒有足夠的技能層數來使用此技能。
@@ -1622,7 +1622,7 @@ TEXTCLIENT_WAVEDEFENSE_INVITEFAILED_LEVEL,Required player is at least level %d.,
 TEXTCLIENT_WAVEDEFENSE_WRONGPASSWORD,Room password is incorrect!,房間密碼錯誤！
 TEXTCLIENT_WAVEDEFENSE_PLAYERINMATCH,That player is already in a match.,該玩家已在一場比賽中。
 TEXTCLIENT_WAVEDEFENSE_KICK,You have been kicked of the wave defense match.,你已被踢出波次防守戰。
-TEXTCLIENT_WAVEDEFENSE_NO_OUTWAR,You cannot use Blinkwings to escape the wave defense.,波次防守戰期間無法使用回城卷軸離開。
+TEXTCLIENT_WAVEDEFENSE_NO_OUTWAR,You cannot use Blinkwings to escape the wave defense.,波次防守戰期間無法使用傳送翅膀離開。
 TEXTCLIENT_WAVEDEFENSE_MILESTONE_CLAIM,You received %dx %s,你獲得了 %dx %s
 TEXTCLIENT_WAVEDEFENSE_MILESTONEALREADYCLAIMED,You received already claimed that milestone.,你已領取此里程碑獎勵。
 TEXTCLIENT_WAVEDEFENSE_NOMATCHFOUND,Match not found. Please try again.,找不到比賽，請再試一次。
