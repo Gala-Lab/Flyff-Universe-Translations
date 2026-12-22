@@ -320,14 +320,14 @@ UI_PARTY_CONFIRM_TIP,Upgrade the party to an Advanced Party.,轉換成巡迴劇�
 UI_PARTY_LEAVE_CONFIRM,Confirm Party Leave,確認退出劇團。
 UI_PARTY_LEAVE_QUESTION,Leave the party?,你要退出劇團嗎？
 UI_PARTY_LEAVE_OTHER,Kick this player from the party?,你確定要把這名成員踢出劇團嗎？
-UI_PARTY_KICK_BLOCK,Block,Block
+UI_PARTY_KICK_BLOCK,Block,封鎖
 UI_PARTY_QUICK_TIP,View basic party information,請按下按鈕以顯示劇團的基本資訊。
 UI_PARTY_DETAIL_TIP,View detailed party information,請按下按鈕以顯示劇團的詳細資訊。
 UI_PARTY_CHANGETROUP,Upgrade to an Advanced Party?,你想要變更為巡迴劇團嗎？
 UI_PARTY_CHANGEPARTY,Upgrade Party,變更劇團
 UI_PARTYNAME_ENTER,Enter party name:,請輸入劇團名稱
 UI_PARTYNAME_TITLE,Change Party Name,變更劇團名稱
-UI_PARTY_TEAMFINDER_SETTINGS,Settings,Settings
+UI_PARTY_TEAMFINDER_SETTINGS,Settings,設定
 UI_FRIEND_CONFIRM,Confirm Friend Request,好友申請確認
 UI_FRIEND_INVITEQUESTION,%s wants to add you as a friend. Accept the request?,%s 對你提出新增好友的請求，你同意請求嗎？
 UI_MESSENGER_ONLINE,Online,上線
@@ -979,15 +979,15 @@ UI_GUILDCOMBAT_RESULT_RANK,Rankings,總排名
 UI_GUILDCOMBAT_RESULT_LOG,Battle Log,戰鬥紀錄
 UI_GUILDCOMBAT_RESULT_STATS,Statistics,Statistics
 UI_STATS_TITLE,Statistics,Statistics
-UI_STATS_CATEGORY_COMBAT,Combat,Combat
-UI_STATS_CATEGORY_DAMAGE,Damage,Damage
-UI_STATS_CATEGORY_SUPPORT,Support,Support
-UI_STATS_CATEGORY_ITEMS,Items,Items
-UI_STAT_COLLECTED_0,Points,Points
+UI_STATS_CATEGORY_COMBAT,Combat,戰鬥
+UI_STATS_CATEGORY_DAMAGE,Damage,傷害
+UI_STATS_CATEGORY_SUPPORT,Support,輔助
+UI_STATS_CATEGORY_ITEMS,Items,物品
+UI_STAT_COLLECTED_0,Points,分數
 UI_STAT_COLLECTED_1,Damage Dealt,Damage Dealt
-UI_STAT_COLLECTED_2,Damage Taken,Damage Taken
-UI_STAT_COLLECTED_3,Kills,Kills
-UI_STAT_COLLECTED_4,Deaths,Deaths
+UI_STAT_COLLECTED_2,Damage Taken,承受傷害
+UI_STAT_COLLECTED_3,Kills,擊殺數
+UI_STAT_COLLECTED_4,Deaths,死亡
 UI_STAT_COLLECTED_5,Barrier of Life Negation,Barrier of Life Negation
 UI_STAT_COLLECTED_6,Healing Dealt,Healing Dealt
 UI_STAT_COLLECTED_7,Healing Received,Healing Received
@@ -995,7 +995,7 @@ UI_STAT_COLLECTED_8,Item Healing,Item Healing
 UI_STAT_COLLECTED_9,Scroll of Holies Used,Scroll of Holies Used
 UI_STAT_COLLECTED_10,Damage Amplified,Damage Amplified
 UI_STAT_COLLECTED_11,Damage Blocked,Damage Blocked
-UI_STAT_COLLECTED_12,Damage Reflected,Damage Reflected
+UI_STAT_COLLECTED_12,Damage Reflected,反射傷害
 UI_STAT_COLLECTED_13,Damage Redirected,Damage Redirected
 UI_GUILDCOMBAT_LOG_GUILD,[%s],[%s]
 UI_GUILDCOMBAT_LOG1,Basic Point +2,基本分數 +2
@@ -1711,7 +1711,7 @@ UI_DUNGEON_EASY,Easy,簡單
 UI_DUNGEON_MEDIUM,Medium,中級
 UI_DUNGEON_HARD,Hard,困難
 UI_DUNGEON_VERY_HARD,Very Hard,Very Hard
-UI_DUNGEON_NIGHTMARE,Nightmare,Nightmare
+UI_DUNGEON_NIGHTMARE,Nightmare,夢魘
 UI_DUNGEON_LOW_DROPS,Low Drop Rate,較低的物品掉落率
 UI_DUNGEON_NORMAL_DROPS,Normal Drop Rate,正常的物品掉落率
 UI_DUNGEON_HIGH_DROPS,Increased Drop Rate,提升的物品掉落率
@@ -1768,22 +1768,22 @@ UI_APP_PREMIUMGACHA_RULES_TITLE,Event Rules and Important Notices,Event Rules an
 UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.","Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities."
 UI_APP_PREMIUMGACHA_PROBABILITY,Probability Info,Probability Info
 UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,Remaining Reset Attempts\n%d / %d
-UI_APP_PREMIUMGACHA_RESET,Reset,Reset
+UI_APP_PREMIUMGACHA_RESET,Reset,重設
 UI_APP_PREMIUMGACHA_SKIP,Skip,Skip
 UI_APP_PREMIUMGACHA_DRAW,Current draw: %d / %d,Current draw: %d / %d
 UI_APP_PREMIUMGACHA_START,Start!,Start!
-UI_APP_PREMIUMGACHA_RESULT_TITLE,Result,Result
+UI_APP_PREMIUMGACHA_RESULT_TITLE,Result,結果
 UI_APP_PREMIUMGACHA_RESULT,You obtained %s x%d.,You obtained %s x%d.
 UI_APP_PREMIUMGACHA_PICK_TITLE,1st Prize,1st Prize
 UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,1st Prize! Choose your reward:
-UI_APP_PREMIUMGACHA_CONFIRM,Confirm,Confirm
+UI_APP_PREMIUMGACHA_CONFIRM,Confirm,確認
 UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,Roulette Reset
 UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.
 UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.","You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards."
 UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.","Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw."
 UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,You do not have enough Fortune Pang's Roulette Tickets.
 UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,Fortune Pang's Roulette tickets were not found in the Premium Shop.
-UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,You do not have enough Penya.
+UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,你的金幣不足。
 UI_APP_PREMIUMGACHA_ERR_INACTIVE,The Fortune Pang's Roulette event is not running.,The Fortune Pang's Roulette event is not running.
 UI_APP_PREMIUMGACHA_ERR_PICK,Claim your reward first.,Claim your reward first.
 UI_APP_PREMIUMGACHA_ERR_RESET,The roulette cannot be reset right now.,The roulette cannot be reset right now.
@@ -1796,8 +1796,8 @@ UI_APP_PREMIUMGACHA_PROB_MAIN_LOCKED,The 1st Prize cannot be drawn on this draw.
 UI_APP_PREMIUMGACHA_PROB_LOCKED,1st Prize to %s cannot be drawn on this draw.,1st Prize to %s cannot be drawn on this draw.
 UI_APP_PREMIUMGACHA_PROB_GUARANTEED,The 1st Prize is guaranteed on this draw.,The 1st Prize is guaranteed on this draw.
 UI_APP_PREMIUMGACHA_PROB_COMPLETE,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.
-UI_APP_PREMIUMGACHA_PROB_TIER,Tier,Tier
-UI_APP_PREMIUMGACHA_PROB_ITEM,Item,Item
+UI_APP_PREMIUMGACHA_PROB_TIER,Tier,獎項
+UI_APP_PREMIUMGACHA_PROB_ITEM,Item,物品
 UI_APP_PREMIUMGACHA_PROB_CHANCE,Chance,Chance
 UI_APP_PREMIUMGACHA_TIER1,1st Prize,1st Prize
 UI_APP_PREMIUMGACHA_TIER2,2nd Prize,2nd Prize
@@ -2896,10 +2896,10 @@ UI_GENERALAWAKE_AUTO,Auto-roll,Auto-roll
 UI_GENERALAWAKE_USEMAX,Use at most,Use at most
 UI_GENERALAWAKE_AND,and,and
 UI_GENERALAWAKE_ADDAND,+ Stat,+ Stat
-UI_GENERALAWAKE_ADD,Add,Add
+UI_GENERALAWAKE_ADD,Add,新增
 UI_GENERALAWAKE_AUTOSTART,Start Auto,Start Auto
-UI_GENERALAWAKE_AUTOSTOP,Stop,Stop
-UI_GENERALAWAKE_REMOVE,Remove,Remove
+UI_GENERALAWAKE_AUTOSTOP,Stop,停止
+UI_GENERALAWAKE_REMOVE,Remove,移除
 UI_LIFE_MASTERY_RANKING_TABWEEKLY,Weekly Ranking,每周排名
 UI_LIFE_MASTERY_RANKING_TABPERMANENT,Permanent Ranking,永久排名
 UI_LIFE_MASTERY_RANKINGREWARD_TITLE,Title:,稱號：
@@ -3605,7 +3605,7 @@ UI_ZD_DEFENSE_SUCCESSFUL,Defense Successful!,Defense Successful!
 UI_ZD_DEFENSE_FAILED,Defense Failed!,Defense Failed!
 UI_ZD_REWARD_PICKUP,Pick up your reward at the house!,Pick up your reward at the house!
 UI_ZD_RETURN_COUNT,Returning to town in: %d seconds,Returning to town in: %d seconds
-UI_MINIGAMES_TAB,Minigame,Minigame
+UI_MINIGAMES_TAB,Minigame,小遊戲
 UI_MINIGAMES_WAITING,Waiting for the server...,Waiting for the server...
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Daily ranking settlement in progress (%s left)
 UI_MINIGAMES_NONE,No minigame event is running right now.,No minigame event is running right now.
@@ -3614,7 +3614,7 @@ UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorre
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Plays left today: %d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,My best score today: %d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Minimum level: %d
-UI_LEFTORRIGHT_RANKING,Ranking,Ranking
+UI_LEFTORRIGHT_RANKING,Ranking,排行榜
 UI_LEFTORRIGHT_SCORE,Score: %d,Score: %d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
 UI_LEFTORRIGHT_COMBO,Combo: %d,Combo: %d
@@ -3627,17 +3627,17 @@ UI_LEFTORRIGHT_FAILED,The play could not start.,The play could not start.
 UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),My Ranking: %d (Top %d%%)
 UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,My Ranking: -
 UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,My Best Score: %d
-UI_LEFTORRIGHT_CLOSE,Close,Close
+UI_LEFTORRIGHT_CLOSE,Close,關閉
 UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,Left or Right Ranking
 UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,Last update: %s
 UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,No participant yet today.
-UI_LEFTORRIGHT_TIME_TITLE,Time:,Time:
+UI_LEFTORRIGHT_TIME_TITLE,Time:,時間：
 UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
-UI_LEFTORRIGHT_RESULT_TITLE,Result,Result
+UI_LEFTORRIGHT_RESULT_TITLE,Result,結果
 UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d points
 UI_LEFTORRIGHT_COL_MYRANK,My Rank,My Rank
-UI_LEFTORRIGHT_COL_RANK,Rank,Rank
-UI_LEFTORRIGHT_COL_NAME,Character,Character
+UI_LEFTORRIGHT_COL_RANK,Rank,排名
+UI_LEFTORRIGHT_COL_NAME,Character,角色
 UI_LEFTORRIGHT_COL_SCORE,Score (%),Score (%)
 UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,Guild Contribution: %d
@@ -3645,52 +3645,52 @@ UI_16UPDATE_PASS,1.6 Update Pass,1.6 Update Pass
 UI_VENDORSALESLOG_TITLE,Sales History,Sales History
 UI_VENDORSALESLOG_BUTTON,Sales,Sales
 UI_VENDORSALESLOG_DATE,Date,Date
-UI_VENDORSALESLOG_ITEM,Item,Item
-UI_VENDORSALESLOG_TOTAL,Total,Total
+UI_VENDORSALESLOG_ITEM,Item,物品
+UI_VENDORSALESLOG_TOTAL,Total,總額
 UI_VENDORSALESLOG_BUYER,Buyer,Buyer
 UI_VENDORSALESLOG_VIA,Via,Via
-UI_VENDORSALESLOG_VIA_VENDOR,Vendor,Vendor
-UI_VENDORSALESLOG_VIA_SHOP,Shop,Shop
-UI_VENDORSALESLOG_REFRESH,Refresh,Refresh
+UI_VENDORSALESLOG_VIA_VENDOR,Vendor,行動商店
+UI_VENDORSALESLOG_VIA_SHOP,Shop,商店
+UI_VENDORSALESLOG_REFRESH,Refresh,更新
 UI_OPTION_FARM_TRACKER,Farm Tracker,Farm Tracker
 UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,Add Item to Farm Tracker
 UI_FARMTRACKER_TIME,Time : %s,Time : %s
 UI_FARMTRACKER_RESET,Reset Farm Tracker,Reset Farm Tracker
-UI_FARMTRACKER_KILLS_LABEL,Kills,Kills
+UI_FARMTRACKER_KILLS_LABEL,Kills,擊殺數
 UI_FARMTRACKER_PENYA_LABEL,Penyas,Penyas
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,Farm Tracker
 UI_FARMTRACKER_FILTER_SETTINGS,Farm Tracker Filter Settings,Farm Tracker Filter Settings
-UI_FARMTRACKER_EXP_LABEL,Exp,Exp
+UI_FARMTRACKER_EXP_LABEL,Exp,經驗
 UI_FARMTRACKER_PERHOUR,Toggle Per-Hour Rates,Toggle Per-Hour Rates
 UI_FARMTRACKER_PER_HOUR_SUFFIX,%s/h,%s/h
 UI_TEAMFINDER_TITLE,Team Finder,Team Finder
-UI_TEAMFINDER_DUNGEON,Dungeon,Dungeon
+UI_TEAMFINDER_DUNGEON,Dungeon,副本
 UI_TEAMFINDER_PLAYERS,Amount of players,Amount of players
 UI_TEAMFINDER_ROLES,Roles,Roles
 UI_TEAMFINDER_CLASSES,Classes,Classes
 UI_TEAMFINDER_LANGUAGES,Languages,Languages
-UI_TEAMFINDER_DESCRIPTION,Description,Description
+UI_TEAMFINDER_DESCRIPTION,Description,說明
 UI_TEAMFINDER_ROLE_HEALER,Healer,Healer
 UI_TEAMFINDER_ROLE_TANK,Tank,Tank
 UI_TEAMFINDER_ROLE_DPSSINGLE,DPS (1v1),DPS (1v1)
 UI_TEAMFINDER_ROLE_DPSAOE,DPS (AoE),DPS (AoE)
 UI_TEAMFINDER_ANYCLASS,Any Class,Any Class
-UI_TEAMFINDER_CONFIRM,Confirm,Confirm
-UI_TEAMFINDER_CANCEL,Cancel,Cancel
+UI_TEAMFINDER_CONFIRM,Confirm,確認
+UI_TEAMFINDER_CANCEL,Cancel,取消
 UI_TEAMFINDER_ALLDUNGEONS,All Dungeons,All Dungeons
 UI_TEAMFINDER_LEVEL,Required Level,Required Level
-UI_SEARCHPARTY_TAB_SEARCH,Party,Party
+UI_SEARCHPARTY_TAB_SEARCH,Party,劇團
 UI_SEARCHPARTY_TAB_TEAMFINDER,Dungeon Team,Dungeon Team
 UI_TEAMFINDER_DETAILS_TITLE,Team Finder Details,Team Finder Details
 UI_TEAMFINDER_YOURROLE,Your Role,Your Role
 UI_TEAMFINDER_MESSAGELEADER,Message Leader,Message Leader
 UI_TEAMFINDER_EXPIRY,Remaining time:,Remaining time:
-UI_TEAMFINDER_PRESETS,Presets,Presets
-UI_TEAMFINDER_PRESET_SAVE,Save,Save
-UI_TEAMFINDER_PRESET_APPLY,Apply,Apply
-UI_TEAMFINDER_PRESET_REMOVE,Remove,Remove
-UI_TEAMFINDER_PRESET_NAME,Name,Name
+UI_TEAMFINDER_PRESETS,Presets,預設
+UI_TEAMFINDER_PRESET_SAVE,Save,儲存
+UI_TEAMFINDER_PRESET_APPLY,Apply,套用
+UI_TEAMFINDER_PRESET_REMOVE,Remove,移除
+UI_TEAMFINDER_PRESET_NAME,Name,名稱
 UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,Save Preset
 UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,Enter a name for the preset. Setting an existing name overwrites it.
-UI_TEAMFINDER_DELETE,Delete,Delete
+UI_TEAMFINDER_DELETE,Delete,刪除
 UI_APP_CONTENT_GUIDE_TIP,Open the guide about in game content.,Open the guide about in game content.
