@@ -785,14 +785,14 @@ ACHIEVEMENT_LEVEL_LVL12,Professional Level 3,達人三階
 ACHIEVEMENT_USE_GRAYPILL_NAME,Gray Pill,灰色藥丸
 ACHIEVEMENT_USE_GRAYPILL_DESC,"Eat 30,000 Gray Pills.","吃下 30,000 顆灰色藥丸"
 ACHIEVEMENT_USE_GRAYPILL_TITLE,Placebo,似藥非藥
-ACHIEVEMENT_USE_YELLOWPILL_NAME,Yellow Pill,小黃藥丸
-ACHIEVEMENT_USE_YELLOWPILL_DESC,"Eat 30,000 Yellow Pills.","吃下 30,000 顆小黃藥丸"
+ACHIEVEMENT_USE_YELLOWPILL_NAME,Yellow Pill,黃色藥丸
+ACHIEVEMENT_USE_YELLOWPILL_DESC,"Eat 30,000 Yellow Pills.","吃下 30,000 顆黃色藥丸"
 ACHIEVEMENT_USE_YELLOWPILL_TITLE,Hypervitaminosis,維命盈身
-ACHIEVEMENT_USE_BLUEPILL_NAME,Blue Pill,水藍藥丸
-ACHIEVEMENT_USE_BLUEPILL_DESC,"Eat 30,000 Blue Pills.","吃下 30,000 顆水藍藥丸"
+ACHIEVEMENT_USE_BLUEPILL_NAME,Blue Pill,藍色藥丸
+ACHIEVEMENT_USE_BLUEPILL_DESC,"Eat 30,000 Blue Pills.","吃下 30,000 顆藍色藥丸"
 ACHIEVEMENT_USE_BLUEPILL_TITLE,Sleeper,一枕沉眠
-ACHIEVEMENT_USE_REDPILL_NAME,Red Pill,熱血藥丸
-ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","吃下 30,000 顆熱血藥丸"
+ACHIEVEMENT_USE_REDPILL_NAME,Red Pill,紅色藥丸
+ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","吃下 30,000 顆紅色藥丸"
 ACHIEVEMENT_USE_REDPILL_TITLE,Bloody,血色迷途
 ACHIEVEMENT_USE_GOLDPILL_NAME,Gold Pill,金閃閃藥丸
 ACHIEVEMENT_USE_GOLDPILL_DESC,"Eat 30,000 Gold Pills.","吃下 30,000 顆金閃閃藥丸"
@@ -810,7 +810,7 @@ ACHIEVEMENT_USE_HOTDOG_NAME,Hot Dog,熱狗
 ACHIEVEMENT_USE_HOTDOG_DESC,"Eat 200,000 Hot Dogs.","吃下 200,000 個熱狗"
 ACHIEVEMENT_USE_HOTDOG_TITLE,Top Dog,獨占鰲頭
 ACHIEVEMENT_USE_PIZZA_NAME,Pizza,可樂餅
-ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個可麗餅"
+ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個可樂餅"
 ACHIEVEMENT_USE_PIZZA_TITLE,Cheesy,濃酪入魂
 ACHIEVEMENT_USE_KIMBAP_NAME,Kimbap,壽司捲
 ACHIEVEMENT_USE_KIMBAP_DESC,"Eat 200,000 Kimbaps.","吃下 200,000 個壽司捲"
@@ -1132,7 +1132,7 @@ ACHIEVEMENT_CHRISTMAS_ATTENDANCE_NAME,Christmas Gift for all Flyffers,送給所�
 ACHIEVEMENT_CHRISTMAS_ATTENDANCE_DESC,Log in each day for 30 minutes to receive rewards!,每天登入 30 分鐘即可獲得獎勵！
 ACHIEVEMENT_CHRISTMAS_INVASION,Christmas Invasion,聖誕節入侵
 ACHIEVEMENT_ATTENDANCE_NAME,Playtime Event,遊戲時間活動
-ACHIEVEMENT_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵
+ACHIEVEMENT_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵！
 ACHIEVEMENT_ATTENDANCE_LVL1,Day 1,第一天
 ACHIEVEMENT_ATTENDANCE_LVL2,Day 2,第二天
 ACHIEVEMENT_ATTENDANCE_LVL3,Day 3,第三天
@@ -1259,13 +1259,13 @@ ACHIEVEMENT_FWC_2025_PVP_FINALIST_DESC,Participate in the 2025 Flyff World Champ
 ACHIEVEMENT_FWC_2025_PVP_PARTICIPANT_NAME,2025 FWC Arena Participant,2025 FWC 競技場參賽者
 ACHIEVEMENT_FWC_2025_PVP_PARTICIPANT_DESC,Participate in the 2025 Flyff World Championship PvP Qualifications.,參與 2025 Flyff 世界錦標賽 PvP 資格賽。
 ACHIEVEMENT_FWC_2025_HIGHROLLER_NAME,2025 FWC High Roller,2025 FWC 豪擲千金
-ACHIEVEMENT_FWC_2025_HIGHROLLER_DESC,An honorable title awarded to the player who earned the most Champion Coins across all servers.,頒發給全伺服器中獲得最多冠軍幣玩家的榮譽稱號。
+ACHIEVEMENT_FWC_2025_HIGHROLLER_DESC,An honorable title awarded to the player who earned the most Champion Coins across all servers.,頒發給全伺服器中獲得最多冠軍硬幣玩家的榮譽稱號。
 ACHIEVEMENT_FWC_2025_LUCKYSTREAK_NAME,2025 FWC Lucky Streak,2025 FWC 好運連連
-ACHIEVEMENT_FWC_2025_LUCKYSTREAK_DESC,An honorable title awarded to the player who almost earned the most Champion Coins across all servers.,頒發給全伺服器中差一點就獲得最多冠軍幣玩家的榮譽稱號。
+ACHIEVEMENT_FWC_2025_LUCKYSTREAK_DESC,An honorable title awarded to the player who almost earned the most Champion Coins across all servers.,頒發給全伺服器中差一點就獲得最多冠軍硬幣玩家的榮譽稱號。
 ACHIEVEMENT_FWC_2025_WHALE_NAME,2025 FWC Whale,2025 FWC 大課長
-ACHIEVEMENT_FWC_2025_WHALE_DESC,Awarded to the player who earned the most Champion Coins within their own server.,頒發給所在伺服器中獲得最多冠軍幣的玩家。
+ACHIEVEMENT_FWC_2025_WHALE_DESC,Awarded to the player who earned the most Champion Coins within their own server.,頒發給所在伺服器中獲得最多冠軍硬幣的玩家。
 ACHIEVEMENT_FWC_2025_THEUNLUCKY_NAME,2025 FWC The Unlucky,2025 FWC 倒楣透頂
-ACHIEVEMENT_FWC_2025_THEUNLUCKY_DESC,Awarded to the player who spent many FWC Coins but earned the fewest Champion Coins within their own server.,頒發給在所在伺服器中花費許多 FWC 硬幣卻獲得最少冠軍幣的玩家。
+ACHIEVEMENT_FWC_2025_THEUNLUCKY_DESC,Awarded to the player who spent many FWC Coins but earned the fewest Champion Coins within their own server.,頒發給在所在伺服器中花費許多 FWC 紀念幣卻獲得最少冠軍硬幣的玩家。
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_NAME,2025 FWC Partner Streamer,2025 FWC 合作實況主
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_ESC,Awarded to partner streamers during the 2025 Flyff World Championship.,頒發給 2025 Flyff 世界錦標賽期間的合作實況主。
 ACHIEVEMENT_UPGRADE_1,Upgrade +1,強化 +1
@@ -1281,7 +1281,7 @@ ACHIEVEMENT_UPGRADE_10,Upgrade +10,強化 +10
 ACHIEVEMENT_MASTER160_NAME,Hero 160 - 180,英雄 160 - 180
 ACHIEVEMENT_MASTER160_DESC,Complete the fourth Hero Quest.,完成第四個英雄任務。
 ACHIEVEMENT_15UPDATE_ATTENDANCE_NAME,1.5 Update Playtime Event,1.5 版本遊玩活動
-ACHIEVEMENT_15UPDATE_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵
+ACHIEVEMENT_15UPDATE_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵！
 ACHIEVEMENT_15UPDATE_INTOTHEEILLUN_NAME,Into the Eillun,前進艾爾倫村
 ACHIEVEMENT_15UPDATE_INTOTHEEILLUN_DESC,Complete the main quests to earn rewards during the event!,完成主線任務，在活動期間獲得獎勵！
 ACHIEVEMENT_15UPDATE_WORKERSOFTHEKAILLUN_NAME,Workers of the Kaillun,凱倫的勞動者
@@ -1368,11 +1368,11 @@ ACHIEVEMENT_KILL_DREAMQEEN01_LVL2,[Queen of Thorns] Entaness Slayer 2,荊棘女�
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL3,[Queen of Thorns] Entaness Slayer 3,荊棘女王‧恩塔妮絲血戰
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL4,[Queen of Thorns] Entaness Slayer 4,荊棘女王‧恩塔妮絲破軍
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL5,[Queen of Thorns] Entaness Hunter,荊棘女王‧恩塔妮絲獵魂
-ACHIEVEMENT_155UPDATE_MAINQUEST_NAME,Meet the Euphresia Dungeon,探索尤芙蕾西亞地城
+ACHIEVEMENT_155UPDATE_MAINQUEST_NAME,Meet the Euphresia Dungeon,探索尤芙蕾西亞副本
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON,Love from Goddess and Demon,女神與惡魔的眷愛
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON_DESC,Use Blessing of the Goddess or Blessing of the Demon to receive special rewards!,使用女神祝福或惡魔契印，獲得特別獎勵！
 ACHIEVEMENT_155UPDATE_PROLUMBERJACK,Pro Lumberjack,伐木專家
-ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,活動期間討伐新地城首領達指定次數，即可獲得獎勵！
+ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,活動期間討伐新副本首領達指定次數，即可獲得獎勵！
 ACHIEVEMENT_FWC_2026_JACKPOTWINNER_NAME,FWC 2026 Jackpot Winner,FWC 2026 頭獎贏家
 ACHIEVEMENT_FWC_2026_FORTUNECHASER_NAME,FWC 2026 Fortune Chaser,FWC 2026 財富追逐者
 ACHIEVEMENT_FWC_2026_ALLIN_NAME,FWC 2026 All-In,FWC 2026 孤注一擲
