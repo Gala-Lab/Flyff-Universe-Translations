@@ -108,7 +108,7 @@ PROPSKILL_TXT_000105,Causes the next hit against the target to deal double damag
 PROPSKILL_TXT_000106,Protect,天神之盾
 PROPSKILL_TXT_000107,Increases the target's Defense and Magic Resistance.,增加目標的防禦力和魔法抗性。
 PROPSKILL_TXT_000108,Holyguard,天神之護
-PROPSKILL_TXT_000109,Protects the target from incoming critical hits for a limited time.,暫時增加目標的暴擊抗性。
+PROPSKILL_TXT_000109,Protects the target from incoming critical hits for a limited time.,在限定時間內，保護目標免受暴擊。
 PROPSKILL_TXT_000110,Spirit Fortune,戰魂賜福
 PROPSKILL_TXT_000112,Gvur Tialla,淨化祈禱
 PROPSKILL_TXT_000113,Removes debuffs from the target.,移除目標的減益效果。
@@ -450,7 +450,7 @@ PROPSKILL_TXT_100101,Crackling energy envelops the target. Increases the Drop Ch
 PROPSKILL_TXT_100102,Static,靜電
 PROPSKILL_TXT_100103,Sparks of power drain your strength. Run away to prevent it from spreading!,能量火花正逐漸吸取你的力量，快逃！否則會傳染給其他人！
 PROPSKILL_TXT_100104,Tethered,束縛
-PROPSKILL_TXT_100105,You are bound by a tether! Create distance to break it!,你已被束縛！遠離敵人以解除束縛！
+PROPSKILL_TXT_100105,You are bound by a tether! Create distance to break it!,你已被束縛！拉開距離以掙脫束縛！
 PROPSKILL_TXT_100106,Slowed,緩速
 PROPSKILL_TXT_100107,Waterbomb,潮汐彈
 PROPSKILL_TXT_100108,Jungle Fever,叢林狂熱
@@ -965,7 +965,7 @@ PROPSKILL_TXT_150420,"Auto Attack damage increases, but yo-yo range decreases.",
 PROPSKILL_TXT_150421,"Yo-Yo range increases, but auto attack damage decreases.",溜刃攻擊距離提升，但普攻傷害降低。
 PROPSKILL_TXT_150422,"Multistrike chance increases, but Yo-Yo range decreases.",多重打擊機率提升，但溜刃攻擊距離縮短。
 PROPSKILL_TXT_150423,Skill duration is increased.,技能持續時間延長。
-PROPSKILL_TXT_150424,Increase the trade-off of stats.,增加能力值的代價 / 取捨。
+PROPSKILL_TXT_150424,Increase the trade-off of stats.,提高能力值的增減幅度。
 PROPSKILL_TXT_150425,Defense debuff effect from skill usage is reduced.,技能帶來的防禦降低效果被削弱。
 PROPSKILL_TXT_150426,"Defense reduction rate is fixed at 60%, but enhances the skill effect.",減防比例固定為 60%，但會強化技能效果。
 PROPSKILL_TXT_150427,The chance to inflict poison status increases with each hit.,每次命中時，施加中毒狀態的機率會隨之提高。

@@ -51,8 +51,8 @@ CLIENT_HELP_INC_000048,You can purchase an item you want by dragging it into you
 CLIENT_HELP_INC_000049,"If you are trying to sell items, just drag the item you want to sell from your inventory, into the NPC trade window.",想販賣物品時，只要將想販賣的物品從背包拖曳到 NPC 的交易視窗即可。
 CLIENT_HELP_INC_000050,Player Trading,玩家交易
 CLIENT_HELP_INC_000051,"If you would like to trade with another player, you can hold down the ALT key and Left Click on the player, or simply Right Click on the player . A menu will appear, select trade, and wait for the other player to approve the trade.",若要與其他玩家交易，可以按住 Alt 鍵並以滑鼠左鍵點選對方，或直接以滑鼠右鍵點選對方。在出現的選單中選擇交易，再等待對方同意。
-CLIENT_HELP_INC_000052,"Once the trade window opens you can drag items or Penya into the window. Make very sure that everything is just how you want it before clicking OK and ACCEPT. Never let anyone BORROW any items as they may not return what you lend them. Make sure you are getting the right items and right amount of Penya before you go through with a trade. All trades are done at your own risk so please be very careful. If you lose something, get the wrong item, or the wrong Penya amount there is nothing that can be done to get the item back. So be careful. If at any time you feel uncomfortable with a trade click the CANCEL button to end the trade.",交易視窗開啟後，即可將物品或金幣拖入。在按下確定與接受前，務必確認所有交易內容都符合你的預期。不要隨意將物品借給他人，因為對方可能不會歸還。請先核對將收到的物品與金幣數量，再完成交易。所有交易風險須自行承擔；若遺失物品、收到錯誤物品或金幣數量不符，將無法追回，請務必小心。若對交易有任何疑慮，可隨時按下取消結束交易。
-CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下確定與接受後，交易即會完成，你換得的物品會放入背包。如果背包已滿，交易將會取消。
+CLIENT_HELP_INC_000052,"Once the trade window opens you can drag items or Penya into the window. Make very sure that everything is just how you want it before clicking OK and ACCEPT. Never let anyone BORROW any items as they may not return what you lend them. Make sure you are getting the right items and right amount of Penya before you go through with a trade. All trades are done at your own risk so please be very careful. If you lose something, get the wrong item, or the wrong Penya amount there is nothing that can be done to get the item back. So be careful. If at any time you feel uncomfortable with a trade click the CANCEL button to end the trade.",交易視窗開啟後，即可將物品或金幣拖入。在按下確認與接受前，務必確認所有交易內容都符合你的預期。不要隨意將物品借給他人，因為對方可能不會歸還。請先核對將收到的物品與金幣數量，再完成交易。所有交易風險須自行承擔；若遺失物品、收到錯誤物品或金幣數量不符，將無法追回，請務必小心。若對交易有任何疑慮，可隨時按下取消結束交易。
+CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下確認與接受後，交易即會完成，你換得的物品會放入背包。如果背包已滿，交易將會取消。
 CLIENT_HELP_INC_000054,Quests,任務
 CLIENT_HELP_INC_000055,"NPC's with a Yellow ""!"" above their heads have a Quest you can complete. Select the NPC and then select New Quest. This will show you all of the available quests and the level required to accept the quest.",頭頂有黃色「!」的 NPC 會提供可承接的任務。選取 NPC 後選擇新任務，即可查看所有可接任務及其所需等級。
 CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,盡可能多完成任務，他們會給你許多獎勵以及寶貴的經驗值獎勵！
@@ -99,8 +99,8 @@ CLIENT_HELP_INC_000096,Video,影像
 CLIENT_HELP_INC_000097,This window is for video settings. If you set the options to their highest settings you may encounter some additional lag. You will also see other settings for various visual elements.,這是影像設定視窗。將選項調到最高可能會造成額外延遲；你也可以在此調整各種視覺效果。
 CLIENT_HELP_INC_000098,Game / Audio,遊戲/音效
 CLIENT_HELP_INC_000099,"From this tab you can allow or block Trades, Whispers, Friend Requests, Duel Requests, Party Requests, along with numerous other options. You can also control the audio levels and Battle Music.",在此分頁中，你可以允許或封鎖交易、密語、好友邀請、決鬥邀請、劇團邀請，以及其他多種選項。你也可以調整音效音量與戰鬥音樂。
-CLIENT_HELP_INC_000100,Helper Tab,幫助事項
-CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open various help texts. You can find all forms of helpful things in this area.,在開始選單選擇幫助事項，在這區域你可以找到所有有幫助的東西。
+CLIENT_HELP_INC_000100,Helper Tab,助手分頁
+CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open various help texts. You can find all forms of helpful things in this area.,從開始選單選擇助手分頁，會開啟各種說明內容。你可以在這裡找到各種實用資訊。
 CLIENT_HELP_INC_000102,Help,幫助
 CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,此選項包含你目前正在瀏覽的說明樹。這裡有許多主題的詳細說明，可幫助你更了解這款遊戲。
 CLIENT_HELP_INC_000104,Tips,提示
@@ -251,7 +251,7 @@ CLIENT_HELP_INC_000249,Increases Yo-Yo damage. This skill is available at Level 
 CLIENT_HELP_INC_000250,Snatch,影手劫奪
 CLIENT_HELP_INC_000251,Steals Penya from the target; can only be used while in Dark Illusion from behind target. This skill is available at Level 35 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo.,從目標搶奪金幣；只能在目標背後使用幻影術中搶奪。該技能在 35 級時適用於擁有至少 8 點溜刃精通技能點數的玩家，並且可以與任何溜刃一起使用。
 CLIENT_HELP_INC_000252,Deadly Swing,致命擺擊
-CLIENT_HELP_INC_000253,A critical attack that has a chance to cause the enemy to bleed. This skill is available at Level 50 to Players who have at least 10 Skill Points in Snatch and can be used with any Yo-Yo.,使出一次致命攻擊，並有機會讓敵人進入流血狀態。此技能於角色等級 50 開放，需先在影手劫奪投入至少 10 點技能點數，且可搭配任何溜刃使用。
+CLIENT_HELP_INC_000253,A critical attack that has a chance to cause the enemy to bleed. This skill is available at Level 50 to Players who have at least 10 Skill Points in Snatch and can be used with any Yo-Yo.,使出一次暴擊，並有機會讓敵人進入流血狀態。此技能於角色等級 50 開放，需先在影手劫奪投入至少 10 點技能點數，且可搭配任何溜刃使用。
 CLIENT_HELP_INC_000254,Cross Line,十字爆氣
 CLIENT_HELP_INC_000255,Gather energy into your Yo-Yo in order to strike an enemy with a powerful attack that has the chance to stun your target. This skill is available at Level 30 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo. .,將能量集中在溜刃中，以強大的攻擊力攻擊敵人，並有機會擊暈目標。此技能 30 級時且玩家必須至少投入 8 點技能點數在溜刃精通上，可以用在任何溜刃上。
 CLIENT_HELP_INC_000256,Counterattack,逆襲
@@ -495,13 +495,13 @@ CLIENT_HELP_INC_000493,"A blizzard strikes all the enemies in a certain area, de
 CLIENT_HELP_INC_000494,Psykeeper,念力師
 CLIENT_HELP_INC_000495,"The second job class for Magicians, they use a wand like a Magician. They specialize in magic attacks that assault the mind of the enemy.",魔法使的二轉職業，與魔法使相同使用魔杖，專精於攻擊敵人精神的魔法。
 CLIENT_HELP_INC_000496,Demonology,心靈恐懼
-CLIENT_HELP_INC_000497,"Deals damage to the mind of the enemy, by creating illusions of devils.",召喚出惡魔的幻影，使敵人心發恐慌來減弱攻擊力。
+CLIENT_HELP_INC_000497,"Deals damage to the mind of the enemy, by creating illusions of devils.",創造惡魔的幻影，對敵人的精神造成傷害。
 CLIENT_HELP_INC_000498,Satanology,釘影術
 CLIENT_HELP_INC_000499,"Confuses the enemy, and binds them in place for a certain amount of time.",擾亂敵人的眼睛，使敵人暫時無法移動。
 CLIENT_HELP_INC_000500,Psychic Bomb,念核爆裂
 CLIENT_HELP_INC_000501,"Builds up spiritual power, and releases it to do massive damage.",將精神力瞬間爆發後，發出強力的攻擊。
 CLIENT_HELP_INC_000502,Spirit Bomb,靈能爆彈
-CLIENT_HELP_INC_000503,"Collapse the spirit of the enemy, deals damage based on MP.",讓敵人的精神崩潰，並會依照敵人的魔力來計算敵人受到的傷害。
+CLIENT_HELP_INC_000503,"Collapse the spirit of the enemy, deals damage based on MP.",使敵人的精神崩潰，並依魔力造成傷害。
 CLIENT_HELP_INC_000504,Psychic Wall,念力障壁
 CLIENT_HELP_INC_000505,Creates a psychic barrier in front of the caster that the monster cannot pass.,利用強大的念力，製造出一面隱形牆，使敵人無法靠近。
 CLIENT_HELP_INC_000506,Crucio Spell,反噬魔咒
@@ -611,7 +611,7 @@ CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫
 CLIENT_HELP_INC_000610,General merchandise,雜貨店
 CLIENT_HELP_INC_000611,"This place sells Arrows, Posters, and those sorts of things.",販賣箭矢、符咒等各種物品。
 CLIENT_HELP_INC_000612,Public Office,城鎮服務處
-CLIENT_HELP_INC_000613,"This place is for selling Perin, using your personal bank, and guild bank.",這裡可以讓你使用個人銀行和公會銀行。
+CLIENT_HELP_INC_000613,"This place is for selling Perin, using your personal bank, and guild bank.",這裡可以販賣佩林，也可以使用個人銀行和公會銀行。
 CLIENT_HELP_INC_000614,Station,航空站
 CLIENT_HELP_INC_000615,This shop sells Flight related items like Flight gears as well as guide’s player on how to fly.,販賣飛行器與飛行物品的地方，你也可在這裡得知一些飛行相關的知識。
 CLIENT_HELP_INC_000616,Duel,決鬥
@@ -629,7 +629,7 @@ CLIENT_HELP_INC_000627,Items can be conveniently presented for sale to through t
 CLIENT_HELP_INC_000628,"Open the Start menu, select Personal Shop, and the Personal Shop window will appear.",打開開始選單，選擇個人商店，將出現個人商店視窗。
 CLIENT_HELP_INC_000629,Drag the items you wish to sell from your inventory and drop them into the Personal Shop window.,從背包中選擇要販賣的物品後，拖曳至個人商店視窗中。
 CLIENT_HELP_INC_000630,"After dragging the item into the window, you can set the price for the item, and the quantity you wish to sell.",拖曳後，會出現一個設定價格與數量的視窗。
-CLIENT_HELP_INC_000631,"Put a name in the Shop Name Window, and press OK. You can start selling items after that.",設定完販賣的商品後，輸入個人商店的名稱，並按下 OK 鍵即可完成。
+CLIENT_HELP_INC_000631,"Put a name in the Shop Name Window, and press OK. You can start selling items after that.",設定完販賣的商品後，輸入個人商店的名稱，並按下確認即可完成。
 CLIENT_HELP_INC_000632,Creating a Guild,創立公會
 CLIENT_HELP_INC_000633,"There are some basic requirements to creating a Guild. You will need a party of three players all at least level 40, then you have to complete a quest through the Public office NPC Helena in SM. Once finished you and your party members will become a guild.",建立公會前，必須先與另外兩名至少 40 級的玩家組成三人劇團，再向聖音特的城鎮服務處 NPC 海蓮娜接取並完成任務。完成後，你與劇團成員便會成立公會。
 CLIENT_HELP_INC_000634,Raising the Guild Level,公會成長
@@ -659,8 +659,8 @@ CLIENT_HELP_INC_000657,This is a duel between 2 players.,這是 2 名玩家之�
 CLIENT_HELP_INC_000658,PvP,PvP
 CLIENT_HELP_INC_000659,It means a fight between characters by mutual agreement. Affects PVP fame and PVP point.,雙方同意後進行的角色對戰，會影響 PvP 名聲及 PvP 點數。
 CLIENT_HELP_INC_000660,Asking for PvP,申請 PvP
-CLIENT_HELP_INC_000661,"If you right-click with ALT key on the player whom you want to have duel with, you can have a duel with the player in case of that the user accepts that.",選擇想要進行 PvP 的玩家，點了對方的名稱後，按著鍵盤的 ALT 鍵+滑鼠左鍵叫出選單，並選擇申請對戰，即可發出 PvP 的邀請。
-CLIENT_HELP_INC_000662,"In case of that you are the leader of your troupe and the clicked one is another leader of other troupe, you can have a group duel, if the other lead accept it.",如果你是自己劇團的團長，而被點選的人是其他劇團團長，如果對方接受的話，你可以進行劇團對戰。
+CLIENT_HELP_INC_000661,"If you right-click with ALT key on the player whom you want to have duel with, you can have a duel with the player in case of that the user accepts that.",若想與其他玩家決鬥，請按住 ALT 鍵並以滑鼠左鍵點選對方，再從選單選擇決鬥。對方同意後即可開始決鬥。
+CLIENT_HELP_INC_000662,"In case of that you are the leader of your troupe and the clicked one is another leader of other troupe, you can have a group duel, if the other lead accept it.",如果你是自己劇團的團長，而被點選的人是其他劇團團長，如果對方接受的話，你可以進行劇團決鬥。
 CLIENT_HELP_INC_000663,The result of PVP and Fame,PvP 的結果與名聲
 CLIENT_HELP_INC_000664,PVP fame and PVP point change according to PvP record.,依照 PvP 的戰績，玩家的 PvP 名聲與 PvP 點數會產生變化。
 CLIENT_HELP_INC_000665,placholder 49,佔位文字 49

@@ -56,7 +56,7 @@ TEXTCLIENT_NOTSIT_BLINK,You cannot use a Blinkwing while sitting.,坐下時，�
 TEXTCLIENT_STAND_LIMIT,You can use it when you stand up.,必須站立才可使用。
 TEXTCLIENT_FLIGHT_NOUSE,Unable to use while flying.,飛行中，無法使用。
 TEXTCLIENT_ERROR_NOFLY,You cannot fly here.,你無法在這裡飛行。
-TEXTCLIENT_ERROR_NOTALK,You are not allowed to talk.,你沒有發言權限 (已禁言)。
+TEXTCLIENT_ERROR_NOTALK,You are not allowed to talk.,你沒有發言權限。
 TEXTCLIENT_ERROR_CHATSPAM,You received %d minutes penalty because of too much of chatting.,由於發言過於頻繁，你收到了禁言 %d 分鐘的處罰。
 TEXTCLIENT_APP_MOTION,Emotes,動作
 TEXTCLIENT_APP_CHARINFO,Character,角色
@@ -371,7 +371,7 @@ TEXTCLIENT_EXP_COUTMSG0,The time left,剩餘時間
 TEXTCLIENT_EXP_COUTMSG1,First:,第一：
 TEXTCLIENT_EXP_COUTMSG2,Second:,第二：
 TEXTCLIENT_EXP_COUTMSG3,Third:,第三：
-TEXTCLIENT_EXPBOX_INFO_MSG,You can recover some of your Experience If you return to the place where you died.,如果你返回死亡的地點回收經驗箱，可恢復部分的經驗值。
+TEXTCLIENT_EXPBOX_INFO_MSG,You can recover some of your Experience If you return to the place where you died.,如果你返回死亡的地點，可恢復部分的經驗值。
 TEXTCLIENT_NOT_EXPBOX,You can not use it.,你無法使用它。
 TEXTCLIENT_EXPBOX_EAT,You have recovered 30% of decreased Experience from your death.,你恢復了因死亡而減少經驗值的 30%。
 TEXTCLIENT_ADMIN_INVISIBLE,Invisible,隱形
@@ -416,7 +416,7 @@ TEXTCLIENT_COLLECT_EMPTY,Insufficient supplements.,此怪物資源已經被採�
 TEXTCLIENT_COLLECT_ERROROTHER,Unable to collect resource from a monster killed by another player.,你無法從其他玩家擊殺的怪物身上採集資源。
 TEXTCLIENT_HARVEST_EQUIP,You need to equip harvesting gloves.,你需要裝備收成手套。
 TEXTCLIENT_HARVEST_RECEIVE,You have harvested %s x%d.,你已收成 %s x%d。
-TEXTCLIENT_HARVEST_CARRIER,A harvest carrier has been revealed! Kill it to gain its extra berries.,發現一隻蟲子！殺死它即可獲得額外的莓果。
+TEXTCLIENT_HARVEST_CARRIER,A harvest carrier has been revealed! Kill it to gain its extra berries.,出現一隻莓果運送者！擊殺牠即可獲得額外的莓果。
 TEXTCLIENT_HARVEST_COOLDOWN,"You cannot currently open it, try again in a few seconds.",你目前無法打開，請稍後再試。
 TEXTCLIENT_NOTREADY_USESHOP,Please try again after taking off the head item,請先把裝備在頭部的裝備卸下後再使用
 TEXTCLIENT_SHOP_CHOICE,Selected,已選擇
@@ -655,7 +655,7 @@ TEXTCLIENT_GUILDCOMBAT_NOT_OPEN,Preparations underway.,準備工作正在進行�
 TEXTCLIENT_GUILDCOMBAT_NOTENTER_VAGRANT,Vagrants are not eligible for the Guild Siege. Please try again after your first job change.,見習生無法進入，請轉職後再進入場地。
 TEXTCLIENT_GUILDCOMBAT_NOTENTER_SPECIALIST,A character with third class is not eligible for Lv165 guild siege.,已完成第三次轉職的角色無法參加 Lv.165 公會戰。
 TEXTCLIENT_GUILDCOMBAT_WELCOME,Welcome to the Guild Siege.,歡迎來到公會戰。
-TEXTCLIENT_GUILDCOMBAT_ZOOM_USE,You can zoom the camera using the [Scroll Lock] key.,你可以使用 [Scroll Lock] 鍵縮放相機。
+TEXTCLIENT_GUILDCOMBAT_ZOOM_USE,You can zoom the camera using the [Scroll Lock] key.,你可以使用 [Scroll Lock] 鍵縮放視角。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_MASTER,You are the Guild Master! Defeating the Defender grants 1 bonus point.,你是公會長！擊敗關鍵人物可獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_DEFENDER,"You are the Defender! If you are defeated, the enemy gains 1 bonus point.",你是關鍵人物！如果你被擊敗，敵方將獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_GENERAL,Defeat your opponents for the glory of your guild! Defeating the Defender grants 1 bonus point.,為了公會的榮耀，打敗你的對手吧！擊敗關鍵人物可獲得 1 點加分。
@@ -833,8 +833,8 @@ TEXTCLIENT_GEM_FAILURE,Jewel creation failed.,寶石製造失敗。
 TEXTCLIENT_COMBATPOWER_RANKING_MAIL,Congratulations for your rank %d (%s) in the Combat Power ranking!,恭喜你在戰鬥力排名中位列 %d (%s)！
 TEXTCLIENT_PVPLIMIT,This PvP kill is not counted because you already fought together a little while ago.,這次的 PvP 擊殺不會計算，因為不久前你們已經交戰過了。
 TEXTCLIENT_GEM_WRONG,Please use the correct Jewel for the weapon.,請為武器選擇正確的寶石。
-TEXTCLIENT_CONVERTUNIQUE_SUCCESS,Conversion to Unique weapon successful!,傳說之力已覺醒！武器轉化成功！
-TEXTCLIENT_CONVERTUNIQUE_FAIL,Conversion to Unique weapon failed.,傳說之力未能覺醒，武器轉化失敗。
+TEXTCLIENT_CONVERTUNIQUE_SUCCESS,Conversion to Unique weapon successful!,成功轉化為傳說武器！
+TEXTCLIENT_CONVERTUNIQUE_FAIL,Conversion to Unique weapon failed.,轉化為傳說武器失敗。
 TEXTCLIENT_BOUNTY_OTHERCHANNEL,The player is currently in a different channel.,該玩家目前在其他頻道中。
 TEXTCLIENT_BOUNTY_SAFETY,The player is currently in a safety zone.,該玩家目前處於安全區。
 TEXTCLIENT_TELEPORT_NEAR,You are already very close to this place!,你已經在目的地附近了！
@@ -966,7 +966,7 @@ TEXTCLIENT_GM_WARNING_FEEDBACK2,"%s is offline, but the warning was logged anywa
 TEXTCLIENT_DUNGEON_KILL_MONSTER_TIMER,%d minute(s) remaining to kill %s,剩餘 %d 分鐘擊殺 %s
 TEXTCLIENT_DUNGEON_KILL_MONSTER_TIMER_N,%d minute(s) remaining to kill %dx %s,剩餘 %d 分鐘擊殺 %dx %s
 TEXTCLIENT_TICKETEXPIRED,Your ticket has expired! You were teleported back to Madrigal!,你的票已過期！你已被傳送回瑪德利賈！
-TEXTCLIENT_PETCAGE_FAIL01,The pet inside did not survive.,沒有成功解救寵物。
+TEXTCLIENT_PETCAGE_FAIL01,The pet inside did not survive.,裡面的寵物沒能存活。
 TEXTCLIENT_MINTARGETLEVEL,This item can only be used on items level %d and above.,此物品只能用於等級 %d 及以上的物品。
 TEXTCLIENT_DUNGEON_MAXENTRY,Your reached the maximum entrance amount for today.,你已到達今日的最大入場次數。
 TEXTCLIENT_DUNGEON_MAXINSTANCE,You already have %d dungeon running. Please wait.,你已經有 %d 個進行中的副本，請稍候。
@@ -1194,7 +1194,7 @@ TEXTCLIENT_RANDOMSCROLL_BEST,This item already has the best random stat possible
 TEXTCLIENT_DUNGEON_CUSTOM_OBJECTIVE,%d minute(s) remaining to %s,剩餘 %d 分鐘 %s
 TEXTCLIENT_RAINBOWRACE_BLINK,You cannot teleport during the rainbow race.,在彩虹競賽中，你無法傳送。
 TEXTCLIENT_RAINBOWRACE_DISQUALIFY,You have been disqualified from the race.,你已被取消比賽資格。
-TEXTCLIENT_RAINBOWRACE_PREANNOUNCE,The Rainbow Race will begin in 10 minutes! Register in Darken City.,10 分鐘後彩虹競賽就要開始了！快去得肯第二區報名吧。
+TEXTCLIENT_RAINBOWRACE_PREANNOUNCE,The Rainbow Race will begin in 10 minutes! Register in Darken City.,10 分鐘後彩虹競賽就要開始了！快去得肯城報名吧。
 TEXTCLIENT_BANK_EXTRABAG_USED,Bank is now expanded.,銀行現已擴充。
 TEXTCLIENT_RAINBOWRACE_NOBOARD,You cannot enter the Rainbow Race because equipping the flying item failed.,因為你裝備飛行器失敗，無法參加彩虹競賽。
 TEXTCLIENT_EXTERNALLOGIN,Direct sign in is not available. Please sign in from the website.,無法直接登入，請透過網站登入。
@@ -1281,14 +1281,14 @@ TEXTCLIENT_ACCOUNT_DELETIONFAILED,Your password is invalid.,你的密碼無效�
 TEXTCLIENT_NOT_ENOUGH_ITEM,Not enough %s.,%s 不足。
 TEXTCLIENT_CRAFTANNOUNCE,%s crafted %s!,%s 製作了 %s！
 TEXTCLIENT_TRADE_DISTANCE,You cannot trade due to distance.,因距離過遠，無法進行交易。
-TEXTCLIENT_COUPON_ITEM_SUCCESS,The coupon has been submitted successfully. Please check your Post Box.,優惠券已成功提交，請查收你的信箱。
-TEXTCLIENT_COUPON_CASH_SUCCESS,The coupon has been submitted successfully. Please check in the Flyff Shop.,優惠券已成功提交，請前往 Flyff 商店查看。
-TEXTCLIENT_COUPON_ALREADYUSED,Coupon has already been used.,優惠券已被使用。
-TEXTCLIENT_COUPON_LIMITREACHED,The coupon usage limit has been reached.,優惠券使用次數已達上限。
-TEXTCLIENT_COUPON_NOTFOUND,No coupon found with this code. Please try again.,未找到此號碼的優惠券，請重試。
-TEXTCLIENT_COUPON_INVALIDCODE,Invalid coupon code. Please try again.,優惠券號碼無效，請重試。
-TEXTCLIENT_COUPON_LEVELTOOLOW,You need a higher level to redeem this coupon.,你需要更高的等級才能兌換此優惠券。
-TEXTCLIENT_COUPONGIFT_MAIL_TITLE,Coupon Gift,優惠券禮物
+TEXTCLIENT_COUPON_ITEM_SUCCESS,The coupon has been submitted successfully. Please check your Post Box.,兌換券已成功提交，請查收你的信箱。
+TEXTCLIENT_COUPON_CASH_SUCCESS,The coupon has been submitted successfully. Please check in the Flyff Shop.,兌換券已成功提交，請前往 Flyff 商店查看。
+TEXTCLIENT_COUPON_ALREADYUSED,Coupon has already been used.,兌換券已被使用。
+TEXTCLIENT_COUPON_LIMITREACHED,The coupon usage limit has been reached.,兌換券使用次數已達上限。
+TEXTCLIENT_COUPON_NOTFOUND,No coupon found with this code. Please try again.,找不到此兌換碼的兌換券，請重試。
+TEXTCLIENT_COUPON_INVALIDCODE,Invalid coupon code. Please try again.,兌換碼無效，請重試。
+TEXTCLIENT_COUPON_LEVELTOOLOW,You need a higher level to redeem this coupon.,你需要更高的等級才能使用此兌換券。
+TEXTCLIENT_COUPONGIFT_MAIL_TITLE,Coupon Gift,兌換券禮物
 TEXTCLIENT_COMBAT_NOTTRADE,You cannot trade during combat.,戰鬥中無法進行交易。
 TEXTCLIENT_EVENT_PREFIX,[Event],[活動]
 TEXTCLIENT_ACCOUNTDISCONNECTED,Account %d disconnected.,帳號 %d 已中斷連線。
@@ -1562,7 +1562,7 @@ TEXTCLIENT_SKILLPAGE_NOSKILL,You cannot swap skill pages while using skills.,你
 TEXTCLIENT_CHGLEVEL_MASTER,You cannot use this item while on a master quest.,你在大師任務中無法使用此物品。
 TEXTCLIENT_CHGLEVEL_JOBCHANGE,You cannot use this item while on a job change quest.,你在進行轉職任務期間，無法使用此物品。
 TEXTCLIENT_MONSTER_ATTACK_ERROR_POSITION,You cannot attack the monster because you are not on the combat ground.,因為你不在戰鬥區域內，你無法攻擊怪物。
-TEXTCLIENT_UPGRADEANNOUNCE_ULTIMATE,%s upgraded Ultimate %s to %s+%d!,%s 將 [究極] %s 成功精煉至 %s+%d！
+TEXTCLIENT_UPGRADEANNOUNCE_ULTIMATE,%s upgraded Ultimate %s to %s+%d!,%s 將究極 %s 成功精煉至 %s+%d！
 TEXTCLIENT_PAYMENT_SUCCESS,Payment was successful!\nfCoins have been added to your account. ,付款成功！\n你的帳號已增加 fCoins。
 TEXTCLIENT_PAYMENT_ERROR,Unknown error during payment.\nPlease try again.,付款過程中出現未知錯誤。\n請重試。
 TEXTCLIENT_EXP_RECOVER,You recovered the experience lost in the dungeon.,你已恢復在副本中失去的經驗值。

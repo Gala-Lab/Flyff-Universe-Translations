@@ -2567,7 +2567,7 @@ PROPITEM_TXT_004644,Sakdong Hat (F),五彩韓服帽 (女)
 PROPITEM_TXT_004646,Sakdong Suit (F),五彩韓服 (女)
 PROPITEM_TXT_004648,Sakdong Shoes (F),五彩韓服靴子 (女)
 PROPITEM_TXT_004650,Scroll of Name Change,改名卷軸
-PROPITEM_TXT_004651,"This scroll allows you to change your character name. Simply double-click the scroll to activate it, then choose a new character name and press OK.",此卷軸可讓你變更角色名稱。只要雙擊卷軸即可使用，然後輸入新的角色名稱，再按下「確定」。
+PROPITEM_TXT_004651,"This scroll allows you to change your character name. Simply double-click the scroll to activate it, then choose a new character name and press OK.",此卷軸可讓你變更角色名稱。只要雙擊卷軸即可使用，然後輸入新的角色名稱，再按下「確認」。
 PROPITEM_TXT_004652,Scroll of Class Change,轉職卷軸
 PROPITEM_TXT_004653,Changes Job,可以轉其他職業
 PROPITEM_TXT_004654,Scroll of Holy,神聖卷軸
@@ -2579,9 +2579,9 @@ PROPITEM_TXT_004659,Upgrade Party Level to 10,劇團等級直接提升到 10 級
 PROPITEM_TXT_004660,Box of Change,幻化之箱
 PROPITEM_TXT_004661,Contains a Scroll of Name Change and Transy,改名卷軸 + 性別轉換卷軸
 PROPITEM_TXT_004662,Scroll of Blessing,祝福卷軸
-PROPITEM_TXT_004663,Prevents the loss of Exp through death. (Prevents the loss of 10% Exp for users with Karma),防止死亡時損失經驗值。(紅人狀態下死亡，可保留原本會損失的 10% 經驗值)
+PROPITEM_TXT_004663,Prevents the loss of Exp through death. (Prevents the loss of 10% Exp for users with Karma),防止死亡時損失經驗值。(有惡名點數的玩家，可防止損失 10% 經驗值)
 PROPITEM_TXT_004664,Scroll of Resurrection,復活卷軸
-PROPITEM_TXT_004665,"Allows the character to revive where it died, and prevents the loss of Exp through death. (Prevents the loss of 10% Exp for users with Karma)",角色死亡時身上有此物品可原地立即復活並且不會失去經驗值。(紅人狀態下死亡，將會保留原本死亡後所喪失經驗值之 10%)
+PROPITEM_TXT_004665,"Allows the character to revive where it died, and prevents the loss of Exp through death. (Prevents the loss of 10% Exp for users with Karma)",角色死亡時可原地復活，並防止死亡時損失經驗值。(有惡名點數的玩家，可防止損失 10% 經驗值)
 PROPITEM_TXT_004666,Scroll of Velocity,迅捷卷軸
 PROPITEM_TXT_004667,Increases Moving Speed by 30% and Jump Height,增加 30% 的移動速度和跳躍高度
 PROPITEM_TXT_004668,Box of Lucky,幸運之箱
@@ -3432,7 +3432,7 @@ PROPITEM_TXT_006062,Guild Battle Royale Ticket,公會大亂鬥入場券
 PROPITEM_TXT_006063,This rare golden ticket is a requirement for entry into the Guild Battle Royale. Visit the FlyFF Community Forums or the FlyFF Wiki for details on how to use this ticket.,這張稀有的金票是進入公會大亂鬥的必備品，拜訪社群或維基瞭解如何使用。
 PROPITEM_TXT_006072,Gift Box 1,禮物盒 1
 PROPITEM_TXT_006074,Gift Box 2,禮物盒 2
-PROPITEM_TXT_006076,PSP,高級禮盒
+PROPITEM_TXT_006076,PSP,PSP 兌換券
 PROPITEM_TXT_006078,Love Letter,情書
 PROPITEM_TXT_006079,Love Letter from Boboku to Julia.,波哥致喬艾倫情書。
 PROPITEM_TXT_006080,Reply to the Love Letter.,情書的回信。
@@ -3902,18 +3902,18 @@ PROPITEM_TXT_007222,Feather of Magic Power,魔力羽毛
 PROPITEM_TXT_007223,A magic tool made by Lillip from a Luia feather. It can double magic power.,黎利以赤焰鳳凰羽毛製作的魔法道具，可使魔力加倍。
 PROPITEM_TXT_007224,Perfume of Lillip,黎利香水
 PROPITEM_TXT_007225,A rare perfume handed down through Lillip's family.,黎利家族代代相傳的珍稀香水。
-PROPITEM_TXT_007226,Red Cheerleader (M) set + Soccer Ball Angel,紅色足球全套裝 (男)
-PROPITEM_TXT_007227,Red Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的紅色足球套裝 + 足球精靈
-PROPITEM_TXT_007228,White Cheerleader (M) set + Soccer Ball Angel,白色足球全套裝 (男)
-PROPITEM_TXT_007229,White Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的白色足球套裝 + 足球精靈
-PROPITEM_TXT_007230,Blue Cheerleader (M) set + Soccer Ball Angel,藍色足球全套裝 (男)
-PROPITEM_TXT_007231,Blue Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的藍色足球套裝 + 足球精靈
-PROPITEM_TXT_007232,Red Cheerleader (F) set + Soccer Ball Angel,紅色足球全套裝 (女)
-PROPITEM_TXT_007233,Red Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的紅色足球套裝 + 足球精靈
-PROPITEM_TXT_007234,White Cheerleader (F) set + Soccer Ball Angel,白色足球全套裝 (女)
-PROPITEM_TXT_007235,White Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的白色足球套裝 + 足球精靈
-PROPITEM_TXT_007236,Blue Cheerleader (F) set + Soccer Ball Angel,藍色足球全套裝 (女)
-PROPITEM_TXT_007237,Blue Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的藍色足球套裝 + 足球精靈
+PROPITEM_TXT_007226,Red Cheerleader (M) set + Soccer Ball Angel,啦啦隊紅色套裝 (男) + 足球精靈
+PROPITEM_TXT_007227,Red Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的啦啦隊紅色套裝。附足球精靈
+PROPITEM_TXT_007228,White Cheerleader (M) set + Soccer Ball Angel,啦啦隊白色套裝 (男) + 足球精靈
+PROPITEM_TXT_007229,White Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的啦啦隊白色套裝。附足球精靈
+PROPITEM_TXT_007230,Blue Cheerleader (M) set + Soccer Ball Angel,啦啦隊藍色套裝 (男) + 足球精靈
+PROPITEM_TXT_007231,Blue Cheerleader set for Male characters. Comes with a Soccer Ball Angel,男角色使用的啦啦隊藍色套裝。附足球精靈
+PROPITEM_TXT_007232,Red Cheerleader (F) set + Soccer Ball Angel,啦啦隊紅色套裝 (女) + 足球精靈
+PROPITEM_TXT_007233,Red Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的啦啦隊紅色套裝。附足球精靈
+PROPITEM_TXT_007234,White Cheerleader (F) set + Soccer Ball Angel,啦啦隊白色套裝 (女) + 足球精靈
+PROPITEM_TXT_007235,White Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的啦啦隊白色套裝。附足球精靈
+PROPITEM_TXT_007236,Blue Cheerleader (F) set + Soccer Ball Angel,啦啦隊藍色套裝 (女) + 足球精靈
+PROPITEM_TXT_007237,Blue Cheerleader set for Female characters. Comes with a Soccer Ball Angel,女角色使用的啦啦隊藍色套裝。附足球精靈
 PROPITEM_TXT_007238,Swimwear (M),泳衣 (男)
 PROPITEM_TXT_007239,Swimwear (F),泳衣 (女)
 PROPITEM_TXT_007242,Slipper (M),拖鞋 (男)
@@ -3931,7 +3931,7 @@ PROPITEM_TXT_007257,Increases your Maximum MP amount by 10%. Lasts 30 minutes.,�
 PROPITEM_TXT_007258,Elixir of the Sorcerer,狂魔藥水
 PROPITEM_TXT_007259,Increases your Magic Attack bonus by +5%. Lasts 30 minutes,30 分鐘內，魔法攻擊力 +5%
 PROPITEM_TXT_007260,Elixir of Evasion,快閃藥水
-PROPITEM_TXT_007261,Increases your Parry Rate by 5%. Lasts 30 minutes.,30 分鐘內，近距離攻擊的迴避率增加 5%。
+PROPITEM_TXT_007261,Increases your Parry Rate by 5%. Lasts 30 minutes.,30 分鐘內，迴避率增加 5%。
 PROPITEM_TXT_007262,Concoction of Profuse Bleeding,狂暴藥水
 PROPITEM_TXT_007263,"This dark concoction makes you blood-thirsty, increasing additional damage of critical hits by +10%. Lasts 30 minutes.",這個黑暗的混合物讓你嗜血，30 分鐘內，發動暴擊時追加暴擊傷害 +10%。
 PROPITEM_TXT_007264,Mask Box,面具禮物盒
@@ -3943,25 +3943,25 @@ PROPITEM_TXT_007269,Police set for Male characters. Comes with a Police Club.,�
 PROPITEM_TXT_007270,Female Police set + Police Club,警察服全套裝 (女)
 PROPITEM_TXT_007271,Police set for Female characters. Comes with a Police Club.,女角色使用的警察套裝，包含警察棍棒。
 PROPITEM_TXT_007272,Sword of Iblis,伊普里司之劍
-PROPITEM_TXT_007273,A mighty blade sharpened on the lives of enemies,以亡者怨息反覆淬鍊的利刃，每一道寒光都記著敗者的最後一息
+PROPITEM_TXT_007273,A mighty blade sharpened on the lives of enemies,以敵人性命磨利的強大之刃
 PROPITEM_TXT_007274,Great Sword of Iblis,伊普里司巨劍
-PROPITEM_TXT_007275,A strong and mysterious Great Sword,沉眠於伊普里司啟示錄中的巨劍，揮落時宛如黑夜壓境
+PROPITEM_TXT_007275,A strong and mysterious Great Sword,強大而神秘的巨劍
 PROPITEM_TXT_007276,Axe of Iblis,伊普里司之斧
-PROPITEM_TXT_007277,A strong and mysterious Axe,纏繞古老詛咒的戰斧，刃鋒掠過之處只餘低鳴與灰燼
+PROPITEM_TXT_007277,A strong and mysterious Axe,強大而神秘的斧頭
 PROPITEM_TXT_007278,Great Axe of Iblis,伊普里司大斧
-PROPITEM_TXT_007279,A strong and mysterious Great Axe,自黑暗祭壇取下的巨斧，據說能劈開鎧甲，也劈開持有者心中的畏懼
+PROPITEM_TXT_007279,A strong and mysterious Great Axe,強大而神秘的大斧
 PROPITEM_TXT_007280,Glove of Iblis,伊普里司手套
-PROPITEM_TXT_007281,Strong and mysterious Gloves,烙有伊普里司紋樣的手套，握拳時彷彿聽見遠古守護者的怒吼
+PROPITEM_TXT_007281,Strong and mysterious Gloves,強大而神秘的手套
 PROPITEM_TXT_007282,Stick of Iblis,伊普里司法棒
-PROPITEM_TXT_007283,A strong and mysterious Stick,記載於伊普里司啟示錄的法棒，杖身微光如殘星，引領施法者穿越幽暗
+PROPITEM_TXT_007283,A strong and mysterious Stick,強大而神秘的法棒
 PROPITEM_TXT_007284,Wand of Iblis,伊普里司魔杖
-PROPITEM_TXT_007285,A strong and mysterious Wand,以禁忌咒文喚醒的魔杖，尖端凝著幽光，像一枚不肯熄滅的夜星
+PROPITEM_TXT_007285,A strong and mysterious Wand,強大而神秘的魔杖
 PROPITEM_TXT_007286,Staff of Iblis,伊普里司法杖
-PROPITEM_TXT_007287,A strong and mysterious Staff,承載古老預言的法杖，杖影落地時，沉睡的魔力便自黑暗深處回響
+PROPITEM_TXT_007287,A strong and mysterious Staff,強大而神秘的法杖
 PROPITEM_TXT_007288,Bow of Iblis,伊普里司之弓
-PROPITEM_TXT_007289,A strong and mysterious Bow,弦上纏著闇色氣息的長弓，放箭時彷彿將夜幕本身射向敵人
+PROPITEM_TXT_007289,A strong and mysterious Bow,強大而神秘的弓
 PROPITEM_TXT_007290,Yo-Yo of Iblis,伊普里司溜刃
-PROPITEM_TXT_007291,A strong and mysterious Yo-Yo,沿著命運軌跡迴旋的溜刃，來去無聲，像伊普里司低語般回到掌心
+PROPITEM_TXT_007291,A strong and mysterious Yo-Yo,強大而神秘的溜刃
 PROPITEM_TXT_007292,Ruby of Joy,喜悅的紅寶石
 PROPITEM_TXT_007293,"Joy, Anger, Sorrow bring those 3 Rubies to the altar.",將喜悅、憤怒、哀傷這 3 顆紅寶石帶到祭壇。
 PROPITEM_TXT_007294,Ruby of Anger,憤怒的紅寶石
@@ -4106,9 +4106,9 @@ PROPITEM_TXT_007525,Bloody Stick,血腥法棒
 PROPITEM_TXT_007529,Bloody Staff,血腥法杖
 PROPITEM_TXT_007531,Bloody Bow,血腥長弓
 PROPITEM_TXT_007533,Bloody Yo-Yo,血腥溜刃
-PROPITEM_TXT_007535,Secret Medicine 1,重量杯 1
+PROPITEM_TXT_007535,Secret Medicine 1,秘藥 1
 PROPITEM_TXT_007536,Recovers 1000 HP,可恢復生命 1000 的神秘飲料
-PROPITEM_TXT_007537,Secret Medicine 2,思樂冰 2
+PROPITEM_TXT_007537,Secret Medicine 2,秘藥 2
 PROPITEM_TXT_007538,Recovers 1000 MP,可恢復魔力 1000 的神秘飲料
 PROPITEM_TXT_007540,Polar Bear,北極熊
 PROPITEM_TXT_007541,A Polar Bear that follows its master around and picks up dropped items,北極熊會跟隨主人並撿起掉落的物品
@@ -4164,7 +4164,7 @@ PROPITEM_TXT_007599,"I wanted to buy a candle holder, but the store didn't have 
 PROPITEM_TXT_007600,Red Bead,紅晶球
 PROPITEM_TXT_007601,Contains a Hera Hoverbike and one of the Legendary Golden set,包含有飛行歐兜麥和傳說中的黃金裝備一個
 PROPITEM_TXT_007602,Orange Bead,橙晶球
-PROPITEM_TXT_007603,Contains a Shiny glasses or one of the Ivillenes set,包含有閃亮眼鏡和伊普里司的裝備一個
+PROPITEM_TXT_007603,Contains a Shiny glasses or one of the Ivillenes set,包含閃亮眼鏡或伊維利斯裝備其中一件
 PROPITEM_TXT_007604,Yellow Bead,黃晶球
 PROPITEM_TXT_007605,"Contains a Cloak Box, Mask Box, Necklace Box or Dragon Box",包含披風禮盒、面具禮物盒、項鍊禮盒或龍禮盒
 PROPITEM_TXT_007606,Green Bead,綠晶球
@@ -4650,7 +4650,7 @@ PROPITEM_TXT_009276,Hera Hoverbike (Black),飛行歐兜麥 (黑色)
 PROPITEM_TXT_009448,Clock Bike (Orange),時空彗星號 (橙色)
 PROPITEM_TXT_009449,Out of Clockworks comes this high end premium bike.,時空毀滅者出品的高級坐騎。
 PROPITEM_TXT_009450,Clock Bike (White),時空彗星號 (白色)
-PROPITEM_TXT_009452,Clock Bike (Violet),時空彗星號 (紫色)
+PROPITEM_TXT_009452,Clock Bike (Violet),時空彗星號 (紫羅蘭色)
 PROPITEM_TXT_009454,Meteo Bike (Yellow),黃焰星艦飛艇
 PROPITEM_TXT_009455,Ride the skies with this bike made from fallen meteors.,騎著這輛由墜落流星製成的坐騎馳騁天空。
 PROPITEM_TXT_009456,Meteo Bike (Red),紅焰星艦飛艇
@@ -4821,7 +4821,7 @@ PROPITEM_TXT_018721,Regal Boots (M),帝王靴子 (男)
 PROPITEM_TXT_018739,Emerald Gloves (M),翡翠手套 (男)
 PROPITEM_TXT_010290,NFL Shoes (M),美式足球鞋 (男)
 PROPITEM_TXT_015857,Shinigami Shoes (M),黑金紋和風妖怪鞋 (男)
-PROPITEM_TXT_011298,Yin-Yang Cloak,雙龍披風
+PROPITEM_TXT_011298,Yin-Yang Cloak,陰陽披風
 PROPITEM_TXT_010431,Spacesuit Outfit for Male characters,男角色使用的宇宙服服裝
 PROPITEM_TXT_011176,Detective Hands (F),偵探手套 (女)
 PROPITEM_TXT_020501,Blue Santa Suit (F),藍色聖誕衣 (女)
@@ -4862,7 +4862,7 @@ PROPITEM_TXT_008691,Yukata outfit for Females,女角色使用的浴衣
 PROPITEM_TXT_010758,Traditional Native American Gloves (M),傳統美洲原住民手套 (男)
 PROPITEM_TXT_009905,Traditional Philippines Gloves for female characters.,女角色使用的菲律賓傳統手套。
 PROPITEM_TXT_009883,Traditional Thailand Suit for female characters.,女角色使用的泰式典雅裝。
-PROPITEM_TXT_010190,Cloak of Peru,祕魯披風
+PROPITEM_TXT_010190,Cloak of Peru,秘魯披風
 PROPITEM_TXT_016845,German Traditional Hat (F) 2015,德國鄉村帽子 2015 (女)
 PROPITEM_TXT_011789,A beautifully crafted cloak adorned with a symbol that represents the third Lunar Year. The third Lunar Year is dedicated to the Tiger.,這件做工精美的披風飾有象徵第三個農曆生肖年的圖樣。第三個農曆生肖年屬於虎。
 PROPITEM_TXT_010362,Milk Cow Hat (F),乳牛帽子 (女)
@@ -4986,7 +4986,7 @@ PROPITEM_TXT_018703,Dark Prince Crown (M),闇黑王子王冠 (男)
 PROPITEM_TXT_010218,Panda Suit (F),圓圓熊貓衣 (女)
 PROPITEM_TXT_010286,NFL Uniform (M),美式足球服 (男)
 PROPITEM_TXT_014251,Forest Faerie Shoes for female characters.,女角色使用的森林精靈鞋。
-PROPITEM_TXT_009255,"One of the legend cloaks (honor, light, sea god), It makes increase drop rate.",瑪德利賈大陸從以前流傳下來的傳說 3 大披風中 (榮耀，光芒，龍王) 的其中之一，使用後可以從怪物身上獲得更多物品。
+PROPITEM_TXT_009255,"One of the legend cloaks (honor, light, sea god), It makes increase drop rate.",傳說披風之一 (榮耀、光芒、海神)，可提高掉落率。
 PROPITEM_TXT_010298,NFL Gloves (F),美式足球手套 (女)
 PROPITEM_TXT_011137,Hands for female characters.,女角色使用的手套。
 PROPITEM_TXT_010438,Spacesuit Hat (F),宇宙服帽子 (女)
@@ -5280,7 +5280,7 @@ PROPITEM_TXT_009866,Cowboy Shoes (F),西部牛仔靴 (女)
 PROPITEM_TXT_011974,Alice Shoes (F),愛麗絲鞋子 (女)
 PROPITEM_TXT_012315,This Cloak has a full length depiction of the flag of Switzerland on it.,這件披風上有完整的瑞士國旗圖案。
 PROPITEM_TXT_011994,Leprechaun Outfit (F),小妖精衣服 (女)
-PROPITEM_TXT_009608,Cloak of the Sea God,光之披風
+PROPITEM_TXT_009608,Cloak of the Sea God,海神披風
 PROPITEM_TXT_012262,Cloak of Netherlands,荷蘭披風
 PROPITEM_TXT_011973,Alice Gloves for female characters.,女角色使用的愛麗絲手套。
 PROPITEM_TXT_011930,Chi Shoes (F),性感旗袍鞋 (女)
@@ -5734,7 +5734,7 @@ PROPITEM_TXT_010721,Geta are a form of traditional Japanese footwear that resemb
 PROPITEM_TXT_009552,Yukata 2009 (M),浴衣 2009 (男)
 PROPITEM_TXT_020619,Blue Snowman Shoes (M),藍色雪人鞋 (男)
 PROPITEM_TXT_018753,Emerald Crown (F),翡翠王冠 (女)
-PROPITEM_TXT_010191,This Cloak has a full length depiction of the flag of Peru on it.,這件披風上有完整的祕魯國旗圖案。
+PROPITEM_TXT_010191,This Cloak has a full length depiction of the flag of Peru on it.,這件披風上有完整的秘魯國旗圖案。
 PROPITEM_TXT_020331,Blue Casual Shoes (M),藍色休閒鞋子 (男)
 PROPITEM_TXT_014177,Samba Shoes for male characters to commemorate Carnival.,男角色使用的森巴鞋，紀念嘉年華。
 PROPITEM_TXT_011960,Mad Hatter Suit (M),瘋帽客衣服 (男)
@@ -6070,11 +6070,11 @@ PROPITEM_TXT_011000,Potato Balloon,馬鈴薯氣球
 PROPITEM_TXT_011001,Gives user +200 Max HP for 5 days.,給予使用者最大生命值 +200，持續 5 天。
 PROPITEM_TXT_011002,Japan Easter Balloon,日本復活節氣球
 PROPITEM_TXT_011004,Philippines Easter Balloon,菲律賓復活節氣球
-PROPITEM_TXT_011006,Chameleon Balloon,OMG 氣球
+PROPITEM_TXT_011006,Chameleon Balloon,變色龍氣球
 PROPITEM_TXT_011008,Thai Balloon,泰國氣球
 PROPITEM_TXT_011010,Vietnam Easter Balloon,越南復活節氣球
-PROPITEM_TXT_011012,Sniegu Balloon,智利氣球
-PROPITEM_TXT_011014,Boomerangs Balloon,UR GAME 氣球
+PROPITEM_TXT_011012,Sniegu Balloon,Sniegu 氣球
+PROPITEM_TXT_011014,Boomerangs Balloon,迴力鏢氣球
 PROPITEM_TXT_012486,Pretty Balloon (Yellow),漂亮黃色氣球
 PROPITEM_TXT_012487,A pretty balloon increases + HP 150,生命 +150 的漂亮氣球
 PROPITEM_TXT_012488,Pretty Balloon (Pink),漂亮粉色氣球
@@ -6107,7 +6107,7 @@ PROPITEM_TXT_008499,Add a random life amount (1-5) to your Pet. Does not revive 
 PROPITEM_TXT_008500,Feed Bag,飼料包
 PROPITEM_TXT_008501,Feeds your pet with food from your inventory automatically. (Disappears 6 hrs. after first activation. Even if not being used.),自動用背包中的食物餵養你的召喚獸。(第一次使用 6 小時後消失，即使沒有使用)
 PROPITEM_TXT_008502,Egg Hatcher,寵物蛋孵化劑
-PROPITEM_TXT_008503,"This curious syringe contains a viscous liquid which, when injected into an Egg Pet, instantly hatches it into a random D Class pet.",這支奇特的注射器裝著黏稠液體，注入寵物蛋後會立刻孵化成隨機 D 級寵物。
+PROPITEM_TXT_008503,"This curious syringe contains a viscous liquid which, when injected into an Egg Pet, instantly hatches it into a random D Class pet.",這支奇特的注射器裝著黏稠液體，注入寵物蛋後會立刻孵化成隨機 D 級召喚獸。
 PROPITEM_TXT_008506,Pet Feed Maker,飼料製造器
 PROPITEM_TXT_008507,Makes the maximum amount of pet food with the materials available in your inventory.,使用背包中現有的材料，製作最大數量的召喚獸飼料。
 PROPITEM_TXT_009330,Scroll of Pet Recovery,召喚獸生命恢復卷軸
@@ -6157,9 +6157,9 @@ PROPITEM_TXT_012152,1 Day Scroll of Party Skill,劇團技能無限卷軸 (1 天)
 PROPITEM_TXT_012153,"Allows Party Skills to be stacked, combining their duration, but not effect. Works when the party leader has it activated. (Lasts a day from activation, even if logged off)",團長使用時，可重複使用劇團技能，累加持續時間，但效果不疊加。(持續 1 天，即使登出也會持續計算)
 PROPITEM_TXT_015961,Scroll of Party Growth,劇團成長卷軸
 PROPITEM_TXT_015962,Your Party Level is set to Level 40 as soon as you use this scroll. Your Party Points will be set to 400 as well. Note that you will lose Party Points if they are higher than 400 prior to using this scroll.,使用後劇團等級會立即設為 40 級，劇團點數也會設為 400 點。請注意，若使用前的劇團點數超過 400 點，超過的點數將會失去。
-PROPITEM_TXT_015963,Scroll of Party Amplification (7 Days),劇團點數無限制卷軸 (7 天)
+PROPITEM_TXT_015963,Scroll of Party Amplification (7 Days),劇團點數加成卷軸 (7 天)
 PROPITEM_TXT_015964,Your party will get twice the number of points when reaching a new level. Lasts 7 days. Note that the counter on this item will continue to count down even when logged out.,劇團升級所獲得點數兩倍，持續 7 天，即使登出也會持續計算。
-PROPITEM_TXT_015965,Scroll of Party Amplification (15 Days),劇團點數無限制卷軸 (15 天)
+PROPITEM_TXT_015965,Scroll of Party Amplification (15 Days),劇團點數加成卷軸 (15 天)
 PROPITEM_TXT_015966,Your party will get twice the number of points when reaching a new level. Lasts 15 days. Note that the counter on this item will continue to count down even when logged out.,劇團升級所獲得點數兩倍，持續 15 天，即使登出也會持續計算。
 PROPITEM_TXT_016079,Gold Aura (7 days),金色的氣息 (7 天)
 PROPITEM_TXT_016080,This mystical orb will change the color of your upgraded armor's aura to Gold. Lasts 7 days.,將防具精煉效果變成金色，持續 7 天。
@@ -6185,7 +6185,7 @@ PROPITEM_TXT_016099,Green Aura (15 days),綠色的氣息 (15 天)
 PROPITEM_TXT_016100,This mystical orb will change the color of your upgraded armor's aura to Green. Lasts 15 days.,將防具精煉效果變成綠色，持續 15 天。
 PROPITEM_TXT_016101,White Aura (15 days),白色的氣息 (15 天)
 PROPITEM_TXT_016102,This mystical orb will change the color of your upgraded armor's aura to White. Lasts 15 days.,將防具精煉效果變成白色，持續 15 天。
-PROPITEM_TXT_016289,Scroll of Party Amplification (1 Day),劇團點數無限制卷軸 (1 天)
+PROPITEM_TXT_016289,Scroll of Party Amplification (1 Day),劇團點數加成卷軸 (1 天)
 PROPITEM_TXT_016290,Your party will get twice the number of points when reaching a new level. Lasts 1 day. Note that the counter on this item will continue to count down even when logged out.,劇團升級所獲得點數兩倍，持續 1 天，即使登出也會持續計算。
 PROPITEM_TXT_100004,Scroll of Permanent Party,常駐劇團卷軸
 PROPITEM_TXT_100005,Members of your party (including you) will no longer be ejected automatically when they are offline. The scroll will be consumed and only applies on your current party.,你的劇團成員 (包含你) 將不會在登出時被自動踢出劇團，使用卷軸只會在你當前的劇團擁有效果。
@@ -6327,8 +6327,8 @@ PROPITEM_TXT_100080,Global Gacha Test,整體轉蛋測試
 PROPITEM_TXT_100081,Global Gacha Test,整體轉蛋測試
 PROPITEM_TXT_015424,Mask of the Wise Dragon (F),智慧之龍的面具 (女)
 PROPITEM_TXT_015425,A mask made of the scales and bones of a wise dragon. Refined by the earth.,用智慧龍的鱗片和骨頭製成的面具，由大地精煉而成。
-PROPITEM_TXT_010854,Diary of adventurer,冒險家日誌
-PROPITEM_TXT_010855,Document which has records of adventurer,記錄冒險家旅途的文件
+PROPITEM_TXT_010854,Diary of adventurer,冒險者日誌
+PROPITEM_TXT_010855,Document which has records of adventurer,記錄冒險者旅途的文件
 PROPITEM_TXT_010858,Decoded Document,解密文件
 PROPITEM_TXT_010859,Document that decoding have been completed,已經完成解密的文件
 PROPITEM_TXT_100082,Rainbow Effect (7 days),虹光擁護 (7 天)
@@ -6350,9 +6350,9 @@ PROPITEM_TXT_100097,This scroll gives a random skill bonus to your weapon. If th
 PROPITEM_TXT_100098,Scroll of Shield Bonus,盾牌喚醒卷軸
 PROPITEM_TXT_100099,This scroll gives a random bonus to your shield. If the shield already has a bonus it will be overwritten.,此卷軸會給予你的盾牌一個隨機的加成，如果盾牌已經有加成了，將會被覆蓋掉。
 PROPITEM_TXT_008916,Scroll of Reduction B,裝備降等卷軸 (B)
-PROPITEM_TXT_008917,"Reduces the required level to use an item by 5. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 5，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的 [寶石專家] 波奇移除效果。
+PROPITEM_TXT_008917,"Reduces the required level to use an item by 5. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 5，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
 PROPITEM_TXT_008918,Scroll of Reduction A,裝備降等卷軸 (A)
-PROPITEM_TXT_008919,"Reduces the required level to use an item by 10. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 10，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的 [寶石專家] 波奇移除效果。
+PROPITEM_TXT_008919,"Reduces the required level to use an item by 10. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 10，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
 PROPITEM_TXT_100100,Entanale Axe,安托娜利斧
 PROPITEM_TXT_100101,Entanale Bow,安托娜利弓
 PROPITEM_TXT_100102,Entanale Yo-Yo,安托娜利溜刃
@@ -6490,7 +6490,7 @@ PROPITEM_TXT_009033,Increases Critical Rate by 5 for 30 minutes.,暴擊率 +5，
 PROPITEM_TXT_009034,Yellow Cotton Candy,黃色棉花糖
 PROPITEM_TXT_009035,Increases Attack Speed by 5 for 30 minutes.,攻擊速度 +5，持續 30 分鐘。
 PROPITEM_TXT_009036,White Cotton Candy,白色棉花糖
-PROPITEM_TXT_009037,Decreases Cast Time by 5 for 30 minutes.,施法速度 +5，持續 30 分鐘。
+PROPITEM_TXT_009037,Decreases Cast Time by 5 for 30 minutes.,施法時間減少 5，持續 30 分鐘。
 PROPITEM_TXT_009038,Gray Cotton Candy,灰色棉花糖
 PROPITEM_TXT_009039,Increases Defense by 30 for 30 minutes.,防禦力 +30，持續 30 分鐘。
 PROPITEM_TXT_009040,Orange Cotton Candy,橙色棉花糖
@@ -6498,15 +6498,15 @@ PROPITEM_TXT_009041,Increases Hit Rate by 5 for 30 minutes.,命中率 +5，持�
 PROPITEM_TXT_009048,Lucky Cloud Box,幸運的雲朵箱子
 PROPITEM_TXT_009049,Random box that contains Cotton Candies and a chance to get a Flying Cloud.,含有隨機棉花糖的箱子，有機會得到筋斗雲。
 PROPITEM_TXT_100129,Power Dice 4 Piece,能量骰子 (D) 碎片
-PROPITEM_TXT_100130,Gather 10 of these to get a Power Dice 4 from Peach.,蒐集 10 個碎片到波奇那兌換能量骰子 (D) 吧。
+PROPITEM_TXT_100130,Gather 10 of these to get a Power Dice 4 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (D) 吧。
 PROPITEM_TXT_100131,Power Dice 6 Piece,能量骰子 (C) 碎片
-PROPITEM_TXT_100132,Gather 10 of these to get a Power Dice 6 from Peach.,蒐集 10 個碎片到波奇那兌換能量骰子 (C) 吧。
+PROPITEM_TXT_100132,Gather 10 of these to get a Power Dice 6 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (C) 吧。
 PROPITEM_TXT_100133,Power Dice 8 Piece,能量骰子 (B) 碎片
-PROPITEM_TXT_100134,Gather 10 of these to get a Power Dice 8 from Peach.,蒐集 10 個碎片到波奇那兌換能量骰子 (B) 吧。
+PROPITEM_TXT_100134,Gather 10 of these to get a Power Dice 8 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (B) 吧。
 PROPITEM_TXT_100135,Power Dice 10 Piece,能量骰子 (A) 碎片
-PROPITEM_TXT_100136,Gather 10 of these to get a Power Dice 10 from Peach.,蒐集 10 個碎片到波奇那兌換能量骰子 (A) 吧。
+PROPITEM_TXT_100136,Gather 10 of these to get a Power Dice 10 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (A) 吧。
 PROPITEM_TXT_100137,Power Dice 12 Piece,能量骰子 (S) 碎片
-PROPITEM_TXT_100138,Gather 10 of these to get a Power Dice 12 from Peach.,蒐集 10 個碎片到波奇那兌換能量骰子 (S) 吧。
+PROPITEM_TXT_100138,Gather 10 of these to get a Power Dice 12 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (S) 吧。
 PROPITEM_TXT_013190,Mob Weapon: Zombie,殭屍
 PROPITEM_TXT_100139,Secret Drop Boost,隱藏的掉落提升
 PROPITEM_TXT_100140,You just found a secret Drop boost! Enjoy it!,你發現了隱藏的掉落提升！享受它吧！
@@ -6527,7 +6527,7 @@ PROPITEM_TXT_010577,"Increases your Health Points (HP) by +300 and your Attack P
 PROPITEM_TXT_010578,Super Charged Power Scroll,超能力量卷軸
 PROPITEM_TXT_010579,Increases your Health Points (HP) by +600 and your Attack Power (ATK) by +300 for one hour.,生命 +600 和攻擊力 +300，持續 1 小時。
 PROPITEM_TXT_008924,Blessing of the Goddess,女神祝福
-PROPITEM_TXT_008925,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless the blessing is removed by Jewel Manager Peach in Flarine.,為高級商店的時裝和披風附加額外能力。物品將會變成無法交易狀態，除非到布拉里斯的 [寶石專家] 波奇那移除祝福。
+PROPITEM_TXT_008925,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless the blessing is removed by Jewel Manager Peach in Flarine.,為商城的時裝和披風附加額外能力。物品將會變成無法交易狀態，除非到布拉里斯的寶石專家波奇那移除祝福。
 PROPITEM_TXT_008090,Pieceslayer,碧斯史雷伊爾劍
 PROPITEM_TXT_008092,Lasterslayer,雷斯特史雷伊爾劍
 PROPITEM_TXT_008094,Piecenition,碧斯黎聖斧
@@ -7506,8 +7506,8 @@ PROPITEM_TXT_100941,Rider Purple Gloves (M),騎士紫色手套 (男)
 PROPITEM_TXT_100942,Rider Green Gloves (M),騎士綠色手套 (男)
 PROPITEM_TXT_100943,Rider Yellow Gloves (M),騎士黃色手套 (男)
 PROPITEM_TXT_100944,Rider Gloves for male characters.,男角色使用的騎士手套。
-PROPITEM_TXT_100945,Volkane Key Piece,熔岩祕境鑰匙片
-PROPITEM_TXT_100946,Volkane Key,熔岩祕境鑰匙
+PROPITEM_TXT_100945,Volkane Key Piece,熔岩秘境鑰匙碎片
+PROPITEM_TXT_100946,Volkane Key,熔岩秘境鑰匙
 PROPITEM_TXT_100947,Gray Crystal,灰水晶
 PROPITEM_TXT_100948,Quest item that drops from Medumet.,美杜梅掉落的任務物品。
 PROPITEM_TXT_100949,Red Crystal,紅水晶
@@ -7896,16 +7896,16 @@ PROPITEM_TXT_101261,30 Days Scroll of Party Exp,劇團經驗值加成卷軸 (30 
 PROPITEM_TXT_101262,"Increase the rate at which Party Exp is gained by 50%, when the party leader has it activated. (Lasts 30 days from activation, even if logged off)",團長使用時，所有劇團成員狩獵時所獲得的劇團經驗值會提升 50%。(持續 30 天，即使登出也會持續計算)
 PROPITEM_TXT_101263,30 Days Scroll of Party Skill,劇團技能無限卷軸 (30 天)
 PROPITEM_TXT_101264,"Allows Party Skills to be stacked, combining their duration, but not effect. Works when the party leader has it activated. (Lasts 30 days from activation, even if logged off)",團長使用時，可重複使用劇團技能，累加持續時間，但效果不疊加。(持續 30 天，即使登出也會持續計算)
-PROPITEM_TXT_101265,Scroll of Party Amplification (30 Days),劇團點數無限制卷軸 (30 天)
+PROPITEM_TXT_101265,Scroll of Party Amplification (30 Days),劇團點數加成卷軸 (30 天)
 PROPITEM_TXT_101266,Your party will get twice the number of points when reaching a new level. Lasts 30 days. Note that the counter on this item will continue to count down even when logged out.,劇團升級所獲得點數兩倍，持續 30 天，即使登出也會持續計算。
 PROPITEM_TXT_101267,15 Days Scroll of Combined Party Effects,組合劇團效果卷軸 (15 天)
 PROPITEM_TXT_101268,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 15 days from activation, even if logged off)",增加劇團經驗值獲得率 50% 並增強劇團技能，解除距離限制。允許將劇團技能疊加，結合其持續時間，但不疊加效果。當你的劇團達到一個新的等級時，你的劇團將獲得兩倍的點數。當團長啟用它時有效。(自啟用後持續 15 天，即使已離線仍然有效)
 PROPITEM_TXT_101269,30 Days Scroll of Combined Party Effects,組合劇團效果卷軸 (30 天)
 PROPITEM_TXT_101270,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 30 days from activation, even if logged off)",增加劇團經驗值獲得率 50% 並增強劇團技能，解除距離限制。允許將劇團技能疊加，結合其持續時間，但不疊加效果。當你的劇團達到一個新的等級時，你的劇團將獲得兩倍的點數。當團長啟用它時有效。(自啟用後持續 30 天，即使已離線仍然有效)
 PROPITEM_TXT_101271,Party Scroll Package (15 Days),劇團卷軸禮包 (15 天)
-PROPITEM_TXT_101272,"This box contains 1x 15 Days Scroll of Party Exp, 1x 15 Days Scroll of Party Skill, 1x Scroll of Party Amplification (15 Days) and 1x Enhanced Party Skill Range 15.",此箱子內含 1x 劇團經驗值加成卷軸 (15 天)、1x 劇團技能無限卷軸 (15 天)、1x 劇團點數無限制卷軸 (15 天) 和 1x 劇團範圍無限卷軸 (15 天)。
+PROPITEM_TXT_101272,"This box contains 1x 15 Days Scroll of Party Exp, 1x 15 Days Scroll of Party Skill, 1x Scroll of Party Amplification (15 Days) and 1x Enhanced Party Skill Range 15.",此箱子內含 1x 劇團經驗值加成卷軸 (15 天)、1x 劇團技能無限卷軸 (15 天)、1x 劇團點數加成卷軸 (15 天) 和 1x 劇團範圍無限卷軸 (15 天)。
 PROPITEM_TXT_101273,Party Scroll Package (30 Days),劇團卷軸禮包 (30 天)
-PROPITEM_TXT_101274,"This box contains 1x 30 Days Scroll of Party Exp, 1x 30 Days Scroll of Party Skill, 1x Scroll of Party Amplification (30 Days) and 1x Enhanced Party Skill Range 30.",此箱子內含 1x 劇團經驗值加成卷軸 (30 天)、1x 劇團技能無限卷軸 (30 天)、1x 劇團點數無限制卷軸 (30 天) 和 1x 劇團範圍無限卷軸 (30 天)。
+PROPITEM_TXT_101274,"This box contains 1x 30 Days Scroll of Party Exp, 1x 30 Days Scroll of Party Skill, 1x Scroll of Party Amplification (30 Days) and 1x Enhanced Party Skill Range 30.",此箱子內含 1x 劇團經驗值加成卷軸 (30 天)、1x 劇團技能無限卷軸 (30 天)、1x 劇團點數加成卷軸 (30 天) 和 1x 劇團範圍無限卷軸 (30 天)。
 PROPITEM_TXT_101275,Japan Launch Gift,日本上線禮物
 PROPITEM_TXT_101276,Gift for the Flyff Universe Japanese server launch!,慶祝 Flyff Universe 日本伺服器開放的紀念贈禮！
 PROPITEM_TXT_101277,Crystal Iphrine Shell,水晶伊芙琳殼
@@ -8006,7 +8006,7 @@ PROPITEM_TXT_101367,Clockworks +1 Ring Box,時空毀滅者 +1 戒指箱
 PROPITEM_TXT_101368,"Select if you want to receive Strente +1, Intiret +1 or Dexion +1.",選擇你想獲得的神力戒指 +1、神意戒指 +1 或神形戒指 +1。
 PROPITEM_TXT_101369,Clockworks +2 Ring Box,時空毀滅者 +2 戒指箱
 PROPITEM_TXT_101370,"Select if you want to receive Strente +2, Intiret +2 or Dexion +2.",選擇你想獲得的神力戒指 +2、神意戒指 +2 或神形戒指 +2。
-PROPITEM_TXT_101371,Justicia Guild Cloak,正義公會披風
+PROPITEM_TXT_101371,Justicia Guild Cloak,潔斯蒂亞公會披風
 PROPITEM_TXT_101372,Yellow Teddy Bear,蜂蜜泰迪熊
 PROPITEM_TXT_101373,Blue Teddy Bear,湛藍泰迪熊
 PROPITEM_TXT_101374,Brown Teddy Bear,栗棕泰迪熊
@@ -8124,25 +8124,25 @@ PROPITEM_TXT_101485,Star Sign Cloak Box,星座披風箱
 PROPITEM_TXT_101486,Select which Star Sign Cloak (All Stats +5) you want to receive!,選擇你想收到的星座披風 (全能力值 +5)！
 PROPITEM_TXT_101487,Low Star Sign Cloak Box,低階星座披風箱
 PROPITEM_TXT_101488,Select which Low Star Sign Cloak (All Stats +3) you want to receive!,選擇你想收到的低階星座披風 (全能力值 +3)！
-PROPITEM_TXT_101489,RPS Consumable Lucky Box,隨機消耗品幸運箱
+PROPITEM_TXT_101489,RPS Consumable Lucky Box,猜拳消耗品幸運箱
 PROPITEM_TXT_101490,This box contains a random consumable.,此箱子內含一個隨機消耗品。
-PROPITEM_TXT_101491,Upgraded RPS Consumable Lucky Box,隨機高級消耗品幸運箱
+PROPITEM_TXT_101491,Upgraded RPS Consumable Lucky Box,猜拳高級消耗品幸運箱
 PROPITEM_TXT_101492,This box contains a random premium consumable.,此箱子內含一個隨機高級消耗品。
-PROPITEM_TXT_101493,RPS Reward Box Lv 2,隨機消耗品獎勵箱 Lv 2
-PROPITEM_TXT_101494,This box contains many rewards including a Upgraded RPS Consumable Lucky Box.,此箱子內含許多獎勵，有隨機高級消耗品幸運箱。
-PROPITEM_TXT_101495,RPS Reward Box Lv 3,隨機消耗品獎勵箱 Lv 3
+PROPITEM_TXT_101493,RPS Reward Box Lv 2,猜拳消耗品獎勵箱 Lv 2
+PROPITEM_TXT_101494,This box contains many rewards including a Upgraded RPS Consumable Lucky Box.,此箱子內含許多獎勵，有猜拳高級消耗品幸運箱。
+PROPITEM_TXT_101495,RPS Reward Box Lv 3,猜拳消耗品獎勵箱 Lv 3
 PROPITEM_TXT_101496,This box contains many rewards including a Vital Drink X or Refresher Hold and Upcut Stone.,此箱子內含許多獎勵，有無限活力多或無限魔力多和力量之石。
-PROPITEM_TXT_101498,RPS Reward Box Lv 4,隨機消耗品獎勵箱 Lv 4
+PROPITEM_TXT_101498,RPS Reward Box Lv 4,猜拳消耗品獎勵箱 Lv 4
 PROPITEM_TXT_101499,"This box contains many rewards including a Scroll of Sprint, a Scroll of Amplification ES and a Activition.",此箱子內含許多獎勵，有一個疾走卷軸、一個經驗值加成卷軸 ES 和無限技能卷軸。
-PROPITEM_TXT_101500,RPS Reward Box Lv 5,隨機消耗品獎勵箱 Lv 5
+PROPITEM_TXT_101500,RPS Reward Box Lv 5,猜拳消耗品獎勵箱 Lv 5
 PROPITEM_TXT_101501,This box contains many rewards including Scrolls of AProtect.,此箱子內含許多獎勵，有飾品防爆卷軸。
-PROPITEM_TXT_101502,RPS Reward Box Lv 6,隨機消耗品獎勵箱 Lv 6
+PROPITEM_TXT_101502,RPS Reward Box Lv 6,猜拳消耗品獎勵箱 Lv 6
 PROPITEM_TXT_101503,This box contains many rewards including Scrolls of SProtect.,此箱子內含許多獎勵，有精煉防爆卷軸。
-PROPITEM_TXT_101504,RPS Reward Box Lv 7,隨機消耗品獎勵箱 Lv 7
+PROPITEM_TXT_101504,RPS Reward Box Lv 7,猜拳消耗品獎勵箱 Lv 7
 PROPITEM_TXT_101505,This box contains many rewards including Limited Packages 300.,此箱子內含許多獎勵，有限量禮包 300。
-PROPITEM_TXT_101506,RPS Reward Box Lv 8,隨機消耗品獎勵箱 Lv 8
+PROPITEM_TXT_101506,RPS Reward Box Lv 8,猜拳消耗品獎勵箱 Lv 8
 PROPITEM_TXT_101507,This box contains many rewards including a Low Star Sign Cloak Box.,此箱子內含許多獎勵，有一個低階星座披風箱。
-PROPITEM_TXT_101508,RPS Reward Box Lv 9,隨機消耗品獎勵箱 Lv 9
+PROPITEM_TXT_101508,RPS Reward Box Lv 9,猜拳消耗品獎勵箱 Lv 9
 PROPITEM_TXT_101509,This box contains many rewards including a Star Sign Cloak Box.,此箱子內含許多獎勵，有一個星座披風箱。
 PROPITEM_TXT_010396,Chef Set (M),料理師套裝 (男)
 PROPITEM_TXT_010397,Box that contains Chef Set (M),包含料理師套裝 (男) 的箱子
@@ -8160,7 +8160,7 @@ PROPITEM_TXT_101514,Flask Box,強效藥水箱
 PROPITEM_TXT_101515,Select which Flask you want to receive!,選擇你想獲得的強效藥水！
 PROPITEM_TXT_101516,Scroll of Transmutation,蛻變卷軸
 PROPITEM_TXT_101517,This scroll permanently destroys an item and adds its appearance to your wardrobe.,此卷軸會永久破壞一件物品並將其外觀添加到你的衣櫥中。
-PROPITEM_TXT_015523,Revert Transmutation Scroll,外觀復原咒文書
+PROPITEM_TXT_015523,Revert Transmutation Scroll,外觀復原卷軸
 PROPITEM_TXT_015524,A mystical scroll that will undo the effects of an Item Transmutation. Click on this scroll and use it on a transmuted item to return it to its original look.,一個神秘的卷軸，可以解除物品外觀轉換的效果。點選此卷軸並用於已轉換外觀的物品，即可恢復原始外觀。
 PROPITEM_TXT_101518,Blue Gummy Bear,藍莓軟糖熊
 PROPITEM_TXT_101519,Brown Gummy Bear,焦糖軟糖熊
@@ -8697,13 +8697,13 @@ PROPITEM_TXT_102025,"A package containing 25 Scroll of SProtect, 25 Scroll of We
 PROPITEM_TXT_102026,Thanksgiving Smelting Scroll Package B,感恩節精煉卷軸禮包 B
 PROPITEM_TXT_102027,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Soccer Costume Box. All items are also linked.",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個足球服裝箱。所有物品皆為綁定。
 PROPITEM_TXT_102028,Red Turkey,紅火雞
-PROPITEM_TXT_102029,"This roasted turkey provides +50% Exp and +30 STR for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Tiger nor Flask of the Tiger.",這隻烤火雞提供 +50% 經驗值和 +30 STR，持續 1 小時。不能與經驗值加成卷軸 ES、力量藥水或強效力量藥水疊加。
+PROPITEM_TXT_102029,"This roasted turkey provides +50% Exp and +30 STR for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Tiger nor Flask of the Tiger.",這隻烤火雞提供經驗值 +50% 和力量 +30，持續 1 小時。不能與經驗值加成卷軸 ES、力量藥水或強效力量藥水疊加。
 PROPITEM_TXT_102030,Green Turkey,綠火雞
-PROPITEM_TXT_102031,"This roasted turkey provides +50% Exp and +30 DEX for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Rabbit nor Flask of the Rabbit.",這隻烤火雞提供 +50% 經驗值和 +30 DEX，持續 1 小時。不能與經驗值加成卷軸 ES、敏捷藥水或強效敏捷藥水疊加。
+PROPITEM_TXT_102031,"This roasted turkey provides +50% Exp and +30 DEX for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Rabbit nor Flask of the Rabbit.",這隻烤火雞提供經驗值 +50% 和敏捷 +30，持續 1 小時。不能與經驗值加成卷軸 ES、敏捷藥水或強效敏捷藥水疊加。
 PROPITEM_TXT_102032,Blue Turkey,藍火雞
-PROPITEM_TXT_102033,"This roasted turkey provides +50% Exp and +30 INT for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Fox nor Flask of the Fox.",這隻烤火雞提供 +50% 經驗值和 +30 INT，持續 1 小時。不能與經驗值加成卷軸 ES、智力藥水或強效智力藥水疊加。
+PROPITEM_TXT_102033,"This roasted turkey provides +50% Exp and +30 INT for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Fox nor Flask of the Fox.",這隻烤火雞提供經驗值 +50% 和智力 +30，持續 1 小時。不能與經驗值加成卷軸 ES、智力藥水或強效智力藥水疊加。
 PROPITEM_TXT_102034,Yellow Turkey,黃火雞
-PROPITEM_TXT_102035,"This roasted turkey provides +50% Exp and +30 STA for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Lion nor Flask of the Lion.",這隻烤火雞提供 +50% 經驗值和 +30 STA，持續 1 小時。不能與經驗值加成卷軸 ES、體力藥水或強效體力藥水疊加。
+PROPITEM_TXT_102035,"This roasted turkey provides +50% Exp and +30 STA for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Lion nor Flask of the Lion.",這隻烤火雞提供經驗值 +50% 和體力 +30，持續 1 小時。不能與經驗值加成卷軸 ES、體力藥水或強效體力藥水疊加。
 PROPITEM_TXT_102066,Purple Yukata Set,紫色浴衣套裝
 PROPITEM_TXT_102068,Purple Yukata Hat (M),紫色浴衣帽 (男)
 PROPITEM_TXT_102069,Purple Yukata Suit (M),紫色浴衣衣服 (男)
@@ -8866,7 +8866,7 @@ PROPITEM_TXT_009634,Harpy Feather,神鷹羽毛
 PROPITEM_TXT_009635,Quest item that drops from Harpy's,神鷹掉落的任務物品
 PROPITEM_TXT_009636,Gullah Mud,原野之靈泥土
 PROPITEM_TXT_009637,Quest item that drops from Gullah's,原野之靈掉落的任務物品
-PROPITEM_TXT_009638,Snake Tongue,貪慾舌頭
+PROPITEM_TXT_009638,Snake Tongue,蛇舌
 PROPITEM_TXT_009639,Quest item that drops from Abraxas,飛蛾掉落的任務物品
 PROPITEM_TXT_009640,Hague Nail,女巫指甲
 PROPITEM_TXT_009641,Quest item that drops from Hague's,女巫掉落的任務物品
@@ -8890,12 +8890,12 @@ PROPITEM_TXT_102177,Santa's baker made it especially for him.,聖誕老人的麵
 PROPITEM_TXT_102178,Christmas Gacha Box,聖誕轉蛋箱
 PROPITEM_TXT_102179,A reward found during Christmas Event!,在聖誕節活動中找到的獎勵！
 PROPITEM_TXT_102180,Christmas Costume Box,聖誕服裝箱
-PROPITEM_TXT_102181,Giant Thief Santa Reward Box (Rank S),聖誕小偷獎勵箱 (等級 S)
-PROPITEM_TXT_102182,Giant Thief Santa Reward Box (Rank A),聖誕小偷獎勵箱 (等級 A)
-PROPITEM_TXT_102183,Giant Thief Santa Reward Box (Rank B),聖誕小偷獎勵箱 (等級 B)
-PROPITEM_TXT_102184,Giant Thief Santa Reward Box (Rank C),聖誕小偷獎勵箱 (等級 C)
-PROPITEM_TXT_102185,Giant Thief Santa Reward Box (Rank D),聖誕小偷獎勵箱 (等級 D)
-PROPITEM_TXT_102186,Giant Thief Santa Reward Box (Rank E),聖誕小偷獎勵箱 (等級 E)
+PROPITEM_TXT_102181,Giant Thief Santa Reward Box (Rank S),聖誕小偷獎勵箱 (S 級)
+PROPITEM_TXT_102182,Giant Thief Santa Reward Box (Rank A),聖誕小偷獎勵箱 (A 級)
+PROPITEM_TXT_102183,Giant Thief Santa Reward Box (Rank B),聖誕小偷獎勵箱 (B 級)
+PROPITEM_TXT_102184,Giant Thief Santa Reward Box (Rank C),聖誕小偷獎勵箱 (C 級)
+PROPITEM_TXT_102185,Giant Thief Santa Reward Box (Rank D),聖誕小偷獎勵箱 (D 級)
+PROPITEM_TXT_102186,Giant Thief Santa Reward Box (Rank E),聖誕小偷獎勵箱 (E 級)
 PROPITEM_TXT_102187,A special reward for Giant Thief Santa participants. Congratulations!,給參與聖誕小偷活動者的特別獎勵。恭喜！
 PROPITEM_TXT_102192,Snow ball,雪球
 PROPITEM_TXT_102193,"Snowball collected from the ground, of course.. For the polar bear quest!",當然是從地上收集的雪球……為了北極熊任務！
@@ -9036,12 +9036,12 @@ PROPITEM_TXT_200140,Elixir Box,藥水箱
 PROPITEM_TXT_200141,Select which Elixir you want to receive!,選擇你想獲得的藥水！
 PROPITEM_TXT_200142,Cracker Box,煙火箱
 PROPITEM_TXT_200143,Select which Cracker you want to receive!,選擇你想獲得的煙火！
-PROPITEM_TXT_200144,Gold Lucky Box,黃金幸運箱
-PROPITEM_TXT_200145,"Contains several useful items for the average adventurer including Scrolls of Amplification ES, Upcut Stones and Vital Drink X or Refresher Hold select box.",包含幾個對普通冒險家有用的物品，包括經驗值加成卷軸 ES、力量之石和無限活力多或無限魔力多選擇箱。
+PROPITEM_TXT_200144,Gold Lucky Box,金色幸運箱
+PROPITEM_TXT_200145,"Contains several useful items for the average adventurer including Scrolls of Amplification ES, Upcut Stones and Vital Drink X or Refresher Hold select box.",包含幾個對普通冒險者有用的物品，包括經驗值加成卷軸 ES、力量之石和無限活力多或無限魔力多選擇箱。
 PROPITEM_TXT_200146,Silver Lucky Box,銀色幸運箱
-PROPITEM_TXT_200147,"Contains several useful items for the average adventurer including Scrolls of Amplification ES, Flask box and Vital Drink X or Refresher Hold select box.",包含幾個對普通冒險家有用的物品，包括經驗值加成卷軸 ES、強效藥水箱和無限活力多或無限魔力多選擇箱。
+PROPITEM_TXT_200147,"Contains several useful items for the average adventurer including Scrolls of Amplification ES, Flask box and Vital Drink X or Refresher Hold select box.",包含幾個對普通冒險者有用的物品，包括經驗值加成卷軸 ES、強效藥水箱和無限活力多或無限魔力多選擇箱。
 PROPITEM_TXT_200148,Bronze Lucky Box,銅色幸運箱
-PROPITEM_TXT_200149,"Contains several useful items for the average adventurer including Bull Hamstern, Elixir box and Scrolls of Velocity.",包含一些對普通冒險家有用的物品，包括飛鼠肉、藥水箱和迅捷卷軸。
+PROPITEM_TXT_200149,"Contains several useful items for the average adventurer including Bull Hamstern, Elixir box and Scrolls of Velocity.",包含一些對普通冒險者有用的物品，包括飛鼠肉、藥水箱和迅捷卷軸。
 PROPITEM_TXT_200150,$250 Golden Ticket,$250 的黃金門票
 PROPITEM_TXT_200151,Congratulations! Winning this item will earn you a real $250.00 gift card at the end of the Lottery Wheel event!,恭喜！獲得此物品後，你將在樂透轉盤活動結束時收到一張面額 250 美元的實體禮物卡！
 PROPITEM_TXT_200152,Lottery Coin,樂透幣
@@ -9266,7 +9266,7 @@ PROPITEM_TXT_400390,Quest Item: The fang of a mighty Bearnerky. Only seasoned he
 PROPITEM_TXT_400391,Muffrin Bucket,麻普桶
 PROPITEM_TXT_400392,"Quest Item: Muffrins carry these around to store their food, and use as a blunt weapon against their foes.",[任務道具] 麻普隨身攜帶這些東西來儲存食物，並用作對付敵人的鈍器。
 PROPITEM_TXT_400393,Smelted Steel,冶煉鋼
-PROPITEM_TXT_400394,Quest Item: Steel smelted by an expert craftsman. Can be used to craft basic armor and weapons for adventurers.,[任務道具] 專家工匠冶煉的鋼鐵。可用於為冒險家製作基本的盔甲和武器。
+PROPITEM_TXT_400394,Quest Item: Steel smelted by an expert craftsman. Can be used to craft basic armor and weapons for adventurers.,[任務道具] 專家工匠冶煉的鋼鐵。可用於為冒險者製作基本的盔甲和武器。
 PROPITEM_TXT_400395,Vial of Purple Mist,紫霧瓶
 PROPITEM_TXT_400396,Quest Item: A vial of swirling purple mist. The mist seems to be connected to Purple Magic.,[任務道具] 一瓶旋轉的紫色霧氣。那霧氣似乎與紫色魔法相連。
 PROPITEM_TXT_400397,Purple Essence,紫色精華
@@ -9787,7 +9787,7 @@ PROPITEM_TXT_230121,Scroll of Name Color (Blue),名稱顏色卷軸 (藍色)
 PROPITEM_TXT_230122,Scroll of Name Color (Beige),名稱顏色卷軸 (米色)
 PROPITEM_TXT_230123,Scroll of Name Color (Orange),名稱顏色卷軸 (橙色)
 PROPITEM_TXT_230124,Scroll of Name Color (Pink),名稱顏色卷軸 (粉色)
-PROPITEM_TXT_230125,Scroll of Name Color (Light Red),名稱顏色卷軸 (淡紅色)
+PROPITEM_TXT_230125,Scroll of Name Color (Light Red),名稱顏色卷軸 (淺紅色)
 PROPITEM_TXT_230126,Scroll of Name Color (Red),名稱顏色卷軸 (紅色)
 PROPITEM_TXT_230127,Scroll of Name Color (Green),名稱顏色卷軸 (綠色)
 PROPITEM_TXT_230128,Crystal Demon Lord Head,晶獄魔皇頭
@@ -9965,7 +9965,7 @@ PROPITEM_TXT_110385,Light Modern Sportswear Suit (F),摩登運動淺色服裝 (�
 PROPITEM_TXT_110386,Light Modern Sportswear Shoes (F),摩登運動淺色鞋子 (女)
 PROPITEM_TXT_110387,Modern Sportswear 2% Light Set (F),摩登運動 2% 淺色套裝 (女)
 PROPITEM_TXT_110388,The 2% Light Modern Sportswear set for female characters.,女角色使用的摩登運動 2% 淺色套裝。
-PROPITEM_TXT_110389,Modern Sportswear Lucky Box,摩登運動服裝幸運箱
+PROPITEM_TXT_110389,Modern Sportswear Lucky Box,摩登運動幸運箱
 PROPITEM_TXT_110390,This box contains a Modern Sportswear Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的摩登運動套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_110391,Pink Future Robot,粉光未來機器人
 PROPITEM_TXT_110392,You finally found a cute robot friend! Ask it whatever you want!,你終於找到一個可愛機器人朋友了！你想問什麼就問什麼吧！
@@ -10079,7 +10079,7 @@ PROPITEM_TXT_110495,Forsythia Lunch Box,連翹便當盒
 PROPITEM_TXT_110496,"A package containing 1x Scroll of Amplification ES, 5x Flask box and 1x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 經驗值加成卷軸 ES、5x 強效藥水箱與 1x 無限活力多或無限魔力多。所有物品皆為綁定。
 PROPITEM_TXT_110497,Tulip Lunch Box,鬱金香便當盒
 PROPITEM_TXT_110498,"A package containing 2x Bull Hamstern, 3x Elixir box and 2x Scroll of Velocity. All items are also linked.",禮包內含 2x 飛鼠肉、3x 藥水箱與 2x 迅捷卷軸。所有物品皆為綁定。
-PROPITEM_TXT_110499,Effect Select Box,效果選擇箱
+PROPITEM_TXT_110499,Effect Select Box,特效選擇箱
 PROPITEM_TXT_110500,Select which Effect you want to receive! Last for 10 minutes. Effect time is stackable!,選擇你想要接收的效果！持續 10 分鐘。效果時間可疊加！
 PROPITEM_TXT_110501,Demon Effect (10 Minutes),惡魔效果 (10 分鐘)
 PROPITEM_TXT_110502,A mystical Demon aura will appear on your character. Lasts 10 minutes. It can be accumulated to increase its duration.,你的角色身上將會出現神秘的惡魔光環。持續 10 分鐘。可以累積增加持續時間。
@@ -10228,7 +10228,7 @@ PROPITEM_TXT_110650,Collection Reward Box C Description,收藏獎勵箱 C 說明
 PROPITEM_TXT_110651,Collection Reward Box D,收藏獎勵箱 D
 PROPITEM_TXT_110652,Collection Reward Box D Description,收藏獎勵箱 D 說明
 PROPITEM_TXT_110653,Exp Lock,經驗值鎖定卷軸
-PROPITEM_TXT_110654,Provides unlimited Exp Lock gauge.,提供無限的經驗值鎖定量表。
+PROPITEM_TXT_110654,Provides unlimited Exp Lock gauge.,提供無限的經驗值鎖定計量表。
 PROPITEM_TXT_110661,Easter Magic 10% Blue Set,復活節魔法 10% 藍色套裝
 PROPITEM_TXT_110662,Blue Easter Magic Hat (M),復活節魔法藍色帽子 (男)
 PROPITEM_TXT_110663,Blue Easter Magic Suit (M),復活節魔法藍色服裝 (男)
@@ -10349,16 +10349,16 @@ PROPITEM_TXT_110657,Blue Pill Package,藍色藥丸禮包
 PROPITEM_TXT_110658,Open this package to receive 10x Blue Pills!,打開此禮包即可收到 10x 藍色藥丸！
 PROPITEM_TXT_110659,Yellow Pill Package,黃色藥丸禮包
 PROPITEM_TXT_110660,Open this package to receive 10x Yellow Pills!,打開此禮包即可收到 10x 黃色藥丸！
-PROPITEM_TXT_110777,Used to craft level 60 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 60 級傳說武器。
-PROPITEM_TXT_110778,Used to craft level 75 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 75 級傳說武器。
-PROPITEM_TXT_110779,Used to craft level 90 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 90 級傳說武器。
-PROPITEM_TXT_110780,Used to craft level 105 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 105 級傳說武器。
-PROPITEM_TXT_110781,Used to craft level 120 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 120 級傳說武器。
+PROPITEM_TXT_110777,Used to craft level 60 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 60 級傳說武器。
+PROPITEM_TXT_110778,Used to craft level 75 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 75 級傳說武器。
+PROPITEM_TXT_110779,Used to craft level 90 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 90 級傳說武器。
+PROPITEM_TXT_110780,Used to craft level 105 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 105 級傳說武器。
+PROPITEM_TXT_110781,Used to craft level 120 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 120 級傳說武器。
 PROPITEM_TXT_110782,Used in various gear upgrades. Found by harvesting Guru Catchers.,用於各種裝備精煉。透過收成鈷礫礦獸發現。
 PROPITEM_TXT_110783,Used in various gear upgrades. Found by harvesting Krasec Catchers.,用於各種裝備精煉。透過收成石花礦獸發現。
 PROPITEM_TXT_110784,Used in various gear upgrades. Found by harvesting Erons Catchers.,用於各種裝備精煉。透過收成艾磷斯礦獸發現。
 PROPITEM_TXT_110785,Used in various gear upgrades. Found by harvesting Mine Catchers.,用於各種裝備精煉。透過收成天然礦獸發現。
-PROPITEM_TXT_110786,GM Box,GM 管理員禮盒
+PROPITEM_TXT_110786,GM Box,GM 箱
 PROPITEM_TXT_110787,"Contains 1x GM Scroll, 1x RM +10 Set, 1x +10 Bloody Stick, 1x +20 Jewelry Set and 1x White Wings of the Divine Prophet.",包含 1x GM 卷軸、1x RM +10 套裝、1x +10 血腥法棒、1x +20 首飾套裝和 1x 預言者之翼 (白色)。
 PROPITEM_TXT_110788,GM Bloody Set (M),GM 噬血套裝 (男)
 PROPITEM_TXT_110789,GM Bloody Set (F),GM 噬血套裝 (女)
@@ -10495,16 +10495,16 @@ PROPITEM_TXT_120796,These wings have all four eyes on you.,這些翅膀的四隻
 PROPITEM_TXT_120797,Experience the enchanting beauty of these wings that blend the cool tones of blue with the rich hues of purple.,體驗這些翅膀的迷人之美，它們將藍色的冷色調與紫色的豐富色調融為一體。
 PROPITEM_TXT_120798,"This bike will never be ""two tired"" to take you around Madrigal!",這輛自行車帶你逛瑪德利賈永遠不會「二累」！
 PROPITEM_TXT_120799,One-seater. Good for lone wolves.,單座，適合獨狼。
-PROPITEM_TXT_120800,Green Bike is the ultimate ride for the eco-conscious adventurer!,綠色自行車是有環保意識的冒險家的終極坐騎！
+PROPITEM_TXT_120800,Green Bike is the ultimate ride for the eco-conscious adventurer!,綠色自行車是有環保意識的冒險者的終極坐騎！
 PROPITEM_TXT_120801,The funkiest bike in Madrigal.,瑪德利賈最時髦的自行車。
-PROPITEM_TXT_120802,"The ""Hot Rod from Hell."" This mount was made from the fires of Volkane Dungeon.",「來自地獄的改裝車」。這輛坐騎是由熔岩祕境副本的火焰製成的。
+PROPITEM_TXT_120802,"The ""Hot Rod from Hell."" This mount was made from the fires of Volkane Dungeon.",「來自地獄的改裝車」。這輛坐騎是由熔岩秘境副本的火焰製成的。
 PROPITEM_TXT_120803,White Bike is a stunning masterpiece of minimalist design that exudes elegance and simplicity.,白色自行車是極簡主義設計的令人驚嘆的傑作，散發著優雅和簡約的氣息。
 PROPITEM_TXT_120804,"YELLO! Apparently, some bike puns are becoming too tire-some!",耶！顯然，一些自行車雙關語變得令人厭倦！
-PROPITEM_TXT_120805,Statted Glasses (Black) (7 Days),靜電眼鏡 (黑色) (7 天)
+PROPITEM_TXT_120805,Statted Glasses (Black) (7 Days),附屬性眼鏡 (黑色) (7 天)
 PROPITEM_TXT_120806,Select which Statted Glasses (Black) you would like to receive (7 Days)!,選擇你想要收到的附屬性眼鏡 (黑色) (7 天)！
-PROPITEM_TXT_120807,Attack Statted Hipster Glasses (Black),攻擊數值的時髦眼鏡 (黑色)
-PROPITEM_TXT_120808,Magic Power Statted Hipster Glasses (Black),魔法力量數值時尚眼鏡 (黑色)
-PROPITEM_TXT_120809,HP/MP Statted Hipster Glasses (Black),生命/魔力數值時尚眼鏡 (黑色)
+PROPITEM_TXT_120807,Attack Statted Hipster Glasses (Black),攻擊數值時髦眼鏡 (黑色)
+PROPITEM_TXT_120808,Magic Power Statted Hipster Glasses (Black),魔法力量數值時髦眼鏡 (黑色)
+PROPITEM_TXT_120809,HP/MP Statted Hipster Glasses (Black),生命/魔力數值時髦眼鏡 (黑色)
 PROPITEM_TXT_120810,HP/MP Statted Cat Mask,生命/魔力數值貓面具
 PROPITEM_TXT_120811,HP/MP Statted Fox Mask,生命/魔力數值狐狸面具
 PROPITEM_TXT_120812,Pink Balloon 3h,粉色氣球 3 小時
@@ -10625,21 +10625,21 @@ PROPITEM_TXT_120926,FWC Cloak,FWC 披風
 PROPITEM_TXT_120927,The Legendary FWC Cloak!,FWC 傳奇披風！
 PROPITEM_TXT_300001,Flyff World Championship,Flyff 世界錦標賽
 PROPITEM_TXT_300002,Check the Flyff Universe website for more information! Note: Monster Exp+100% is effective starting Level 30.,請查看 Flyff Universe 網站以了解更多資訊！註：怪物經驗值 +100% 從 30 級開始生效。
-PROPITEM_TXT_300003,Adventurer's Fortune Elixir (1 Hour),冒險家的財富藥水 (1 小時)
-PROPITEM_TXT_300004,Adventurer's Fortune Elixir (3 Hours),冒險家的財富藥水 (3 小時)
-PROPITEM_TXT_300005,Adventurer's Fortune Elixir (6 Hours),冒險家的財富藥水 (6 小時)
+PROPITEM_TXT_300003,Adventurer's Fortune Elixir (1 Hour),冒險者的財富藥水 (1 小時)
+PROPITEM_TXT_300004,Adventurer's Fortune Elixir (3 Hours),冒險者的財富藥水 (3 小時)
+PROPITEM_TXT_300005,Adventurer's Fortune Elixir (6 Hours),冒險者的財富藥水 (6 小時)
 PROPITEM_TXT_300006,Champion's Bounty Elixir (1 Hour),冠軍賞金藥水 (1 小時)
 PROPITEM_TXT_300007,Champion's Bounty Elixir (3 Hours),冠軍賞金藥水 (3 小時)
 PROPITEM_TXT_300008,Champion's Bounty Elixir (6 Hours),冠軍賞金藥水 (6 小時)
-PROPITEM_TXT_300009,Adventurer's Fortune Flask (3 Days),冒險家的財富強效藥水瓶 (3 天)
+PROPITEM_TXT_300009,Adventurer's Fortune Flask (3 Days),冒險者的財富強效藥水瓶 (3 天)
 PROPITEM_TXT_300010,Champion's Bounty Flask (3 Days),冠軍賞金強效藥水瓶 (3 天)
-PROPITEM_TXT_300011,Adventurer's Fortune Flask (7 Days),冒險家的財富強效藥水瓶 (7 天)
+PROPITEM_TXT_300011,Adventurer's Fortune Flask (7 Days),冒險者的財富強效藥水瓶 (7 天)
 PROPITEM_TXT_300012,Champion's Bounty Flask (7 Days),冠軍賞金強效藥水瓶 (7 天)
-PROPITEM_TXT_300013,Adventurer's Fortune Flask (15 Days),冒險家的財富強效藥水瓶 (15 天)
+PROPITEM_TXT_300013,Adventurer's Fortune Flask (15 Days),冒險者的財富強效藥水瓶 (15 天)
 PROPITEM_TXT_300014,Champion's Bounty Flask (15 Days),冠軍賞金強效藥水瓶 (15 天)
-PROPITEM_TXT_300015,Adventurer's Fortune Flask (30 Days),冒險家的財富強效藥水瓶 (30 天)
+PROPITEM_TXT_300015,Adventurer's Fortune Flask (30 Days),冒險者的財富強效藥水瓶 (30 天)
 PROPITEM_TXT_300016,Champion's Bounty Flask (30 Days),冠軍賞金強效藥水瓶 (30 天)
-PROPITEM_TXT_300017,This powerful buff is only available on the Flyff World Championship server. You cannot use it at the same time as another Adventurer's Fortune or Champion's Bounty buff.,這個強大的增益僅在 Flyff 世界錦標賽伺服器上可用。不能與其他冒險家的財富或冠軍賞金增益同時使用。
+PROPITEM_TXT_300017,This powerful buff is only available on the Flyff World Championship server. You cannot use it at the same time as another Adventurer's Fortune or Champion's Bounty buff.,這個強大的增益僅在 Flyff 世界錦標賽伺服器上可用。不能與其他冒險者的財富或冠軍賞金增益同時使用。
 PROPITEM_TXT_300018,Warbringer's Ring,戰爭使者戒指
 PROPITEM_TXT_300019,Increases STR. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加力量。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
 PROPITEM_TXT_300020,Sentinel's Ring,哨兵戒指
@@ -10666,26 +10666,26 @@ PROPITEM_TXT_300040,Hawkeye's Earring,鷹眼耳環
 PROPITEM_TXT_300041,Increases Attack Power. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加攻擊力。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
 PROPITEM_TXT_300042,FWC Jewel Piece,FWC 首飾碎片
 PROPITEM_TXT_300043,You can exchange these pieces to FWC Jewelry at [FWC Manager] Ava.,你可以在 [FWC 管理員] 艾娃處將這些碎片兌換成 FWC 首飾。
-PROPITEM_TXT_300045,Magic Power Statted Glasses (Black),魔法眼鏡 (黑色)
-PROPITEM_TXT_300046,Attack Statted Glasses (Black),攻擊眼鏡 (黑色)
-PROPITEM_TXT_300047,Defense Statted Glasses (Black),防禦眼鏡 (黑色)
-PROPITEM_TXT_300048,Healing Statted Glasses (Black),治療眼鏡 (黑色)
-PROPITEM_TXT_300049,Defense Statted Hipster Glasses (Black),防禦時髦眼鏡 (黑色)
-PROPITEM_TXT_300050,Healing Statted Hipster Glasses (Black),治療時髦眼鏡 (黑色)
-PROPITEM_TXT_300051,Statted Hipster Glasses (Black) (7 Days),時髦眼鏡 (黑色) (7 天)
+PROPITEM_TXT_300045,Magic Power Statted Glasses (Black),魔法力量數值眼鏡 (黑色)
+PROPITEM_TXT_300046,Attack Statted Glasses (Black),攻擊數值眼鏡 (黑色)
+PROPITEM_TXT_300047,Defense Statted Glasses (Black),防禦數值眼鏡 (黑色)
+PROPITEM_TXT_300048,Healing Statted Glasses (Black),治療數值眼鏡 (黑色)
+PROPITEM_TXT_300049,Defense Statted Hipster Glasses (Black),防禦數值時髦眼鏡 (黑色)
+PROPITEM_TXT_300050,Healing Statted Hipster Glasses (Black),治療數值時髦眼鏡 (黑色)
+PROPITEM_TXT_300051,Statted Hipster Glasses (Black) (7 Days),附屬性時髦眼鏡 (黑色) (7 天)
 PROPITEM_TXT_300052,Select which Statted Hipster Glasses (Black) you would like to receive (7 Days)!,選擇你想要收到的附屬性時髦眼鏡 (黑色) (7 天)！
-PROPITEM_TXT_300053,Statted Cat Mask (7 Days),有數值的貓面具 (7 天)
+PROPITEM_TXT_300053,Statted Cat Mask (7 Days),附屬性貓面具 (7 天)
 PROPITEM_TXT_300054,Select which Statted Cat Mask you would like to receive (7 Days)!,選擇你想要收到的附屬性貓面具 (7 天)！
-PROPITEM_TXT_300055,Statted Fox Mask (7 Days),有數值的狐狸面具 (7 天)
+PROPITEM_TXT_300055,Statted Fox Mask (7 Days),附屬性狐狸面具 (7 天)
 PROPITEM_TXT_300056,Select which Statted Fox Mask you would like to receive (7 Days)!,選擇你想要收到的附屬性狐狸面具 (7 天)！
-PROPITEM_TXT_300057,Magic Power Statted Cat Mask,魔法貓面具
-PROPITEM_TXT_300058,Attack Statted Cat Mask,攻擊貓面具
-PROPITEM_TXT_300059,Defense Statted Cat Mask,防禦貓面具
-PROPITEM_TXT_300060,Healing Statted Cat Mask,治療貓面具
-PROPITEM_TXT_300061,Magic Power Statted Fox Mask,魔法狐狸面具
-PROPITEM_TXT_300062,Attack Statted Fox Mask,攻擊狐狸面具
-PROPITEM_TXT_300063,Defense Statted Fox Mask,防禦狐狸面具
-PROPITEM_TXT_300064,Healing Statted Fox Mask,治療狐狸面具
+PROPITEM_TXT_300057,Magic Power Statted Cat Mask,魔法力量數值貓面具
+PROPITEM_TXT_300058,Attack Statted Cat Mask,攻擊數值貓面具
+PROPITEM_TXT_300059,Defense Statted Cat Mask,防禦數值貓面具
+PROPITEM_TXT_300060,Healing Statted Cat Mask,治療數值貓面具
+PROPITEM_TXT_300061,Magic Power Statted Fox Mask,魔法力量數值狐狸面具
+PROPITEM_TXT_300062,Attack Statted Fox Mask,攻擊數值狐狸面具
+PROPITEM_TXT_300063,Defense Statted Fox Mask,防禦數值狐狸面具
+PROPITEM_TXT_300064,Healing Statted Fox Mask,治療數值狐狸面具
 PROPITEM_TXT_300065,Bloodthirsty Iren Wings,嗜血刀尾蚊之翼
 PROPITEM_TXT_300066,Adorned Bloodthirsty Iren Wings,裝飾的嗜血刀尾蚊之翼
 PROPITEM_TXT_300067,Corrupted Bloodthirsty Iren Wings,腐化的嗜血刀尾蚊之翼
@@ -11099,9 +11099,9 @@ PROPITEM_TXT_121294,Music Festival Consumable Package,音樂節消耗品禮包
 PROPITEM_TXT_121295,"A package containing 10x Upcut Stone, 10x Vital Drink X or Refresher Hold, 5x Scroll of Amplification ES and 10x Scroll of Return. All items are also linked.",禮包內含 10x 力量之石、10x 無限活力多或無限魔力多、5x 經驗值加成卷軸 ES 與 10x 回程卷軸。所有物品皆為綁定。
 PROPITEM_TXT_121296,Music Festival Smelting Scroll Package,音樂節精煉卷軸禮包
 PROPITEM_TXT_121297,"A package containing 20x Scroll of GProtect, 15x Scroll of SProtect and 30x Scroll of AProtect. All items are also linked.",禮包內含 20x 穿洞防爆卷軸、15x 精煉防爆卷軸與 30x 飾品防爆卷軸。所有物品皆為綁定。
-PROPITEM_TXT_121298,Silver Idol Mike,銀偶像麥克
-PROPITEM_TXT_121299,Blue Idol Mike,藍偶像麥克
-PROPITEM_TXT_121300,Pink Idol Mike,粉紅偶像麥克
+PROPITEM_TXT_121298,Silver Idol Mike,銀色偶像麥克風
+PROPITEM_TXT_121299,Blue Idol Mike,藍色偶像麥克風
+PROPITEM_TXT_121300,Pink Idol Mike,粉色偶像麥克風
 PROPITEM_TXT_121301,Idol 10% Brown Set,偶像 10% 棕色套裝
 PROPITEM_TXT_121302,Idol Brown Hat (M),偶像棕色帽子 (男)
 PROPITEM_TXT_121303,Idol Brown Suit (M),偶像棕色服裝 (男)
@@ -11425,76 +11425,76 @@ PROPITEM_TXT_121588,AI Casual Dark Suit (F),人工智慧休閒深色服裝 (女)
 PROPITEM_TXT_121589,AI Casual Dark Shoes (F),人工智慧休閒深色鞋子 (女)
 PROPITEM_TXT_121590,AI Casual 2% Dark Set (F),人工智慧休閒 2% 深色套裝 (女)
 PROPITEM_TXT_121591,The AI Casual 2% Dark Set for female characters.,女角色使用的人工智慧休閒 2% 深色套裝。
-PROPITEM_TXT_121592,AI Yukata 10% Pink Set,AI 浴衣 10% 粉色套裝
-PROPITEM_TXT_121593,AI Yukata Pink Hat (M),AI 浴衣粉色帽子 (男)
-PROPITEM_TXT_121594,AI Yukata Pink Suit (M),AI 浴衣粉色服裝 (男)
-PROPITEM_TXT_121595,AI Yukata Pink Shoes (M),AI 浴衣粉色鞋子 (男)
-PROPITEM_TXT_121596,AI Yukata 10% Pink Set (M),AI 浴衣 10% 粉色套裝 (男)
-PROPITEM_TXT_121597,The AI Yukata 10% Pink Set for male characters.,男角色使用的 AI 浴衣 10% 粉色套裝。
-PROPITEM_TXT_121598,AI Yukata Pink Hat (F),AI 浴衣粉色帽子 (女)
-PROPITEM_TXT_121599,AI Yukata Pink Suit (F),AI 浴衣粉色服裝 (女)
-PROPITEM_TXT_121600,AI Yukata Pink Shoes (F),AI 浴衣粉色鞋子 (女)
-PROPITEM_TXT_121601,AI Yukata 10% Pink Set (F),AI 浴衣 10% 粉色套裝 (女)
-PROPITEM_TXT_121602,The AI Yukata 10% Pink Set for female characters.,女角色使用的 AI 浴衣 10% 粉色套裝。
-PROPITEM_TXT_121603,AI Yukata 8% Light Set,AI 浴衣 8% 淺色套裝
-PROPITEM_TXT_121604,AI Yukata Light Hat (M),AI 浴衣淺色帽子 (男)
-PROPITEM_TXT_121605,AI Yukata Light Suit (M),AI 浴衣淺色服裝 (男)
-PROPITEM_TXT_121606,AI Yukata Light Shoes (M),AI 浴衣淺色鞋子 (男)
-PROPITEM_TXT_121607,AI Yukata 8% Light Set (M),AI 浴衣 8% 淺色套裝 (男)
-PROPITEM_TXT_121608,The AI Yukata 8% Light Set for male characters.,男角色使用的 AI 浴衣 8% 淺色套裝。
-PROPITEM_TXT_121609,AI Yukata Light Hat (F),AI 浴衣淺色帽子 (女)
-PROPITEM_TXT_121610,AI Yukata Light Suit (F),AI 浴衣淺色服裝 (女)
-PROPITEM_TXT_121611,AI Yukata Light Shoes (F),AI 浴衣淺色鞋子 (女)
-PROPITEM_TXT_121612,AI Yukata 8% Light Set (F),AI 浴衣 8% 淺色套裝 (女)
-PROPITEM_TXT_121613,The AI Yukata 8% Light Set for female characters.,女角色使用的 AI 浴衣 8% 淺色套裝。
-PROPITEM_TXT_121614,AI Yukata 6% Dark Set,AI 浴衣 6% 深色套裝
-PROPITEM_TXT_121615,AI Yukata Dark Hat (M),AI 浴衣深色帽子 (男)
-PROPITEM_TXT_121616,AI Yukata Dark Suit (M),AI 浴衣深色服裝 (男)
-PROPITEM_TXT_121617,AI Yukata Dark Shoes (M),AI 浴衣深色鞋子 (男)
-PROPITEM_TXT_121618,AI Yukata 6% Dark Set (M),AI 浴衣 6% 深色套裝 (男)
-PROPITEM_TXT_121619,The AI Yukata 6% Dark Set for male characters.,男角色使用的 AI 浴衣 6% 深色套裝。
-PROPITEM_TXT_121620,AI Yukata Dark Hat (F),AI 浴衣深色帽子 (女)
-PROPITEM_TXT_121621,AI Yukata Dark Suit (F),AI 浴衣深色服裝 (女)
-PROPITEM_TXT_121622,AI Yukata Dark Shoes (F),AI 浴衣深色鞋子 (女)
-PROPITEM_TXT_121623,AI Yukata 6% Dark Set (F),AI 浴衣 6% 深色套裝 (女)
-PROPITEM_TXT_121624,The AI Yukata 6% Dark Set for female characters.,女角色使用的 AI 浴衣 6% 深色套裝。
-PROPITEM_TXT_121625,AI Yukata 4% White Set,AI 浴衣 4% 白色套裝
-PROPITEM_TXT_121626,AI Yukata White Hat (M),AI 浴衣白色帽子 (男)
-PROPITEM_TXT_121627,AI Yukata White Suit (M),AI 浴衣白色服裝 (男)
-PROPITEM_TXT_121628,AI Yukata White Shoes (M),AI 浴衣白色鞋子 (男)
-PROPITEM_TXT_121629,AI Yukata 4% White Set (M),AI 浴衣 4% 白色套裝 (男)
-PROPITEM_TXT_121630,The AI Yukata 4% White Set for male characters.,男角色使用的 AI 浴衣 4% 白色套裝。
-PROPITEM_TXT_121631,AI Yukata White Hat (F),AI 浴衣白色帽子 (女)
-PROPITEM_TXT_121632,AI Yukata White Suit (F),AI 浴衣白色服裝 (女)
-PROPITEM_TXT_121633,AI Yukata White Shoes (F),AI 浴衣白色鞋子 (女)
-PROPITEM_TXT_121634,AI Yukata 4% White Set (F),AI 浴衣 4% 白色套裝 (女)
-PROPITEM_TXT_121635,The AI Yukata 4% White Set for female characters.,女角色使用的 AI 浴衣 4% 白色套裝。
-PROPITEM_TXT_121636,AI Yukata 2% Purple Set,AI 浴衣 2% 紫色套裝
-PROPITEM_TXT_121637,AI Yukata Purple Hat (M),AI 浴衣紫色帽子 (男)
-PROPITEM_TXT_121638,AI Yukata Purple Suit (M),AI 浴衣紫色服裝 (男)
-PROPITEM_TXT_121639,AI Yukata Purple Shoes (M),AI 浴衣紫色鞋子 (男)
-PROPITEM_TXT_121640,AI Yukata 2% Purple Set (M),AI 浴衣 2% 紫色套裝 (男)
-PROPITEM_TXT_121641,The AI Yukata 2% Purple Set for male characters.,男角色使用的 AI 浴衣 2% 紫色套裝。
-PROPITEM_TXT_121642,AI Yukata Purple Hat (F),AI 浴衣紫色帽子 (女)
-PROPITEM_TXT_121643,AI Yukata Purple Suit (F),AI 浴衣紫色服裝 (女)
-PROPITEM_TXT_121644,AI Yukata Purple Shoes (F),AI 浴衣紫色鞋子 (女)
-PROPITEM_TXT_121645,AI Yukata 2% Purple Set (F),AI 浴衣 2% 紫色套裝 (女)
-PROPITEM_TXT_121646,The AI Yukata 2% Purple Set for female characters.,女角色使用的 AI 浴衣 2% 紫色套裝。
-PROPITEM_TXT_121647,AI Yukata 2% Green Set,AI 浴衣 2% 綠色套裝
-PROPITEM_TXT_121648,AI Yukata Green Hat (M),AI 浴衣綠色帽子 (男)
-PROPITEM_TXT_121649,AI Yukata Green Suit (M),AI 浴衣綠色服裝 (男)
-PROPITEM_TXT_121650,AI Yukata Green Shoes (M),AI 浴衣綠色鞋子 (男)
-PROPITEM_TXT_121651,AI Yukata 2% Green Set (M),AI 浴衣 2% 綠色套裝 (男)
-PROPITEM_TXT_121652,The AI Yukata 2% Green Set for male characters.,男角色使用的 AI 浴衣 2% 綠色套裝。
-PROPITEM_TXT_121653,AI Yukata Green Hat (F),AI 浴衣綠色帽子 (女)
-PROPITEM_TXT_121654,AI Yukata Green Suit (F),AI 浴衣綠色服裝 (女)
-PROPITEM_TXT_121655,AI Yukata Green Shoes (F),AI 浴衣綠色鞋子 (女)
-PROPITEM_TXT_121656,AI Yukata 2% Green Set (F),AI 浴衣 2% 綠色套裝 (女)
-PROPITEM_TXT_121657,The AI Yukata 2% Green Set for female characters.,女角色使用的 AI 浴衣 2% 綠色套裝。
+PROPITEM_TXT_121592,AI Yukata 10% Pink Set,人工智慧浴衣 10% 粉色套裝
+PROPITEM_TXT_121593,AI Yukata Pink Hat (M),人工智慧浴衣粉色帽子 (男)
+PROPITEM_TXT_121594,AI Yukata Pink Suit (M),人工智慧浴衣粉色服裝 (男)
+PROPITEM_TXT_121595,AI Yukata Pink Shoes (M),人工智慧浴衣粉色鞋子 (男)
+PROPITEM_TXT_121596,AI Yukata 10% Pink Set (M),人工智慧浴衣 10% 粉色套裝 (男)
+PROPITEM_TXT_121597,The AI Yukata 10% Pink Set for male characters.,男角色使用的 人工智慧浴衣 10% 粉色套裝。
+PROPITEM_TXT_121598,AI Yukata Pink Hat (F),人工智慧浴衣粉色帽子 (女)
+PROPITEM_TXT_121599,AI Yukata Pink Suit (F),人工智慧浴衣粉色服裝 (女)
+PROPITEM_TXT_121600,AI Yukata Pink Shoes (F),人工智慧浴衣粉色鞋子 (女)
+PROPITEM_TXT_121601,AI Yukata 10% Pink Set (F),人工智慧浴衣 10% 粉色套裝 (女)
+PROPITEM_TXT_121602,The AI Yukata 10% Pink Set for female characters.,女角色使用的 人工智慧浴衣 10% 粉色套裝。
+PROPITEM_TXT_121603,AI Yukata 8% Light Set,人工智慧浴衣 8% 淺色套裝
+PROPITEM_TXT_121604,AI Yukata Light Hat (M),人工智慧浴衣淺色帽子 (男)
+PROPITEM_TXT_121605,AI Yukata Light Suit (M),人工智慧浴衣淺色服裝 (男)
+PROPITEM_TXT_121606,AI Yukata Light Shoes (M),人工智慧浴衣淺色鞋子 (男)
+PROPITEM_TXT_121607,AI Yukata 8% Light Set (M),人工智慧浴衣 8% 淺色套裝 (男)
+PROPITEM_TXT_121608,The AI Yukata 8% Light Set for male characters.,男角色使用的 人工智慧浴衣 8% 淺色套裝。
+PROPITEM_TXT_121609,AI Yukata Light Hat (F),人工智慧浴衣淺色帽子 (女)
+PROPITEM_TXT_121610,AI Yukata Light Suit (F),人工智慧浴衣淺色服裝 (女)
+PROPITEM_TXT_121611,AI Yukata Light Shoes (F),人工智慧浴衣淺色鞋子 (女)
+PROPITEM_TXT_121612,AI Yukata 8% Light Set (F),人工智慧浴衣 8% 淺色套裝 (女)
+PROPITEM_TXT_121613,The AI Yukata 8% Light Set for female characters.,女角色使用的 人工智慧浴衣 8% 淺色套裝。
+PROPITEM_TXT_121614,AI Yukata 6% Dark Set,人工智慧浴衣 6% 深色套裝
+PROPITEM_TXT_121615,AI Yukata Dark Hat (M),人工智慧浴衣深色帽子 (男)
+PROPITEM_TXT_121616,AI Yukata Dark Suit (M),人工智慧浴衣深色服裝 (男)
+PROPITEM_TXT_121617,AI Yukata Dark Shoes (M),人工智慧浴衣深色鞋子 (男)
+PROPITEM_TXT_121618,AI Yukata 6% Dark Set (M),人工智慧浴衣 6% 深色套裝 (男)
+PROPITEM_TXT_121619,The AI Yukata 6% Dark Set for male characters.,男角色使用的 人工智慧浴衣 6% 深色套裝。
+PROPITEM_TXT_121620,AI Yukata Dark Hat (F),人工智慧浴衣深色帽子 (女)
+PROPITEM_TXT_121621,AI Yukata Dark Suit (F),人工智慧浴衣深色服裝 (女)
+PROPITEM_TXT_121622,AI Yukata Dark Shoes (F),人工智慧浴衣深色鞋子 (女)
+PROPITEM_TXT_121623,AI Yukata 6% Dark Set (F),人工智慧浴衣 6% 深色套裝 (女)
+PROPITEM_TXT_121624,The AI Yukata 6% Dark Set for female characters.,女角色使用的 人工智慧浴衣 6% 深色套裝。
+PROPITEM_TXT_121625,AI Yukata 4% White Set,人工智慧浴衣 4% 白色套裝
+PROPITEM_TXT_121626,AI Yukata White Hat (M),人工智慧浴衣白色帽子 (男)
+PROPITEM_TXT_121627,AI Yukata White Suit (M),人工智慧浴衣白色服裝 (男)
+PROPITEM_TXT_121628,AI Yukata White Shoes (M),人工智慧浴衣白色鞋子 (男)
+PROPITEM_TXT_121629,AI Yukata 4% White Set (M),人工智慧浴衣 4% 白色套裝 (男)
+PROPITEM_TXT_121630,The AI Yukata 4% White Set for male characters.,男角色使用的 人工智慧浴衣 4% 白色套裝。
+PROPITEM_TXT_121631,AI Yukata White Hat (F),人工智慧浴衣白色帽子 (女)
+PROPITEM_TXT_121632,AI Yukata White Suit (F),人工智慧浴衣白色服裝 (女)
+PROPITEM_TXT_121633,AI Yukata White Shoes (F),人工智慧浴衣白色鞋子 (女)
+PROPITEM_TXT_121634,AI Yukata 4% White Set (F),人工智慧浴衣 4% 白色套裝 (女)
+PROPITEM_TXT_121635,The AI Yukata 4% White Set for female characters.,女角色使用的 人工智慧浴衣 4% 白色套裝。
+PROPITEM_TXT_121636,AI Yukata 2% Purple Set,人工智慧浴衣 2% 紫色套裝
+PROPITEM_TXT_121637,AI Yukata Purple Hat (M),人工智慧浴衣紫色帽子 (男)
+PROPITEM_TXT_121638,AI Yukata Purple Suit (M),人工智慧浴衣紫色服裝 (男)
+PROPITEM_TXT_121639,AI Yukata Purple Shoes (M),人工智慧浴衣紫色鞋子 (男)
+PROPITEM_TXT_121640,AI Yukata 2% Purple Set (M),人工智慧浴衣 2% 紫色套裝 (男)
+PROPITEM_TXT_121641,The AI Yukata 2% Purple Set for male characters.,男角色使用的 人工智慧浴衣 2% 紫色套裝。
+PROPITEM_TXT_121642,AI Yukata Purple Hat (F),人工智慧浴衣紫色帽子 (女)
+PROPITEM_TXT_121643,AI Yukata Purple Suit (F),人工智慧浴衣紫色服裝 (女)
+PROPITEM_TXT_121644,AI Yukata Purple Shoes (F),人工智慧浴衣紫色鞋子 (女)
+PROPITEM_TXT_121645,AI Yukata 2% Purple Set (F),人工智慧浴衣 2% 紫色套裝 (女)
+PROPITEM_TXT_121646,The AI Yukata 2% Purple Set for female characters.,女角色使用的 人工智慧浴衣 2% 紫色套裝。
+PROPITEM_TXT_121647,AI Yukata 2% Green Set,人工智慧浴衣 2% 綠色套裝
+PROPITEM_TXT_121648,AI Yukata Green Hat (M),人工智慧浴衣綠色帽子 (男)
+PROPITEM_TXT_121649,AI Yukata Green Suit (M),人工智慧浴衣綠色服裝 (男)
+PROPITEM_TXT_121650,AI Yukata Green Shoes (M),人工智慧浴衣綠色鞋子 (男)
+PROPITEM_TXT_121651,AI Yukata 2% Green Set (M),人工智慧浴衣 2% 綠色套裝 (男)
+PROPITEM_TXT_121652,The AI Yukata 2% Green Set for male characters.,男角色使用的 人工智慧浴衣 2% 綠色套裝。
+PROPITEM_TXT_121653,AI Yukata Green Hat (F),人工智慧浴衣綠色帽子 (女)
+PROPITEM_TXT_121654,AI Yukata Green Suit (F),人工智慧浴衣綠色服裝 (女)
+PROPITEM_TXT_121655,AI Yukata Green Shoes (F),人工智慧浴衣綠色鞋子 (女)
+PROPITEM_TXT_121656,AI Yukata 2% Green Set (F),人工智慧浴衣 2% 綠色套裝 (女)
+PROPITEM_TXT_121657,The AI Yukata 2% Green Set for female characters.,女角色使用的 人工智慧浴衣 2% 綠色套裝。
 PROPITEM_TXT_121658,AI Casual Lucky Box,人工智慧休閒幸運箱
 PROPITEM_TXT_121659,This box contains a AI Casual Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的人工智慧休閒套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_121660,AI Yukata Lucky Box,AI 浴衣幸運箱
-PROPITEM_TXT_121661,This box contains a AI Yukata Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的 AI 浴衣套裝。開啟幸運箱後可選擇性別。
+PROPITEM_TXT_121660,AI Yukata Lucky Box,人工智慧浴衣幸運箱
+PROPITEM_TXT_121661,This box contains a AI Yukata Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的 人工智慧浴衣套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_121662,Sea Shell,海貝殼
 PROPITEM_TXT_121663,Obtained by defeating monsters. Can be exchanged for Various Item from the NPC Conch in town.,透過擊敗怪物來獲得。可以在城鎮的 NPC 海螺處兌換各種物品。
 PROPITEM_TXT_121664,Aibatt Shaved Ice,獨眼蝙蝠刨冰
@@ -12202,7 +12202,7 @@ PROPITEM_TXT_014618,Fist of Tides,潮汐湧拳
 PROPITEM_TXT_014620,Song of Sirens,塞壬魅音
 PROPITEM_TXT_014622,Lamprey's Wand,血潮魔杖
 PROPITEM_TXT_014624,Conch Staff,螺鳴之杖
-PROPITEM_TXT_014625,Formed over the ages deep within the watery sands of Coral Island.,歷經無數潮汐與歲月洗禮，珊瑚的碎光與古老礁石的氣息隨海水沉入珊瑚島沙層深處，最終悄然孕育成形。
+PROPITEM_TXT_014625,Formed over the ages deep within the watery sands of Coral Island.,在漫長歲月中，於珊瑚島深處的水潤沙層中孕育而成。
 PROPITEM_TXT_018197,Wingwander Boots,飛翼長靴
 PROPITEM_TXT_018199,Wingwander Gauntlets,飛翼護手
 PROPITEM_TXT_018201,Wingwander Helmet,飛翼頭盔
@@ -12278,7 +12278,7 @@ PROPITEM_TXT_122306,Flawed Fist of Tides,有缺陷的潮汐湧拳
 PROPITEM_TXT_122307,Sundered Song of Sirens,破碎的塞壬魅音
 PROPITEM_TXT_122308,Leaky Lamprey's Wand,漏水血潮魔杖
 PROPITEM_TXT_122309,Craggy Conch Staff,崎嶇螺鳴之杖
-PROPITEM_TXT_122310,"This weathered iteration emerged as an imperfect echo of its prime, marked by the passage of time.",隨著時間的流逝，這飽經風霜的迭代成為了其巔峰時期的不完美迴響。
+PROPITEM_TXT_122310,"This weathered iteration emerged as an imperfect echo of its prime, marked by the passage of time.",這件飽經風霜的武器，在歲月流逝中僅剩昔日巔峰的殘缺迴響。
 PROPITEM_TXT_019197,Aqualis Helmet,水族頭盔
 PROPITEM_TXT_019199,Aqualis Suit,水族衣
 PROPITEM_TXT_019201,Aqualis Gauntlets,水族手套
@@ -12525,7 +12525,7 @@ PROPITEM_TXT_160001,An enhanced set of goggles rarely found on a Meral.,一套�
 PROPITEM_TXT_160002,Gigantic Feline Fang,巨獸之獠牙
 PROPITEM_TXT_160003,A gigantic fang from the mouth of a Giant Tigar.,巨型熱帶虎的獠牙。
 PROPITEM_TXT_160004,Purple Pirate Insignia,紫色海盜徽章
-PROPITEM_TXT_160005,An essence of purple magic found on the body of the Violet Meral.,在邪惡海賊王身上發現的紫色魔法精華。
+PROPITEM_TXT_160005,An essence of purple magic found on the body of the Violet Meral.,在邪惡海盜身上發現的紫色魔法精華。
 PROPITEM_TXT_160006,Island Bait,海島魚餌
 PROPITEM_TXT_160007,Delicious bait made by Pau Pau to lower the guard of the Naga.,包包製作的美味誘餌，可以降低那伽的戒備。
 PROPITEM_TXT_160008,Evidence of Victory,勝者之證
@@ -12536,8 +12536,8 @@ PROPITEM_TXT_160012,Head of the Overlord Naga,那伽霸主的頭顱
 PROPITEM_TXT_160013,Remains of the Overlord Naga.,那伽霸主的殘骸。
 PROPITEM_TXT_160014,Coral Island Metal Scrap,珊瑚島金屬殘片
 PROPITEM_TXT_160015,Metal scraps found on the bodies of Dorian and Okean.,在多利安和皇冠海妖身上發現的金屬碎片。
-PROPITEM_TXT_160016,Lord Dorian Gear,多利安領主的裝備
-PROPITEM_TXT_160017,A gear that can only be found from the largest Dorian.,只有最大的多利安才能找到的裝備。
+PROPITEM_TXT_160016,Lord Dorian Gear,多利安領主的齒輪
+PROPITEM_TXT_160017,A gear that can only be found from the largest Dorian.,只有在最大的多利安身上才能找到的齒輪。
 PROPITEM_TXT_160018,Lord Okean Crown,皇冠海妖領主的王冠
 PROPITEM_TXT_160019,A crown that can only be found from the largest Okean.,只有在最大的皇冠海妖身上才能找到的王冠。
 PROPITEM_TXT_160020,Champion's Ring,鬥士之戒
@@ -12579,7 +12579,7 @@ PROPITEM_TXT_160059,Increases Defense. Can be upgraded with a Sunstone up to Ult
 PROPITEM_TXT_160060,Marksman's Plug Earring,疾影守護耳環
 PROPITEM_TXT_160061,Increases Defense. Can be upgraded with a Sunstone up to Ultimate level 10.,提升防禦力。可使用太陽石精煉至究極 +10。
 PROPITEM_TXT_160062,Ultima,終極精粹
-PROPITEM_TXT_160063,A powerful essence that could one day contain Ultimate energy.,一種強大的精華碎片，有朝一日總能匯聚成究極之力。
+PROPITEM_TXT_160063,A powerful essence that could one day contain Ultimate energy.,一種強大的精華，有朝一日或許能蘊含究極之力。
 PROPITEM_TXT_160064,Blinkwing of Coral Island,珊瑚島傳送翅膀
 PROPITEM_TXT_160065,Teleport to Coral Island,可以傳送到珊瑚島的翅膀
 PROPITEM_TXT_722003,This housing pack contains various models to decorate your house or guild ship!,此房屋包內含多種模型，可用來裝飾你的小屋或公會飛船！
@@ -12681,7 +12681,7 @@ PROPITEM_TXT_722040,A mark of a true need for speed!,極速渴望的見證！
 PROPITEM_TXT_722041,Rainbow Race First Place Box,彩虹競賽冠軍寶箱
 PROPITEM_TXT_422041,[140] Scroll of Amplification ES,[140] 經驗值加成卷軸 ES
 PROPITEM_TXT_422042,[160] Scroll of Amplification ES,[160] 經驗值加成卷軸 ES
-PROPITEM_TXT_422043,Old Scroll of Return Town,回城古卷軸
+PROPITEM_TXT_422043,Old Scroll of Return Town,舊回城卷軸
 PROPITEM_TXT_422044,Teleport to one of the towns and return later where the scroll was activated. The buff is removed once you return.,傳送到其中一個城鎮，稍後返回卷軸被啟動的地方。一旦你回來，增益就會被移除。
 PROPITEM_TXT_422045,Master's Chip 2,大師籌碼 2
 PROPITEM_TXT_422046,A chip obtained from the new Lifestyle system. It can be exchanged for materials via NPC Livi.,從新版生活技能系統取得的籌碼，可透過 NPC 莉薇兌換材料。
@@ -12713,10 +12713,10 @@ PROPITEM_TXT_722046,Rainbow Race Honorable Box,彩虹競賽榮譽寶箱
 PROPITEM_TXT_122105,Cloak of Coral,珊瑚披風
 PROPITEM_TXT_122106,Meteo Bike (Silver),流星摩托車 (銀色)
 PROPITEM_TXT_622046,Amethyst,紫水晶
-PROPITEM_TXT_622047,Used to craft level 150 unique weapons at Peach in Central Flarine.,用於在中央布拉里斯的波奇處製作 150 級傳說武器。
+PROPITEM_TXT_622047,Used to craft level 150 unique weapons at Peach in Central Flarine.,用於在布拉里斯中部的波奇處製作 150 級傳說武器。
 PROPITEM_TXT_622048,Pink Crystal,粉色水晶
 PROPITEM_TXT_622049,Can be obtained with certain rate by hunting monsters.\nCan exchange with various items by gathering crystals and taking it to NPC Gujane,可以透過狩獵怪物以一定的機率獲得。\n可以透過收集水晶並將其帶到 NPC 谷賈內來交換各種物品
-PROPITEM_TXT_622050,Violet Crystal,紫色水晶
+PROPITEM_TXT_622050,Violet Crystal,紫羅蘭色水晶
 PROPITEM_TXT_622051,Can be obtained by hunting Violet Monster.\nCan exchange with various items by gathering crystals and taking it to NPC Gujane,可以透過狩獵邪惡怪物來獲得。\n可以透過收集水晶並將其帶到 NPC 谷賈內來交換各種物品
 PROPITEM_TXT_131019,Coral Growth Package A,珊瑚成長禮包 A
 PROPITEM_TXT_131020,"A package containing 4x Scroll of Amplification ES, 10x Scroll of Resurrection, 1x Scroll of Element Change, 8x Grilled Eel 5x Power Scroll and 4x Box of Element Attack. All items are also linked.",禮包內含 4x 經驗值加成卷軸 ES、10x 復活卷軸、1x 元素轉換卷軸、8x 蒲燒鰻魚、5x 力量卷軸與 4x 元素攻擊石箱。所有物品皆為綁定。
@@ -13829,7 +13829,7 @@ PROPITEM_TXT_131469,"A package containing 10x Power Scroll, 10x Upcut Stone, 1x 
 PROPITEM_TXT_131470,MyCard Event Box B,MyCard 活動禮盒 B
 PROPITEM_TXT_131471,"A package containing 1x Bank Extra Bag (15 Days), 10x Power Scroll, 50x Scroll of SProtect, 20x Scroll of Weapon Bonus and 1x Lunar Costume Select Box. All items are also linked.",禮包內含 1x 銀行背包擴充 (15 天)、10x 力量卷軸、50x 精煉防爆卷軸、20x 武器喚醒卷軸與 1x 過年服裝選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_131500,Orphanage Box,孤兒院禮盒
-PROPITEM_TXT_131501,This Box contains various rewards! Collect as much as possible.,此箱子包含各種獎勵，盡可能多蒐集吧。
+PROPITEM_TXT_131501,This Box contains various rewards! Collect as much as possible.,此箱子包含各種獎勵，盡可能多收集吧。
 PROPITEM_TXT_206420,Items that drop from monster kills. Can randomly acquire letter items when used.,打倒怪物時掉落的物品。使用後可隨機獲得字母物品。
 PROPITEM_TXT_206421,I,I
 PROPITEM_TXT_206422,♥,♥
@@ -14068,7 +14068,7 @@ PROPITEM_TXT_722455,Flaris Wall Single Pack,布拉里斯牆面
 PROPITEM_TXT_722456,Cove Wall Single Pack,海灣牆面
 PROPITEM_TXT_722457,Coral Island Wall Single Pack,珊瑚島牆面
 PROPITEM_TXT_722458,Forsaken Wall Single Pack,深淵之塔牆面
-PROPITEM_TXT_722459,Secret Wall Single Pack,祕境牆面
+PROPITEM_TXT_722459,Secret Wall Single Pack,秘境牆面
 PROPITEM_TXT_722460,Colosseum Wall Single Pack,鬥獸競技場牆面
 PROPITEM_TXT_722461,Darkon Light Wall Single Pack,得肯淺色牆面
 PROPITEM_TXT_722462,Darkon Wooden Wall Single Pack,得肯木質牆面
@@ -14101,8 +14101,8 @@ PROPITEM_TXT_722488,Mars Floor Single Pack,瑪斯地板
 PROPITEM_TXT_722489,Forsaken Brick Floor Single Pack,深淵之塔磚面地板
 PROPITEM_TXT_722490,Ominous Floor Single Pack,陰森地板
 PROPITEM_TXT_722491,Golden Floor Single Pack,金色地板
-PROPITEM_TXT_722492,Bordered Secret Floor Single Pack,鑲邊祕境地板
-PROPITEM_TXT_722493,Plain Secret Floor Single Pack,素色祕境地板
+PROPITEM_TXT_722492,Bordered Secret Floor Single Pack,鑲邊秘境地板
+PROPITEM_TXT_722493,Plain Secret Floor Single Pack,素色秘境地板
 PROPITEM_TXT_722494,Darkon Wooden Plain Floor Single Pack,得肯木質素面地板
 PROPITEM_TXT_722495,Darkon Wooden Mosaic Floor Single Pack,得肯木質拼花地板
 PROPITEM_TXT_722496,Forsaken Blue Floor Single Pack,深淵之塔藍色地板
@@ -14156,8 +14156,8 @@ PROPITEM_TXT_722543,Mars Ceiling Single Pack,瑪斯天花板
 PROPITEM_TXT_722544,Forsaken Brick Ceiling Single Pack,深淵之塔磚面天花板
 PROPITEM_TXT_722545,Ominous Ceiling Single Pack,陰森天花板
 PROPITEM_TXT_722546,Golden Ceiling Single Pack,金色天花板
-PROPITEM_TXT_722547,Bordered Secret Ceiling Single Pack,鑲邊祕境天花板
-PROPITEM_TXT_722548,Plain Secret Ceiling Single Pack,素色祕境天花板
+PROPITEM_TXT_722547,Bordered Secret Ceiling Single Pack,鑲邊秘境天花板
+PROPITEM_TXT_722548,Plain Secret Ceiling Single Pack,素色秘境天花板
 PROPITEM_TXT_722549,Darkon Wooden Plain Ceiling Single Pack,得肯木質素面天花板
 PROPITEM_TXT_722550,Darkon Wooden Mosaic Ceiling Single Pack,得肯木質拼花天花板
 PROPITEM_TXT_722551,Forsaken Blue Ceiling Single Pack,深淵之塔藍色天花板
@@ -14853,7 +14853,7 @@ PROPITEM_TXT_723142,Future Easter Yellow Cloak,未來復活節黃色披風
 PROPITEM_TXT_723143,Future Easter Costume Lucky Box,未來復活節服裝幸運箱
 PROPITEM_TXT_723144,This box contains a Future Easter Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的未來復活節套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_723145,Blue Pixel Rabbit,像素小藍兔
-PROPITEM_TXT_723146,"A lively adventurer bunny, happily exploring the pixelated landscape of its home, turning every exploration into a charming quest for new pixel treasures.",一隻活潑的冒險家兔兔，快樂地探索家鄉的像素化景觀，將每一次探索變成對新像素寶藏的迷人探索。
+PROPITEM_TXT_723146,"A lively adventurer bunny, happily exploring the pixelated landscape of its home, turning every exploration into a charming quest for new pixel treasures.",一隻活潑的冒險者兔兔，快樂地探索家鄉的像素化景觀，將每一次探索變成對新像素寶藏的迷人探索。
 PROPITEM_TXT_723147,Red Pixel Rabbit,像素小紅兔
 PROPITEM_TXT_723148,Green Pixel Rabbit,像素小綠兔
 PROPITEM_TXT_723149,Pink Pixel Rabbit,像素小粉兔
@@ -15100,7 +15100,7 @@ PROPITEM_TXT_724288,2nd Anniv Butler Set (M),二週年管家套裝 (男)
 PROPITEM_TXT_724289,2nd Anniv Butler Set (F),二週年管家套裝 (女)
 PROPITEM_TXT_724290,2nd Anniversary Butler costume set for Male characters,男角色使用的二週年管家套裝
 PROPITEM_TXT_724291,2nd Anniversary Butler costume set for Female characters,女角色使用的二週年管家套裝
-PROPITEM_TXT_723373,[Event] Giggled Lucky Box,[活動] 咯咯笑的幸運箱
+PROPITEM_TXT_723373,[Event] Giggled Lucky Box,[活動] 整人箱幸運箱
 PROPITEM_TXT_723374,A reward from the 2 Year Anniversary event dungeon!,二週年活動副本的獎勵！
 PROPITEM_TXT_723375,Green Sailor Set,綠色海軍套裝
 PROPITEM_TXT_723376,2,2
@@ -15115,7 +15115,7 @@ PROPITEM_TXT_723384,2nd Anniversary Gift Box B,二週年禮盒 B
 PROPITEM_TXT_723385,2nd Anniversary Gift Box C,二週年禮盒 C
 PROPITEM_TXT_723386,2nd Anniversary Gift Box D,二週年禮盒 D
 PROPITEM_TXT_723387,2nd Anniversary Gift Box that contains various rewards based on it's tier.,二週年禮盒包含根據等級不同的各種獎勵。
-PROPITEM_TXT_723388,1st Anniversary Housing Furniture,一週年紀念住宅家具
+PROPITEM_TXT_723388,1st Anniversary Housing Furniture,一週年小屋家具
 PROPITEM_TXT_723389,1st Anniversary Cake (Flaris),一週年蛋糕 (布拉里斯)
 PROPITEM_TXT_723390,1st Anniversary Cake (Saint City),一週年蛋糕 (聖音特城)
 PROPITEM_TXT_723391,1st Anniversary Cake (Darken),一週年蛋糕 (得肯城)
@@ -15124,7 +15124,7 @@ PROPITEM_TXT_723393,April Smelting Scroll Package,四月精煉卷軸禮包
 PROPITEM_TXT_723394,"A package containing 20x Scroll of GProtect, 25x Scroll of SProtect and 40x Scroll of AProtect. All items are also linked.",禮包內含 20x 穿洞防爆卷軸、25x 精煉防爆卷軸與 40x 飾品防爆卷軸。所有物品皆為綁定。
 PROPITEM_TXT_723395,Hunter's Inventory,獵人補給箱
 PROPITEM_TXT_723396,"A package containing 10x Scroll of Amplification ES, 10x Upcut Stone, 10x Vital Drink X or Refresher Hold and 10x Scroll of Return Town. All items are also linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 力量之石、10x 無限活力多或無限魔力多與 10x 回城卷軸。所有物品皆為綁定。
-PROPITEM_TXT_723397,2nd Anniversary Housing Furniture,二週年紀念住宅家具
+PROPITEM_TXT_723397,2nd Anniversary Housing Furniture,二週年小屋家具
 PROPITEM_TXT_723398,2nd Anniversary Cake (Flaris),二週年蛋糕 (布拉里斯)
 PROPITEM_TXT_723399,2nd Anniversary Cake (Saint City),二週年蛋糕 (聖音特城)
 PROPITEM_TXT_723400,2nd Anniversary Cake (Darken),二週年蛋糕 (得肯城)
@@ -15249,14 +15249,14 @@ PROPITEM_TXT_724395,2nd Anniversary Costume Lucky Box,二週年服裝幸運箱
 PROPITEM_TXT_724397,2nd Anniversary Growth Package,二週年成長禮包
 PROPITEM_TXT_724398,"A package containing 1x Amplification ES Scroll Box, 10x Scroll of Resurrection, 10x Upcut Stone, 10x Def-Upcut Stone and 1x 2nd Anniversary Gift Box C. All items are also linked.",禮包內含 1x 經驗值加成卷軸 ES 箱、10x 復活卷軸、10x 力量之石、10x 防禦之石與 1x 二週年禮盒 C。所有物品皆為綁定。
 PROPITEM_TXT_724399,2nd Anniversary Scroll Package,二週年卷軸禮包
-PROPITEM_TXT_724400,"A package containing 1x 15 Days Scroll of Party Exp, 1x 15 Days Scroll of Party Skill, 1x Scroll of Party Amplification (15 Days), 1x Enhanced Party Skill Range 15 and 1x 2nd Anniversary Gift Box B. All items are also linked.",禮包內含 1x 劇團經驗值加成卷軸 (15 天)、1x 劇團技能無限卷軸 (15 天)、1x 劇團點數無限制卷軸 (15 天)、1x 劇團範圍無限卷軸 (15 天) 與 1x 二週年禮盒 B。所有物品皆為綁定。
+PROPITEM_TXT_724400,"A package containing 1x 15 Days Scroll of Party Exp, 1x 15 Days Scroll of Party Skill, 1x Scroll of Party Amplification (15 Days), 1x Enhanced Party Skill Range 15 and 1x 2nd Anniversary Gift Box B. All items are also linked.",禮包內含 1x 劇團經驗值加成卷軸 (15 天)、1x 劇團技能無限卷軸 (15 天)、1x 劇團點數加成卷軸 (15 天)、1x 劇團範圍無限卷軸 (15 天) 與 1x 二週年禮盒 B。所有物品皆為綁定。
 PROPITEM_TXT_724401,FWC Supply Pack,FWC 補給包
 PROPITEM_TXT_724403,Gift of Strength (3 Days),力量的禮物 (3 天)
-PROPITEM_TXT_724404,"A package containing 1x Adventurer's Fortune Flask (3 Days), 3x Scroll of Amplification, 3x Grilled Eel and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (3 天)、3x 經驗值加成卷軸、3x 蒲燒鰻魚與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
+PROPITEM_TXT_724404,"A package containing 1x Adventurer's Fortune Flask (3 Days), 3x Scroll of Amplification, 3x Grilled Eel and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (3 天)、3x 經驗值加成卷軸、3x 蒲燒鰻魚與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
 PROPITEM_TXT_724405,Gift of Strength (15 Days),力量的禮物 (15 天)
-PROPITEM_TXT_724406,"A package containing 1x Adventurer's Fortune Flask (15 Days), 3x Scroll of Amplification, 3x Grilled Eel and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (15 天)、3x 經驗值加成卷軸、3x 蒲燒鰻魚與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
+PROPITEM_TXT_724406,"A package containing 1x Adventurer's Fortune Flask (15 Days), 3x Scroll of Amplification, 3x Grilled Eel and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (15 天)、3x 經驗值加成卷軸、3x 蒲燒鰻魚與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
 PROPITEM_TXT_724407,Gift of Strength (30 Days),力量的禮物 (30 天)
-PROPITEM_TXT_724408,"A package containing 1x Adventurer's Fortune Flask (30 Days), 10x Scroll of Amplification, 10x Grilled Eel, 10x Vital Drink X or Refresher Hold, 10x Upcut Stone and 10x Def-Upcut Stone. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (30 天)、10x 經驗值加成卷軸、10x 蒲燒鰻魚、10x 無限活力多或無限魔力多、10x 力量之石與 10x 防禦之石。所有物品皆為綁定。
+PROPITEM_TXT_724408,"A package containing 1x Adventurer's Fortune Flask (30 Days), 10x Scroll of Amplification, 10x Grilled Eel, 10x Vital Drink X or Refresher Hold, 10x Upcut Stone and 10x Def-Upcut Stone. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (30 天)、10x 經驗值加成卷軸、10x 蒲燒鰻魚、10x 無限活力多或無限魔力多、10x 力量之石與 10x 防禦之石。所有物品皆為綁定。
 PROPITEM_TXT_724409,2024 School Uniform 10% Blue Set,2024 校園制服 10% 藍色套裝
 PROPITEM_TXT_724410,2024 School Uniform 10% Blue Set (M),2024 校園制服 10% 藍色套裝 (男)
 PROPITEM_TXT_724411,The 2024 School Uniform 10% Blue Set for male characters.,男角色使用的 2024 校園制服 10% 藍色套裝。
@@ -16779,15 +16779,15 @@ PROPITEM_TXT_725827,"A package containing 5x Scroll of Resurrection, 5x Def-Upcu
 PROPITEM_TXT_725828,Classy Bear Pack,時尚熊熊禮包
 PROPITEM_TXT_725829,"A package containing 1x Teddy Bear Costume Select Box, 1x Polar Bear and 1x Hipster Glasses (Red). All items are also linked.",禮包內含 1x 卡哇伊泰迪熊服裝選擇箱、1x 北極熊與 1x 流行終結者太陽眼鏡 (紅色)。所有物品皆為綁定。
 PROPITEM_TXT_725830,Fortune Flask Pack (3 Days),財富強效藥水瓶禮包 (3 天)
-PROPITEM_TXT_725831,A package containing 1x Adventurer's Fortune Flask (3 Days) and 1x Scroll of Amplification ES. All items are also linked.,禮包內含 1x 冒險家的財富強效藥水瓶 (3 天) 與 1x 經驗值加成卷軸 ES。所有物品皆為綁定。
+PROPITEM_TXT_725831,A package containing 1x Adventurer's Fortune Flask (3 Days) and 1x Scroll of Amplification ES. All items are also linked.,禮包內含 1x 冒險者的財富強效藥水瓶 (3 天) 與 1x 經驗值加成卷軸 ES。所有物品皆為綁定。
 PROPITEM_TXT_725832,Fortune Flask Pack (15 Days),財富強效藥水瓶禮包 (15 天)
-PROPITEM_TXT_725833,A package containing 1x Adventurer's Fortune Flask (15 Days) and 5x Scroll of Amplification ES. All items are also linked.,禮包內含 1x 冒險家的財富強效藥水瓶 (15 天) 與 5x 經驗值加成卷軸 ES。所有物品皆為綁定。
+PROPITEM_TXT_725833,A package containing 1x Adventurer's Fortune Flask (15 Days) and 5x Scroll of Amplification ES. All items are also linked.,禮包內含 1x 冒險者的財富強效藥水瓶 (15 天) 與 5x 經驗值加成卷軸 ES。所有物品皆為綁定。
 PROPITEM_TXT_725834,Champion's Bounty Flask Pack (3 Days),冠軍賞金強效藥水瓶禮包 (3 天)
 PROPITEM_TXT_725835,A package containing 1x Champion's Bounty Flask (3 Days) and 1x Power Scroll. All items are also linked.,禮包內含 1x 冠軍賞金強效藥水瓶 (3 天) 與 1x 力量卷軸。所有物品皆為綁定。
 PROPITEM_TXT_725836,Champion's Bounty Flask Pack (15 Days),冠軍賞金強效藥水瓶禮包 (15 天)
 PROPITEM_TXT_725837,A package containing 1x Champion's Bounty Flask (15 Days) and 5x Power Scroll. All items are also linked.,禮包內含 1x 冠軍賞金強效藥水瓶 (15 天) 與 5x 力量卷軸。所有物品皆為綁定。
 PROPITEM_TXT_725838,FWC Adventure Pack,FWC 冒險禮包
-PROPITEM_TXT_725839,"A package containing 1x Adventurer's Fortune Flask (7 Days), 7x Def-Upcut Stone, 7x Grilled Eel, 7x Vital Drink X or Refresher Hold, 7x Potion Select Box and 7x Flask Select Box. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (7 天)、7x 防禦之石、7x 蒲燒鰻魚、7x 無限活力多或無限魔力多、7x 藥水選擇箱與 7x 強效藥水選擇箱。所有物品皆為綁定。
+PROPITEM_TXT_725839,"A package containing 1x Adventurer's Fortune Flask (7 Days), 7x Def-Upcut Stone, 7x Grilled Eel, 7x Vital Drink X or Refresher Hold, 7x Potion Select Box and 7x Flask Select Box. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (7 天)、7x 防禦之石、7x 蒲燒鰻魚、7x 無限活力多或無限魔力多、7x 藥水選擇箱與 7x 強效藥水選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_725840,Android Pre-registration Reward,Android 平台預先註冊獎勵
 PROPITEM_TXT_725841,"A package containing 3x Vital Drink or Refresher Hold, 1x Scroll of Amplification ES, 5x Def-Upcut Stone and 5x Scroll of Return. All items are also linked.",禮包內含 3x 活力多或無限魔力多、1x 經驗值加成卷軸 ES、5x 防禦之石與 5x 回程卷軸。所有物品皆為綁定。
 PROPITEM_TXT_725842,Android Milestone Gift Box 1,Android 平台里程碑禮盒 1
@@ -16804,7 +16804,7 @@ PROPITEM_TXT_725852,The Madrigal Guardian Gray Set for male characters.,男角�
 PROPITEM_TXT_725853,Madrigal Guardian Gray Set (F) (Event),瑪德利賈守護者灰色套裝 (女) (活動)
 PROPITEM_TXT_725854,The Madrigal Guardian Gray Set for female characters.,女角色使用的瑪德利賈守護者灰色套裝。
 PROPITEM_TXT_725855,FWC Formula 1 2024,FWC 一級方程式 2024
-PROPITEM_TXT_725856,A blazing Formula 1 to reward a flamboyant PvE run on FWC 2024. Maximum Speed: 64 km/h.,為表揚在 2024 FWC PvE 賽事中的亮眼表現而贈送的火紅一級方程式賽車。最高速度：64 km/h。
+PROPITEM_TXT_725856,A blazing Formula 1 to reward a flamboyant PvE run on FWC 2024. Maximum Speed: 64 km/h.,為表揚在 FWC 2024 PvE 賽事中的亮眼表現而贈送的火紅一級方程式賽車。最高速度：64 km/h。
 PROPITEM_TXT_725857,Navy 2024 10% Green Set,2024 海軍 10% 綠色套裝
 PROPITEM_TXT_725858,Navy 2024 10% Green Set (M),2024 海軍 10% 綠色套裝 (男)
 PROPITEM_TXT_725859,The Navy 2024 10% Green Set for male characters.,男角色使用的 2024 海軍 10% 綠色套裝。
@@ -17227,7 +17227,7 @@ PROPITEM_TXT_800140,Gives +80 Attack Power when applied to a ultimate weapon. Ca
 PROPITEM_TXT_800141,Gives +90 Attack Power when applied to a ultimate weapon. Can be attached multiple times.,鑲嵌於究極武器時，攻擊力 +90。可多次鑲嵌。
 PROPITEM_TXT_800142,Gives +100 Attack Power when applied to a ultimate weapon. Can be attached multiple times.,鑲嵌於究極武器時，攻擊力 +100。可多次鑲嵌。
 PROPITEM_TXT_800143,Jewel Tweezers,鑲嵌鑷子
-PROPITEM_TXT_800144,You can get the attached jewel without destruction.,可以無損取出鑲嵌的寶石或符文，並保留該物品。
+PROPITEM_TXT_800144,You can get the attached jewel without destruction.,可以無損取出已鑲嵌的寶石。
 PROPITEM_TXT_800145,Rune of Increasing HP,生命提升符文
 PROPITEM_TXT_800146,Rune of Increasing MP,魔力提升符文
 PROPITEM_TXT_800147,Rune of Increasing FP,活力提升符文
@@ -17421,7 +17421,7 @@ PROPITEM_TXT_133037,A fairly decent bait. You can catch B-grade fish. (Consumes 
 PROPITEM_TXT_133038,Upper-class Bait,高級魚餌
 PROPITEM_TXT_133039,A bait made from high-quality materials. You can catch A-grade fish. (Consumes 7 durability),以高級材料製成的魚餌。可釣到 A 級魚類。(消耗 7 點耐久度)
 PROPITEM_TXT_133040,High-class Bait,頂級魚餌
-PROPITEM_TXT_133041,A bait made with the finest material. Can get uncommon~very rare fish. Costs 10 durability.,以頂級材料製成的魚餌。可釣到不常見~極稀有魚類。消耗 10 點耐久度。
+PROPITEM_TXT_133041,A bait made with the finest material. Can get uncommon~very rare fish. Costs 10 durability.,以頂級材料製成的魚餌。可釣到精良~史詩魚類。消耗 10 點耐久度。
 PROPITEM_TXT_133042,Repair Hammer,修理錘
 PROPITEM_TXT_133043,Hammer that repairs gathering tools. Recover %d of gathering item's durability.,可修理採集工具的鐵鎚。恢復採集工具 %d 的耐久度。
 PROPITEM_TXT_133044,Premium Repair Hammer,高級修理錘
@@ -17529,7 +17529,7 @@ PROPITEM_TXT_133145,A strong yellow colored herb.,顏色鮮明的黃色藥草。
 PROPITEM_TXT_133146,Vitality Herb (B),活力藥草 (B)
 PROPITEM_TXT_133147,A herb that is known to increase your vitality when consumed.,據說服用後可提升活力的藥草。
 PROPITEM_TXT_133148,Vitality Herb (A),活力藥草 (A)
-PROPITEM_TXT_133149,Mana Herb,魔力藥草 (B)
+PROPITEM_TXT_133149,Mana Herb,魔力藥草
 PROPITEM_TXT_133150,A herb that is known to increase your mana when consumed.,據說服用後可提升魔力的藥草。
 PROPITEM_TXT_133151,Mana Herb (A),魔力藥草 (A)
 PROPITEM_TXT_133152,Stamina Herb (B),耐力藥草 (B)
@@ -17537,7 +17537,7 @@ PROPITEM_TXT_133153,A herb that is known to increase your stamina when consumed.
 PROPITEM_TXT_133154,Stamina Herb (A),耐力藥草 (A)
 PROPITEM_TXT_133155,Eternal Herb (A),永恆藥草 (A)
 PROPITEM_TXT_133156,A herb that is known to be very potent to even stop you from death.,據說藥效極強，甚至能讓人免於死亡的藥草。
-PROPITEM_TXT_133157,Venom Herb,毒藥草 (A)
+PROPITEM_TXT_133157,Venom Herb,毒藥草
 PROPITEM_TXT_133158,A fatally venomous herb. If you control the dosage it can be used as great medicine.,帶有致命毒性的藥草。若能控制劑量，也可成為良藥。
 PROPITEM_TXT_133159,Tree Branch (D),樹枝 (D)
 PROPITEM_TXT_133160,A common tree branch.,常見的樹枝。
@@ -17638,15 +17638,15 @@ PROPITEM_TXT_133254,Jade Gemstone (B),翡翠寶石 (B)
 PROPITEM_TXT_133255,A piece of jade with some impurities.,帶有一些雜質的一塊翡翠。
 PROPITEM_TXT_133256,Jade Gemstone (A),翡翠寶石 (A)
 PROPITEM_TXT_133257,A piece of highly pure jade gemstone.,一塊高純度的翡翠寶石。
-PROPITEM_TXT_133258,Silver Ore,銀礦石 (B)
+PROPITEM_TXT_133258,Silver Ore,銀礦石
 PROPITEM_TXT_133259,A piece of silver ore with some impurities.,帶有一些雜質的一塊銀礦石。
 PROPITEM_TXT_133260,[OLD] Silver Ore (A),[舊] 銀礦石 (A)
 PROPITEM_TXT_133261,A piece of highly pure silver ore.,一塊高純度的銀礦石。
-PROPITEM_TXT_133262,Gold Ore,金礦石 (B)
+PROPITEM_TXT_133262,Gold Ore,金礦石
 PROPITEM_TXT_133263,A piece of gold ore with some impurities.,帶有一些雜質的一塊金礦石。
 PROPITEM_TXT_133264,[OLD] Gold Ore (A),[舊] 金礦石 (A)
 PROPITEM_TXT_133265,A piece of highly pure gold ore.,一塊高純度的金礦石。
-PROPITEM_TXT_133266,Platinum Ore,白金礦石 (A)
+PROPITEM_TXT_133266,Platinum Ore,白金礦石
 PROPITEM_TXT_133267,A piece of highly pure platinum ore.,一塊高純度的白金礦石。
 PROPITEM_TXT_133268,Diamond Gemstone (A),鑽石寶石 (A)
 PROPITEM_TXT_133269,A piece of highly pure diamond gemstone.,一塊高純度的鑽石寶石。
@@ -17705,10 +17705,10 @@ PROPITEM_TXT_133321,Large Mackerel (B),大型鯖魚 (B)
 PROPITEM_TXT_133322,Large Mackerel (A),大型鯖魚 (A)
 PROPITEM_TXT_133323,"A meaty, oily white fish. It's larger than a regular mackerel.",肉質厚實、油脂豐富的白肉魚。比一般的鯖魚更大。
 PROPITEM_TXT_133324,Eel (B),鰻魚 (B)
-PROPITEM_TXT_133325,Eel,鰻魚 (A)
+PROPITEM_TXT_133325,Eel,鰻魚
 PROPITEM_TXT_133326,A fish with a long and thin body.,身體細長的魚。
 PROPITEM_TXT_133327,Large Eel (B),大型鰻魚 (B)
-PROPITEM_TXT_133328,Large Eel,大型鰻魚 (A)
+PROPITEM_TXT_133328,Large Eel,大型鰻魚
 PROPITEM_TXT_133329,A fish with a long and thin body. It's larger than a regular eel.,身體細長的魚。比一般的鰻魚更大。
 PROPITEM_TXT_133330,Salmon (B),鮭魚 (B)
 PROPITEM_TXT_133331,Salmon (A),鮭魚 (A)
@@ -18222,7 +18222,7 @@ PROPITEM_TXT_133837,Concoction of Clarity (C),清明合劑 (C)
 PROPITEM_TXT_133838,Concoction of Clarity (B),清明合劑 (B)
 PROPITEM_TXT_133839,Concoction of Clarity (A),清明合劑 (A)
 PROPITEM_TXT_133840,Concoction of Clarity (A+),清明合劑 (A+)
-PROPITEM_TXT_133841,A mixture that increases casting time when consumed.,服用後可改變施法時間的混合藥劑。
+PROPITEM_TXT_133841,A mixture that increases casting time when consumed.,服用後可提高施法速度的混合藥劑。
 PROPITEM_TXT_133842,Concoction of Recklessness (D),狂放合劑 (D)
 PROPITEM_TXT_133843,Concoction of Recklessness (C),狂放合劑 (C)
 PROPITEM_TXT_133844,Concoction of Recklessness (B),狂放合劑 (B)
@@ -18265,7 +18265,7 @@ PROPITEM_TXT_133880,Power Refresher (B),強效魔力多 (B)
 PROPITEM_TXT_133881,Power Refresher (A),強效魔力多 (A)
 PROPITEM_TXT_133882,Power Refresher (A+),強效魔力多 (A+)
 PROPITEM_TXT_133883,A mixture that decreases MP consumption when consumed.,服用後可降低魔力消耗的混合藥劑。
-PROPITEM_TXT_133884,Sawdust,鋸末
+PROPITEM_TXT_133884,Sawdust,木屑
 PROPITEM_TXT_133885,"This is the wood from a failed carpentry attempt. Unfortunately, there doesn't seem to be any use for it.",這是木工製作失敗後留下的木材。很遺憾，看起來沒有任何用途。
 PROPITEM_TXT_133886,Plywood (D),夾板 (D)
 PROPITEM_TXT_133887,Plywood (C),夾板 (C)
@@ -18307,7 +18307,7 @@ PROPITEM_TXT_133922,Oak Hardwood (C),橡木硬木材 (C)
 PROPITEM_TXT_133923,Oak Hardwood (B),橡木硬木材 (B)
 PROPITEM_TXT_133924,Oak Hardwood (A),橡木硬木材 (A)
 PROPITEM_TXT_133925,A solid piece of wood cut from a oak tree.,從橡樹上切下的結實木材。
-PROPITEM_TXT_133926,Walnut Hardwood,胡桃木硬木材 (D)
+PROPITEM_TXT_133926,Walnut Hardwood,胡桃木硬木材
 PROPITEM_TXT_133927,Walnut Hardwood (C),胡桃木硬木材 (C)
 PROPITEM_TXT_133928,Walnut Hardwood (B),胡桃木硬木材 (B)
 PROPITEM_TXT_133929,Walnut Hardwood (A),胡桃木硬木材 (A)
@@ -18322,7 +18322,7 @@ PROPITEM_TXT_133937,Ebony Hardwood (C),黑檀木硬木材 (C)
 PROPITEM_TXT_133938,Ebony Hardwood (B),黑檀木硬木材 (B)
 PROPITEM_TXT_133939,Ebony Hardwood (A),黑檀木硬木材 (A)
 PROPITEM_TXT_133940,A solid piece of wood cut from a ebony tree.,從黑檀樹上切下的結實木材。
-PROPITEM_TXT_133941,Mahogany Hardwood,桃花心木硬木材 (D)
+PROPITEM_TXT_133941,Mahogany Hardwood,桃花心木硬木材
 PROPITEM_TXT_133942,Mahogany Hardwood (C),桃花心木硬木材 (C)
 PROPITEM_TXT_133943,Mahogany Hardwood (B),桃花心木硬木材 (B)
 PROPITEM_TXT_133944,Mahogany Hardwood (A),桃花心木硬木材 (A)
@@ -18626,11 +18626,11 @@ PROPITEM_TXT_134241,Cushion Chair Single Pack (5 Days),靠墊椅 (5 天)
 PROPITEM_TXT_134242,Cushion Chair Single Pack (15 Days),靠墊椅 (15 天)
 PROPITEM_TXT_134243,[OLD] Cushion Chair Single Pack (20 Days),[舊] 靠墊椅 (20 天)
 PROPITEM_TXT_134244,Cushion Chair Single Pack (30 Days),靠墊椅 (30 天)
-PROPITEM_TXT_134245,Antique Desk Single Pack (5 Days),古書桌 (5 天)
-PROPITEM_TXT_134246,[OLD] Antique Desk Single Pack (10 Days),[舊] 古書桌 (10 天)
-PROPITEM_TXT_134247,Antique Desk Single Pack (15 Days),古書桌 (15 天)
-PROPITEM_TXT_134248,[OLD] Antique Desk Single Pack (20 Days),[舊] 古書桌 (20 天)
-PROPITEM_TXT_134249,Antique Desk Single Pack (30 Days),古書桌 (30 天)
+PROPITEM_TXT_134245,Antique Desk Single Pack (5 Days),古董書桌 (5 天)
+PROPITEM_TXT_134246,[OLD] Antique Desk Single Pack (10 Days),[舊] 古董書桌 (10 天)
+PROPITEM_TXT_134247,Antique Desk Single Pack (15 Days),古董書桌 (15 天)
+PROPITEM_TXT_134248,[OLD] Antique Desk Single Pack (20 Days),[舊] 古董書桌 (20 天)
+PROPITEM_TXT_134249,Antique Desk Single Pack (30 Days),古董書桌 (30 天)
 PROPITEM_TXT_134250,Small Table Single Pack (5 Days),小桌子 (5 天)
 PROPITEM_TXT_134251,Small Table Single Pack (15 Days),小桌子 (15 天)
 PROPITEM_TXT_134252,[OLD] Small Table Single Pack (20 Days),[舊] 小桌子 (20 天)
@@ -19053,8 +19053,8 @@ PROPITEM_TXT_134665,Violet Peakyturtle Vendor Shop,邪惡尖刺犰狳行動商�
 PROPITEM_TXT_134666,This cute Violet Peakyturtle manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (3 Days),這隻可愛邪惡尖刺犰狳會替你經營個人商店！雙擊即可關閉商店。商店關閉後，該物品會返還給你。(3 天)
 PROPITEM_TXT_134667,Violet Mia Vendor Shop,邪惡米兒行動商店
 PROPITEM_TXT_134668,This cute Violet Mia manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (3 Days),這隻可愛邪惡米兒會替你經營個人商店！雙擊即可關閉商店。商店關閉後，該物品會返還給你。(3 天)
-PROPITEM_TXT_134669,Violet Nautrepy Vendor Shop,邪惡酷帥鼠行動商店
-PROPITEM_TXT_134670,This cute Violet Nautrepy manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (3 Days),這隻可愛邪惡酷帥鼠會替你經營個人商店！雙擊即可關閉商店。商店關閉後，該物品會返還給你。(3 天)
+PROPITEM_TXT_134669,Violet Nautrepy Vendor Shop,邪惡帥帥鼠行動商店
+PROPITEM_TXT_134670,This cute Violet Nautrepy manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (3 Days),這隻可愛邪惡帥帥鼠會替你經營個人商店！雙擊即可關閉商店。商店關閉後，該物品會返還給你。(3 天)
 PROPITEM_TXT_134672,Brilliant Amethyst,璀璨紫水晶
 PROPITEM_TXT_134673,Sausage Casserole (B),香腸火鍋 (B)
 PROPITEM_TXT_134674,Sausage Casserole (A),香腸火鍋 (A)
@@ -19098,22 +19098,22 @@ PROPITEM_TXT_726178,"A package containing 10x Power Scroll, 10x Upcut Stone, 1x 
 PROPITEM_TXT_726179,MyCard Promotion Box C,MyCard 平台促銷活動禮盒 C
 PROPITEM_TXT_726180,"A package containing 1x Bank Extra Bag (15 Days), 10x Power Scroll, 50x Scroll of SProtect, 20x Scroll of Weapon Bonus and 1x Teddy Bear Costume Select Box. All items are also linked.",禮包內含 1x 銀行背包擴充 (15 天)、10x 力量卷軸、50x 精煉防爆卷軸、20x 武器喚醒卷軸與 1x 卡哇伊泰迪熊服裝選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_144001,[Housing] Ordinary Herb Seed,[小屋] 普通藥草種子
-PROPITEM_TXT_144002,[Housing] Regular Herb Seed,[小屋] 普通藥草種子
+PROPITEM_TXT_144002,[Housing] Regular Herb Seed,[小屋] 一般藥草種子
 PROPITEM_TXT_144003,[Housing] Unique Herb Seed,[小屋] 獨特的藥草種子
 PROPITEM_TXT_144004,[Housing] Rare Herb Seed,[小屋] 稀有藥草種子
 PROPITEM_TXT_144005,[Housing] Legendary Herb Seed,[小屋] 傳奇藥草種子
 PROPITEM_TXT_144006,[Housing] Ordinary Tree Seed,[小屋] 普通樹種子
-PROPITEM_TXT_144007,[Housing] Regular Tree Seed,[小屋] 普通樹種子
+PROPITEM_TXT_144007,[Housing] Regular Tree Seed,[小屋] 一般樹種子
 PROPITEM_TXT_144008,[Housing] Unique Tree Seed,[小屋] 獨特的樹種子
 PROPITEM_TXT_144009,[Housing] Rare Tree Seed,[小屋] 稀有樹種子
 PROPITEM_TXT_144010,[Housing] Legendary Tree Seed,[小屋] 傳奇樹種子
 PROPITEM_TXT_144011,[Housing] Ordinary Rock Deposit,[小屋] 普通岩石礦床
-PROPITEM_TXT_144012,[Housing] Regular Rock Deposit,[小屋] 常規岩石礦床
+PROPITEM_TXT_144012,[Housing] Regular Rock Deposit,[小屋] 一般岩石礦床
 PROPITEM_TXT_144013,[Housing] Unique Rock Deposit,[小屋] 獨特的岩石礦床
 PROPITEM_TXT_144014,[Housing] Rare Rock Deposit,[小屋] 稀有岩石礦床
 PROPITEM_TXT_144015,[Housing] Legendary Rock Deposit,[小屋] 傳奇岩石礦床
 PROPITEM_TXT_726181,2024 Wizard Bag (M),2024 巫師背包 (男)
-PROPITEM_TXT_726182,2024 Wizard bag for Female characters,女角色使用的 2024 巫師包包
+PROPITEM_TXT_726182,2024 Wizard bag for Female characters,男角色使用的 2024 巫師背包
 PROPITEM_TXT_726183,2024 Witch Bag (F),2024 女巫背包 (女)
 PROPITEM_TXT_726184,2024 Witch bag for Female characters,女角色使用的 2024 女巫背包
 PROPITEM_TXT_801004,Wickedstein 10% Purple Set,邪史坦 10% 紫色套裝
@@ -19549,10 +19549,10 @@ PROPITEM_TXT_145003,Pet Reroll Scroll,寵物重置卷軸
 PROPITEM_TXT_145004,"Allows you to reroll the level of one pet tier. Once you choose to reroll a tier, all other tiers will not be rerollable using a reroll scroll.",允許你重新隨機一個寵物階級的等級。一旦選擇重置某個階級，其他所有階級將無法再使用重置卷軸進行重置。
 PROPITEM_TXT_145005,Scale of Luminfin,輝鱗的鱗片
 PROPITEM_TXT_145006,A quest item acquired from Luminfin in Herneos. It seems that this Luminfin scale is fluorescent.,從海尼爾遺都的輝鱗處獲得的任務物品。這塊輝鱗鱗片似乎會發出螢光。
-PROPITEM_TXT_145007,Magic water stone,魔法水石頭
-PROPITEM_TXT_145008,Quest Item: Magic water stone to help identify the area.,[任務道具] 幫助識別區域的神奇水之石。
-PROPITEM_TXT_145009,Magic Water Stone analysis results,魔法水石頭分析結果
-PROPITEM_TXT_145010,"Quest Item: Results of the Magic water stone analysis, is it really Herneos?",[任務道具] 魔法水石頭的分析結果，這真的是海尼爾遺都嗎？
+PROPITEM_TXT_145007,Magic water stone,魔法水石
+PROPITEM_TXT_145008,Quest Item: Magic water stone to help identify the area.,[任務道具] 幫助識別區域的魔法水石。
+PROPITEM_TXT_145009,Magic Water Stone analysis results,魔法水石分析結果
+PROPITEM_TXT_145010,"Quest Item: Results of the Magic water stone analysis, is it really Herneos?",[任務道具] 魔法水石的分析結果，這真的是海尼爾遺都嗎？
 PROPITEM_TXT_145011,Dreadfin Tooth,恐鰭齒
 PROPITEM_TXT_145012,A quest item acquired from Dreadfin in Herneos. The Dreadfin must have lost this tooth during the battle.,從海尼爾遺都的恐鰭處獲得的任務物品。恐鰭肯定在戰鬥中失去了這顆牙齒。
 PROPITEM_TXT_145013,Dreadscale Medallion,怖鱗徽記
@@ -19812,7 +19812,7 @@ PROPITEM_TXT_201076,Shop Advertisement (Purple),商店廣告 (紫色)
 PROPITEM_TXT_201077,This scroll makes your Private or Vendor Shop appear at the top of the Search Shop results with a purple adorner. It is consumed when opening the shop and disappears when closing it.,此卷軸可讓你的個人商店或行動商店以紫色標記顯示在搜尋商店結果的最上方。開啟商店時會消耗，關閉商店後效果消失。
 PROPITEM_TXT_201078,Shop Advertisement (Pink),商店廣告 (粉色)
 PROPITEM_TXT_201079,This scroll makes your Private or Vendor Shop appear at the top of the Search Shop results with a pink adorner. It is consumed when opening the shop and disappears when closing it.,此卷軸可讓你的個人商店或行動商店以粉色標記顯示在搜尋商店結果的最上方。開啟商店時會消耗，關閉商店後效果消失。
-PROPITEM_TXT_201081,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless you use a Blessing of the Goddess item to overwrite the status. (You CAN'T remove it from the Jewel Manager Peach),可為商城時裝與披風附加額外屬性。目標物品會變為不可交易，除非使用女神祝福覆寫該狀態。(無法透過 [寶石專家] 波奇移除)
+PROPITEM_TXT_201081,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless you use a Blessing of the Goddess item to overwrite the status. (You CAN'T remove it from the Jewel Manager Peach),可為商城時裝與披風附加額外屬性。目標物品會變為不可交易，除非使用女神祝福覆寫該狀態。(無法透過寶石專家波奇移除)
 PROPITEM_TXT_201082,Kalgas' Fury Sword,卡爾加斯之怒劍
 PROPITEM_TXT_201083,Kalgas' Fury Axe,卡爾加斯之怒斧
 PROPITEM_TXT_201084,Kalgas' Fury Big Sword,卡爾加斯之怒巨劍
@@ -20322,9 +20322,9 @@ PROPITEM_TXT_826766,Northern Warrior 2% White Set (F),北境戰士 2% 白色套�
 PROPITEM_TXT_826767,The Northern Warrior 2% White Set for female characters.,女角色使用的北境戰士 2% 白色套裝。
 PROPITEM_TXT_826768,Northern Warrior Costume Lucky Box,北境戰士服裝幸運箱
 PROPITEM_TXT_826769,This box contains a Northern Warrior Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的北境戰士套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_826770,Red Northern Dragon,紅北龍
-PROPITEM_TXT_826771,Purple Northern Dragon,紫北龍
-PROPITEM_TXT_826772,Ice Northern Dragon,冰北龍
+PROPITEM_TXT_826770,Red Northern Dragon,紅北方龍
+PROPITEM_TXT_826771,Purple Northern Dragon,紫北方龍
+PROPITEM_TXT_826772,Ice Northern Dragon,冰北方龍
 PROPITEM_TXT_826773,"Soar through the clouds with fiery grace! Roaring optional, awe guaranteed! Maximum Speed: 64 km/h.",帶著烈焰般的優雅翱翔雲端！要不要咆哮隨你，但保證令人敬畏！最高速度：64 km/h。
 PROPITEM_TXT_826774,Northern Warrior 10% Black Set,北境戰士 10% 黑色套裝
 PROPITEM_TXT_826775,Northern Warrior Black Cloak,北境戰士黑色披風
@@ -21567,12 +21567,12 @@ PROPITEM_TXT_828036,A package containing 1x Scroll of Party EXP (15 Days) and 1x
 PROPITEM_TXT_828037,Mizu Yukata Set,大和傳說套裝
 PROPITEM_TXT_828038,Tanuki Trainee Vendor Shop,狸貓學徒行動商店
 PROPITEM_TXT_828039,This cute Tanuki Trainee manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的狸貓學徒會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
-PROPITEM_TXT_828040,Wildwood Stalker Vendor Shop,叢林追獵者行動商店
-PROPITEM_TXT_828041,This cute Wildwood Stalker manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的叢林追獵者會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
+PROPITEM_TXT_828040,Wildwood Stalker Vendor Shop,荒林追獵者行動商店
+PROPITEM_TXT_828041,This cute Wildwood Stalker manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的荒林追獵者會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
 PROPITEM_TXT_828042,Captain Cursed Warden Vendor Shop,大型詛咒守衛行動商店
 PROPITEM_TXT_828043,This cute Captain Cursed Warden manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的大型詛咒守衛會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
-PROPITEM_TXT_828044,Great Shadowirs Vendor Shop,巨型影咒者行動商店
-PROPITEM_TXT_828045,This cute Great Shadowirs manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的巨型影咒者會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
+PROPITEM_TXT_828044,Great Shadowirs Vendor Shop,變種影咒者行動商店
+PROPITEM_TXT_828045,This cute Great Shadowirs manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的變種影咒者會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
 PROPITEM_TXT_828046,Giant Elderguard Vendor Shop,巨型戰士機械行動商店
 PROPITEM_TXT_828047,This cute Giant Elderguard manages a Personal Shop for you! Double click to close the Shop. You get the item back when the Shop is closed. (7 Days),可愛的巨型戰士機械會為你管理個人商店！按兩下可關閉商店，關閉後可取回此物品。(7 天)
 PROPITEM_TXT_828048,Lord Drakul Vendor Shop,靈魂吸血鬼領主行動商店
@@ -21721,104 +21721,104 @@ PROPITEM_TXT_828190,Modern Alien Costume Lucky Box,現代外星人服裝幸運�
 PROPITEM_TXT_828191,This box contains a Modern Alien Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的現代外星人套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_828192,Blue Fairie Wings Package,妖精翅膀 (藍色) 禮包
 PROPITEM_TXT_828193,A package containing 1x Blue Fairie Wings and 1x Nitro Booster (7 Days). All items are also linked.,禮包內含 1x 妖精翅膀 (藍色) 與 1x 硝基助推進器 (7 天)。所有物品皆為綁定。
-PROPITEM_TXT_828194,Easter Rabbit 2025 10% Pink Set,2025 復活節兔兔 10% 粉色套裝
-PROPITEM_TXT_828195,Easter Rabbit 2025 Pink Backpack,2025 復活節兔兔粉色背包
-PROPITEM_TXT_828196,Easter Rabbit 2025 Pink Hat (M),2025 復活節兔兔粉色帽子 (男)
-PROPITEM_TXT_828197,Easter Rabbit 2025 Pink Suit (M),2025 復活節兔兔粉色服裝 (男)
-PROPITEM_TXT_828198,Easter Rabbit 2025 Pink Shoes (M),2025 復活節兔兔粉色鞋子 (男)
-PROPITEM_TXT_828199,Easter Rabbit 2025 10% Pink Set (M),2025 復活節兔兔 10% 粉色套裝 (男)
-PROPITEM_TXT_828200,The Easter Rabbit 2025 10% Pink Set for male characters.,男角色使用的 2025 復活節兔兔 10% 粉色套裝。
-PROPITEM_TXT_828201,Easter Rabbit 2025 Pink Hat (F),2025 復活節兔兔粉色帽子 (女)
-PROPITEM_TXT_828202,Easter Rabbit 2025 Pink Suit (F),2025 復活節兔兔粉色服裝 (女)
-PROPITEM_TXT_828203,Easter Rabbit 2025 Pink Shoes (F),2025 復活節兔兔粉色鞋子 (女)
-PROPITEM_TXT_828204,Easter Rabbit 2025 10% Pink Set (F),2025 復活節兔兔 10% 粉色套裝 (女)
-PROPITEM_TXT_828205,The Easter Rabbit 2025 10% Pink Set for female characters.,女角色使用的 2025 復活節兔兔 10% 粉色套裝。
-PROPITEM_TXT_828206,Easter Rabbit 2025 10% Orange Set,2025 復活節兔兔 10% 橙色套裝
-PROPITEM_TXT_828207,Easter Rabbit 2025 Orange Backpack,2025 復活節兔兔橙色背包
-PROPITEM_TXT_828208,Easter Rabbit 2025 Orange Hat (M),2025 復活節兔兔橙色帽子 (男)
-PROPITEM_TXT_828209,Easter Rabbit 2025 Orange Suit (M),2025 復活節兔兔橙色服裝 (男)
-PROPITEM_TXT_828210,Easter Rabbit 2025 Orange Shoes (M),2025 復活節兔兔橙色鞋子 (男)
-PROPITEM_TXT_828211,Easter Rabbit 2025 10% Orange Set (M),2025 復活節兔兔 10% 橙色套裝 (男)
-PROPITEM_TXT_828212,The Easter Rabbit 2025 10% Orange Set for male characters.,男角色使用的 2025 復活節兔兔 10% 橙色套裝。
-PROPITEM_TXT_828213,Easter Rabbit 2025 Orange Hat (F),2025 復活節兔兔橙色帽子 (女)
-PROPITEM_TXT_828214,Easter Rabbit 2025 Orange Suit (F),2025 復活節兔兔橙色服裝 (女)
-PROPITEM_TXT_828215,Easter Rabbit 2025 Orange Shoes (F),2025 復活節兔兔橙色鞋子 (女)
-PROPITEM_TXT_828216,Easter Rabbit 2025 10% Orange Set (F),2025 復活節兔兔 10% 橙色套裝 (女)
-PROPITEM_TXT_828217,The Easter Rabbit 2025 10% Orange Set for female characters.,女角色使用的 2025 復活節兔兔 10% 橙色套裝。
-PROPITEM_TXT_828218,Easter Rabbit 2025 8% Blue Set,2025 復活節兔兔 8% 藍色套裝
-PROPITEM_TXT_828219,Easter Rabbit 2025 Blue Backpack,2025 復活節兔兔藍色背包
-PROPITEM_TXT_828220,Easter Rabbit 2025 Blue Hat (M),2025 復活節兔兔藍色帽子 (男)
-PROPITEM_TXT_828221,Easter Rabbit 2025 Blue Suit (M),2025 復活節兔兔藍色服裝 (男)
-PROPITEM_TXT_828222,Easter Rabbit 2025 Blue Shoes (M),2025 復活節兔兔藍色鞋子 (男)
-PROPITEM_TXT_828223,Easter Rabbit 2025 8% Blue Set (M),2025 復活節兔兔 8% 藍色套裝 (男)
-PROPITEM_TXT_828224,The Easter Rabbit 2025 8% Blue Set for male characters.,男角色使用的 2025 復活節兔兔 8% 藍色套裝。
-PROPITEM_TXT_828225,Easter Rabbit 2025 Blue Hat (F),2025 復活節兔兔藍色帽子 (女)
-PROPITEM_TXT_828226,Easter Rabbit 2025 Blue Suit (F),2025 復活節兔兔藍色服裝 (女)
-PROPITEM_TXT_828227,Easter Rabbit 2025 Blue Shoes (F),2025 復活節兔兔藍色鞋子 (女)
-PROPITEM_TXT_828228,Easter Rabbit 2025 8% Blue Set (F),2025 復活節兔兔 8% 藍色套裝 (女)
-PROPITEM_TXT_828229,The Easter Rabbit 2025 8% Blue Set for female characters.,女角色使用的 2025 復活節兔兔 8% 藍色套裝。
-PROPITEM_TXT_828230,Easter Rabbit 2025 8% Purple Set,2025 復活節兔兔 8% 紫色套裝
-PROPITEM_TXT_828231,Easter Rabbit 2025 Purple Backpack,2025 復活節兔兔紫色背包
-PROPITEM_TXT_828232,Easter Rabbit 2025 Purple Hat (M),2025 復活節兔兔紫色帽子 (男)
-PROPITEM_TXT_828233,Easter Rabbit 2025 Purple Suit (M),2025 復活節兔兔紫色服裝 (男)
-PROPITEM_TXT_828234,Easter Rabbit 2025 Purple Shoes (M),2025 復活節兔兔紫色鞋子 (男)
-PROPITEM_TXT_828235,Easter Rabbit 2025 8% Purple Set (M),2025 復活節兔兔 8% 紫色套裝 (男)
-PROPITEM_TXT_828236,The Easter Rabbit 2025 8% Purple Set for male characters.,男角色使用的 2025 復活節兔兔 8% 紫色套裝。
-PROPITEM_TXT_828237,Easter Rabbit 2025 Purple Hat (F),2025 復活節兔兔紫色帽子 (女)
-PROPITEM_TXT_828238,Easter Rabbit 2025 Purple Suit (F),2025 復活節兔兔紫色服裝 (女)
-PROPITEM_TXT_828239,Easter Rabbit 2025 Purple Shoes (F),2025 復活節兔兔紫色鞋子 (女)
-PROPITEM_TXT_828240,Easter Rabbit 2025 8% Purple Set (F),2025 復活節兔兔 8% 紫色套裝 (女)
-PROPITEM_TXT_828241,The Easter Rabbit 2025 8% Purple Set for female characters.,女角色使用的 2025 復活節兔兔 8% 紫色套裝。
-PROPITEM_TXT_828242,Easter Rabbit 2025 6% Green Set,2025 復活節兔兔 6% 綠色套裝
-PROPITEM_TXT_828243,Easter Rabbit 2025 Green Backpack,2025 復活節兔兔綠色背包
-PROPITEM_TXT_828244,Easter Rabbit 2025 Green Hat (M),2025 復活節兔兔綠色帽子 (男)
-PROPITEM_TXT_828245,Easter Rabbit 2025 Green Suit (M),2025 復活節兔兔綠色服裝 (男)
-PROPITEM_TXT_828246,Easter Rabbit 2025 Green Shoes (M),2025 復活節兔兔綠色鞋子 (男)
-PROPITEM_TXT_828247,Easter Rabbit 2025 6% Green Set (M),2025 復活節兔兔 6% 綠色套裝 (男)
-PROPITEM_TXT_828248,The Easter Rabbit 2025 6% Green Set for male characters.,男角色使用的 2025 復活節兔兔 6% 綠色套裝。
-PROPITEM_TXT_828249,Easter Rabbit 2025 Green Hat (F),2025 復活節兔兔綠色帽子 (女)
-PROPITEM_TXT_828250,Easter Rabbit 2025 Green Suit (F),2025 復活節兔兔綠色服裝 (女)
-PROPITEM_TXT_828251,Easter Rabbit 2025 Green Shoes (F),2025 復活節兔兔綠色鞋子 (女)
-PROPITEM_TXT_828252,Easter Rabbit 2025 6% Green Set (F),2025 復活節兔兔 6% 綠色套裝 (女)
-PROPITEM_TXT_828253,The Easter Rabbit 2025 6% Green Set for female characters.,女角色使用的 2025 復活節兔兔 6% 綠色套裝。
-PROPITEM_TXT_828254,Easter Rabbit 2025 4% Red Set,2025 復活節兔兔 4% 紅色套裝
-PROPITEM_TXT_828255,Easter Rabbit 2025 Red Backpack,2025 復活節兔兔紅色背包
-PROPITEM_TXT_828256,Easter Rabbit 2025 Red Hat (M),2025 復活節兔兔紅色帽子 (男)
-PROPITEM_TXT_828257,Easter Rabbit 2025 Red Suit (M),2025 復活節兔兔紅色服裝 (男)
-PROPITEM_TXT_828258,Easter Rabbit 2025 Red Shoes (M),2025 復活節兔兔紅色鞋子 (男)
-PROPITEM_TXT_828259,Easter Rabbit 2025 4% Red Set (M),2025 復活節兔兔 4% 紅色套裝 (男)
-PROPITEM_TXT_828260,The Easter Rabbit 2025 4% Red Set for male characters.,男角色使用的 2025 復活節兔兔 4% 紅色套裝。
-PROPITEM_TXT_828261,Easter Rabbit 2025 Red Hat (F),2025 復活節兔兔紅色帽子 (女)
-PROPITEM_TXT_828262,Easter Rabbit 2025 Red Suit (F),2025 復活節兔兔紅色服裝 (女)
-PROPITEM_TXT_828263,Easter Rabbit 2025 Red Shoes (F),2025 復活節兔兔紅色鞋子 (女)
-PROPITEM_TXT_828264,Easter Rabbit 2025 4% Red Set (F),2025 復活節兔兔 4% 紅色套裝 (女)
-PROPITEM_TXT_828265,The Easter Rabbit 2025 4% Red Set for female characters.,女角色使用的 2025 復活節兔兔 4% 紅色套裝。
-PROPITEM_TXT_828266,Easter Rabbit 2025 2% Black Set,2025 復活節兔兔 2% 黑色套裝
-PROPITEM_TXT_828267,Easter Rabbit 2025 Black Backpack,2025 復活節兔兔黑色背包
-PROPITEM_TXT_828268,Easter Rabbit 2025 Black Hat (M),2025 復活節兔兔黑色帽子 (男)
-PROPITEM_TXT_828269,Easter Rabbit 2025 Black Suit (M),2025 復活節兔兔黑色服裝 (男)
-PROPITEM_TXT_828270,Easter Rabbit 2025 Black Shoes (M),2025 復活節兔兔黑色鞋子 (男)
-PROPITEM_TXT_828271,Easter Rabbit 2025 2% Black Set (M),2025 復活節兔兔 2% 黑色套裝 (男)
-PROPITEM_TXT_828272,The Easter Rabbit 2025 2% Black Set for male characters.,男角色使用的 2025 復活節兔兔 2% 黑色套裝。
-PROPITEM_TXT_828273,Easter Rabbit 2025 Black Hat (F),2025 復活節兔兔黑色帽子 (女)
-PROPITEM_TXT_828274,Easter Rabbit 2025 Black Suit (F),2025 復活節兔兔黑色服裝 (女)
-PROPITEM_TXT_828275,Easter Rabbit 2025 Black Shoes (F),2025 復活節兔兔黑色鞋子 (女)
-PROPITEM_TXT_828276,Easter Rabbit 2025 2% Black Set (F),2025 復活節兔兔 2% 黑色套裝 (女)
-PROPITEM_TXT_828277,The Easter Rabbit 2025 2% Black Set for female characters.,女角色使用的 2025 復活節兔兔 2% 黑色套裝。
-PROPITEM_TXT_828278,Easter Rabbit 2025 2% Rainbow Set,2025 復活節兔兔 2% 彩虹色套裝
-PROPITEM_TXT_828279,Easter Rabbit 2025 Rainbow Backpack,2025 復活節兔兔彩虹色背包
-PROPITEM_TXT_828280,Easter Rabbit 2025 Rainbow Hat (M),2025 復活節兔兔彩虹色帽子 (男)
-PROPITEM_TXT_828281,Easter Rabbit 2025 Rainbow Suit (M),2025 復活節兔兔彩虹色服裝 (男)
-PROPITEM_TXT_828282,Easter Rabbit 2025 Rainbow Shoes (M),2025 復活節兔兔彩虹色鞋子 (男)
-PROPITEM_TXT_828283,Easter Rabbit 2025 2% Rainbow Set (M),2025 復活節兔兔 2% 彩虹色套裝 (男)
-PROPITEM_TXT_828284,The Easter Rabbit 2025 2% Rainbow Set for male characters.,男角色使用的 2025 復活節兔兔 2% 彩虹色套裝。
-PROPITEM_TXT_828285,Easter Rabbit 2025 Rainbow Hat (F),2025 復活節兔兔彩虹色帽子 (女)
-PROPITEM_TXT_828286,Easter Rabbit 2025 Rainbow Suit (F),2025 復活節兔兔彩虹色服裝 (女)
-PROPITEM_TXT_828287,Easter Rabbit 2025 Rainbow Shoes (F),2025 復活節兔兔彩虹色鞋子 (女)
-PROPITEM_TXT_828288,Easter Rabbit 2025 2% Rainbow Set (F),2025 復活節兔兔 2% 彩虹色套裝 (女)
-PROPITEM_TXT_828289,The Easter Rabbit 2025 2% Rainbow Set for female characters.,女角色使用的 2025 復活節兔兔 2% 彩虹色套裝。
-PROPITEM_TXT_828290,Easter Rabbit 2025 Costume Lucky Box,2025 復活節兔兔服裝幸運箱
-PROPITEM_TXT_828291,This box contains a Easter Rabbit 2025 Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的 2025 復活節兔兔套裝。開啟幸運箱後可選擇性別。
+PROPITEM_TXT_828194,Easter Rabbit 2025 10% Pink Set,2025 復活節小兔 10% 粉色套裝
+PROPITEM_TXT_828195,Easter Rabbit 2025 Pink Backpack,2025 復活節小兔粉色背包
+PROPITEM_TXT_828196,Easter Rabbit 2025 Pink Hat (M),2025 復活節小兔粉色帽子 (男)
+PROPITEM_TXT_828197,Easter Rabbit 2025 Pink Suit (M),2025 復活節小兔粉色服裝 (男)
+PROPITEM_TXT_828198,Easter Rabbit 2025 Pink Shoes (M),2025 復活節小兔粉色鞋子 (男)
+PROPITEM_TXT_828199,Easter Rabbit 2025 10% Pink Set (M),2025 復活節小兔 10% 粉色套裝 (男)
+PROPITEM_TXT_828200,The Easter Rabbit 2025 10% Pink Set for male characters.,男角色使用的 2025 復活節小兔 10% 粉色套裝。
+PROPITEM_TXT_828201,Easter Rabbit 2025 Pink Hat (F),2025 復活節小兔粉色帽子 (女)
+PROPITEM_TXT_828202,Easter Rabbit 2025 Pink Suit (F),2025 復活節小兔粉色服裝 (女)
+PROPITEM_TXT_828203,Easter Rabbit 2025 Pink Shoes (F),2025 復活節小兔粉色鞋子 (女)
+PROPITEM_TXT_828204,Easter Rabbit 2025 10% Pink Set (F),2025 復活節小兔 10% 粉色套裝 (女)
+PROPITEM_TXT_828205,The Easter Rabbit 2025 10% Pink Set for female characters.,女角色使用的 2025 復活節小兔 10% 粉色套裝。
+PROPITEM_TXT_828206,Easter Rabbit 2025 10% Orange Set,2025 復活節小兔 10% 橙色套裝
+PROPITEM_TXT_828207,Easter Rabbit 2025 Orange Backpack,2025 復活節小兔橙色背包
+PROPITEM_TXT_828208,Easter Rabbit 2025 Orange Hat (M),2025 復活節小兔橙色帽子 (男)
+PROPITEM_TXT_828209,Easter Rabbit 2025 Orange Suit (M),2025 復活節小兔橙色服裝 (男)
+PROPITEM_TXT_828210,Easter Rabbit 2025 Orange Shoes (M),2025 復活節小兔橙色鞋子 (男)
+PROPITEM_TXT_828211,Easter Rabbit 2025 10% Orange Set (M),2025 復活節小兔 10% 橙色套裝 (男)
+PROPITEM_TXT_828212,The Easter Rabbit 2025 10% Orange Set for male characters.,男角色使用的 2025 復活節小兔 10% 橙色套裝。
+PROPITEM_TXT_828213,Easter Rabbit 2025 Orange Hat (F),2025 復活節小兔橙色帽子 (女)
+PROPITEM_TXT_828214,Easter Rabbit 2025 Orange Suit (F),2025 復活節小兔橙色服裝 (女)
+PROPITEM_TXT_828215,Easter Rabbit 2025 Orange Shoes (F),2025 復活節小兔橙色鞋子 (女)
+PROPITEM_TXT_828216,Easter Rabbit 2025 10% Orange Set (F),2025 復活節小兔 10% 橙色套裝 (女)
+PROPITEM_TXT_828217,The Easter Rabbit 2025 10% Orange Set for female characters.,女角色使用的 2025 復活節小兔 10% 橙色套裝。
+PROPITEM_TXT_828218,Easter Rabbit 2025 8% Blue Set,2025 復活節小兔 8% 藍色套裝
+PROPITEM_TXT_828219,Easter Rabbit 2025 Blue Backpack,2025 復活節小兔藍色背包
+PROPITEM_TXT_828220,Easter Rabbit 2025 Blue Hat (M),2025 復活節小兔藍色帽子 (男)
+PROPITEM_TXT_828221,Easter Rabbit 2025 Blue Suit (M),2025 復活節小兔藍色服裝 (男)
+PROPITEM_TXT_828222,Easter Rabbit 2025 Blue Shoes (M),2025 復活節小兔藍色鞋子 (男)
+PROPITEM_TXT_828223,Easter Rabbit 2025 8% Blue Set (M),2025 復活節小兔 8% 藍色套裝 (男)
+PROPITEM_TXT_828224,The Easter Rabbit 2025 8% Blue Set for male characters.,男角色使用的 2025 復活節小兔 8% 藍色套裝。
+PROPITEM_TXT_828225,Easter Rabbit 2025 Blue Hat (F),2025 復活節小兔藍色帽子 (女)
+PROPITEM_TXT_828226,Easter Rabbit 2025 Blue Suit (F),2025 復活節小兔藍色服裝 (女)
+PROPITEM_TXT_828227,Easter Rabbit 2025 Blue Shoes (F),2025 復活節小兔藍色鞋子 (女)
+PROPITEM_TXT_828228,Easter Rabbit 2025 8% Blue Set (F),2025 復活節小兔 8% 藍色套裝 (女)
+PROPITEM_TXT_828229,The Easter Rabbit 2025 8% Blue Set for female characters.,女角色使用的 2025 復活節小兔 8% 藍色套裝。
+PROPITEM_TXT_828230,Easter Rabbit 2025 8% Purple Set,2025 復活節小兔 8% 紫色套裝
+PROPITEM_TXT_828231,Easter Rabbit 2025 Purple Backpack,2025 復活節小兔紫色背包
+PROPITEM_TXT_828232,Easter Rabbit 2025 Purple Hat (M),2025 復活節小兔紫色帽子 (男)
+PROPITEM_TXT_828233,Easter Rabbit 2025 Purple Suit (M),2025 復活節小兔紫色服裝 (男)
+PROPITEM_TXT_828234,Easter Rabbit 2025 Purple Shoes (M),2025 復活節小兔紫色鞋子 (男)
+PROPITEM_TXT_828235,Easter Rabbit 2025 8% Purple Set (M),2025 復活節小兔 8% 紫色套裝 (男)
+PROPITEM_TXT_828236,The Easter Rabbit 2025 8% Purple Set for male characters.,男角色使用的 2025 復活節小兔 8% 紫色套裝。
+PROPITEM_TXT_828237,Easter Rabbit 2025 Purple Hat (F),2025 復活節小兔紫色帽子 (女)
+PROPITEM_TXT_828238,Easter Rabbit 2025 Purple Suit (F),2025 復活節小兔紫色服裝 (女)
+PROPITEM_TXT_828239,Easter Rabbit 2025 Purple Shoes (F),2025 復活節小兔紫色鞋子 (女)
+PROPITEM_TXT_828240,Easter Rabbit 2025 8% Purple Set (F),2025 復活節小兔 8% 紫色套裝 (女)
+PROPITEM_TXT_828241,The Easter Rabbit 2025 8% Purple Set for female characters.,女角色使用的 2025 復活節小兔 8% 紫色套裝。
+PROPITEM_TXT_828242,Easter Rabbit 2025 6% Green Set,2025 復活節小兔 6% 綠色套裝
+PROPITEM_TXT_828243,Easter Rabbit 2025 Green Backpack,2025 復活節小兔綠色背包
+PROPITEM_TXT_828244,Easter Rabbit 2025 Green Hat (M),2025 復活節小兔綠色帽子 (男)
+PROPITEM_TXT_828245,Easter Rabbit 2025 Green Suit (M),2025 復活節小兔綠色服裝 (男)
+PROPITEM_TXT_828246,Easter Rabbit 2025 Green Shoes (M),2025 復活節小兔綠色鞋子 (男)
+PROPITEM_TXT_828247,Easter Rabbit 2025 6% Green Set (M),2025 復活節小兔 6% 綠色套裝 (男)
+PROPITEM_TXT_828248,The Easter Rabbit 2025 6% Green Set for male characters.,男角色使用的 2025 復活節小兔 6% 綠色套裝。
+PROPITEM_TXT_828249,Easter Rabbit 2025 Green Hat (F),2025 復活節小兔綠色帽子 (女)
+PROPITEM_TXT_828250,Easter Rabbit 2025 Green Suit (F),2025 復活節小兔綠色服裝 (女)
+PROPITEM_TXT_828251,Easter Rabbit 2025 Green Shoes (F),2025 復活節小兔綠色鞋子 (女)
+PROPITEM_TXT_828252,Easter Rabbit 2025 6% Green Set (F),2025 復活節小兔 6% 綠色套裝 (女)
+PROPITEM_TXT_828253,The Easter Rabbit 2025 6% Green Set for female characters.,女角色使用的 2025 復活節小兔 6% 綠色套裝。
+PROPITEM_TXT_828254,Easter Rabbit 2025 4% Red Set,2025 復活節小兔 4% 紅色套裝
+PROPITEM_TXT_828255,Easter Rabbit 2025 Red Backpack,2025 復活節小兔紅色背包
+PROPITEM_TXT_828256,Easter Rabbit 2025 Red Hat (M),2025 復活節小兔紅色帽子 (男)
+PROPITEM_TXT_828257,Easter Rabbit 2025 Red Suit (M),2025 復活節小兔紅色服裝 (男)
+PROPITEM_TXT_828258,Easter Rabbit 2025 Red Shoes (M),2025 復活節小兔紅色鞋子 (男)
+PROPITEM_TXT_828259,Easter Rabbit 2025 4% Red Set (M),2025 復活節小兔 4% 紅色套裝 (男)
+PROPITEM_TXT_828260,The Easter Rabbit 2025 4% Red Set for male characters.,男角色使用的 2025 復活節小兔 4% 紅色套裝。
+PROPITEM_TXT_828261,Easter Rabbit 2025 Red Hat (F),2025 復活節小兔紅色帽子 (女)
+PROPITEM_TXT_828262,Easter Rabbit 2025 Red Suit (F),2025 復活節小兔紅色服裝 (女)
+PROPITEM_TXT_828263,Easter Rabbit 2025 Red Shoes (F),2025 復活節小兔紅色鞋子 (女)
+PROPITEM_TXT_828264,Easter Rabbit 2025 4% Red Set (F),2025 復活節小兔 4% 紅色套裝 (女)
+PROPITEM_TXT_828265,The Easter Rabbit 2025 4% Red Set for female characters.,女角色使用的 2025 復活節小兔 4% 紅色套裝。
+PROPITEM_TXT_828266,Easter Rabbit 2025 2% Black Set,2025 復活節小兔 2% 黑色套裝
+PROPITEM_TXT_828267,Easter Rabbit 2025 Black Backpack,2025 復活節小兔黑色背包
+PROPITEM_TXT_828268,Easter Rabbit 2025 Black Hat (M),2025 復活節小兔黑色帽子 (男)
+PROPITEM_TXT_828269,Easter Rabbit 2025 Black Suit (M),2025 復活節小兔黑色服裝 (男)
+PROPITEM_TXT_828270,Easter Rabbit 2025 Black Shoes (M),2025 復活節小兔黑色鞋子 (男)
+PROPITEM_TXT_828271,Easter Rabbit 2025 2% Black Set (M),2025 復活節小兔 2% 黑色套裝 (男)
+PROPITEM_TXT_828272,The Easter Rabbit 2025 2% Black Set for male characters.,男角色使用的 2025 復活節小兔 2% 黑色套裝。
+PROPITEM_TXT_828273,Easter Rabbit 2025 Black Hat (F),2025 復活節小兔黑色帽子 (女)
+PROPITEM_TXT_828274,Easter Rabbit 2025 Black Suit (F),2025 復活節小兔黑色服裝 (女)
+PROPITEM_TXT_828275,Easter Rabbit 2025 Black Shoes (F),2025 復活節小兔黑色鞋子 (女)
+PROPITEM_TXT_828276,Easter Rabbit 2025 2% Black Set (F),2025 復活節小兔 2% 黑色套裝 (女)
+PROPITEM_TXT_828277,The Easter Rabbit 2025 2% Black Set for female characters.,女角色使用的 2025 復活節小兔 2% 黑色套裝。
+PROPITEM_TXT_828278,Easter Rabbit 2025 2% Rainbow Set,2025 復活節小兔 2% 彩虹色套裝
+PROPITEM_TXT_828279,Easter Rabbit 2025 Rainbow Backpack,2025 復活節小兔彩虹色背包
+PROPITEM_TXT_828280,Easter Rabbit 2025 Rainbow Hat (M),2025 復活節小兔彩虹色帽子 (男)
+PROPITEM_TXT_828281,Easter Rabbit 2025 Rainbow Suit (M),2025 復活節小兔彩虹色服裝 (男)
+PROPITEM_TXT_828282,Easter Rabbit 2025 Rainbow Shoes (M),2025 復活節小兔彩虹色鞋子 (男)
+PROPITEM_TXT_828283,Easter Rabbit 2025 2% Rainbow Set (M),2025 復活節小兔 2% 彩虹色套裝 (男)
+PROPITEM_TXT_828284,The Easter Rabbit 2025 2% Rainbow Set for male characters.,男角色使用的 2025 復活節小兔 2% 彩虹色套裝。
+PROPITEM_TXT_828285,Easter Rabbit 2025 Rainbow Hat (F),2025 復活節小兔彩虹色帽子 (女)
+PROPITEM_TXT_828286,Easter Rabbit 2025 Rainbow Suit (F),2025 復活節小兔彩虹色服裝 (女)
+PROPITEM_TXT_828287,Easter Rabbit 2025 Rainbow Shoes (F),2025 復活節小兔彩虹色鞋子 (女)
+PROPITEM_TXT_828288,Easter Rabbit 2025 2% Rainbow Set (F),2025 復活節小兔 2% 彩虹色套裝 (女)
+PROPITEM_TXT_828289,The Easter Rabbit 2025 2% Rainbow Set for female characters.,女角色使用的 2025 復活節小兔 2% 彩虹色套裝。
+PROPITEM_TXT_828290,Easter Rabbit 2025 Costume Lucky Box,2025 復活節小兔服裝幸運箱
+PROPITEM_TXT_828291,This box contains a Easter Rabbit 2025 Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的 2025 復活節小兔套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_900000,2025 FWC Golden Lusaka's Crystal Axe,[2025] 榮耀‧盧薩卡水晶戰斧
 PROPITEM_TXT_900001,2025 FWC Golden Lusaka's Crystal Bow,[2025] 榮耀‧盧薩卡水晶戰弓
 PROPITEM_TXT_900002,2025 FWC Golden Lusaka's Crystal Fist,[2025] 榮耀‧盧薩卡水晶拳套
@@ -22229,7 +22229,7 @@ PROPITEM_TXT_900311,"Crafted to celebrate three years of adventure, these mechan
 PROPITEM_TXT_900312,3rd Anniversary Cake (Flaris),三週年蛋糕 (布拉里斯)
 PROPITEM_TXT_900313,3rd Anniversary Cake (Saint City),三週年蛋糕 (聖音特城)
 PROPITEM_TXT_900314,3rd Anniversary Cake (Darken),三週年蛋糕 (得肯城)
-PROPITEM_TXT_900315,3rd Anniversary Housing Furniture,三週年住宅家具
+PROPITEM_TXT_900315,3rd Anniversary Housing Furniture,三週年小屋家具
 PROPITEM_TXT_900316,Select which housing prop you want to receive!,選擇你想要獲得的小屋家具！
 PROPITEM_TXT_900317,Cyberneon Sword,賽博霓虹劍
 PROPITEM_TXT_900318,Cyberneon Axe,賽博霓虹斧
@@ -22251,7 +22251,7 @@ PROPITEM_TXT_900335,A package containing 1x Scroll of PickUp Boost (15 Days) and
 PROPITEM_TXT_900336,Pang's Growth Package A,胖胖成長禮包 A
 PROPITEM_TXT_900337,"A package containing 5x Scroll of Amplification ES, 5x Vital Drink X or Refresher Hold, 5x Scroll of Velocity, 5x Upcut Stone and 5x Power Scroll. All items are also linked.",禮包內含 5x 經驗值加成卷軸 ES、5x 無限活力多或無限魔力多、5x 迅捷卷軸、5x 力量之石與 5x 力量卷軸。所有物品皆為綁定。
 PROPITEM_TXT_900338,FWC Compensation Box A,FWC 補償禮盒 A
-PROPITEM_TXT_900339,"A package containing 1x Adventurer's Fortune Flask (3 Days), 10x Scroll of Amplification ES, 10x Vital Drink X or Refresher Hold, 10x Upcut Stone, 10x Scroll of Blessing and 10x Flask Box. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (3 天)、10x 經驗值加成卷軸 ES、10x 無限活力多或無限魔力多、10x 力量之石、10x 祝福卷軸與 10x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_900339,"A package containing 1x Adventurer's Fortune Flask (3 Days), 10x Scroll of Amplification ES, 10x Vital Drink X or Refresher Hold, 10x Upcut Stone, 10x Scroll of Blessing and 10x Flask Box. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (3 天)、10x 經驗值加成卷軸 ES、10x 無限活力多或無限魔力多、10x 力量之石、10x 祝福卷軸與 10x 強效藥水箱。所有物品皆為綁定。
 PROPITEM_TXT_900340,Botanist Musician 10% Purple Set,植物樂師 10% 紫色套裝
 PROPITEM_TXT_900341,Botanist Musician Purple Guitar,植物樂師紫色吉他
 PROPITEM_TXT_900342,Botanist Musician Purple Glasses,植物樂師紫色眼鏡
@@ -22416,7 +22416,7 @@ PROPITEM_TXT_134796,Torn Letter S,撕破的字母 S
 PROPITEM_TXT_134797,"Received at random from ""Secret Letter"". Faintly marked with ""S"".",從「密信」中隨機收到。隱約標示「S」。
 PROPITEM_TXT_134798,Torn Letter T,撕破的字母 T
 PROPITEM_TXT_134799,"Received at random from ""Secret Letter"". Faintly marked with ""T"".",從「密信」中隨機收到。隱約標示「T」。
-PROPITEM_TXT_134800,Undamaged Letter,未損壞的信
+PROPITEM_TXT_134800,Undamaged Letter,未損壞的字母
 PROPITEM_TXT_134801,"Received at random from ""Secret Letter"". Can replace other alphabet items.",從「密信」中隨機收到。可以替換其他字母物品。
 PROPITEM_TXT_134802,[Event] Revolution Supply Box A,[活動] 革命補給箱 A
 PROPITEM_TXT_134803,"This is the final reward of the Revolutionary Secret Journal event!\nYou can obtain: Revolutionary Random Box x2, Blessing of the Goddess x1, Amplification ES Scroll Select Box x1.",這是革命者的秘密日誌活動的最終獎勵！\n可獲得：革命隨機箱 x2、女神祝福 x1、經驗值加成卷軸 ES 選擇箱 x1。
@@ -22551,7 +22551,7 @@ PROPITEM_TXT_900709,Obsidian Flame 2% Black Set (F),黑曜烈焰 2% 黑色套裝
 PROPITEM_TXT_900710,The Obsidian Flame 2% Black Set for female characters.,女角色使用的黑曜烈焰 2% 黑色套裝。
 PROPITEM_TXT_900711,Obsidian Flame Costume Lucky Box,黑曜烈焰服裝幸運箱
 PROPITEM_TXT_900712,This box contains a Obsidian Flame Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的黑曜烈焰套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_134772,[Event] Experiment Material Box,[活動] 實驗材料盒
+PROPITEM_TXT_134772,[Event] Experiment Material Box,[活動] 實驗材料箱
 PROPITEM_TXT_134773,"A Box with full of materials required for an experiment. Take it to the Mayor. If you don't give it to Mayor and open it yourself, you may get some good ingredients.",一個盒子，裡面裝滿了實驗所需的材料。拿去給市長。如果不交給市長，自己打開的話，說不定能得到一些不錯的材料。
 PROPITEM_TXT_900713,Obsidian Flame Orange Sword,黑曜烈焰橙色劍
 PROPITEM_TXT_900714,Obsidian Flame Orange Axe,黑曜烈焰橙色斧
@@ -23458,7 +23458,7 @@ PROPITEM_TXT_901579,Firefighter 2025 Neon Shoes (F),2025 消防員霓虹色鞋�
 PROPITEM_TXT_901580,Firefighter 2025 2% Neon Set (F),2025 消防員 2% 霓虹色套裝 (女)
 PROPITEM_TXT_901581,The Firefighter 2025 2% Neon Set for female characters.,女角色使用的 2025 消防員 2% 霓虹色套裝。
 PROPITEM_TXT_901582,Orange Marshall,橙焰統領
-PROPITEM_TXT_901583,"Always ready to help, Marshall dashes across the field with his red helmet, faithfully collecting every item for his adventurer friend.",統領隨時準備伸出援手，戴著紅色頭盔衝過原野，忠實地為他的冒險家朋友收集每件物品。
+PROPITEM_TXT_901583,"Always ready to help, Marshall dashes across the field with his red helmet, faithfully collecting every item for his adventurer friend.",統領隨時準備伸出援手，戴著紅色頭盔衝過原野，忠實地為他的冒險者朋友收集每件物品。
 PROPITEM_TXT_901584,Green Marshall,碧翠統領
 PROPITEM_TXT_901585,Cyan Marshall,青藍統領
 PROPITEM_TXT_901586,Purple Marshall,紫晶統領
@@ -23630,26 +23630,26 @@ PROPITEM_TXT_901751,Special Casual Set (M),特別休閒套裝 (男)
 PROPITEM_TXT_901752,The Special Casual Set for male characters.,男角色使用的特別休閒套裝。
 PROPITEM_TXT_901753,Special Casual Set,特別休閒套裝
 PROPITEM_TXT_901754,FWC Consumable SET (Finalist),FWC 消耗品套組 (決賽選手)
-PROPITEM_TXT_901755,"May the odds be ever in your favor, young adventurer.",願好運永遠眷顧你，年輕的冒險家。
-PROPITEM_TXT_901756,2025 FWC Grand Final Coupon 1,2025 FWC 總決賽優惠券 1
+PROPITEM_TXT_901755,"May the odds be ever in your favor, young adventurer.",願好運永遠眷顧你，年輕的冒險者。
+PROPITEM_TXT_901756,2025 FWC Grand Final Coupon 1,2025 FWC 總決賽兌換券 1
 PROPITEM_TXT_901757,"A package containing 1x Card Disc (7days), 3x Vital Drink X or Refresher Hold, 3x Upcut Stone and 3x Activition. All items are Soul-Linked.",禮包內含 1x 卡片儲存盤 (7 天)、3x 無限活力多或無限魔力多、3x 力量之石與 3x 無限技能卷軸。所有物品皆為綁定。
-PROPITEM_TXT_901758,2025 FWC Grand Final Coupon 2,2025 FWC 總決賽優惠券 2
+PROPITEM_TXT_901758,2025 FWC Grand Final Coupon 2,2025 FWC 總決賽兌換券 2
 PROPITEM_TXT_901759,"A package containing 2x Lifestyle Bag Select Box (15 Days), 3x Scroll of Resurrection, 3x Def-Upcut Stone and 2x Extra Bag (15 days). All items are Soul-Linked. ",禮包內含 2x 生活技能背包選擇箱 (15 天)、3x 復活卷軸、3x 防禦之石與 2x 背包擴充 (15 天)。所有物品皆為綁定。
-PROPITEM_TXT_901760,2025 FWC Grand Final Coupon 3,2025 FWC 總決賽優惠券 3
+PROPITEM_TXT_901760,2025 FWC Grand Final Coupon 3,2025 FWC 總決賽兌換券 3
 PROPITEM_TXT_901761,"A package containing 1x Feed Bag (7 day), 3x Scroll of Amplification ES, 3x Power Scroll and 3x Grilled Eel. All items are Soul-Linked. ",禮包內含 1x 飼料包 (7 天)、3x 經驗值加成卷軸 ES、3x 力量卷軸與 3x 蒲燒鰻魚。所有物品皆為綁定。
-PROPITEM_TXT_901762,2025 FWC Grand Final Online Coupon 1,2025 FWC 總決賽線上優惠券 1
+PROPITEM_TXT_901762,2025 FWC Grand Final Online Coupon 1,2025 FWC 總決賽線上兌換券 1
 PROPITEM_TXT_901763,"A package containing 2x Vital Drink X or Refresher Hold, 2x Scroll of Amplification ES, 4x Amplification Potion Box and 4x Flask Box. All items are Soul-Linked. ",禮包內含 2x 無限活力多或無限魔力多、2x 經驗值加成卷軸 ES、4x 增幅藥水箱與 4x 強效藥水箱。所有物品皆為綁定。
-PROPITEM_TXT_901764,2025 FWC Grand Final Online Coupon 2,2025 FWC 總決賽線上優惠券 2
+PROPITEM_TXT_901764,2025 FWC Grand Final Online Coupon 2,2025 FWC 總決賽線上兌換券 2
 PROPITEM_TXT_901765,"A package containing 1x Extra Bag (30 days), 2x Blinkwing of Madrigal, 1x Activition and 1x Scroll of Resurrection. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、2x 瑪德利賈傳送翅膀、1x 無限技能卷軸與 1x 復活卷軸。所有物品皆為綁定。
-PROPITEM_TXT_901766,2025 FWC Grand Final Online Coupon 3,2025 FWC 總決賽線上優惠券 3
+PROPITEM_TXT_901766,2025 FWC Grand Final Online Coupon 3,2025 FWC 總決賽線上兌換券 3
 PROPITEM_TXT_901767,"A package containing 2x Scroll of SProtect, 2x Scroll of AProtect, 1x Scroll of GProtect and 1x Scroll of EProtect. All items are Soul-Linked. ",禮包內含 2x 精煉防爆卷軸、2x 飾品防爆卷軸、1x 穿洞防爆卷軸與 1x 卡片防爆卷軸。所有物品皆為綁定。
 PROPITEM_TXT_901768,2025 FWC VIP Premium Box,2025 FWC VIP 高級獎勵禮盒
 PROPITEM_TXT_901769,"A package containing 40x FWC Special combo, 1x 2025 Premium Costume Select Box 1 and 2025 Premium Costume Select Box 2. All items are Soul-Linked. ",禮包內含 40x FWC 特製套組、1x 2025 高級服裝選擇箱 1 與 2025 高級服裝選擇箱 2。所有物品皆為綁定。
 PROPITEM_TXT_901770,2025 Premium Costume Select Box 1,2025 高級服裝選擇箱 1
 PROPITEM_TXT_901771,Select your favorite costume between Spy Set and Dark Scions Set. All items are Soul-Linked.,選擇你最喜歡的時裝：情報員套裝與闇黑後裔套裝。所有物品皆為綁定。
 PROPITEM_TXT_901772,2025 FWC VIP Gold Box,2025 FWC VIP 金級獎勵禮盒
-PROPITEM_TXT_901773,A package containing 20x FWC Special combo and 1x 2025 Gold Costume Select Box. All items are Soul-Linked.,禮包內含 20x FWC 特製套組與 1x 2025 金色服裝選擇箱。所有物品皆為綁定。
-PROPITEM_TXT_901774,2025 Gold Costume Select Box,2025 金色服裝選擇箱
+PROPITEM_TXT_901773,A package containing 20x FWC Special combo and 1x 2025 Gold Costume Select Box. All items are Soul-Linked.,禮包內含 20x FWC 特製套組與 1x 2025 金級服裝選擇箱。所有物品皆為綁定。
+PROPITEM_TXT_901774,2025 Gold Costume Select Box,2025 金級服裝選擇箱
 PROPITEM_TXT_901775,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set and Black Wedding Set. All items are Soul-Linked. ",選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝與黑色禮服套裝。所有物品皆為綁定。
 PROPITEM_TXT_901776,2025 FWC Welcome Box,2025 FWC 歡迎禮盒
 PROPITEM_TXT_901777,A package containing 10x FWC Special combo and 3x Box of Lucky. All items are Soul-Linked.,禮包內含 10x FWC 特製套組與 3x 幸運之箱。所有物品皆為綁定。
@@ -23667,11 +23667,11 @@ PROPITEM_TXT_901788,Black Wedding Set (F),黑色禮服套裝 (女)
 PROPITEM_TXT_901789,Black Wedding set for Female characters,女角色使用的黑色禮服套裝
 PROPITEM_TXT_901790,Black Wedding,黑色禮服
 PROPITEM_TXT_901791,Select which Gender you want to receive!,選擇想獲得的性別！
-PROPITEM_TXT_901792,2025 FWC Streamer Event Coupon 1,2025 FWC 實況主活動優惠券 1
+PROPITEM_TXT_901792,2025 FWC Streamer Event Coupon 1,2025 FWC 實況主活動兌換券 1
 PROPITEM_TXT_901793,"A package containing 10x 2025 FWC PopCorn Select box, 1x Lifestyle Bag Select Box (15 day) and 3x Box of Lucky. All items are Soul-Linked.",禮包內含 10x 2025 FWC 爆米花選擇箱、1x 生活技能背包選擇箱 (15 天) 與 3x 幸運之箱。所有物品皆為綁定。
-PROPITEM_TXT_901794,2025 FWC Streamer Event Coupon 2,2025 FWC 實況主活動優惠券 2
+PROPITEM_TXT_901794,2025 FWC Streamer Event Coupon 2,2025 FWC 實況主活動兌換券 2
 PROPITEM_TXT_901795,"A package containing 1x Lifestyle Bag Select Box (15 day), 2x Balloon Select Box (6h) and 10x FWC Snack Select Box. All items are Soul-Linked.",禮包內含 1x 生活技能背包選擇箱 (15 天)、2x 氣球選擇箱 (6 小時) 與 10x FWC 零食選擇箱。所有物品皆為綁定。
-PROPITEM_TXT_901796,2025 FWC Streamer Event Coupon 3,2025 FWC 實況主活動優惠券 3
+PROPITEM_TXT_901796,2025 FWC Streamer Event Coupon 3,2025 FWC 實況主活動兌換券 3
 PROPITEM_TXT_901797,"A package containing 3x Cotton Candy Box, 1x Bonus Playtime Coupon, 1x Aura Selection Box (15 Days) and 5x FWC Special combo. All items are Soul-Linked.",禮包內含 3x 棉花糖箱、1x 額外遊玩時間券、1x 光環選擇箱 (15 天) 與 5x FWC 特製套組。所有物品皆為綁定。
 PROPITEM_TXT_901798,Myth Costume Select Box 1,神話服裝選擇箱 1
 PROPITEM_TXT_901799,"Select your favorite Myth costume between Little Butterflies Set, Shadow Hunter Set and Snake Samurai Set. All items are Soul-Linked.",選擇你最喜歡的神話時裝：小小蝴蝶套裝、暗影獵人套裝與蛇武士套裝。所有物品皆為綁定。
@@ -24057,7 +24057,7 @@ PROPITEM_TXT_155005,A remnant from a long-lost vessel that once soared the skies
 PROPITEM_TXT_155006,Logbook,航行日誌
 PROPITEM_TXT_155007,A strange book filled with codes.,一本寫滿代碼的古怪的書。
 PROPITEM_TXT_155008,Trace of the New Continent,新大陸的蹤跡
-PROPITEM_TXT_155009,A remnant hinting at the mysteries of an uncharted land.,一片指向未知之地奧祕的殘留印記。
+PROPITEM_TXT_155009,A remnant hinting at the mysteries of an uncharted land.,一片指向未知之地奧秘的殘留印記。
 PROPITEM_TXT_155010,Abandoned Serial Number Chain,被遺棄的編號牌鏈子
 PROPITEM_TXT_155011,"A rusted chain bearing a series of faded serial numbers, hinting at a forgotten past.",一條生鏽的鏈子，上面掛著一串模糊的編號，暗示著一段被遺忘的過往。
 PROPITEM_TXT_155012,Piece of Hundur Bone,百夏足骨片
@@ -24066,12 +24066,12 @@ PROPITEM_TXT_155014,Piece of Samoset Bone,薩莫塞特骨片
 PROPITEM_TXT_155015,Unknown Fur Ball,未知毛球
 PROPITEM_TXT_155016,"A mysterious ball of fur, its origin unclear.",一團神秘的毛球，來源不明。
 PROPITEM_TXT_155017,Lycan Operation Plan,狼人行動計劃
-PROPITEM_TXT_155018,A strategic document detailing plans for a covert lycan operation.,一份詳細記錄隱祕狼人行動計劃的戰略文件。
+PROPITEM_TXT_155018,A strategic document detailing plans for a covert lycan operation.,一份詳細記錄隱秘狼人行動計劃的戰略文件。
 PROPITEM_TXT_155019,Translated Lycan Operation Plan,已翻譯的狼人行動計劃
 PROPITEM_TXT_155020,Stolen Supply,被盜物資
 PROPITEM_TXT_155021,A cache of goods taken under suspicious circumstances. Its original owner might be looking for it,這是一批在可疑情況下被拿走的物資。它的原主人很可能正在四處尋找它
 PROPITEM_TXT_155022,Secret Letter,密信
-PROPITEM_TXT_155023,A confidential message sealed with care. Its contents could reveal something important.,一封被小心密封的機密信件。裡面的內容或許藏著什麼重要的祕密。
+PROPITEM_TXT_155023,A confidential message sealed with care. Its contents could reveal something important.,一封被小心密封的機密信件。裡面的內容或許藏著什麼重要的秘密。
 PROPITEM_TXT_155024,All about Muran!,關於穆蘭的一切！
 PROPITEM_TXT_155025,A detailed manuscript containing insights into the mysterious Muran.,這是一份關於神秘穆蘭族的詳細手稿，裡面記錄了不少獨到的見解。
 PROPITEM_TXT_155026,Fragment of Scroll,卷軸碎片
@@ -24086,7 +24086,7 @@ PROPITEM_TXT_155034,Worn-out Diary,磨損的日記
 PROPITEM_TXT_155035,"A tattered diary with faded, barely legible entries. Its story remains a mystery.",一本破舊的日記，上面的字跡已經褪得幾乎看不清了。它的故事依然是個謎。
 PROPITEM_TXT_155036,Chief Keokuk's notebook,基奧卡克酋長的筆記
 PROPITEM_TXT_155037,"A worn notebook, its pages filled with the fragmented musings of a long-gone leader. Each entry reveals glimpses of a forgotten era, shrouded in mystery.",一本磨損的筆記本，紙頁上記錄著一位早已離世的領袖零碎的思緒。每一段文字都隱約折射出那段被遺忘的歲月，籠罩在一片神秘之中。
-PROPITEM_TXT_155038,Jarl's Will,雅爾意志
+PROPITEM_TXT_155038,Jarl's Will,族長雅爾的遺囑
 PROPITEM_TXT_155039,"A solemn document, bearing the final wishes of a revered leader. Its contents hold the weight of legacy and power, hinting at secrets that could alter the course of history.",一份莊嚴的文件，承載著一位受人尊敬的領導人的最後願望。它的內容承載著遺產和權力的重量，暗示著可能改變歷史進程的秘密。
 PROPITEM_TXT_155040,Torn Scroll (A),殘破卷軸 (A)
 PROPITEM_TXT_155041,"A tattered piece of an ancient scroll, its meaning obscured by time.",一片古老的殘破卷軸，其含義已被歲月掩埋。
@@ -24114,9 +24114,9 @@ PROPITEM_TXT_155062,Re-entry cooldown for Asylum has been reduced by 5 minutes.\
 PROPITEM_TXT_155063,Magic Clock of Asylum (10 Min),幽禁所魔法時鐘 (10 分鐘)
 PROPITEM_TXT_155064,Re-entry cooldown for Asylum has been reduced by 10 minutes.\nThis item's number of uses today is shared with other Asylum magic clocks.,幽禁所再次進入冷卻時間已減少 10 分鐘。\n本物品今日的剩餘使用次數與其他幽禁所魔法時鐘共享。
 PROPITEM_TXT_155065,Orcus's Tablet,奧耳庫斯的石板
-PROPITEM_TXT_155066,"Ancient runes are shown on this tablet, maybe they contain secrets to the mystery of the Asylum.",這塊石板上刻有古代符文，也許它們藏有關於幽禁所之謎的祕密。
+PROPITEM_TXT_155066,"Ancient runes are shown on this tablet, maybe they contain secrets to the mystery of the Asylum.",這塊石板上刻有古代符文，也許它們藏有關於幽禁所之謎的秘密。
 PROPITEM_TXT_155067,Bead of Nergal,涅爾伽勒念珠
-PROPITEM_TXT_155068,A violet bead which once was found around the waist of Nergal.,一顆曾在涅爾伽勒腰間發現的紫色念珠。
+PROPITEM_TXT_155068,A violet bead which once was found around the waist of Nergal.,一顆曾在涅爾伽勒腰間發現的紫羅蘭色念珠。
 PROPITEM_TXT_155069,Hel's charm,赫爾護身符
 PROPITEM_TXT_155070,A blue charm which once was found around the waist of Hel.,一顆曾在赫爾腰間發現的藍色護身符。
 PROPITEM_TXT_155071,Morrigan's Crystal,摩莉甘水晶
@@ -24138,12 +24138,12 @@ PROPITEM_TXT_155105,"A strange sphere, bathed in supernatural light.",一顆沐�
 PROPITEM_TXT_155106,[190] Scroll of Amplification ES,[190] 經驗值加成卷軸 ES
 PROPITEM_TXT_155107,,
 PROPITEM_TXT_155108,Obtained by completing all story quests from Eillun!,完成艾爾倫的所有故事任務即可獲得！
-PROPITEM_TXT_155109,HP/MP Statted Ankou's Mask,生命/魔力屬性安庫面具
-PROPITEM_TXT_155110,Magic Power Statted Ankou's Mask,魔力屬性安庫面具
-PROPITEM_TXT_155111,Attack Statted Ankou's Mask,攻擊屬性安庫面具
-PROPITEM_TXT_155112,Defense Statted Ankou's Mask,防禦屬性安庫面具
-PROPITEM_TXT_155113,Healing Statted Ankou's Mask,治療屬性安庫面具
-PROPITEM_TXT_155114,Statted Ankou's Mask Select Box,屬性安庫面具選擇箱
+PROPITEM_TXT_155109,HP/MP Statted Ankou's Mask,生命/魔力數值安庫面具
+PROPITEM_TXT_155110,Magic Power Statted Ankou's Mask,魔力數值安庫面具
+PROPITEM_TXT_155111,Attack Statted Ankou's Mask,攻擊數值安庫面具
+PROPITEM_TXT_155112,Defense Statted Ankou's Mask,防禦數值安庫面具
+PROPITEM_TXT_155113,Healing Statted Ankou's Mask,治療數值安庫面具
+PROPITEM_TXT_155114,Statted Ankou's Mask Select Box,附屬性安庫面具選擇箱
 PROPITEM_TXT_155115,Select which statted mask you want!,選擇你想要的附屬性面具！
 PROPITEM_TXT_750000,Lower Scroll of Jewel Conversion,低等寶石轉換卷軸
 PROPITEM_TXT_750001,Jewels of tier 1~5 will be randomly changed with jewels of the same tier.,1~5 等級的寶石將隨機更換為同等級的寶石。
@@ -24647,21 +24647,21 @@ PROPITEM_TXT_155595,Pre-registration Reward Package for 1.5 Update,1.5 更新預
 PROPITEM_TXT_155596,This package contains 1.5 Update pre-registration rewards.,此禮包包含 1.5 更新預先註冊獎勵。
 PROPITEM_TXT_155597,Pre-registration Reward Package for Demian,Demian 預先註冊獎勵禮包
 PROPITEM_TXT_155598,This box contains the pre-registration rewards for the Demian server.,此箱子內含 Demian 伺服器的預先註冊獎勵。
-PROPITEM_TXT_155599,[Event] Adventurer's Fortune Elixir (1 Hour),[活動] 冒險家的財富藥水 (1 小時)
-PROPITEM_TXT_155600,[Event] Adventurer's Fortune Elixir (3 Hours),[活動] 冒險家的財富藥水 (3 小時)
-PROPITEM_TXT_155601,[Event] Adventurer's Fortune Elixir (6 Hours),[活動] 冒險家的財富藥水 (6 小時)
+PROPITEM_TXT_155599,[Event] Adventurer's Fortune Elixir (1 Hour),[活動] 冒險者的財富藥水 (1 小時)
+PROPITEM_TXT_155600,[Event] Adventurer's Fortune Elixir (3 Hours),[活動] 冒險者的財富藥水 (3 小時)
+PROPITEM_TXT_155601,[Event] Adventurer's Fortune Elixir (6 Hours),[活動] 冒險者的財富藥水 (6 小時)
 PROPITEM_TXT_155602,[Event] Champion's Bounty Elixir (1 Hour),[活動] 冠軍賞金藥水 (1 小時)
 PROPITEM_TXT_155603,[Event] Champion's Bounty Elixir (3 Hours),[活動] 冠軍賞金藥水 (3 小時)
 PROPITEM_TXT_155604,[Event] Champion's Bounty Elixir (6 Hours),[活動] 冠軍賞金藥水 (6 小時)
-PROPITEM_TXT_155605,[Event] Adventurer's Fortune Flask (3 Days),[活動] 冒險家的財富強效藥水瓶 (3 天)
-PROPITEM_TXT_155606,[Event] Adventurer's Fortune Flask (7 Days),[活動] 冒險家的財富強效藥水瓶 (7 天)
-PROPITEM_TXT_155607,[Event] Adventurer's Fortune Flask (15 Days),[活動] 冒險家的財富強效藥水瓶 (15 天)
-PROPITEM_TXT_155608,[Event] Adventurer's Fortune Flask (30 Days),[活動] 冒險家的財富強效藥水瓶 (30 天)
+PROPITEM_TXT_155605,[Event] Adventurer's Fortune Flask (3 Days),[活動] 冒險者的財富強效藥水瓶 (3 天)
+PROPITEM_TXT_155606,[Event] Adventurer's Fortune Flask (7 Days),[活動] 冒險者的財富強效藥水瓶 (7 天)
+PROPITEM_TXT_155607,[Event] Adventurer's Fortune Flask (15 Days),[活動] 冒險者的財富強效藥水瓶 (15 天)
+PROPITEM_TXT_155608,[Event] Adventurer's Fortune Flask (30 Days),[活動] 冒險者的財富強效藥水瓶 (30 天)
 PROPITEM_TXT_155609,[Event] Champion's Bounty Flask (3 Days),[活動] 冠軍賞金強效藥水瓶 (3 天)
 PROPITEM_TXT_155610,[Event] Champion's Bounty Flask (7 Days),[活動] 冠軍賞金強效藥水瓶 (7 天)
 PROPITEM_TXT_155611,[Event] Champion's Bounty Flask (15 Days),[活動] 冠軍賞金強效藥水瓶 (15 天)
 PROPITEM_TXT_155612,[Event] Champion's Bounty Flask (30 Days),[活動] 冠軍賞金強效藥水瓶 (30 天)
-PROPITEM_TXT_155613,A powerful buff potion provided to celebrate the Korean server launch. Cannot be used together with the Adventurer’s Fortune or Champion’s Bounty buffs.,為慶祝韓國伺服器上線而提供的強力增益藥水。不能與冒險家的財富或冠軍賞金增益一起使用。
+PROPITEM_TXT_155613,A powerful buff potion provided to celebrate the Korean server launch. Cannot be used together with the Adventurer’s Fortune or Champion’s Bounty buffs.,為慶祝韓國伺服器上線而提供的強力增益藥水。不能與冒險者的財富或冠軍賞金增益一起使用。
 PROPITEM_TXT_155614,Madrigal Flying Selection Box,瑪德利賈飛行選擇箱
 PROPITEM_TXT_155615,Madrigal Flying Selection Box (7 days),瑪德利賈飛行選擇箱 (7 天)
 PROPITEM_TXT_155616,Madrigal Flying Selection Box (30 days),瑪德利賈飛行選擇箱 (30 天)
@@ -24689,13 +24689,13 @@ PROPITEM_TXT_902150,Ultimate Accessory Select Box,究極飾品選擇箱
 PROPITEM_TXT_902151,Select which Ultimate Accessory you want!,選擇你想要的究極飾品！
 PROPITEM_TXT_902152,Unique Weapon Random Box,傳說武器隨機箱
 PROPITEM_TXT_902153,You can obtain one Unique-tier weapon at random.,你可以隨機獲得 1 件傳說級武器。
-PROPITEM_TXT_902154,[Event] Smith's Experimental Material,[活動] 史密斯的實驗材料
+PROPITEM_TXT_902154,[Event] Smith's Experimental Material,[活動] 鐵匠的實驗材料
 PROPITEM_TXT_902155,This is the material needed for the smiths' technology research. Let's take it to the Mayor.,這是鐵匠們進行技術研究所需的材料。我們把它交給市長吧。
-PROPITEM_TXT_902156,Smith's Elixir Box,史密斯的長生不老藥盒
+PROPITEM_TXT_902156,Smith's Elixir Box,鐵匠的藥水箱
 PROPITEM_TXT_902157,"A gift from the Mayor to show his appreciation. When used, You can choose one of the following: Smith's Fortune Elixir (1 Hour) or Smith's Bounty Elixir (1 Hour).",來自市長的謝禮。使用後可從以下物品中擇一：鐵匠的財富藥水 (1 小時) 或鐵匠的賞金藥水 (1 小時)。
-PROPITEM_TXT_902158,Smith's Fortune Elixir (1 Hour),史密斯的財富藥水 (1 小時)
-PROPITEM_TXT_902159,Smith's Bounty Elixir (1 Hour),史密斯的賞金藥水 (1 小時)
-PROPITEM_TXT_902160,This powerful buff is available only during the event period. It cannot be used simultaneously with Smith's Fortune or Smith's Bounty. This item will be removed once the event ends.,此強力增益僅在活動期間可用。它不能與史密斯的財富或史密斯的賞金同時使用。活動結束後，該物品將被刪除。
+PROPITEM_TXT_902158,Smith's Fortune Elixir (1 Hour),鐵匠的財富藥水 (1 小時)
+PROPITEM_TXT_902159,Smith's Bounty Elixir (1 Hour),鐵匠的賞金藥水 (1 小時)
+PROPITEM_TXT_902160,This powerful buff is available only during the event period. It cannot be used simultaneously with Smith's Fortune or Smith's Bounty. This item will be removed once the event ends.,此強力增益僅在活動期間可用。它不能與鐵匠的財富或鐵匠的賞金同時使用。活動結束後，該物品將被刪除。
 PROPITEM_TXT_902170,Exp+10%,經驗值 +10%
 PROPITEM_TXT_902171,Exp+20%,經驗值 +20%
 PROPITEM_TXT_902172,Exp+30%,經驗值 +30%
@@ -24812,7 +24812,7 @@ PROPITEM_TXT_134993,"A magnificent cloak that grants powerful strength for a lim
 PROPITEM_TXT_134994,[20~160] Amplification ES Scroll Select Box,[20~160] 經驗值加成卷軸 ES 選擇箱
 PROPITEM_TXT_134995,Select which Amplification Scroll you want!,選擇你想要的經驗值加成卷軸！
 PROPITEM_TXT_134996,Equilibrium Package,平衡禮包
-PROPITEM_TXT_134997,"A package containing 1x Cloak of Equilibrium, 5x Power Scroll, 7x Def-Upcut Stone, 7x Upcut Stone, 6x Elemental Attack Stone Select Box and +6 Elemental Defense Stone Select Box. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 1x 平衡披風、5x 力量卷軸、7x 防禦之石、7x 力量之石、6x 元素攻擊石選擇箱與 +6 元素防禦石選擇箱。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為綁定。
+PROPITEM_TXT_134997,"A package containing 1x Cloak of Equilibrium, 5x Power Scroll, 7x Def-Upcut Stone, 7x Upcut Stone, 6x Elemental Attack Stone Select Box and +6 Elemental Defense Stone Select Box. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 1x 平衡披風、5x 力量卷軸、7x 防禦之石、7x 力量之石、6x 元素攻擊石選擇箱與 6x 元素防禦石選擇箱。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為綁定。
 PROPITEM_TXT_134998,Ascension Package,昇華禮包
 PROPITEM_TXT_134999,"A package containing 20x Scroll of Amplification ES, 1x Cloak of Ascension and 1x Scroll of PickUp Boost (7days). The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 20x 經驗值加成卷軸 ES、1x 昇華披風與 1x 拾取加速卷軸 (7 天)。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為綁定。
 PROPITEM_TXT_135000,Advanced Ascension Package,進階昇華禮包
@@ -24838,8 +24838,8 @@ PROPITEM_TXT_155639,Northern Dragon Flying Select Box,北方龍選擇箱
 PROPITEM_TXT_155640,Select which Northern Dragon you want to receive!,為你的北方龍選擇你最喜愛的顏色！
 PROPITEM_TXT_155641,Eastern Warrior Horse Flying Select Box,東方戰馬選擇箱
 PROPITEM_TXT_155642,Select which Warrior Horse you want to receive!,為你的東方戰馬選擇你最喜歡的風格！
-PROPITEM_TXT_155643,Demian Server Welcome Coupon,Demian 伺服器歡迎優惠券
-PROPITEM_TXT_155644,"A package containing 5x [Event] Adventurer's Fortune Flask (3 Days), 12x Scroll of Amplification ES, 3x Activition, 10x Vital Drink X or Refresher Hold, 1x Extra Bag (30 days), 10x Blinkwing of Madrigal, 5x Def-Upcut Stone, 10x Scroll of Resurrection, 1x Madrigal Flying Selection Box (30 days), 1x Madrigal PickupPet Selection Box (30 days), 1x I am PANG! and 1x Aura Selection Box (15 days). All items are Soul-Linked.",禮包內含 5x [活動] 冒險家的財富強效藥水瓶 (3 天)、12x 經驗值加成卷軸 ES、3x 無限技能卷軸、10x 無限活力多或無限魔力多、1x 背包擴充 (30 天)、10x 瑪德利賈傳送翅膀、5x 防禦之石、10x 復活卷軸、1x 瑪德利賈飛行選擇箱 (30 天)、1x 瑪德利賈撿寵選擇箱 (30 天)、1x 我是胖胖！與 1x 光環選擇箱 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_155643,Demian Server Welcome Coupon,Demian 伺服器歡迎兌換券
+PROPITEM_TXT_155644,"A package containing 5x [Event] Adventurer's Fortune Flask (3 Days), 12x Scroll of Amplification ES, 3x Activition, 10x Vital Drink X or Refresher Hold, 1x Extra Bag (30 days), 10x Blinkwing of Madrigal, 5x Def-Upcut Stone, 10x Scroll of Resurrection, 1x Madrigal Flying Selection Box (30 days), 1x Madrigal PickupPet Selection Box (30 days), 1x I am PANG! and 1x Aura Selection Box (15 days). All items are Soul-Linked.",禮包內含 5x [活動] 冒險者的財富強效藥水瓶 (3 天)、12x 經驗值加成卷軸 ES、3x 無限技能卷軸、10x 無限活力多或無限魔力多、1x 背包擴充 (30 天)、10x 瑪德利賈傳送翅膀、5x 防禦之石、10x 復活卷軸、1x 瑪德利賈飛行選擇箱 (30 天)、1x 瑪德利賈撿寵選擇箱 (30 天)、1x 我是胖胖！與 1x 光環選擇箱 (15 天)。所有物品皆為綁定。
 PROPITEM_TXT_155645,FWC 2025 Shiny Bloody Tiger,FWC 2025 閃亮血腥老虎
 PROPITEM_TXT_155646,[Soul-Linked] 2025 Mycard Promotion Box A,[綁定] 2025 MyCard 促銷禮盒 A
 PROPITEM_TXT_155647,"A package containing 3x Scroll of Amplification ES, 3x Upcut Stone, 7x Def-Upcut Stone and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、3x 力量之石、7x 防禦之石與 3x 無限活力多或無限魔力多。所有物品皆為綁定。
@@ -24942,9 +24942,9 @@ PROPITEM_TXT_155813,Orcus Great Sword,奧耳庫斯巨劍
 PROPITEM_TXT_155814,Mara's Soul Wand,瑪拉靈魂魔杖
 PROPITEM_TXT_155815,Keokuk Warlock Wand,基奧卡克術士魔杖
 PROPITEM_TXT_155816,Orcus Yo-Yo,奧耳庫斯溜刃
-PROPITEM_TXT_155817,Scroll of Weapon Bonus Augmentation,武器喚醒卷軸
+PROPITEM_TXT_155817,Scroll of Weapon Bonus Augmentation,武器喚醒增強卷軸
 PROPITEM_TXT_155818,"This powerful scroll randomly changes the % value of your weapon's skill bonus while keeping the same skill. The new % value can be higher, same or lower than the current value.",這個強大的卷軸會隨機改變你的武器技能加成的百分比值，同時保持相同的技能。新的百分比值可以高於、等於或低於目前值。
-PROPITEM_TXT_155819,Scroll of Shield Bonus Augmentation,盾牌喚醒卷軸
+PROPITEM_TXT_155819,Scroll of Shield Bonus Augmentation,盾牌喚醒增強卷軸
 PROPITEM_TXT_155820,"This powerful scroll randomly changes the % value of your shield's s bonus while keeping the same skill. The new % value can be higher, same or lower than the current value.",這個強大的卷軸會隨機改變你的盾牌技能加成的百分比值，同時保持相同的技能。新的百分比值可以高於、等於或低於目前值。
 PROPITEM_TXT_155821,Scroll of Weapon Bonus (1st Jobs),武器喚醒卷軸 (一轉)
 PROPITEM_TXT_155822,This scroll gives a random skill bonus from 1st jobs to your weapon. If the weapon already has a bonus it will be overwritten.,這個卷軸會給你的武器一個來自一轉技能的隨機技能加成。如果武器已經有加成，它將被覆蓋。
@@ -25102,7 +25102,7 @@ PROPITEM_TXT_902299,Santa's Hunting Package,聖誕老人的狩獵禮包
 PROPITEM_TXT_902300,"A package containing 5x Scroll of Amplification ES, 5x Scroll of Resurrection, 5x Scroll of Return Town, 5x Scroll of Velocity and 5x Activition. All items are also linked.",禮包內含 5x 經驗值加成卷軸 ES、5x 復活卷軸、5x 回城卷軸、5x 迅捷卷軸與 5x 無限技能卷軸。所有物品皆為綁定。
 PROPITEM_TXT_902301,Winter Elf's Exp Boost Package,冬季精靈的經驗提升禮包
 PROPITEM_TXT_902302,"A package containing 5x New Amplification ES Scroll Select Box, 5x Grilled Eel, 5x Vital Drink X or Refresher Hold and 5x Potion Box. All items are also linked.",禮包內含 5x 新版經驗值加成卷軸 ES 選擇箱、5x 蒲燒鰻魚、5x 無限活力多或無限魔力多與 5x 藥水盒。所有物品皆為綁定。
-PROPITEM_TXT_902303,Flyfful Christmas Package,飛聖誕套組
+PROPITEM_TXT_902303,Flyfful Christmas Package,Flyff 歡樂聖誕禮包
 PROPITEM_TXT_902304,"A package containing 3x Christmas Cookie, 1x Christmas Costume Box, 1x Christmas Flying Select Box and 1x Nitro Booster (7 Days). All items are also linked.",禮包內含 3x 聖誕餅乾、1x 聖誕服裝箱、1x 聖誕節飛行選擇箱與 1x 硝基助推進器 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_902305,Christmas Gingy Pet Select Box,聖誕薑餅寵物選擇箱
 PROPITEM_TXT_902306,This box holds all Gingy you could wish for. Pick your favorite color !,這個盒子裡裝滿了你想要的所有薑餅。選擇你最喜歡的顏色！
@@ -25271,7 +25271,7 @@ PROPITEM_TXT_902404,2025 Christmas Sleigh Red,2025 聖誕紅色雪橇
 PROPITEM_TXT_902405,2025 Christmas Sleigh Black,2025 聖誕黑色雪橇
 PROPITEM_TXT_902406,A magical Christmas sleigh to travel through the winter skies! Maximum Speed: 64 km/h.,神奇的聖誕雪橇，穿越冬季的天空！最高速度：64 km/h。
 PROPITEM_TXT_902407,Surrender Emote,投降表情動作
-PROPITEM_TXT_902408,2026 Happy New Year Coupon,2026 新年快樂優惠券
+PROPITEM_TXT_902408,2026 Happy New Year Coupon,2026 新年快樂兌換券
 PROPITEM_TXT_902409,A Gift Box to celebrate the New Year for 2026.,慶祝 2026 新年的禮盒。
 PROPITEM_TXT_902410,Trans Random Box,變身隨機箱
 PROPITEM_TXT_902411,A random box that gives 1 of the random Trans items included in the box.,使用後可從箱內的變身道具中隨機獲得 1 個。
@@ -25994,10 +25994,10 @@ PROPITEM_TXT_903118,2026 Valentine 2% Brown Set (F),2026 情人節 2% 棕色套�
 PROPITEM_TXT_903119,The 2026 Valentine 2% Brown Set for female characters.,女角色使用的 2026 情人節 2% 棕色套裝。
 PROPITEM_TXT_903120,2026 Valentine Costume Lucky Box,2026 情人節服裝幸運箱
 PROPITEM_TXT_903121,This box contains a 2026 Valentine Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的 2026 情人節套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_903122,2026 Lunar New Year Coupon,2026 農曆新年優惠券
+PROPITEM_TXT_903122,2026 Lunar New Year Coupon,2026 農曆新年兌換券
 PROPITEM_TXT_903123,"A package containing 5x Server Shout, 5x Channel Shout, 1x Transy, 1x Item Transy B, 26x Sulnal Bomb, 1x Trans Random Box, 1x Flyffer's Flying Select Box (15 days) and 2026 Rice Cake Soup Select Box. All items are also linked.",禮包內含 5x 伺服器大聲公、5x 頻道大聲公、1x 性別轉換卷軸、1x 物品變性卷軸 (B)、26x 福氣煙火、1x 變身隨機箱、1x Flyffer 的飛行選擇箱 (15 天) 與 2026 年糕湯選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_903124,Flyffer's Flying Select Box (15 days),Flyffer 的飛行選擇箱 (15 天)
-PROPITEM_TXT_903125,"This mysterious box contains 18 unique flying mounts, each crafted for true adventurers of Madrigal. Open it and choose your favorite one!",這個神秘的盒子包含 18 種獨特的飛行坐騎，每一個都是為瑪德利賈的真正冒險家打造的。打開它並選擇你最喜歡的一個！
+PROPITEM_TXT_903125,"This mysterious box contains 18 unique flying mounts, each crafted for true adventurers of Madrigal. Open it and choose your favorite one!",這個神秘的盒子包含 18 種獨特的飛行坐騎，每一個都是為瑪德利賈的真正冒險者打造的。打開它並選擇你最喜歡的一個！
 PROPITEM_TXT_903126,Lovable Chocolatier Red Sword,可愛巧克力師紅色劍
 PROPITEM_TXT_903127,Lovable Chocolatier Red Axe,可愛巧克力師紅色斧
 PROPITEM_TXT_903128,Lovable Chocolatier Red Big Sword,可愛巧克力師紅色巨劍
@@ -26132,7 +26132,7 @@ PROPITEM_TXT_903256,"A package containing 3x [20~160] Amplification ES Scroll Se
 PROPITEM_TXT_903257,Guardian Easter Bunny Pet Select Box,守護復活節兔兔寵物選擇箱
 PROPITEM_TXT_903258,Select which Guardian Easter Bunny Pet you want to receive!,選擇你想要的守護復活節兔兔寵物！
 PROPITEM_TXT_903259,Jeff's 2026 Easter Egg,2026 傑夫的復活節彩蛋
-PROPITEM_TXT_903260,Good luck Adventurer !,祝冒險家好運！
+PROPITEM_TXT_903260,Good luck Adventurer !,祝冒險者好運！
 PROPITEM_TXT_903261,Pixel Rabbit Pet Select Box,像素兔寵物選擇箱
 PROPITEM_TXT_903262,Select which Pixel Rabbit Pet you want to receive!,選擇你想要接收的像素兔寵物！
 PROPITEM_TXT_903263,PlayPark Community Gathering Giveaway,PlayPark 社群聚會活動贈品禮包
@@ -27207,7 +27207,7 @@ PROPITEM_TXT_135246,"A package containing 1x Madrigal PickupPet Selection Box (1
 PROPITEM_TXT_135247,Flarine Flying Selection Box (15 days),布拉里斯飛行器選擇箱 (15 天)
 PROPITEM_TXT_135248,Select your favorite Flarine flying machine !,選擇你最喜愛的布拉里斯飛行器！
 PROPITEM_TXT_135249,2026 Costume Lucky Box,2026 服裝幸運箱
-PROPITEM_TXT_135250,Good luck Adventurer !,祝冒險家好運！
+PROPITEM_TXT_135250,Good luck Adventurer !,祝冒險者好運！
 PROPITEM_TXT_904176,US Muppet,美利堅星條吉祥布偶
 PROPITEM_TXT_904177,A cheerful little mascot. It faithfully follows its master and collects loot along the way.,一隻活潑開朗的小吉祥物，會忠實跟隨主人並沿途撿取掉落物。
 PROPITEM_TXT_904178,UK Muppet,不列顛王冠吉祥布偶
@@ -27861,14 +27861,14 @@ PROPITEM_TXT_904821,2026 Mascot 2% FR Set (M),2026 法蘭西鳶尾吉祥物 2% �
 PROPITEM_TXT_904822,The 2026 Mascot 2% FR Set for male characters.,男角色使用的 2026 法蘭西鳶尾吉祥物 2% 套裝。
 PROPITEM_TXT_904823,2026 Mascot 2% FR Set (F),2026 法蘭西鳶尾吉祥物 2% 套裝 (女)
 PROPITEM_TXT_904824,The 2026 Mascot 2% FR Set for female characters.,女角色使用的 2026 法蘭西鳶尾吉祥物 2% 套裝。
-PROPITEM_TXT_904825,Adventurer's Basic Fortune Pack (3 Days),冒險家基礎財富禮包 (3 天)
-PROPITEM_TXT_904826,"A package containing 1x Adventurer's Fortune Flask (3 Days), 2x Scroll of Amplification ES, 3x Power Scroll and 5x Scroll of Velocity. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (3 天)、2x 經驗值加成卷軸 ES、3x 力量卷軸與 5x 迅捷卷軸。所有物品皆為綁定。
+PROPITEM_TXT_904825,Adventurer's Basic Fortune Pack (3 Days),冒險者基礎財富禮包 (3 天)
+PROPITEM_TXT_904826,"A package containing 1x Adventurer's Fortune Flask (3 Days), 2x Scroll of Amplification ES, 3x Power Scroll and 5x Scroll of Velocity. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (3 天)、2x 經驗值加成卷軸 ES、3x 力量卷軸與 5x 迅捷卷軸。所有物品皆為綁定。
 PROPITEM_TXT_904827,Champion's Basic Bounty Pack (3 Days),冠軍基礎賞金禮包 (3 天)
 PROPITEM_TXT_904828,"A package containing 1x Champion's Bounty Flask (3 Days), 2x Scroll of Amplification ES, 3x Grilled Eel and 3x Upcut Stone. All items are also linked.",禮包內含 1x 冠軍賞金強效藥水瓶 (3 天)、2x 經驗值加成卷軸 ES、3x 蒲燒鰻魚與 3x 力量之石。所有物品皆為綁定。
-PROPITEM_TXT_904829,Adventurer's Advanced Fortune Pack (3 Days),冒險家進階財富禮包 (3 天)
-PROPITEM_TXT_904830,"A package containing 1x Adventurer's Fortune Flask (3 Days), 1x Card Disc (3 days), 3x 1 Day Scroll of Combined Party Effects and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (3 天)、1x 卡片儲存盤 (3 天)、3x 組合劇團效果卷軸 (1 天) 與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
+PROPITEM_TXT_904829,Adventurer's Advanced Fortune Pack (3 Days),冒險者進階財富禮包 (3 天)
+PROPITEM_TXT_904830,"A package containing 1x Adventurer's Fortune Flask (3 Days), 1x Card Disc (3 days), 3x 1 Day Scroll of Combined Party Effects and 5x Vital Drink X or Refresher Hold. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (3 天)、1x 卡片儲存盤 (3 天)、3x 組合劇團效果卷軸 (1 天) 與 5x 無限活力多或無限魔力多。所有物品皆為綁定。
 PROPITEM_TXT_904831,Champion's Advanced Bounty Pack (3 Days),冠軍進階賞金禮包 (3 天)
-PROPITEM_TXT_904832,"A package containing 1x Adventurer's Fortune Flask (3 Days), 1x Feed Bag (3 Days), 3x Scroll of Resurrection and 5x Activition. All items are also linked.",禮包內含 1x 冒險家的財富強效藥水瓶 (3 天)、1x 飼料包 (3 天)、3x 復活卷軸與 5x 無限技能卷軸。所有物品皆為綁定。
+PROPITEM_TXT_904832,"A package containing 1x Adventurer's Fortune Flask (3 Days), 1x Feed Bag (3 Days), 3x Scroll of Resurrection and 5x Activition. All items are also linked.",禮包內含 1x 冒險者的財富強效藥水瓶 (3 天)、1x 飼料包 (3 天)、3x 復活卷軸與 5x 無限技能卷軸。所有物品皆為綁定。
 PROPITEM_TXT_904833,Madrigal Enhancement Pack,瑪德利賈強化禮包
 PROPITEM_TXT_904834,"A package containing 20x Scroll of AProtect, 5x Scroll of SProtect and 5x Scroll of Amplification ES. All items are also linked.",禮包內含 20x 飾品防爆卷軸、5x 精煉防爆卷軸與 5x 經驗值加成卷軸 ES。所有物品皆為綁定。
 PROPITEM_TXT_904835,Flarine Enhancement Pack,布拉里斯強化禮包
@@ -27915,7 +27915,7 @@ PROPITEM_TXT_904875,Japanese Uniform Select Box,日式制服選擇箱
 PROPITEM_TXT_904876,Select which set you want to receive!,選擇想獲得的套裝！
 PROPITEM_TXT_904877,Summer Kickflip Costume Select Box,夏日踢板服裝選擇箱
 PROPITEM_TXT_904878,Select which set you want to receive!,選擇想獲得的套裝！
-PROPITEM_TXT_904879,AI Yukata Select Box,AI 浴衣選擇箱
+PROPITEM_TXT_904879,AI Yukata Select Box,人工智慧浴衣選擇箱
 PROPITEM_TXT_904880,Select which set you want to receive!,選擇想獲得的套裝！
 PROPITEM_TXT_904881,Neo Select Box,新潮選擇箱
 PROPITEM_TXT_904882,Select which set you want to receive!,選擇想獲得的套裝！
@@ -27948,12 +27948,12 @@ PROPITEM_TXT_904908,Summer Kickflip Turquoise Set,夏日踢板綠松石色套裝
 PROPITEM_TXT_904909,Summer Kickflip Pink Set,夏日踢板粉色套裝
 PROPITEM_TXT_904910,Summer Kickflip Black Set,夏日踢板黑色套裝
 PROPITEM_TXT_904911,Summer Kickflip White Set,夏日踢板白色套裝
-PROPITEM_TXT_904912,AI Yukata Pink Set,AI 浴衣粉色套裝
-PROPITEM_TXT_904913,AI Yukata Light Set,AI 浴衣淺色套裝
-PROPITEM_TXT_904914,AI Yukata Dark Set,AI 浴衣深色套裝
-PROPITEM_TXT_904915,AI Yukata White Set,AI 浴衣白色套裝
-PROPITEM_TXT_904916,AI Yukata Purple Set,AI 浴衣紫色套裝
-PROPITEM_TXT_904917,AI Yukata Green Set,AI 浴衣綠色套裝
+PROPITEM_TXT_904912,AI Yukata Pink Set,人工智慧浴衣粉色套裝
+PROPITEM_TXT_904913,AI Yukata Light Set,人工智慧浴衣淺色套裝
+PROPITEM_TXT_904914,AI Yukata Dark Set,人工智慧浴衣深色套裝
+PROPITEM_TXT_904915,AI Yukata White Set,人工智慧浴衣白色套裝
+PROPITEM_TXT_904916,AI Yukata Purple Set,人工智慧浴衣紫色套裝
+PROPITEM_TXT_904917,AI Yukata Green Set,人工智慧浴衣綠色套裝
 PROPITEM_TXT_904918,Neo Purple Set,新潮紫色套裝
 PROPITEM_TXT_904919,Neo Green Set,新潮綠色套裝
 PROPITEM_TXT_904920,Neo Orange Set,新潮橙色套裝
@@ -28059,30 +28059,30 @@ PROPITEM_TXT_905019,Summer Kickflip White Set (M),夏日踢板白色套裝 (男)
 PROPITEM_TXT_905020,The Summer Kickflip White Set for male characters.,男角色使用的夏日踢板白色套裝。
 PROPITEM_TXT_905021,Summer Kickflip White Set (F),夏日踢板白色套裝 (女)
 PROPITEM_TXT_905022,The Summer Kickflip White Set for female characters.,女角色使用的夏日踢板白色套裝。
-PROPITEM_TXT_905023,AI Yukata Pink Set (M),AI 浴衣粉色套裝 (男)
-PROPITEM_TXT_905024,The AI Yukata Pink Set for male characters.,男角色使用的 AI 浴衣粉色套裝。
-PROPITEM_TXT_905025,AI Yukata Pink Set (F),AI 浴衣粉色套裝 (女)
-PROPITEM_TXT_905026,The AI Yukata Pink Set for female characters.,女角色使用的 AI 浴衣粉色套裝。
-PROPITEM_TXT_905027,AI Yukata Light Set (M),AI 浴衣淺色套裝 (男)
-PROPITEM_TXT_905028,The AI Yukata Light Set for male characters.,男角色使用的 AI 浴衣淺色套裝。
-PROPITEM_TXT_905029,AI Yukata Light Set (F),AI 浴衣淺色套裝 (女)
-PROPITEM_TXT_905030,The AI Yukata Light Set for female characters.,女角色使用的 AI 浴衣淺色套裝。
-PROPITEM_TXT_905031,AI Yukata Dark Set (M),AI 浴衣深色套裝 (男)
-PROPITEM_TXT_905032,The AI Yukata Dark Set for male characters.,男角色使用的 AI 浴衣深色套裝。
-PROPITEM_TXT_905033,AI Yukata Dark Set (F),AI 浴衣深色套裝 (女)
-PROPITEM_TXT_905034,The AI Yukata Dark Set for female characters.,女角色使用的 AI 浴衣深色套裝。
-PROPITEM_TXT_905035,AI Yukata White Set (M),AI 浴衣白色套裝 (男)
-PROPITEM_TXT_905036,The AI Yukata White Set for male characters.,男角色使用的 AI 浴衣白色套裝。
-PROPITEM_TXT_905037,AI Yukata White Set (F),AI 浴衣白色套裝 (女)
-PROPITEM_TXT_905038,The AI Yukata White Set for female characters.,女角色使用的 AI 浴衣白色套裝。
-PROPITEM_TXT_905039,AI Yukata Purple Set (M),AI 浴衣紫色套裝 (男)
-PROPITEM_TXT_905040,The AI Yukata Purple Set for male characters.,男角色使用的 AI 浴衣紫色套裝。
-PROPITEM_TXT_905041,AI Yukata Purple Set (F),AI 浴衣紫色套裝 (女)
-PROPITEM_TXT_905042,The AI Yukata Purple Set for female characters.,女角色使用的 AI 浴衣紫色套裝。
-PROPITEM_TXT_905043,AI Yukata Green Set (M),AI 浴衣綠色套裝 (男)
-PROPITEM_TXT_905044,The AI Yukata Green Set for male characters.,男角色使用的 AI 浴衣綠色套裝。
-PROPITEM_TXT_905045,AI Yukata Green Set (F),AI 浴衣綠色套裝 (女)
-PROPITEM_TXT_905046,The AI Yukata Green Set for female characters.,女角色使用的 AI 浴衣綠色套裝。
+PROPITEM_TXT_905023,AI Yukata Pink Set (M),人工智慧浴衣粉色套裝 (男)
+PROPITEM_TXT_905024,The AI Yukata Pink Set for male characters.,男角色使用的 人工智慧浴衣粉色套裝。
+PROPITEM_TXT_905025,AI Yukata Pink Set (F),人工智慧浴衣粉色套裝 (女)
+PROPITEM_TXT_905026,The AI Yukata Pink Set for female characters.,女角色使用的 人工智慧浴衣粉色套裝。
+PROPITEM_TXT_905027,AI Yukata Light Set (M),人工智慧浴衣淺色套裝 (男)
+PROPITEM_TXT_905028,The AI Yukata Light Set for male characters.,男角色使用的 人工智慧浴衣淺色套裝。
+PROPITEM_TXT_905029,AI Yukata Light Set (F),人工智慧浴衣淺色套裝 (女)
+PROPITEM_TXT_905030,The AI Yukata Light Set for female characters.,女角色使用的 人工智慧浴衣淺色套裝。
+PROPITEM_TXT_905031,AI Yukata Dark Set (M),人工智慧浴衣深色套裝 (男)
+PROPITEM_TXT_905032,The AI Yukata Dark Set for male characters.,男角色使用的 人工智慧浴衣深色套裝。
+PROPITEM_TXT_905033,AI Yukata Dark Set (F),人工智慧浴衣深色套裝 (女)
+PROPITEM_TXT_905034,The AI Yukata Dark Set for female characters.,女角色使用的 人工智慧浴衣深色套裝。
+PROPITEM_TXT_905035,AI Yukata White Set (M),人工智慧浴衣白色套裝 (男)
+PROPITEM_TXT_905036,The AI Yukata White Set for male characters.,男角色使用的 人工智慧浴衣白色套裝。
+PROPITEM_TXT_905037,AI Yukata White Set (F),人工智慧浴衣白色套裝 (女)
+PROPITEM_TXT_905038,The AI Yukata White Set for female characters.,女角色使用的 人工智慧浴衣白色套裝。
+PROPITEM_TXT_905039,AI Yukata Purple Set (M),人工智慧浴衣紫色套裝 (男)
+PROPITEM_TXT_905040,The AI Yukata Purple Set for male characters.,男角色使用的 人工智慧浴衣紫色套裝。
+PROPITEM_TXT_905041,AI Yukata Purple Set (F),人工智慧浴衣紫色套裝 (女)
+PROPITEM_TXT_905042,The AI Yukata Purple Set for female characters.,女角色使用的 人工智慧浴衣紫色套裝。
+PROPITEM_TXT_905043,AI Yukata Green Set (M),人工智慧浴衣綠色套裝 (男)
+PROPITEM_TXT_905044,The AI Yukata Green Set for male characters.,男角色使用的 人工智慧浴衣綠色套裝。
+PROPITEM_TXT_905045,AI Yukata Green Set (F),人工智慧浴衣綠色套裝 (女)
+PROPITEM_TXT_905046,The AI Yukata Green Set for female characters.,女角色使用的 人工智慧浴衣綠色套裝。
 PROPITEM_TXT_905047,Neo Purple Set (M),新潮紫色套裝 (男)
 PROPITEM_TXT_905048,The Neo Purple Set for male characters.,男角色使用的新潮紫色套裝。
 PROPITEM_TXT_905049,Neo Purple Set (F),新潮紫色套裝 (女)
@@ -28311,42 +28311,42 @@ PROPITEM_TXT_905271,Valentine 2024 Black Mask,2024 情人節黑色面具
 PROPITEM_TXT_905272,Valentine 2024 Black Hat (F),2024 情人節黑色帽子 (女)
 PROPITEM_TXT_905273,Valentine 2024 Black Suit (F),2024 情人節黑色服裝 (女)
 PROPITEM_TXT_905274,Valentine 2024 Black Shoes (F),2024 情人節黑色鞋子 (女)
-PROPITEM_TXT_905275,AI Yukata Pink Hat (M),AI 浴衣粉色帽子 (男)
-PROPITEM_TXT_905276,AI Yukata Pink Suit (M),AI 浴衣粉色服裝 (男)
-PROPITEM_TXT_905277,AI Yukata Pink Shoes (M),AI 浴衣粉色鞋子 (男)
-PROPITEM_TXT_905278,AI Yukata Pink Hat (F),AI 浴衣粉色帽子 (女)
-PROPITEM_TXT_905279,AI Yukata Pink Suit (F),AI 浴衣粉色服裝 (女)
-PROPITEM_TXT_905280,AI Yukata Pink Shoes (F),AI 浴衣粉色鞋子 (女)
-PROPITEM_TXT_905281,AI Yukata Light Hat (M),AI 浴衣淺色帽子 (男)
-PROPITEM_TXT_905282,AI Yukata Light Suit (M),AI 浴衣淺色服裝 (男)
-PROPITEM_TXT_905283,AI Yukata Light Shoes (M),AI 浴衣淺色鞋子 (男)
-PROPITEM_TXT_905284,AI Yukata Light Hat (F),AI 浴衣淺色帽子 (女)
-PROPITEM_TXT_905285,AI Yukata Light Suit (F),AI 浴衣淺色服裝 (女)
-PROPITEM_TXT_905286,AI Yukata Light Shoes (F),AI 浴衣淺色鞋子 (女)
-PROPITEM_TXT_905287,AI Yukata Dark Hat (M),AI 浴衣深色帽子 (男)
-PROPITEM_TXT_905288,AI Yukata Dark Suit (M),AI 浴衣深色服裝 (男)
-PROPITEM_TXT_905289,AI Yukata Dark Shoes (M),AI 浴衣深色鞋子 (男)
-PROPITEM_TXT_905290,AI Yukata Dark Hat (F),AI 浴衣深色帽子 (女)
-PROPITEM_TXT_905291,AI Yukata Dark Suit (F),AI 浴衣深色服裝 (女)
-PROPITEM_TXT_905292,AI Yukata Dark Shoes (F),AI 浴衣深色鞋子 (女)
-PROPITEM_TXT_905293,AI Yukata White Hat (M),AI 浴衣白色帽子 (男)
-PROPITEM_TXT_905294,AI Yukata White Suit (M),AI 浴衣白色服裝 (男)
-PROPITEM_TXT_905295,AI Yukata White Shoes (M),AI 浴衣白色鞋子 (男)
-PROPITEM_TXT_905296,AI Yukata White Hat (F),AI 浴衣白色帽子 (女)
-PROPITEM_TXT_905297,AI Yukata White Suit (F),AI 浴衣白色服裝 (女)
-PROPITEM_TXT_905298,AI Yukata White Shoes (F),AI 浴衣白色鞋子 (女)
-PROPITEM_TXT_905299,AI Yukata Purple Hat (M),AI 浴衣紫色帽子 (男)
-PROPITEM_TXT_905300,AI Yukata Purple Suit (M),AI 浴衣紫色服裝 (男)
-PROPITEM_TXT_905301,AI Yukata Purple Shoes (M),AI 浴衣紫色鞋子 (男)
-PROPITEM_TXT_905302,AI Yukata Purple Hat (F),AI 浴衣紫色帽子 (女)
-PROPITEM_TXT_905303,AI Yukata Purple Suit (F),AI 浴衣紫色服裝 (女)
-PROPITEM_TXT_905304,AI Yukata Purple Shoes (F),AI 浴衣紫色鞋子 (女)
-PROPITEM_TXT_905305,AI Yukata Green Hat (M),AI 浴衣綠色帽子 (男)
-PROPITEM_TXT_905306,AI Yukata Green Suit (M),AI 浴衣綠色服裝 (男)
-PROPITEM_TXT_905307,AI Yukata Green Shoes (M),AI 浴衣綠色鞋子 (男)
-PROPITEM_TXT_905308,AI Yukata Green Hat (F),AI 浴衣綠色帽子 (女)
-PROPITEM_TXT_905309,AI Yukata Green Suit (F),AI 浴衣綠色服裝 (女)
-PROPITEM_TXT_905310,AI Yukata Green Shoes (F),AI 浴衣綠色鞋子 (女)
+PROPITEM_TXT_905275,AI Yukata Pink Hat (M),人工智慧浴衣粉色帽子 (男)
+PROPITEM_TXT_905276,AI Yukata Pink Suit (M),人工智慧浴衣粉色服裝 (男)
+PROPITEM_TXT_905277,AI Yukata Pink Shoes (M),人工智慧浴衣粉色鞋子 (男)
+PROPITEM_TXT_905278,AI Yukata Pink Hat (F),人工智慧浴衣粉色帽子 (女)
+PROPITEM_TXT_905279,AI Yukata Pink Suit (F),人工智慧浴衣粉色服裝 (女)
+PROPITEM_TXT_905280,AI Yukata Pink Shoes (F),人工智慧浴衣粉色鞋子 (女)
+PROPITEM_TXT_905281,AI Yukata Light Hat (M),人工智慧浴衣淺色帽子 (男)
+PROPITEM_TXT_905282,AI Yukata Light Suit (M),人工智慧浴衣淺色服裝 (男)
+PROPITEM_TXT_905283,AI Yukata Light Shoes (M),人工智慧浴衣淺色鞋子 (男)
+PROPITEM_TXT_905284,AI Yukata Light Hat (F),人工智慧浴衣淺色帽子 (女)
+PROPITEM_TXT_905285,AI Yukata Light Suit (F),人工智慧浴衣淺色服裝 (女)
+PROPITEM_TXT_905286,AI Yukata Light Shoes (F),人工智慧浴衣淺色鞋子 (女)
+PROPITEM_TXT_905287,AI Yukata Dark Hat (M),人工智慧浴衣深色帽子 (男)
+PROPITEM_TXT_905288,AI Yukata Dark Suit (M),人工智慧浴衣深色服裝 (男)
+PROPITEM_TXT_905289,AI Yukata Dark Shoes (M),人工智慧浴衣深色鞋子 (男)
+PROPITEM_TXT_905290,AI Yukata Dark Hat (F),人工智慧浴衣深色帽子 (女)
+PROPITEM_TXT_905291,AI Yukata Dark Suit (F),人工智慧浴衣深色服裝 (女)
+PROPITEM_TXT_905292,AI Yukata Dark Shoes (F),人工智慧浴衣深色鞋子 (女)
+PROPITEM_TXT_905293,AI Yukata White Hat (M),人工智慧浴衣白色帽子 (男)
+PROPITEM_TXT_905294,AI Yukata White Suit (M),人工智慧浴衣白色服裝 (男)
+PROPITEM_TXT_905295,AI Yukata White Shoes (M),人工智慧浴衣白色鞋子 (男)
+PROPITEM_TXT_905296,AI Yukata White Hat (F),人工智慧浴衣白色帽子 (女)
+PROPITEM_TXT_905297,AI Yukata White Suit (F),人工智慧浴衣白色服裝 (女)
+PROPITEM_TXT_905298,AI Yukata White Shoes (F),人工智慧浴衣白色鞋子 (女)
+PROPITEM_TXT_905299,AI Yukata Purple Hat (M),人工智慧浴衣紫色帽子 (男)
+PROPITEM_TXT_905300,AI Yukata Purple Suit (M),人工智慧浴衣紫色服裝 (男)
+PROPITEM_TXT_905301,AI Yukata Purple Shoes (M),人工智慧浴衣紫色鞋子 (男)
+PROPITEM_TXT_905302,AI Yukata Purple Hat (F),人工智慧浴衣紫色帽子 (女)
+PROPITEM_TXT_905303,AI Yukata Purple Suit (F),人工智慧浴衣紫色服裝 (女)
+PROPITEM_TXT_905304,AI Yukata Purple Shoes (F),人工智慧浴衣紫色鞋子 (女)
+PROPITEM_TXT_905305,AI Yukata Green Hat (M),人工智慧浴衣綠色帽子 (男)
+PROPITEM_TXT_905306,AI Yukata Green Suit (M),人工智慧浴衣綠色服裝 (男)
+PROPITEM_TXT_905307,AI Yukata Green Shoes (M),人工智慧浴衣綠色鞋子 (男)
+PROPITEM_TXT_905308,AI Yukata Green Hat (F),人工智慧浴衣綠色帽子 (女)
+PROPITEM_TXT_905309,AI Yukata Green Suit (F),人工智慧浴衣綠色服裝 (女)
+PROPITEM_TXT_905310,AI Yukata Green Shoes (F),人工智慧浴衣綠色鞋子 (女)
 PROPITEM_TXT_905311,Menhera Kei Violet Hair (F),病嬌系紫羅蘭色髮型 (女)
 PROPITEM_TXT_905312,Menhera Kei Hair for female characters.,女角色使用的病嬌系髮型。
 PROPITEM_TXT_905313,Menhera Kei Violet Patch,病嬌系紫羅蘭色飾品
@@ -29018,7 +29018,7 @@ PROPITEM_TXT_905951,Japanese Street Punk 2% Red Set (F),日系街頭龐克 2% �
 PROPITEM_TXT_905952,The Japanese Street Punk 2% Red Set for female characters.,女角色使用的日系街頭龐克 2% 紅色套裝。
 PROPITEM_TXT_905953,Japanese Street Punk Costume Lucky Box,日系街頭龐克服裝幸運箱
 PROPITEM_TXT_905954,This box contains a Japanese Street Punk Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的日系街頭龐克套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_905955,Violet Japanese Street Punk Bike,紫色日系街頭龐克機車
+PROPITEM_TXT_905955,Violet Japanese Street Punk Bike,紫羅蘭色日系街頭龐克機車
 PROPITEM_TXT_905956,Red Japanese Street Punk Bike,紅色日系街頭龐克機車
 PROPITEM_TXT_905957,Green Japanese Street Punk Bike,綠色日系街頭龐克機車
 PROPITEM_TXT_905958,"Inspired by Japan's legendary street riders, this bold machine blends rebellious style with classic craftsmanship for an unforgettable ride. Maximum Speed: 64 km/h.",以日本傳奇街頭騎士為靈感，這台大膽奔放的機車融合叛逆風格與經典工藝，帶來難忘的騎乘體驗。最高速度：64 km/h。
@@ -29110,7 +29110,7 @@ PROPITEM_TXT_906043,Blue Pocket Shinobi,藍色口袋忍者
 PROPITEM_TXT_906044,"Small in size but swift in action, Pocket Shinobi faithfully follows its master, silently collecting every piece of loot along the way.",口袋忍者身形嬌小、行動迅捷，會忠實跟隨主人，沿途悄悄撿起每一件戰利品。
 PROPITEM_TXT_906045,Red Pocket Shinobi,紅色口袋忍者
 PROPITEM_TXT_906046,Green Pocket Shinobi,綠色口袋忍者
-PROPITEM_TXT_906047,Violet Pocket Shinobi,紫色口袋忍者
+PROPITEM_TXT_906047,Violet Pocket Shinobi,紫羅蘭色口袋忍者
 PROPITEM_TXT_906048,Forest Pocket Shinobi,森林綠口袋忍者
 PROPITEM_TXT_906049,White Pocket Shinobi,白色口袋忍者
 PROPITEM_TXT_906050,Japanese Warrior Costume Lucky Box,日系武者服裝幸運箱
@@ -29637,27 +29637,27 @@ PROPITEM_TXT_161081,This item will change your pet's appearance into a random mo
 PROPITEM_TXT_161082,Serus Uriel Cage,賽羅斯寵物籠
 PROPITEM_TXT_161083,A mysterious guardian lurking within the Mars Dungeon. Very rare sighting!,潛伏於瑪斯密殿中的神秘守護者，非常稀有！
 PROPITEM_TXT_161084,Violet Aibatt Cage,邪惡獨眼蝙蝠寵物籠
-PROPITEM_TXT_161085,A rare violet variant of the familiar Aibatt. Rare sighting!,熟悉的獨眼蝙蝠也有紫色變種，十分罕見！
+PROPITEM_TXT_161085,A rare violet variant of the familiar Aibatt. Rare sighting!,熟悉的獨眼蝙蝠也有紫羅蘭色變種，十分罕見！
 PROPITEM_TXT_161086,Violet Mushpang Cage,邪惡咚咚菇寵物籠
-PROPITEM_TXT_161087,A rare violet variant of the peaceful Mushpang. Rare sighting!,半熟的咚咚菇的紫色變種，性情溫和，十分罕見！
+PROPITEM_TXT_161087,A rare violet variant of the peaceful Mushpang. Rare sighting!,半熟的咚咚菇的紫羅蘭色變種，性情溫和，十分罕見！
 PROPITEM_TXT_161088,Violet Burudeng Cage,邪惡藍甲蟲寵物籠
-PROPITEM_TXT_161089,A rare violet variant of the sturdy Burudeng. Rare sighting!,藍甲蟲的紫色變種，身軀結實，十分罕見！
+PROPITEM_TXT_161089,A rare violet variant of the sturdy Burudeng. Rare sighting!,藍甲蟲的紫羅蘭色變種，身軀結實，十分罕見！
 PROPITEM_TXT_161090,Violet Pukepuke Cage,邪惡噗卡噗卡寵物籠
-PROPITEM_TXT_161091,A rare violet variant of the mischievous Pukepuke. Rare sighting!,噗卡噗卡的紫色變種，生性頑皮，十分罕見！
+PROPITEM_TXT_161091,A rare violet variant of the mischievous Pukepuke. Rare sighting!,噗卡噗卡的紫羅蘭色變種，生性頑皮，十分罕見！
 PROPITEM_TXT_161092,Violet Peakyturtle Cage,邪惡尖刺犰狳寵物籠
-PROPITEM_TXT_161093,A rare violet variant of the hard-shelled Peakyturtle. Rare sighting!,尖刺犰狳的紫色變種，外殼堅硬，十分罕見！
+PROPITEM_TXT_161093,A rare violet variant of the hard-shelled Peakyturtle. Rare sighting!,尖刺犰狳的紫羅蘭色變種，外殼堅硬，十分罕見！
 PROPITEM_TXT_161094,Violet Demian Cage,邪惡丹丹寵物籠
-PROPITEM_TXT_161095,A rare violet variant of the troublesome Demian. Rare sighting!,丹丹的紫色變種，愛惹麻煩，十分罕見！
+PROPITEM_TXT_161095,A rare violet variant of the troublesome Demian. Rare sighting!,丹丹的紫羅蘭色變種，愛惹麻煩，十分罕見！
 PROPITEM_TXT_161096,Violet Doridoma Cage,邪惡多魯寵物籠
-PROPITEM_TXT_161097,A rare violet variant of the curious Doridoma. Rare sighting!,多魯的紫色變種，充滿好奇心，十分罕見！
+PROPITEM_TXT_161097,A rare violet variant of the curious Doridoma. Rare sighting!,多魯的紫羅蘭色變種，充滿好奇心，十分罕見！
 PROPITEM_TXT_161098,Violet Lawolf Cage,邪惡布魯狼寵物籠
-PROPITEM_TXT_161099,A rare violet variant of the fierce Lawolf. Rare sighting!,布魯狼的紫色變種，生性兇猛，十分罕見！
+PROPITEM_TXT_161099,A rare violet variant of the fierce Lawolf. Rare sighting!,布魯狼的紫羅蘭色變種，生性兇猛，十分罕見！
 PROPITEM_TXT_161100,Violet Fefern Cage,邪惡蜥蜴草寵物籠
-PROPITEM_TXT_161101,A rare violet variant of the fiery Fefern. Rare sighting!,蜥蜴草的紫色變種，性情火爆，十分罕見！
+PROPITEM_TXT_161101,A rare violet variant of the fiery Fefern. Rare sighting!,蜥蜴草的紫羅蘭色變種，性情火爆，十分罕見！
 PROPITEM_TXT_161102,Violet Nyangnyang Cage,邪惡喵娘寵物籠
-PROPITEM_TXT_161103,A rare violet variant of the sneaky Nyangnyang. Rare sighting!,裝可愛喵娘的紫色變種，行動鬼祟，十分罕見！
+PROPITEM_TXT_161103,A rare violet variant of the sneaky Nyangnyang. Rare sighting!,裝可愛喵娘的紫羅蘭色變種，行動鬼祟，十分罕見！
 PROPITEM_TXT_161104,Violet Bang Cage,邪惡崩崩寵物籠
-PROPITEM_TXT_161105,A rare violet variant of the mighty Bang. Rare sighting!,崩崩嘍囉的紫色變種，力大無窮，十分罕見！
+PROPITEM_TXT_161105,A rare violet variant of the mighty Bang. Rare sighting!,崩崩嘍囉的紫羅蘭色變種，力大無窮，十分罕見！
 PROPITEM_TXT_161106,Giant Aibatt Cage,巨眼蝙蝠寵物籠
 PROPITEM_TXT_161107,A much larger and stronger Aibatt. Uncommon sighting!,體型更大、力量更強的獨眼蝙蝠，相當少見！
 PROPITEM_TXT_161108,Giant Mushpang Cage,變種咚咚菇寵物籠
@@ -29808,32 +29808,32 @@ PROPITEM_TXT_1902925,Mirage Born 2% Yellow Set (F),幻境之裔 2% 黃色套裝 
 PROPITEM_TXT_1902926,The Mirage Born 2% Yellow Set for female characters.,女角色使用的幻境之裔 2% 黃色套裝。
 PROPITEM_TXT_1902927,Mirage Born Costume Lucky Box,幻境之裔服裝幸運箱
 PROPITEM_TXT_1902928,This box contains a Mirage Born Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的幻境之裔套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_300087,Adventurer's Fortune Flask (1 Day),冒險家的財富強效藥水瓶 (1 天)
+PROPITEM_TXT_300087,Adventurer's Fortune Flask (1 Day),冒險者的財富強效藥水瓶 (1 天)
 PROPITEM_TXT_300088,Champion's Bounty Flask (1 Day),冠軍賞金強效藥水瓶 (1 天)
 PROPITEM_TXT_1902929,Iblis Leanes Cage,伊普里司‧里恩斯寵物籠
 PROPITEM_TXT_1902930,A legendary foe from Saint Morning. Extremely rare!,來自聖音特的傳說強敵，極為稀有！
 PROPITEM_TXT_1902931,Violet Wagsaac Cage,邪惡拳頭花寵物籠
-PROPITEM_TXT_1902932,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902932,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902933,Violet Flybat Cage,邪惡獨眼血蝙蝠寵物籠
-PROPITEM_TXT_1902934,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902934,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902935,Violet Mia Cage,邪惡米兒寵物籠
-PROPITEM_TXT_1902936,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902936,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902937,Violet Mr. Pumpkin Cage,邪惡南瓜先生寵物籠
-PROPITEM_TXT_1902938,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902938,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902939,Violet Jack the Hammer Cage,邪惡傑克槌寵物籠
-PROPITEM_TXT_1902940,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902940,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902941,Violet Giggle Box Cage,邪惡整人箱寵物籠
-PROPITEM_TXT_1902942,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902942,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902943,Violet Totemia Cage,邪惡疊疊樂寵物籠
-PROPITEM_TXT_1902944,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902944,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902945,Violet Cardpuppet Cage,邪惡發條娃娃寵物籠
-PROPITEM_TXT_1902946,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902946,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902947,Violet Dumb Bull Cage,邪惡哞哞寵物籠
-PROPITEM_TXT_1902948,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902948,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902949,Violet Bucrow Cage,邪惡赤焰巴斯克寵物籠
-PROPITEM_TXT_1902950,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902950,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902951,Violet Rock Muscle Cage,邪惡牛唄唄寵物籠
-PROPITEM_TXT_1902952,A rare violet creature from Saint Morning.,來自聖音特的稀有紫色生物。
+PROPITEM_TXT_1902952,A rare violet creature from Saint Morning.,來自聖音特的稀有紫羅蘭色生物。
 PROPITEM_TXT_1902953,Captain Wagsaac Cage,毒拳頭花寵物籠
 PROPITEM_TXT_1902954,A formidable creature from Saint Morning. Uncommon sighting!,來自聖音特的強大生物，相當少見！
 PROPITEM_TXT_1902955,Giant Flybat Cage,巨眼蝙蝠王寵物籠
@@ -29881,17 +29881,17 @@ PROPITEM_TXT_1902996,A Rock Muscle commonly found in Saint Morning.,常見於聖
 PROPITEM_TXT_1902997,Temple Guardian Cage,聖殿守護者寵物籠
 PROPITEM_TXT_1902998,A legendary foe from the Garden of Rhisis. Extremely rare!,來自黎席斯庭院的傳說強敵，極為稀有！
 PROPITEM_TXT_1902999,Violet Tombstone Bearer Cage,邪惡苦命超人寵物籠
-PROPITEM_TXT_1903000,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
+PROPITEM_TXT_1903000,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903001,Violet Basque Cage,邪惡巴斯克寵物籠
-PROPITEM_TXT_1903002,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
+PROPITEM_TXT_1903002,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903003,Violet Scorpicon Cage,邪惡血紅蠍寵物籠
-PROPITEM_TXT_1903004,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
+PROPITEM_TXT_1903004,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903005,Violet Wheelem Cage,邪惡單輪機器人寵物籠
-PROPITEM_TXT_1903006,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
+PROPITEM_TXT_1903006,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903007,Violet Flybrigen Cage,邪惡骷髏魔翼寵物籠
-PROPITEM_TXT_1903008,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
-PROPITEM_TXT_1903009,Violet Prankster Cage,邪惡小丑術士寵物籠
-PROPITEM_TXT_1903010,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫色生物。
+PROPITEM_TXT_1903008,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
+PROPITEM_TXT_1903009,Violet Prankster Cage,邪惡小丑實習生寵物籠
+PROPITEM_TXT_1903010,A rare violet creature from the Garden of Rhisis.,來自黎席斯庭院的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903011,Giant Tombstone Bearer Cage,有夠苦命超人寵物籠
 PROPITEM_TXT_1903012,A formidable creature from the Garden of Rhisis. Uncommon sighting!,來自黎席斯庭院的強大生物，相當少見！
 PROPITEM_TXT_1903013,Criminal Basque Cage,罪惡的巴斯克寵物籠
@@ -29919,31 +29919,31 @@ PROPITEM_TXT_1903034,A Prankster commonly found in the Garden of Rhisis.,常見�
 PROPITEM_TXT_1903035,Clockworks Cage,時空毀滅者寵物籠
 PROPITEM_TXT_1903036,A legendary foe from Darkon 1 and 2. Extremely rare!,來自得肯第一、二區的傳說強敵，極為稀有！
 PROPITEM_TXT_1903037,Violet Nuctuvehicle Cage,邪惡礦車獸寵物籠
-PROPITEM_TXT_1903038,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903038,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903039,Violet Zombiger Cage,邪惡腐屍礦工寵物籠
-PROPITEM_TXT_1903040,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903040,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903041,Violet Carrierbomb Cage,邪惡轟炸兵寵物籠
-PROPITEM_TXT_1903042,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903042,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903043,Violet Greemong Cage,邪惡史萊膿寵物籠
-PROPITEM_TXT_1903044,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903044,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903045,Violet Syliaca Cage,邪惡獅頭魚寵物籠
-PROPITEM_TXT_1903046,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903046,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903047,Violet Elderguard Cage,邪惡戰士機械寵物籠
-PROPITEM_TXT_1903048,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903048,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903049,Violet Volt Cage,邪惡機械戰車寵物籠
-PROPITEM_TXT_1903050,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903050,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903051,Violet Steam Walker Cage,邪惡蒸氣機械寵物籠
-PROPITEM_TXT_1903052,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903052,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903053,Violet Nutty Wheel Cage,邪惡刀牙機械寵物籠
-PROPITEM_TXT_1903054,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903054,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903055,Violet Steel Knight Cage,邪惡騎士機械寵物籠
-PROPITEM_TXT_1903056,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903056,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903057,Violet Garbagespider Cage,邪惡清道夫機械寵物籠
-PROPITEM_TXT_1903058,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903058,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903059,Violet Trangfoma Cage,邪惡電工兵寵物籠
-PROPITEM_TXT_1903060,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903060,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903061,Violet Crane Machinery Cage,邪惡工程機械寵物籠
-PROPITEM_TXT_1903062,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫色生物。
+PROPITEM_TXT_1903062,A rare violet creature from Darkon 1 and 2.,來自得肯第一、二區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903063,Giant Nuctuvehicle Cage,巨型礦車獸寵物籠
 PROPITEM_TXT_1903064,A formidable creature from Darkon 1 and 2. Uncommon sighting!,來自得肯第一、二區的強大生物，相當少見！
 PROPITEM_TXT_1903065,Giant Zombiger Cage,巨型腐屍礦工寵物籠
@@ -29999,35 +29999,35 @@ PROPITEM_TXT_1903114,A Crane Machinery commonly found in Darkon 1 and 2.,常見�
 PROPITEM_TXT_1903115,Red Meteonyker Cage,炙焰飛龍寵物籠
 PROPITEM_TXT_1903116,A legendary foe from Darkon 3. Extremely rare!,來自得肯第三區的傳說強敵，極為稀有！
 PROPITEM_TXT_1903117,Violet Dump Cage,邪惡牛頭火燄車寵物籠
-PROPITEM_TXT_1903118,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903118,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903119,Violet Boo Cage,邪惡兩棲毒花寵物籠
-PROPITEM_TXT_1903120,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
-PROPITEM_TXT_1903121,Violet Mushpoie Cage,邪惡大魔菇菇寵物籠
-PROPITEM_TXT_1903122,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903120,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
+PROPITEM_TXT_1903121,Violet Mushpoie Cage,邪惡魔人菇菇寵物籠
+PROPITEM_TXT_1903122,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903123,Violet Iren Cage,邪惡刀尾蚊寵物籠
-PROPITEM_TXT_1903124,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903124,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903125,Violet Watangka Cage,邪惡哇噹卡寵物籠
-PROPITEM_TXT_1903126,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903126,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903127,Violet Luia Cage,邪惡赤焰鳳凰寵物籠
-PROPITEM_TXT_1903128,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903128,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903129,Violet Fafnir Cage,邪惡法夫尼爾寵物籠
-PROPITEM_TXT_1903130,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903130,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903131,Violet Kern Cage,邪惡炎王寵物籠
-PROPITEM_TXT_1903132,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903132,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903133,Violet Glaphan Cage,邪惡巫獸皮皮寵物籠
-PROPITEM_TXT_1903134,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903134,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903135,Violet Grrr Cage,邪惡咕噥寵物籠
-PROPITEM_TXT_1903136,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903136,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903137,Violet Bearnerky Cage,邪惡獨眼野熊寵物籠
-PROPITEM_TXT_1903138,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903138,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903139,Violet Chef Muffrin Cage,邪惡廚子麻普寵物籠
-PROPITEM_TXT_1903140,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903140,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903141,Violet Popcrank Cage,邪惡詭異小丑寵物籠
-PROPITEM_TXT_1903142,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903142,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903143,Violet Gongury Cage,邪惡劍尾龜寵物籠
-PROPITEM_TXT_1903144,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903144,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903145,Violet Shuhamma Cage,邪惡槌頭機械象寵物籠
-PROPITEM_TXT_1903146,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫色生物。
+PROPITEM_TXT_1903146,A rare violet creature from Darkon 3.,來自得肯第三區的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903147,Giant Dump Cage,火爆牛爆走車寵物籠
 PROPITEM_TXT_1903148,A formidable creature from Darkon 3. Uncommon sighting!,來自得肯第三區的強大生物，相當少見！
 PROPITEM_TXT_1903149,Giant Boo Cage,終極魔花獸寵物籠
@@ -30091,15 +30091,15 @@ PROPITEM_TXT_1903206,A Shuhamma commonly found in Darkon 3.,常見於得肯第�
 PROPITEM_TXT_1903207,Crystal Demon Lord Cage,晶獄魔皇寵物籠
 PROPITEM_TXT_1903208,A legendary foe from Azria. Extremely rare!,來自阿茲里亞的傳說強敵，極為稀有！
 PROPITEM_TXT_1903209,Violet Medumet Cage,邪惡美杜梅寵物籠
-PROPITEM_TXT_1903210,A rare violet creature from Azria.,來自阿茲里亞的稀有紫色生物。
+PROPITEM_TXT_1903210,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903211,Violet Yetti Cage,邪惡喵喵寵物籠
-PROPITEM_TXT_1903212,A rare violet creature from Azria.,來自阿茲里亞的稀有紫色生物。
+PROPITEM_TXT_1903212,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903213,Violet Mammoth Cage,邪惡巨獸寵物籠
-PROPITEM_TXT_1903214,A rare violet creature from Azria.,來自阿茲里亞的稀有紫色生物。
+PROPITEM_TXT_1903214,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903215,Violet Ghost of the Forgotten Monarch Cage,邪惡被遺忘君主幽靈寵物籠
-PROPITEM_TXT_1903216,A rare violet creature from Azria.,來自阿茲里亞的稀有紫色生物。
+PROPITEM_TXT_1903216,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903217,Violet Augu Cage,邪惡奧古寵物籠
-PROPITEM_TXT_1903218,A rare violet creature from Azria.,來自阿茲里亞的稀有紫色生物。
+PROPITEM_TXT_1903218,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903219,Giant Medumet Cage,巨型美杜梅寵物籠
 PROPITEM_TXT_1903220,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
 PROPITEM_TXT_1903221,Mad Yetti Cage,生氣喵喵寵物籠
@@ -30133,23 +30133,23 @@ PROPITEM_TXT_1903248,A Mutant Augu commonly found in Azria.,常見於阿茲里�
 PROPITEM_TXT_1903249,[Shade Lieutenant] Kriton Cage,闇影副將‧克里頓寵物籠
 PROPITEM_TXT_1903250,A legendary foe from Coral Island. Extremely rare!,來自珊瑚島的傳說強敵，極為稀有！
 PROPITEM_TXT_1903251,Violet Atrox Cage,邪惡巨齒蛉寵物籠
-PROPITEM_TXT_1903252,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903252,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903253,Violet Creper Cage,邪惡克雷普寵物籠
-PROPITEM_TXT_1903254,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
-PROPITEM_TXT_1903255,Violet Meral Cage,邪惡海賊王寵物籠
-PROPITEM_TXT_1903256,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903254,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
+PROPITEM_TXT_1903255,Violet Meral Cage,邪惡海盜寵物籠
+PROPITEM_TXT_1903256,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903257,Violet Tigar Cage,邪惡熱帶虎寵物籠
-PROPITEM_TXT_1903258,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903258,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903259,Violet Naga Cage,邪惡那伽寵物籠
-PROPITEM_TXT_1903260,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903260,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903261,Violet Kingster Cage,邪惡霸王蝦寵物籠
-PROPITEM_TXT_1903262,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903262,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903263,Violet Okean Cage,邪惡皇冠海妖寵物籠
-PROPITEM_TXT_1903264,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903264,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903265,Violet Dorian Cage,邪惡多利安寵物籠
-PROPITEM_TXT_1903266,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903266,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903267,Violet Kraken Cage,邪惡克拉肯寵物籠
-PROPITEM_TXT_1903268,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫色生物。
+PROPITEM_TXT_1903268,A rare violet creature from Coral Island.,來自珊瑚島的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903269,Giant Atrox Cage,巨型巨齒蛉寵物籠
 PROPITEM_TXT_1903270,A formidable creature from Coral Island. Uncommon sighting!,來自珊瑚島的強大生物，相當少見！
 PROPITEM_TXT_1903271,Giant Creper Cage,巨型克雷普寵物籠
@@ -30189,19 +30189,19 @@ PROPITEM_TXT_1903304,A Kraken commonly found in Coral Island.,常見於珊瑚島
 PROPITEM_TXT_1903305,[Queen of Thorns] Entaness Cage,荊棘女王‧恩塔妮絲寵物籠
 PROPITEM_TXT_1903306,A legendary foe from Kaillun. Extremely rare!,來自凱倫的傳說強敵，極為稀有！
 PROPITEM_TXT_1903307,Violet Hundur Sharpfoot Cage,邪惡百夏足寵物籠
-PROPITEM_TXT_1903308,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903308,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903309,Violet Kyouchish Cage,邪惡利爪奇什寵物籠
-PROPITEM_TXT_1903310,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903310,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903311,Violet Samoset Cage,邪惡薩莫塞特寵物籠
-PROPITEM_TXT_1903312,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903312,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903313,Violet Kanonicus Cage,邪惡追獵者庫斯寵物籠
-PROPITEM_TXT_1903314,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903314,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903315,Violet Mage Redcloud Cage,邪惡緋雲術士寵物籠
-PROPITEM_TXT_1903316,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903316,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903317,Violet Taiaha Cage,邪惡泰亞哈戰士寵物籠
-PROPITEM_TXT_1903318,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903318,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903319,Violet Hellhound Cage,邪惡地獄獵犬寵物籠
-PROPITEM_TXT_1903320,A rare violet creature from Kaillun.,來自凱倫的稀有紫色生物。
+PROPITEM_TXT_1903320,A rare violet creature from Kaillun.,來自凱倫的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903321,Giant Hundur Sharpfoot Cage,巨型百夏足寵物籠
 PROPITEM_TXT_1903322,A formidable creature from Kaillun. Uncommon sighting!,來自凱倫的強大生物，相當少見！
 PROPITEM_TXT_1903323,Giant Kyouchish Cage,巨型利爪奇什寵物籠
@@ -31626,11 +31626,11 @@ PROPITEM_TXT_422832,[OLD] Cushion Chair Single Pack (20 Days),[舊] 靠墊椅 (2
 PROPITEM_TXT_422833,[OLD] Cushion Chair Single Pack (30 Days),[舊] 靠墊椅 (30 天)
 PROPITEM_TXT_422834,[OLD] Cushion Chair Single Pack (5 Days),[舊] 靠墊椅 (5 天)
 PROPITEM_TXT_422835,[OLD] Chandelier Single Pack (5 Days),[舊] 吊燈 (5 天)
-PROPITEM_TXT_422836,[OLD] Antique Desk Single Pack (10 Days),[舊] 古書桌 (10 天)
-PROPITEM_TXT_422837,[OLD] Antique Desk Single Pack (15 Days),[舊] 古書桌 (15 天)
-PROPITEM_TXT_422838,[OLD] Antique Desk Single Pack (20 Days),[舊] 古書桌 (20 天)
-PROPITEM_TXT_422839,[OLD] Antique Desk Single Pack (30 Days),[舊] 古書桌 (30 天)
-PROPITEM_TXT_422840,[OLD] Antique Desk Single Pack (5 Days),[舊] 古書桌 (5 天)
+PROPITEM_TXT_422836,[OLD] Antique Desk Single Pack (10 Days),[舊] 古董書桌 (10 天)
+PROPITEM_TXT_422837,[OLD] Antique Desk Single Pack (15 Days),[舊] 古董書桌 (15 天)
+PROPITEM_TXT_422838,[OLD] Antique Desk Single Pack (20 Days),[舊] 古董書桌 (20 天)
+PROPITEM_TXT_422839,[OLD] Antique Desk Single Pack (30 Days),[舊] 古董書桌 (30 天)
+PROPITEM_TXT_422840,[OLD] Antique Desk Single Pack (5 Days),[舊] 古董書桌 (5 天)
 PROPITEM_TXT_422841,[OLD] Drawer Single Pack (10 Days),[舊] 抽屜櫃 (10 天)
 PROPITEM_TXT_422842,[OLD] Drawer Single Pack (15 Days),[舊] 抽屜櫃 (15 天)
 PROPITEM_TXT_422843,[OLD] Drawer Single Pack (20 Days),[舊] 抽屜櫃 (20 天)
@@ -32288,29 +32288,29 @@ PROPITEM_TXT_1903966,Eternal Nightmare  Weapon Set,永恆夢魘武器套組
 PROPITEM_TXT_1903967,Select which Eternal Nightmare Weapon you want to receive!,選擇你想要的永恆夢魘武器！
 PROPITEM_TXT_1903968,Eternal Nightmare Wings,永恆夢魘翅膀
 PROPITEM_TXT_1903969,"These tattered wings, once pure and radiant, have been twisted by nightmares, carrying their bearer through Madrigal with an eerie grace.",這對殘破的羽翼曾經純潔而燦爛，如今已被夢魘扭曲，以詭異的優雅姿態載著主人翱翔瑪德利賈。
-PROPITEM_TXT_1903970,FWC 2026 Grand Final Coupon 1,FWC 2026 總決賽優惠券 1
+PROPITEM_TXT_1903970,FWC 2026 Grand Final Coupon 1,FWC 2026 總決賽兌換券 1
 PROPITEM_TXT_1903971,"A package containing 5x FWC Special combo, 5x FWC 2026 Popcorn Select Box, 5x Upcut Stone and 5x Activition. All items are Soul-Linked.",禮包內含 5x FWC 特製套組、5x FWC 2026 爆米花選擇箱、5x 力量之石與 5x 無限技能卷軸。所有物品皆為綁定。
-PROPITEM_TXT_1903972,FWC 2026 Grand Final Coupon 2,FWC 2026 總決賽優惠券 2
+PROPITEM_TXT_1903972,FWC 2026 Grand Final Coupon 2,FWC 2026 總決賽兌換券 2
 PROPITEM_TXT_1903973,"A package containing 3x Scroll of Amplification ES, 2x Extra Bag (3 days), 1x Feed Bag (3 Days) and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、2x 背包擴充 (3 天)、1x 飼料包 (3 天) 與 3x 無限活力多或無限魔力多。所有物品皆為綁定。
-PROPITEM_TXT_1903974,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽優惠券 3
+PROPITEM_TXT_1903974,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽兌換券 3
 PROPITEM_TXT_1903975,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 1x 1 Day Scroll of Combined Party Effects, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行背包擴充 (3 天)、5x 強效藥水箱、1x 組合劇團效果卷軸 (1 天)、1x 榮耀之翼選擇箱與 1x 硝基助推進器 (15 天)。所有物品皆為綁定。
-PROPITEM_TXT_1903976,FWC 2026 Grand Final Online Coupon 1,FWC 2026 總決賽線上優惠券 1
+PROPITEM_TXT_1903976,FWC 2026 Grand Final Online Coupon 1,FWC 2026 總決賽線上兌換券 1
 PROPITEM_TXT_1903977,"A package containing 10x Scroll of Return Town, 1x Scroll of Amplification ES, 5x Scroll of Velocity and 5x Balloon Select Box(6h). All items are Soul-Linked.",禮包內含 10x 回城卷軸、1x 經驗值加成卷軸 ES、5x 迅捷卷軸與 5x 氣球選擇箱 (6 小時)。所有物品皆為綁定。
-PROPITEM_TXT_1903978,FWC 2026 Grand Final Online Coupon 2,FWC 2026 總決賽線上優惠券 2
+PROPITEM_TXT_1903978,FWC 2026 Grand Final Online Coupon 2,FWC 2026 總決賽線上兌換券 2
 PROPITEM_TXT_1903979,"A package containing 1x Extra Bag (15 days), 1x Power Scroll, 3x FWC 2026 Popcorn Select Box and 1x Upcut Stone. All items are Soul-Linked.",禮包內含 1x 背包擴充 (15 天)、1x 力量卷軸、3x FWC 2026 爆米花選擇箱與 1x 力量之石。所有物品皆為綁定。
-PROPITEM_TXT_1903980,FWC 2026 Grand Final Online Coupon 3,FWC 2026 總決賽線上優惠券 3
+PROPITEM_TXT_1903980,FWC 2026 Grand Final Online Coupon 3,FWC 2026 總決賽線上兌換券 3
 PROPITEM_TXT_1903981,"A package containing 3x Smelting Scroll Box, 1x Stat Scroll Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 精煉卷軸箱、1x 能力值卷軸箱與 3x 強效藥水箱。所有物品皆為綁定。
-PROPITEM_TXT_1903982,FWC 2026 Welcome Coupon,FWC 2026 歡迎優惠券
+PROPITEM_TXT_1903982,FWC 2026 Welcome Coupon,FWC 2026 歡迎兌換券
 PROPITEM_TXT_1903983,"A package containing 1x Flyffer's Flying Select Box (15 days), 3x Power Scroll and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x Flyffer 的飛行選擇箱 (15 天)、3x 力量卷軸與 20x FWC 特製套組。所有物品皆為綁定。
-PROPITEM_TXT_1903984,FWC 2026 Ultimate Coupon,FWC 2026 究極優惠券
+PROPITEM_TXT_1903984,FWC 2026 Ultimate Coupon,FWC 2026 究極兌換券
 PROPITEM_TXT_1903985,"A package containing 2x 2026 Premium Costume Select Box, 10x Scroll of Resurrection, 15x Flask Box, 10x Power Scroll, 15x Upcut Stone, 15x Def-Upcut Stone, 10x Scroll of SProtect, 10x Scroll of AProtect, 2x Extra Bag (30 days), 1x Madrigal PickupPet Selection Box (15 days), 1x Scroll of PickUp Boost (15 days), 1x Scroll of PickUp Range (15 Days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 2x 2026 高級服裝選擇箱、10x 復活卷軸、15x 強效藥水箱、10x 力量卷軸、15x 力量之石、15x 防禦之石、10x 精煉防爆卷軸、10x 飾品防爆卷軸、2x 背包擴充 (30 天)、1x 瑪德利賈撿寵選擇箱 (15 天)、1x 拾取加速卷軸 (15 天)、1x 自動拾取範圍卷軸 (15 天) 與 20x FWC 特製套組。所有物品皆為綁定。
-PROPITEM_TXT_1903986,FWC 2026 Unique Coupon,FWC 2026 傳說優惠券
+PROPITEM_TXT_1903986,FWC 2026 Unique Coupon,FWC 2026 傳說兌換券
 PROPITEM_TXT_1903987,"A package containing 1x 2026 Premium Costume Select Box, 5x Flask Box, 5x Vital Drink X or Refresher Hold, 5x Activition, 5x Power Scroll, 5x Scroll of Resurrection, 5x Scroll of SProtect, 5x Scroll of AProtect, 5x Grilled Eel, 2x Extra Bag (30 days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x 2026 高級服裝選擇箱、5x 強效藥水箱、5x 無限活力多或無限魔力多、5x 無限技能卷軸、5x 力量卷軸、5x 復活卷軸、5x 精煉防爆卷軸、5x 飾品防爆卷軸、5x 蒲燒鰻魚、2x 背包擴充 (30 天) 與 20x FWC 特製套組。所有物品皆為綁定。
-PROPITEM_TXT_1903988,FWC 2026 Streamer Event Coupon 1,FWC 2026 實況主活動優惠券 1
+PROPITEM_TXT_1903988,FWC 2026 Streamer Event Coupon 1,FWC 2026 實況主活動兌換券 1
 PROPITEM_TXT_1903989,"A package containing 5x FWC 2026 Popcorn Select Box, 5x Potion Box, 1x Power Scroll and 1x Extra Bag (15 days). All items are Soul-Linked.",禮包內含 5x FWC 2026 爆米花選擇箱、5x 藥水盒、1x 力量卷軸與 1x 背包擴充 (15 天)。所有物品皆為綁定。
-PROPITEM_TXT_1903990,FWC 2026 Streamer Event Coupon 2,FWC 2026 實況主活動優惠券 2
+PROPITEM_TXT_1903990,FWC 2026 Streamer Event Coupon 2,FWC 2026 實況主活動兌換券 2
 PROPITEM_TXT_1903991,"A package containing 2x Scroll of Amplification ES, 5x FWC Special combo, 5x Scroll of Resurrection and 5x Upcut Stone. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、5x FWC 特製套組、5x 復活卷軸與 5x 力量之石。所有物品皆為綁定。
-PROPITEM_TXT_1903992,FWC 2026 Streamer Event Coupon 3,FWC 2026 實況主活動優惠券 3
+PROPITEM_TXT_1903992,FWC 2026 Streamer Event Coupon 3,FWC 2026 實況主活動兌換券 3
 PROPITEM_TXT_1903993,"A package containing 5x Scroll of Food Shop, 5x Activition, 4x Scroll of Amplification ES and 5x Scroll of Velocity. All items are Soul-Linked.",禮包內含 5x 餐飲店卷軸、5x 無限技能卷軸、4x 經驗值加成卷軸 ES 與 5x 迅捷卷軸。所有物品皆為綁定。
 PROPITEM_TXT_1903994,2026 Premium Costume Select Box,2026 高級服裝選擇箱
 PROPITEM_TXT_1903995,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set, Black Wedding Set, Blue Snowboarder Set and Wolf & Hunter Set Select Box. All items are Soul-Linked.","選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝、黑色禮服套裝、藍色單板滑雪套裝與狼與獵人套裝選擇箱。所有物品皆為綁定。"
@@ -32323,7 +32323,7 @@ PROPITEM_TXT_1904001,Shadow Hunter Pink Set (M),暗影獵人粉色套裝 (男)
 PROPITEM_TXT_1904002,The Shadow Hunter Pink Set for male characters.,男角色使用的暗影獵人粉色套裝。
 PROPITEM_TXT_1904003,Shadow Hunter Pink Set (F),暗影獵人粉色套裝 (女)
 PROPITEM_TXT_1904004,The Shadow Hunter Pink Set for female characters.,女角色使用的暗影獵人粉色套裝。
-PROPITEM_TXT_1904006,10K Subscriber Reward Coupon,1 萬訂閱獎勵優惠券
+PROPITEM_TXT_1904006,10K Subscriber Reward Coupon,1 萬訂閱獎勵兌換券
 PROPITEM_TXT_1904007,"A package containing 1x Eternal Nightmare Set, 1x Eternal Nightmare Weapon Set, 1x Eternal Nightmare Wings and 1x Master of Eternal Nightmare Title. All items are Soul-Linked.",禮包內含 1x 永恆夢魘套裝、1x 永恆夢魘武器套裝、1x 永恆夢魘翅膀與 1x 永恆夢魘主宰稱號。所有物品皆為綁定。
 PROPITEM_TXT_1904008,Twilight Dusk 10% Red Set,黃昏暮光 10% 紅色套裝
 PROPITEM_TXT_1904009,Twilight Dusk Red Cloak,黃昏暮光紅色披風
@@ -32431,7 +32431,7 @@ PROPITEM_TXT_1904110,Twilight Dusk 2% Grey Set (F),黃昏暮光 2% 灰色套裝 
 PROPITEM_TXT_1904111,The Twilight Dusk 2% Grey Set for female characters.,女角色使用的黃昏暮光 2% 灰色套裝。
 PROPITEM_TXT_1904112,Twilight Dusk Costume Lucky Box,黃昏暮光服裝幸運箱
 PROPITEM_TXT_1904113,This box contains a Twilight Dusk Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的黃昏暮光套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_1904114,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽優惠券 3
+PROPITEM_TXT_1904114,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽兌換券 3
 PROPITEM_TXT_1904115,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 3x Scroll of Resurrection, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行背包擴充 (3 天)、5x 強效藥水箱、3x 復活卷軸、1x 榮耀之翼選擇箱與 1x 硝基助推進器 (15 天)。所有物品皆為綁定。
 PROPITEM_TXT_1904116,Celestial Champion Set,天穹冠軍套裝
 PROPITEM_TXT_1904117,Celestial Champion Cloak,天穹冠軍披風
@@ -32681,8 +32681,8 @@ PROPITEM_TXT_1910028,Giant Chimeradon Cage,巨型變種蝙蝠俠寵物籠
 PROPITEM_TXT_1910029,A Giant Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換道具獲得的巨型變種蝙蝠俠外觀。
 PROPITEM_TXT_1910030,General Chimeradon Cage,變種蝙蝠王寵物籠
 PROPITEM_TXT_1910031,A General Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換道具獲得的變種蝙蝠王外觀。
-PROPITEM_TXT_1910032,Violet Chimeradon Cage,邪惡變種蝙蝠寵物籠
-PROPITEM_TXT_1910033,A Violet Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換道具獲得的邪惡變種蝙蝠外觀。
+PROPITEM_TXT_1910032,Violet Chimeradon Cage,邪惡變種蝙蝠俠寵物籠
+PROPITEM_TXT_1910033,A Violet Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換道具獲得的邪惡變種蝙蝠俠外觀。
 PROPITEM_TXT_1910034,Catsy Cage,凱西貓寵物籠
 PROPITEM_TXT_1910035,A Catsy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換道具獲得的凱西貓外觀。
 PROPITEM_TXT_1910036,Harpy Cage,神鷹寵物籠
@@ -32875,8 +32875,8 @@ PROPITEM_TXT_1910222,[Forgotten] Great Maiden Cage,[遺忘] 大型少女寵物�
 PROPITEM_TXT_1910223,A [Forgotten] Great Maiden appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的[遺忘] 大型少女外觀。
 PROPITEM_TXT_1910224,Twinstrike Den Mother Cage,雙頭蛇后寵物籠
 PROPITEM_TXT_1910225,A Twinstrike Den Mother appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的雙頭蛇后外觀。
-PROPITEM_TXT_1910226,Wildwood Chieftain Cage,叢林酋長寵物籠
-PROPITEM_TXT_1910227,A Wildwood Chieftain appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的叢林酋長外觀。
+PROPITEM_TXT_1910226,Wildwood Chieftain Cage,荒林酋長寵物籠
+PROPITEM_TXT_1910227,A Wildwood Chieftain appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的荒林酋長外觀。
 PROPITEM_TXT_1910228,Tanuki Protector Cage,狸貓守護者寵物籠
 PROPITEM_TXT_1910229,A Tanuki Protector appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的狸貓守護者外觀。
 PROPITEM_TXT_1910230,[Forgotten] Giant Drifter Cage,[遺忘] 巨型流浪者寵物籠
@@ -32889,8 +32889,8 @@ PROPITEM_TXT_1910236,Tanuki Enforcer Cage,狸貓執法者寵物籠
 PROPITEM_TXT_1910237,A Tanuki Enforcer appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的狸貓執法者外觀。
 PROPITEM_TXT_1910238,Twinstrike Cobra Cage,雙頭眼鏡蛇寵物籠
 PROPITEM_TXT_1910239,A Twinstrike Cobra appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的雙頭眼鏡蛇外觀。
-PROPITEM_TXT_1910240,Wildwood Stalker Cage,叢林追獵者寵物籠
-PROPITEM_TXT_1910241,A Wildwood Stalker appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的叢林追獵者外觀。
+PROPITEM_TXT_1910240,Wildwood Stalker Cage,荒林追獵者寵物籠
+PROPITEM_TXT_1910241,A Wildwood Stalker appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的荒林追獵者外觀。
 PROPITEM_TXT_1910242,[Depths Guardian] Bunyip Cage,深淵守護者‧邦伊普寵物籠
 PROPITEM_TXT_1910243,A [Depths Guardian] Bunyip appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的深淵守護者‧邦伊普外觀。
 PROPITEM_TXT_1910244,[Depths Queen] Nereid Cage,深淵女王‧涅瑞伊德寵物籠
@@ -32903,8 +32903,8 @@ PROPITEM_TXT_1910250,[Forgotten] Captain Drifter Cage,[遺忘] 流浪者頭目�
 PROPITEM_TXT_1910251,A [Forgotten] Captain Drifter appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的[遺忘] 流浪者頭目外觀。
 PROPITEM_TXT_1910252,[Forgotten] Captain Maiden Cage,[遺忘] 少女頭目寵物籠
 PROPITEM_TXT_1910253,A [Forgotten] Captain Maiden appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的[遺忘] 少女頭目外觀。
-PROPITEM_TXT_1910254,Captain Dreadfin Cage,恐鰭隊長寵物籠
-PROPITEM_TXT_1910255,A Captain Dreadfin appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的恐鰭隊長外觀。
+PROPITEM_TXT_1910254,Captain Dreadfin Cage,大型恐鰭寵物籠
+PROPITEM_TXT_1910255,A Captain Dreadfin appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的大型恐鰭外觀。
 PROPITEM_TXT_1910256,Captain Dreadscale Cage,大型怖鱗寵物籠
 PROPITEM_TXT_1910257,A Captain Dreadscale appearance obtainable from the Wildwood Pet Transmute.,可從荒林寵物外觀轉換道具獲得的大型怖鱗外觀。
 PROPITEM_TXT_1910258,Captain Luminfin Cage,大型輝鱗寵物籠
@@ -33097,7 +33097,7 @@ PROPITEM_TXT_1910444,Spend it on the Fortune Pang's Roulette.,可用於招財胖
 PROPITEM_TXT_1910445,Enhanced Elixir of Anti-Magic,強化魔防藥水
 PROPITEM_TXT_1910446,Increases your Magic Resistance by +7%. Lasts 30 minutes.,30 分鐘內，增加魔法攻擊的抗性 +7%。
 PROPITEM_TXT_1910447,Enhanced Elixir of Evasion,強化快閃藥水
-PROPITEM_TXT_1910448,Increases your Parry Rate by 7%. Lasts 30 minutes.,30 分鐘內，近距離攻擊的迴避率增加 7%。
+PROPITEM_TXT_1910448,Increases your Parry Rate by 7%. Lasts 30 minutes.,30 分鐘內，迴避率增加 7%。
 PROPITEM_TXT_1910449,Native American 2026 10% Brown Set,2026 美洲原住民 10% 棕色套裝
 PROPITEM_TXT_1910450,Native American 2026 Brown Cloak,2026 美洲原住民棕色披風
 PROPITEM_TXT_1910451,Native American 2026 Brown Hat (M),2026 美洲原住民棕色帽子 (男)
@@ -33188,11 +33188,11 @@ PROPITEM_TXT_1910535,Grey Spirit Wolf,灰色靈狼
 PROPITEM_TXT_1910536,Black Spirit Wolf,黑色靈狼
 PROPITEM_TXT_1910537,White Spirit Wolf,白色靈狼
 PROPITEM_TXT_1910538,"Swift and loyal, the Spirit Wolf roams the great plains alongside its rider. Guided by the ancestors, it races across the wilderness on silent paws with untamed grace. Maximum Speed: 64 km/h.",迅捷而忠誠的靈狼，與騎乘者一同馳騁於遼闊平原。在先祖的指引下，牠踏著無聲的步伐，以奔放不羈的優雅姿態穿越荒野。最高速度：64 km/h。
-PROPITEM_TXT_1910539,1.6 Update Part 2 Special Coupon,1.6 更新第 2 部分特別優惠券
+PROPITEM_TXT_1910539,1.6 Update Part 2 Special Coupon,1.6 更新第 2 部分特別兌換券
 PROPITEM_TXT_1910540,"A package containing 1x Extra Bag (30 days), 5x Scroll of General Shop, 5x Scroll of Food Shop, 1x Flyffer's Flying Select Box (15 days), 5x Scroll of Amplification ES, 5x Upcut Stone and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、5x 雜貨店卷軸、5x 餐飲店卷軸、1x Flyffer 的飛行選擇箱 (15 天)、5x 經驗值加成卷軸 ES、5x 力量之石與 5x 蒲燒鰻魚。所有物品皆為綁定。
-PROPITEM_TXT_1910541,1.6 Update Part 2 Celebration Coupon,1.6 更新第 2 部分慶祝優惠券
+PROPITEM_TXT_1910541,1.6 Update Part 2 Celebration Coupon,1.6 更新第 2 部分慶祝兌換券
 PROPITEM_TXT_1910542,"A package containing 2x Scroll of Amplification ES, 2x Vital Drink X or Refresher Hold, 2x Power Scroll, 2x Scroll of Resurrection and 2x Flask Box. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、2x 無限活力多或無限魔力多、2x 力量卷軸、2x 復活卷軸與 2x 強效藥水箱。所有物品皆為綁定。
-PROPITEM_TXT_1910543,2027 Happy New Year Coupon,2027 新年快樂優惠券
+PROPITEM_TXT_1910543,2027 Happy New Year Coupon,2027 新年快樂兌換券
 PROPITEM_TXT_1910544,"A package containing 5x Vital Drink X or Refresher Hold, 1x Christmas Sweets Box, 5x Server Shout, 5x Channel Shout, 1x Transy, 1x Item Transy (B), 27x New Year's Bomb and 1x Trans Random Box. All items are Soul-Linked.",禮包內含 5x 無限活力多或無限魔力多、1x 聖誕糖果盒、5x 伺服器大聲公、5x 頻道大聲公、1x 性別轉換卷軸、1x 物品變性卷軸 (B)、27x 新年煙火與 1x 變身隨機箱。所有物品皆為綁定。
 PROPITEM_TXT_906301,Mini Game Random Box,小遊戲隨機箱
 PROPITEM_TXT_906302,A random box given by the daily mini game ranking. Contains one useful item.,依每日小遊戲排行榜發放的隨機箱，內含一件實用物品。

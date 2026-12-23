@@ -12,8 +12,8 @@ DUSATEMPLE_WLD_000000,Iblis Temple (Dungeon),伊普里司神殿 (副本)
 DUSTORM_WLD_000000,Storm Peak (Instance Dungeon),風暴峰 (獨立副本)
 DUUNDERWATER_WLD_000000,Envy Depths (Instance Dungeon),嫉妒深淵 (獨立副本)
 DUUPRESIA_WLD_000000,Euphresia,尤芙蕾西亞
-DUVOLKANE_WLD_000000,Volkane,熔岩祕境
-DUVOLKANE_WLD_000001,Volkane (Dungeon),熔岩祕境 (副本)
+DUVOLKANE_WLD_000000,Volkane,熔岩秘境
+DUVOLKANE_WLD_000001,Volkane (Dungeon),熔岩秘境 (副本)
 WDARENA_WLD_000000,Arena,競技場
 WDARENA_WLD_000001,You can PvP in the Arena.,你可以在此競技場與玩家進行 PvP 對戰。
 WDARENA_WLD_000002,Training Center,訓練中心
@@ -53,7 +53,7 @@ WORLD_WDKEBARAS2_WDKEBARAS_RGN_000000,Kebaras 2,卡巴拉斯 2
 WORLD_WDKEBARAS2_WDKEBARAS_RGN_000001,"Welcome to the town of Kebaras 2!\nLong ago, this place served as a prison for criminals...",歡迎來到卡巴拉斯 2！\n這裡在很久以前曾是關押罪犯的監獄……
 WDMADRIGAL_WLD_000000,Mysterious Castle,神秘的城堡
 WDMADRIGAL_WLD_000001,This place is not marked on the map. No one knows how to enter it...,地圖上沒有任何標示，沒人知道如何進入裡面……
-WDMADRIGAL_WLD_000002,Refuge of Middle Leren Mountains,勒倫山脈中部的隱藏處
+WDMADRIGAL_WLD_000002,Refuge of Middle Leren Mountains,勒倫山脈中部的避難所
 WDMADRIGAL_WLD_000003,Line Flarine ↔ Saint City,航線 布拉里斯鎮 ↔ 聖音特城
 WDMADRIGAL_WLD_000004,Line Flarine ↔ Darkon 1,航線 布拉里斯鎮 ↔ 得肯第一區
 WDMADRIGAL_WLD_000005,Line Flarine ↔ Mars Mine,航線 布拉里斯鎮 ↔ 瑪斯礦坑
@@ -100,7 +100,7 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000003,The middle district of Leren Mountains in
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000004,Flarine\nCentral Flarine,布拉里斯鎮\n布拉里斯中部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000005,The main hub of activity for Flaris is in the middle of Flarine.\nThere is a station and a public office.\nThere are stores for armor and weapons.,布拉里斯的主要活動中心位於布拉里斯鎮中部。\n這裡設有航空站與城鎮服務處。\n也有防具店與武器店。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000006,Flarine\nEastern Flarine,布拉里斯鎮\n布拉里斯東部
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000007,"The eastern part of Flarine.\nHere you can get food, magic materials, and job training.",布拉里斯鎮上的東方廣場\n有餐飲店、任務委託中心、魔法店、職業訓練中心。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000007,"The eastern part of Flarine.\nHere you can get food, magic materials, and job training.",布拉里斯鎮的東部。\n這裡有餐飲店、魔法材料店與職業訓練中心。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000008,Flarine\nNorthern Flarine,布拉里斯鎮\n布拉里斯北部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000009,The northern part of Flarine.\nThe Job Masters and Lodestar are here.,布拉里斯鎮的北部。\n職業大師和生命光塔坐落於此。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000010,Someone is watching you.,有人正在注視著你。
@@ -198,13 +198,13 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000103,A mysterious aura has wrapped itself arou
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000104,Altar of Ranger,浪人的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000105,This altar was made for admiring the glory of the Ranger.\nA priest named Rupim is managing this altar.,為了紀念浪人們而設立的祭壇。\n祭壇由一個叫蘆蘋的祭司管理。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000106,Altar of Psykeeper,念力師的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000107,Place where the Soulstone of Psykeeper is kept.\nThe admirers of the hero Offerep\nmake a pilgrimage here every year.,保管念力師的靈魂之石的地方\n崇拜念力師英雄歐布華的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000107,Place where the Soulstone of Psykeeper is kept.\nThe admirers of the hero Offerep\nmake a pilgrimage here every year.,保管念力師的靈魂之石的地方。\n崇拜念力師英雄歐布華的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000108,Darkon 3\nWestern Cendil,得肯第三區\n森迪爾螢菇林西部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000109,The polluted river flows and corrupts the wildlife of the area.\nThings grow large and nasty in this area.,受汙染的河水流經此地，侵蝕了這裡的野生動植物。\n這個地區的生物長得又大又可怕。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000110,Darkon 3\nHeret,得肯第三區\n赫瑞特幽林
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000111,There is a blue glow to the air.\nThe creatures here survive by eating Erons and wandering travelers.\nYou can see the mutant tree Heldonose on the west end.\nThis tree produces Erons.,空氣中散發著藍色的光芒。\n這裡的生物靠吃艾磷斯和遊蕩的旅行者維生。\n在西邊的盡頭，可以看到變異樹赫爾特諾斯。\n這棵樹會產出艾磷斯。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000112,Darkon 3\nMiddle Cendil,得肯第三區\n森迪爾螢菇林中部
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000113,Unknown powerful energy exists in this district.\nNobody wants to know where the power came from.,此地區存在未知的強大能量\n沒有人想知道這股能量從何而來。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000113,Unknown powerful energy exists in this district.\nNobody wants to know where the power came from.,此地區存在未知的強大能量。\n沒有人想知道這股能量從何而來。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000114,Darkon 3\nEastern Cendil,得肯第三區\n森迪爾螢菇林東部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000115,Mileng is a holy place surrounded by giant trees shaped like mushrooms.,聖地米雷，被貌似香菇的巨大樹木圍繞著。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000116,Mileng,米雷
@@ -214,17 +214,17 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000119,This is a place of Guardians.\nThe final 
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000120,Darkon 3\nRoom of Guardian,得肯第三區\n守護者之室
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000121,There is a monster called Venel Guardian protecting the symbol of the wisdom of the heroes.,這裡有一隻名叫貝納卡度溫的怪物，守護著英雄智慧的象徵。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000122,Altar of Ringmaster,守護者的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000123,The place where the Soulstone of the Ringmaster is kept.\nThe admirers of the hero Aenn\nmake a pilgrimage here every year.,保管守護者的靈魂之石的地方\n崇拜守護者英雄艾恩的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000123,The place where the Soulstone of the Ringmaster is kept.\nThe admirers of the hero Aenn\nmake a pilgrimage here every year.,保管守護者的靈魂之石的地方。\n崇拜守護者英雄艾恩的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000124,Altar of Elementor,研術者的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000125,The place where the Soulstone of the Elementor is kept.\nThe admirers of the hero Lillip\nmake a pilgrimage here every year.,保管研術者的靈魂之石的地方\n崇拜研術者英雄黎利的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000125,The place where the Soulstone of the Elementor is kept.\nThe admirers of the hero Lillip\nmake a pilgrimage here every year.,保管研術者的靈魂之石的地方。\n崇拜研術者英雄黎利的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000126,Altar of Ranger,浪人的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000127,The place where the Soulstone of the Ranger is kept.\nThe admirers of the hero Hynan\nmake a pilgrimage here every year.,保管浪人的靈魂之石的地方\n崇拜浪人英雄海楠的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000127,The place where the Soulstone of the Ranger is kept.\nThe admirers of the hero Hynan\nmake a pilgrimage here every year.,保管浪人的靈魂之石的地方。\n崇拜浪人英雄海楠的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000128,Altar of Billposter,爆咒師的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000129,The place where the Soulstone of the Billposter is kept.\nThe admirers of the hero Roentel\nmake a pilgrimage here every year.,保管爆咒師的靈魂之石的地方\n崇拜爆咒師英雄羅瓦特的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000129,The place where the Soulstone of the Billposter is kept.\nThe admirers of the hero Roentel\nmake a pilgrimage here every year.,保管爆咒師的靈魂之石的地方。\n崇拜爆咒師英雄羅瓦特的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000130,Altar of Blade,暗殺者的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000131,The place where the Soulstone of the Blade is kept.\nThe admirers of the hero Heren\nmake a pilgrimage here every year.,保管暗殺者的靈魂之石的地方\n崇拜暗殺者英雄赫倫的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000131,The place where the Soulstone of the Blade is kept.\nThe admirers of the hero Heren\nmake a pilgrimage here every year.,保管暗殺者的靈魂之石的地方。\n崇拜暗殺者英雄赫倫的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000132,Altar of Knight,騎士的祭壇
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000133,The place where the Soulstone of the Knight is kept.\nThe admirers of the hero Billaon\nmake a pilgrimage  here every year.,保管騎士的靈魂之石的地方\n崇拜騎士英雄畢雷恩的人\n每年皆會到此地朝拜。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000133,The place where the Soulstone of the Knight is kept.\nThe admirers of the hero Billaon\nmake a pilgrimage  here every year.,保管騎士的靈魂之石的地方。\n崇拜騎士英雄畢雷恩的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000134,Kyon Soldiers,吉翁士兵團
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000135,"The greatest soldiers in Madrigal.\nTheir numbers may not be very large,\nbut they are all highly-qualified warriors.",瑪德利賈世界最棒的精兵。\n他們的人數不多，\n但全都是高素質的戰士。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000136,Darkon 2\nDarken,得肯第二區\n得肯城
@@ -264,5 +264,5 @@ WDREALM_WLD_000000,This is a safe place.,這裡是安全區域。
 WDREALM_WLD_000001,This is a safe place.,這裡是安全區域。
 WDREALM_WLD_000002,This is a safe place.,這裡是安全區域。
 WORLD_WDEVENT01_WDEVENT01_RGN_000000,You enter a battle zone!!!,你進入了戰鬥區域！！！
-WDHEAVEN06_1_WLD_000003,Secret Room,秘密房間
+WDHEAVEN06_1_WLD_000003,Secret Room,密室
 WDUPRESIA_WLD_000000,Euphresia,尤芙蕾西亞

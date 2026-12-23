@@ -1,10 +1,10 @@
 ﻿Key,English,Traditional_Chinese
 PROPQUEST_REQUESTBOX_INC_000354,A request for $QUEST_END_ITEM_NAME$s has gone out. Will you accept this quest?,有人委託尋找 $QUEST_END_ITEM_NAME$。你要接受這項任務嗎？
-PROPQUEST_REQUESTBOX_INC_000359,A request for Grrr Bandages has gone out.,有人委託蒐集咕噥繃帶。
-PROPQUEST_REQUESTBOX_INC_000370,A request for Amperes has gone out,有人委託蒐集電光球
-PROPQUEST_REQUESTBOX_INC_000453,A request has gone out for Boopoison to make an antidote. Will you help?,有人為了製作解毒劑，委託蒐集毒花觸手。你願意幫忙嗎？
-PROPQUEST_REQUESTBOX_INC_000458,A request has gone out for $QUEST_END_ITEM_NAME$.,$QUEST_END_ITEM_NAME$ 的請求已發出。
-PROPQUEST_REQUESTBOX_INC_000519,A request has gone out for Rootioe to be used as woodworking material. Will you help?,有人委託蒐集樹精的根，要當作木工材料。你願意幫忙嗎？
+PROPQUEST_REQUESTBOX_INC_000359,A request for Grrr Bandages has gone out.,有人委託收集咕噥繃帶。
+PROPQUEST_REQUESTBOX_INC_000370,A request for Amperes has gone out,有人委託收集電光球
+PROPQUEST_REQUESTBOX_INC_000453,A request has gone out for Boopoison to make an antidote. Will you help?,有人為了製作解毒劑，委託收集毒花觸手。你願意幫忙嗎？
+PROPQUEST_REQUESTBOX_INC_000458,A request has gone out for $QUEST_END_ITEM_NAME$.,有人委託收集 $QUEST_END_ITEM_NAME$。
+PROPQUEST_REQUESTBOX_INC_000519,A request has gone out for Rootioe to be used as woodworking material. Will you help?,有人委託收集樹精的根，要當作木工材料。你願意幫忙嗎？
 PROPQUEST_REQUESTBOX_INC_000366,You can get $QUEST_END_ITEM_NAME$ from any type of $QUEST_END_ITEM_MON$.,你可以從任何類型的 $QUEST_END_ITEM_MON$ 中獲得 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000322,You can collect $QUEST_END_ITEM_NAME$ from all types of $QUEST_END_ITEM_MON$.,你可以從所有類型的 $QUEST_END_ITEM_MON$ 中收集 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000014,You can collect $QUEST_END_ITEM_NAME$ near a bridge in north.,你可以在北部的一座橋附近收集 $QUEST_END_ITEM_NAME$。
@@ -98,7 +98,7 @@ PROPQUEST_REQUESTBOX_INC_000288,Mayer needs orbin to make marbles for his son. W
 PROPQUEST_REQUESTBOX_INC_000293,Mayer wants orbin.,市長想要破碎的晶球。
 PROPQUEST_REQUESTBOX_INC_000298,Strange Collector (2),詭異的蒐藏家 (2)
 PROPQUEST_REQUESTBOX_INC_000299,Strange Collector needs you to collect $QUEST_END_ITEM_NAME$ for his collection. Will you help?,詭異的蒐藏家需要你收集 $QUEST_END_ITEM_NAME$ 來充實他的收藏。你願意幫忙嗎？
-PROPQUEST_REQUESTBOX_INC_000304,Strange Collector wants $QUEST_END_ITEM_NAME$.,有一位詭異的蒐藏家委託蒐集 $QUEST_END_ITEM_NAME$。
+PROPQUEST_REQUESTBOX_INC_000304,Strange Collector wants $QUEST_END_ITEM_NAME$.,有一位詭異的蒐藏家委託收集 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000309,Lens of Olien,席琳娜的隱形眼鏡
 PROPQUEST_REQUESTBOX_INC_000310,Olien needs you to collect steam tears to make a new lens. Will you help?,席琳娜需要你收集水滴寶石來製作新的鏡片。你願意幫忙嗎？
 PROPQUEST_REQUESTBOX_INC_000315,Olien wants steam tears.,席琳娜想要水滴寶石。
@@ -259,7 +259,7 @@ PROPQUEST_REQUESTBOX_INC_020023,Crumbly Purple Essence,易碎的紫色精華
 PROPQUEST_REQUESTBOX_INC_020024,A Gray Picture of Dorian,多利安的灰色照片
 PROPQUEST_REQUESTBOX_INC_020025,King of Coral Island,珊瑚島之王
 PROPQUEST_REQUESTBOX_INC_020026,Letter in a Bottle,瓶中信
-PROPQUEST_REQUESTBOX_INC_020027,Hello adventurer... would you bring me $QUEST_END_ITEM_NAME$ from the Atrox? I want to build giant wings I can soar the skies with! Bring me all you can find...,冒險家你好……你願意幫我從巨齒蛉身上帶一些 $QUEST_END_ITEM_NAME$ 來嗎？我想打造一對能讓我翱翔天際的巨大翅膀！能找到多少就帶多少來吧……
+PROPQUEST_REQUESTBOX_INC_020027,Hello adventurer... would you bring me $QUEST_END_ITEM_NAME$ from the Atrox? I want to build giant wings I can soar the skies with! Bring me all you can find...,冒險者你好……你願意幫我從巨齒蛉身上帶一些 $QUEST_END_ITEM_NAME$ 來嗎？我想打造一對能讓我翱翔天際的巨大翅膀！能找到多少就帶多少來吧……
 PROPQUEST_REQUESTBOX_INC_020028,Tigars are known to have some of the strongest teeth in all of Madrigal. If you come across $QUEST_END_ITEM_NAME$ could you bring me a few? I'm crafting a giant dagger... it'll be HUGE!,熱帶虎以擁有整個瑪德利賈最堅硬的牙齒之一而聞名。如果你遇到 $QUEST_END_ITEM_NAME$，能幫我帶幾個回來嗎？我正在打造一把巨大的匕首……會非常巨大！
 PROPQUEST_REQUESTBOX_INC_020029,The glass inside a Meral's $QUEST_END_ITEM_NAME$ can enhance a person's vision thrice their normal spotting distance. Collect me enough and I could build a telescope to peer halfway across the globe!,海盜的 $QUEST_END_ITEM_NAME$ 裡的玻璃，能讓人的視力提升到平時的三倍。幫我收集足夠的數量，我就能做出一座能看見半個世界外景色的望遠鏡！
 PROPQUEST_REQUESTBOX_INC_020030,"All this inventing has me famished! Could you go get me some of the Kingster's $QUEST_END_ITEM_NAME$? We'll eat like kings! Don't worry, I'll share...",搞這些發明把我餓壞了！你能幫我去弄一些霸王蝦的 $QUEST_END_ITEM_NAME$ 嗎？我們要像國王一樣大吃一頓！別擔心，我會分你一份……
@@ -278,15 +278,15 @@ PROPQUEST_REQUESTBOX_INC_020042,You may find $QUEST_END_ITEM_NAME$ left behind b
 PROPQUEST_REQUESTBOX_INC_020043,"You may find magnificient $QUEST_END_ITEM_NAME$ from Okean, deep in the waters of Coral Island's seas.",你可以在珊瑚島深海之中，從皇冠海妖身上找到華麗的 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020044,You may find $QUEST_END_ITEM_NAME$ inside the bellies of the deep-sea Kraken.,你可以在深海克拉肯的肚子裡找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020045,"Please, don't make me go collect $QUEST_END_ITEM_NAME$ all on my own... I'm too busy dreaming up new inventions!",拜託，別讓我一個人去收集 $QUEST_END_ITEM_NAME$……我正忙著構思新的發明呢！
-PROPQUEST_REQUESTBOX_INC_020046,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be soaring the skies with ease. See you at the Rainbow Race!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！很快我就能輕鬆翱翔天際了。彩虹競賽見！
-PROPQUEST_REQUESTBOX_INC_020047,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have the biggest dagger in Madrigal. Hehehe, catch me showing off to the Demians!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！很快我就會擁有瑪德利賈最大的匕首。嘿嘿，到時候看我去向丹丹們炫耀吧！
-PROPQUEST_REQUESTBOX_INC_020048,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be able to see the sights without ever leaving my home!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！很快我就能足不出戶看遍各地美景了！
-PROPQUEST_REQUESTBOX_INC_020049,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! We're going to be so full! Eat up, it's time to feast!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！我們肯定能吃得超飽！開動吧，是時候大快朵頤了！
-PROPQUEST_REQUESTBOX_INC_020050,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have armor enough to defend Coral Island against all evil!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！很快我就會有足夠的盔甲，能守護珊瑚島、對抗一切邪惡了！
-PROPQUEST_REQUESTBOX_INC_020051,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll know more about this Purple Magic... Perhaps one day enough to stop its evil from taking over Coral Island.",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！很快我就能更了解這種紫色魔法……也許有一天，知道的夠多時，就能阻止它的邪惡侵蝕珊瑚島。
-PROPQUEST_REQUESTBOX_INC_020052,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Those fishy creatures have a strange power that makes them age slower than others. Perhaps studying their teeth can give us insight to the Dorian's special powers.",感謝你收集所有這些 $QUEST_END_ITEM_NAME$，冒險家！那些魚類生物擁有一種奇怪的力量，讓牠們比其他生物老得更慢。也許研究牠們的牙齒可以讓我們了解多利安的特殊能力。
-PROPQUEST_REQUESTBOX_INC_020053,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! It's just a dream... but I hope to one day greet you again as King of Coral Island.",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！這目前還只是個夢想……但我希望有一天能以珊瑚島之王的身份再次迎接你。
-PROPQUEST_REQUESTBOX_INC_020054,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! I've decided to write these letters and deliver them myself. Thank you for everything... I hope to see you again one day!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險家！我已決定親自寫下這些信並親手送出去。謝謝你所做的一切……希望有一天我們還能再見！
+PROPQUEST_REQUESTBOX_INC_020046,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be soaring the skies with ease. See you at the Rainbow Race!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！很快我就能輕鬆翱翔天際了。彩虹競賽見！
+PROPQUEST_REQUESTBOX_INC_020047,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have the biggest dagger in Madrigal. Hehehe, catch me showing off to the Demians!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！很快我就會擁有瑪德利賈最大的匕首。嘿嘿，到時候看我去向丹丹們炫耀吧！
+PROPQUEST_REQUESTBOX_INC_020048,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be able to see the sights without ever leaving my home!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！很快我就能足不出戶看遍各地美景了！
+PROPQUEST_REQUESTBOX_INC_020049,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! We're going to be so full! Eat up, it's time to feast!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！我們肯定能吃得超飽！開動吧，是時候大快朵頤了！
+PROPQUEST_REQUESTBOX_INC_020050,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have armor enough to defend Coral Island against all evil!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！很快我就會有足夠的盔甲，能守護珊瑚島、對抗一切邪惡了！
+PROPQUEST_REQUESTBOX_INC_020051,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll know more about this Purple Magic... Perhaps one day enough to stop its evil from taking over Coral Island.",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！很快我就能更了解這種紫色魔法……也許有一天，知道的夠多時，就能阻止它的邪惡侵蝕珊瑚島。
+PROPQUEST_REQUESTBOX_INC_020052,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Those fishy creatures have a strange power that makes them age slower than others. Perhaps studying their teeth can give us insight to the Dorian's special powers.",感謝你收集所有這些 $QUEST_END_ITEM_NAME$，冒險者！那些魚類生物擁有一種奇怪的力量，讓牠們比其他生物老得更慢。也許研究牠們的牙齒可以讓我們了解多利安的特殊能力。
+PROPQUEST_REQUESTBOX_INC_020053,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! It's just a dream... but I hope to one day greet you again as King of Coral Island.",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！這目前還只是個夢想……但我希望有一天能以珊瑚島之王的身份再次迎接你。
+PROPQUEST_REQUESTBOX_INC_020054,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! I've decided to write these letters and deliver them myself. Thank you for everything... I hope to see you again one day!",感謝你收集了這麼多 $QUEST_END_ITEM_NAME$，冒險者！我已決定親自寫下這些信並親手送出去。謝謝你所做的一切……希望有一天我們還能再見！
 PROPQUEST_REQUESTBOX_INC_020055,That isn't nearly enough $QUEST_END_ITEM_NAME$ for me to build one of my grand inventions... come back with more!,這些 $QUEST_END_ITEM_NAME$ 還遠遠不夠讓我完成其中一項偉大發明……帶更多回來吧！
 PROPQUEST_REQUESTBOX_INC_020056,$QUEST_END_NPC_NAME$ cackles with glee! Soon their inventions will become a reality.,$QUEST_END_NPC_NAME$ 興奮地咯咯大笑！很快，他們的發明就會成為現實。
 PROPQUEST_REQUESTBOX_INC_020057,The Skulls of the Hundur Sharpfoot,百夏足的頭骨

@@ -6,7 +6,7 @@ UI_HOME_NEWCHAR,New Character,建立角色
 UI_HOME_NEWCHAR_TIP,Create a new character without an account,建立一個不需註冊帳號的新角色
 UI_HOME_LOGIN,Sign In,登入
 UI_HOME_REGISTER,Sign Up,註冊
-UI_HOME_LOGIN_TIP,"Enter ID & password, and press OK to connect to the game.",輸入帳號與密碼後，按下 OK 即可進入遊戲。
+UI_HOME_LOGIN_TIP,"Enter ID & password, and press OK to connect to the game.",輸入帳號與密碼後，按下確認即可進入遊戲。
 UI_HOME_ALREADYACCOUNT,Already have an account?,已經有一個帳號了嗎？
 UI_HOME_WEBSITE,Website,官方網站
 UI_HOME_CREDITS,Credits,製作人員
@@ -84,7 +84,7 @@ UI_CHARINFO_DEX,DEX,敏捷
 UI_CHARINFO_INT,INT,智力
 UI_CHARINFO_STATPOINTS,Stat Points,能力點
 UI_CHARINFO_APPLY,Confirm,套用
-UI_CHARINFO_RESET,Revert,重新分配
+UI_CHARINFO_RESET,Revert,還原
 UI_CHARINFO_CHANGESTATE,Change State,更改狀態
 UI_CHARINFO_CURRENTPAGE,Current Stat Page: %d,目前數值頁：%d
 UI_CHARINFO_CHANGEPAGE_TITLE,Switch Stat Page,更改數值頁
@@ -136,7 +136,7 @@ UI_TOOLTIP_INV_RID,Flying Item,飛行道具
 UI_TOOLTIP_INV_NECKLACE,Necklace,項鍊
 UI_TOOLTIP_INV_RING,Ring,戒指
 UI_TOOLTIP_INV_EARRING,Earring,耳環
-UI_TOOLTIP_INV_BULLET,"Ammunition (Arrows, Posters)",副武器 (箭矢，符咒)
+UI_TOOLTIP_INV_BULLET,"Ammunition (Arrows, Posters)",彈藥 (箭矢、符咒)
 UI_TOOLTIP_INV_CLOTHES_1,Fashion Hat,時裝帽子
 UI_TOOLTIP_INV_CLOTHES_2,Fashion Clothes,時裝上衣
 UI_TOOLTIP_INV_CLOTHES_3,Fashion Gloves,時裝手套
@@ -852,9 +852,9 @@ UI_TOOLTIP_CHANGEIFHAS_TARGET,If the target has %s,如果目標擁有 %s
 UI_TOOLTIP_GAINSTACKS,%s Stacks Gained: %d,%s 獲得層數：%d
 UI_TOOLTIP_GAINSTACKS_PVP,%s Stacks Gained: %d / %d (PvP),%s 獲得層數：%d / %d (對玩家)
 UI_ITEM_LINK_TITLE,Linked Item Info.,相關物品資訊。
-UI_BEAUTY_SHOP_COUPON_TITLE,Use Coupon,使用優惠券
-UI_BEAUTY_SHOP_COUPON_MSG,You have a Free Coupon. Use it now?,你有一張免費優惠券。你想現在使用嗎？
-UI_BEAUTY_SHOP_COUPON,Using the Free Coupon.,使用免費優惠券。
+UI_BEAUTY_SHOP_COUPON_TITLE,Use Coupon,使用整容券
+UI_BEAUTY_SHOP_COUPON_MSG,You have a Free Coupon. Use it now?,你有一張免費整容券。你想現在使用嗎？
+UI_BEAUTY_SHOP_COUPON,Using the Free Coupon.,使用免費整容券。
 UI_GUILD_MEMBER_TIP,#b%s#nb\nEXP Contribution: %s\nPenya Contribution: %s\nNumber of Times Surrendered: %d,#b%s#nb\n經驗值貢獻：%s\n金幣貢獻：%s\n投降次數：%d
 UI_REMOVE_ELEM_TITLE,Element Stone Removal,移除元素石
 UI_REMOVE_ELEM_MSG,"This item has an element stone applied to it. If you unequip it, the element stone effect will be removed. Are you sure you want to unequip it?",這件物品已套用元素石。如果卸下它，元素石的效果就會消失。你確定要卸下它嗎？
@@ -1079,8 +1079,8 @@ UI_TOOLTIP_SCALE_CHARGE,Dec. Charging Time Scaling,蓄力時間減少轉換比�
 UI_TOOLTIP_SCALE_PARAM,Scaling,轉換比例
 UI_TOOLTIP_SCALE_PARAM_PER,per,每
 UI_TOOLTIP_SCALE_PARAM_MAX,max,最大
-UI_TOOLTIP_PVP,PvP,玩家
-UI_TOOLTIP_PVE,PvE,怪物
+UI_TOOLTIP_PVP,PvP,對玩家
+UI_TOOLTIP_PVE,PvE,對怪物
 UI_TOOLTIP_AROUND,Around,周圍
 UI_TOOLTIP_BASE_HEAL,Base Heal: %d,基礎治癒量：%d
 UI_TOOLTIP_BASE_HEAL_MP,Base MP Heal: %d,基礎魔力治癒量：%d
@@ -1414,7 +1414,7 @@ UI_GACHA_DESC_GLOBAL,"When opening the gacha, you will receive #bone#nb of the i
 UI_GACHA_DESC_INFO,For more information please check our General Sales Conditions in the Flyff Shop.,更詳細的資訊請參考 Flyff 商店中的一般銷售條款。
 UI_GACHA_LASTITEM,Last item,最後一個物品
 UI_GACHA_PREVIEW,PREVIEW,預覽
-UI_GACHA_SOLDOUT,Sold out,已清空
+UI_GACHA_SOLDOUT,Sold out,已售完
 UI_WELCOME_MSG,Welcome to the world of		\nFlyff Online!,歡迎來到		\n飛飛線上版！
 UI_WELCOME_BTN,Let's go!,出發！
 UI_TUTORIAL_MSG,Do you want the tutorial?,你想要教學嗎？
@@ -1485,7 +1485,7 @@ UI_PARTY_MINLEVEL_TIP,Minimum party member level required to receive experience.
 UI_PARTY_MINLEVEL_VAL_M,%d #i(Affected by master player)#ni,%d #i(受轉生玩家影響)#ni
 UI_PARTY_EXPBONUS,EXP Bonus,經驗值加成
 UI_PARTY_EXPBONUS_TIP,"EXP bonus for party members. Active members are those participating in combat. Contributions include attacking, healing, and tanking.",劇團成員可獲得的經驗值加成。活躍成員是指參與戰鬥的成員。貢獻包括攻擊、治癒與承受傷害。
-UI_PARTY_EXPBONUS_ACTIVE,x Active,參與人員
+UI_PARTY_EXPBONUS_ACTIVE,x Active,x 活躍成員
 UI_TOOLTIP_BLESSING_WARNING,Blessed items cannot be dropped or traded.,被祝福的物品不能被丟棄或交易。
 UI_TOOLTIP_BLESSING,Goddess Blessing,女神祝福
 UI_OPTION_ONECLICKATTACK,Single Click to Attack,點選攻擊
@@ -1560,7 +1560,7 @@ UI_SELECTSERVER_US,America,美洲
 UI_SELECTSERVER_EU,Europe,歐洲
 UI_SELECTSERVER_ASIA,Asia,亞洲
 UI_SELECTSERVER_LABEL,Select your Server and Channel:,選擇你的伺服器和頻道：
-UI_GUILDBANK_BAGS,Bags,包
+UI_GUILDBANK_BAGS,Bags,背包
 UI_GUILDBANK_BAGS_TIP,Use Guild Extra Bags to expand the Guild Bank.,使用公會銀行背包擴充來擴大公會銀行。
 UI_UPGRADECARD_UNSAFE,"Without a Scroll of EProtect, the material cards will be destroyed if fusion fails.",如果沒有使用卡片防爆卷軸，合成失敗時材料卡片會被破壞。
 UI_WORLD_LOCK,Locked,鎖住
@@ -1782,7 +1782,7 @@ UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.
 UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",你已獲得頭獎。\n現在可以使用重設按鈕重設輪盤，或繼續抽取剩餘獎勵。
 UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.",重設輪盤將重設你的抽獎進度與獎勵獲得狀態，讓你從第 1 次抽獎重新開始。
 UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,你的招財胖胖輪盤券不足。
-UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,在高級商店中找不到招財胖胖輪盤券。
+UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,在商城中找不到招財胖胖輪盤券。
 UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,你的金幣不足。
 UI_APP_PREMIUMGACHA_ERR_INACTIVE,The Fortune Pang's Roulette event is not running.,招財胖胖輪盤活動目前未舉行。
 UI_APP_PREMIUMGACHA_ERR_PICK,Claim your reward first.,請先領取你的獎勵。
@@ -1859,7 +1859,7 @@ UI_TELEPORT_MESSAGE,Do you want to exit the dungeon?,你想離開副本嗎？
 UI_DUNGEON_FREE_ENTRANCE,Daily Free Entries: #b%d / %d#nb,每日免費入場次數：#b%d / %d#nb
 UI_CASHSHOP_MAXPURCHASE_DAILY,Maximum daily purchases per character: %d,每位角色每日限制購買次數：%d
 UI_BATTLEPASS_MISSION_CLEARDUNGEON2,Clear Dungeon %s,通關副本 %s
-UI_BATTLEPASS_MISSION_PK,Kill Players on the PK Channel,在 PK 頻道上殺死玩家
+UI_BATTLEPASS_MISSION_PK,Kill Players on the PK Channel,在 PK 頻道上擊殺玩家
 UI_BATTLEPASS_MISSION_PREMIUMAREA,Use a Ticket Item,使用入場券物品
 UI_BATTLEPASS_MISSION_PIERCINGCARD,Insert a Piercing Card,插入穿洞卡片
 UI_BATTLEPASS_MISSION_PIERCINGCARD2,Insert a Piercing Card into %s,插入穿洞卡片到 %s
@@ -1966,7 +1966,7 @@ UI_BATTLEPASS_MISSION_PARTYKILLMONSTER2,Kill %s in a Party,在劇團中擊殺 %s
 UI_BATTLEPASS_MISSION_PARTYCLEARDUNGEON,Clear a Dungeon in a Party,在劇團中通關副本
 UI_BATTLEPASS_MISSION_PARTYCLEARDUNGEON2,Clear Dungeon %s in a Party,在劇團中通關副本 %s
 UI_BATTLEPASS_MISSION_PARTYPOINT,Obtain Party Points,獲得劇團點數
-UI_BATTLEPASS_MISSION_COSTUMETRANSMUTATION,Add a Fashion Item to the Wardrobe,將服飾放入衣櫃
+UI_BATTLEPASS_MISSION_COSTUMETRANSMUTATION,Add a Fashion Item to the Wardrobe,將時裝放入衣櫥
 UI_BATTLEPASS_MISSION_GETCOSTUME,Obtain a Fashion Item,獲得一件時裝
 UI_BATTLEPASS_SAFETYSMELT_ELECARD,(Elemental),(元素)
 UI_BATTLEPASS_SAFETYSMELT_POWERDICE,(Normal/Accessory),(一般/飾品)
@@ -1983,7 +1983,7 @@ UI_BATTLEPASS_MISSION_JOINPARTY,Join a Party,加入劇團
 UI_BATTLEPASS_MISSION_GETPKCHIP,Obtain PK Chips,獲得 PK 籌碼
 UI_BATTLEPASS_MISSION_FLYING,Fly %s km,飛行 %s km
 UI_BATTLEPASS_MISSION_KILLFLYMONSTER,Defeat Aerial Monsters,擊殺空中怪物
-UI_BATTLEPASS_MISSION_ACTIVEBEGINNERBUFF,Ask the Buff Pang for Buffs,向 [新手指導員] 胖胖取得增益
+UI_BATTLEPASS_MISSION_ACTIVEBEGINNERBUFF,Ask the Buff Pang for Buffs,向新手指導員胖胖取得增益
 UI_BATTLEPASS_MISSION_USECOMBOSKILL,Perform %s or More Combos Using the Action Slot,使用連續技能欄執行 %s 或更多連擊
 UI_BATTLEPASS_MISSION_ACTIVEEQUIPSET,Wear a Set With a Set Effect,穿上裝備，獲得套裝效果
 UI_BATTLEPASS_MISSION_KALGAS_ASSAULT,Finish a Kalgas Assault Match,結束卡爾加斯突擊戰
@@ -2382,7 +2382,7 @@ UI_RAINBOWRACE_TEAMINVITATION,Invite Friend,邀請好友
 UI_RAINBOWRACE_FRIEND_LEVEL,Level,等級
 UI_RAINBOWRACE_FRIEND_NAME,Name,名稱
 UI_RAINBOWRACE_FRIEND_APPLICATION,Application,申請
-UI_RAINBOWRACE_INVITATION_CONFIRM,Participate in Rainbow Race Duo (%s) with %s? The application fee is %lld Penya.,與 %s 一起參加彩虹競賽雙人組 (%s) ? 報名費為 %lld 金幣。
+UI_RAINBOWRACE_INVITATION_CONFIRM,Participate in Rainbow Race Duo (%s) with %s? The application fee is %lld Penya.,要參加彩虹競賽雙人組 (%s)，並與 %s 組隊嗎？報名費為 %lld 金幣。
 UI_RAINBOWRACE_ITEM,Item,物品
 UI_RAINBOWRACE_SPEED,Speed,速度
 UI_RAINBOWRACE_TEAM_INVITATION,%s invites you to participate in the Rainbow Race (Duo Team - %s).\nThe application fee is %lld Penya\nAccept?,%s 邀請你參加彩虹競賽 (雙人組隊賽 - %s)。\n報名費為 %lld 金幣\n接受嗎？
@@ -2469,17 +2469,17 @@ UI_TRADE_LOG_PULL,Removed,已移除
 UI_TRADE_LOG_CONFIRM,Confirmed the trade.,交易已確認。
 UI_TRADE_LOG_ACCEPT,Accepted the trade.,接受了交易。
 UI_TRADE_LIST_VIEW,Toggle list view,切換清單顯示
-UI_COUPON_TITLE,Coupon,優惠券
-UI_COUPON_ENTER,Please enter your coupon code.,請輸入你的優惠券號碼。
-UI_COUPON_CODE,Coupon Code,優惠券號碼
-UI_COUPON_DESCRIPTION,Coupon codes look like the following:\n    AAAA-BBBB-CCCC-DDDD,優惠券號碼格式如下：\n    AAAA-BBBB-CCCC-DDDD
+UI_COUPON_TITLE,Coupon,兌換券
+UI_COUPON_ENTER,Please enter your coupon code.,請輸入你的兌換碼。
+UI_COUPON_CODE,Coupon Code,兌換碼
+UI_COUPON_DESCRIPTION,Coupon codes look like the following:\n    AAAA-BBBB-CCCC-DDDD,兌換碼格式如下：\n    AAAA-BBBB-CCCC-DDDD
 UI_COUPON_CLAIM,Claim,領取
-UI_COUPON_CODE_PAGE,Claim Coupon,領取優惠券
-UI_COUPON_LOGS_PAGE,Used Coupons,已使用優惠券
+UI_COUPON_CODE_PAGE,Claim Coupon,領取兌換券
+UI_COUPON_LOGS_PAGE,Used Coupons,已使用兌換券
 UI_COUPON_LOGS_CODE,Code,號碼
 UI_COUPON_LOGS_USETIME,Used at,使用日期
-UI_COUPONGIFT_TITLE,Coupon Gift,優惠券禮物
-UI_COUPONGIFT_NOTICE,"#cffff0000We have something for you!#nc\n\nThank you for playing the #b%s#nb version of Flyff Universe.\n\nAs a gift, we have sent you a coupon code to your post box.\nYou can redeem it from the #bEvents#nb menu at any time, on any server or character.\n\nEnjoy!",#cffff0000我們為你準備了一份禮物！#nc\n\n感謝你遊玩 Flyff Universe #b%s#nb 版本。\n\n我們已將禮物的優惠券號碼寄到你的遊戲信箱。\n你可以隨時使用任何伺服器或角色，從#b活動#nb選單兌換。\n\n祝你玩得愉快！
+UI_COUPONGIFT_TITLE,Coupon Gift,兌換券禮物
+UI_COUPONGIFT_NOTICE,"#cffff0000We have something for you!#nc\n\nThank you for playing the #b%s#nb version of Flyff Universe.\n\nAs a gift, we have sent you a coupon code to your post box.\nYou can redeem it from the #bEvents#nb menu at any time, on any server or character.\n\nEnjoy!",#cffff0000我們為你準備了一份禮物！#nc\n\n感謝你遊玩 Flyff Universe #b%s#nb 版本。\n\n我們已將禮物的兌換碼寄到你的遊戲信箱。\n你可以隨時使用任何伺服器或角色，從#b活動#nb選單兌換。\n\n祝你玩得愉快！
 UI_MENU_REMOVE_SHORTCUT,Unpin,取消固定
 UI_MENU_SAVE,Save changes,儲存變更
 UI_MENU_EDIT,Edit pinned menu items,編輯固定選單項目
@@ -2638,7 +2638,7 @@ UI_COUPLE_BREAKUP_FORCE,Break Up (F),分手 (F)
 UI_COUPLE_TELEPORT,Teleport,傳送
 UI_COUPLE_TELEPORT_TEXT,Teleport to your partner's location? Teleportation is not possible if your partner is in an inaccessible area.,想傳送到情侶所在位置嗎？如果情侶位於無法到達的區域，則無法進行傳送。
 UI_COUPLE_CHEER,Cheer,鼓勵
-UI_COUPLE_FORM_DATE,Established On,結婚日期
+UI_COUPLE_FORM_DATE,Established On,成為情侶日期
 UI_COUPLE_STORAGE_AVAIL,Available Storage Slots,可用的情侶銀行大小
 UI_COUPLE_MAX_TELEPORTS,Maximum Daily Teleports,每日傳送次數上限
 UI_COUPLE_MAX_CHEERS,Maximum Daily Cheers,每日鼓勵次數上限
@@ -2666,7 +2666,7 @@ UI_RAINBOW_ULTIMATE_JEWEL_INFO,Combine one of each jewel type of the same grade 
 UI_RAINBOW_ULITMATE_JEWEL_DISMANTLE_TITLE,Dismantle Rainbow Jewel,分解彩虹寶石
 UI_RAINBOW_ULTIMATE_JEWEL_DISMANTLE_INFO,You can dismantle the Rainbow Jewel to get Ultimate Jewel.,可將彩虹寶石分解為終極寶石。
 UI_RAINBOW_ULTIMATE_JEWEL_DISMANTLE_NOTICE,"If you fail, you will lose your item.",若分解失敗，物品將會消失。
-UI_HOUSINGWARDROBE_INFO,Wardrobe items can only be worn by #bone#nb NPC at a time.,同一件衣櫃物品一次只能由#b一位#nb NPC 穿戴。
+UI_HOUSINGWARDROBE_INFO,Wardrobe items can only be worn by #bone#nb NPC at a time.,同一件衣櫥物品一次只能由#b一位#nb NPC 穿戴。
 UI_HOUSINGWARDROBE_CONFIRM,Equip,裝備
 UI_HOUSINGWARDROBE_CONFIRMMESSAGE,The selected NPC will wear the chosen costume item. Only one NPC can wear the same costume item at a time. Proceed?,選定的 NPC 將穿上所選的時裝道具。同一件時裝道具同一時間只能由一位 NPC 穿戴。是否繼續？
 UI_HOUSINGWARDROBE_USEDBY,Worn by %s,由 %s 穿戴中
@@ -2819,14 +2819,14 @@ UI_ACHIEVEMENTS_TITLE_TITLE,Achievement titles,成就稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_TITLE,Independent titles,獨立稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_REMAININGTIME,remaining time: \n%d day(s) %d:%d:%d,剩餘時間：\n%d 天 %d:%d:%d
 UI_LIFE_MASTERY_UNIQUE_HERB,A rare herb that is difficult to find. You can obtain A-grade herbs.,難以尋得的稀有藥草。可採得 A 級藥草。
-UI_LIFE_MASTERY_RARE_HERB,Rare herb that is difficult to find. Yields Common-Very Rare herbs.,難以尋得的稀有藥草。可採得普通~極稀有藥草。
-UI_LIFE_MASTERY_LEGENDARY_HERB,Legendary herb known to few. Yields Rare-Very Rare herbs.,鮮為人知的傳說藥草。可採得稀有~極稀有藥草。
+UI_LIFE_MASTERY_RARE_HERB,Rare herb that is difficult to find. Yields Common-Very Rare herbs.,難以尋得的稀有藥草。可採得普通~史詩藥草。
+UI_LIFE_MASTERY_LEGENDARY_HERB,Legendary herb known to few. Yields Rare-Very Rare herbs.,鮮為人知的傳說藥草。可採得稀有~史詩藥草。
 UI_LIFE_MASTERY_UNIQUE_TREE,A rare tree that is difficult to find. You can obtain A-grade wood.,難以尋得的稀有樹木。可獲得 A 級木材。
-UI_LIFE_MASTERY_RARE_TREE,Rare tree that is difficult to find. Yields Common-Very Rare logs.,難以尋得的稀有樹木。可獲得普通~極稀有木材。
-UI_LIFE_MASTERY_LEGENDARY_TREE,Legendary tree known to few. Yields Rare-Very Rare logs.,鮮為人知的傳說樹木。可獲得稀有~極稀有木材。
+UI_LIFE_MASTERY_RARE_TREE,Rare tree that is difficult to find. Yields Common-Very Rare logs.,難以尋得的稀有樹木。可獲得普通~史詩木材。
+UI_LIFE_MASTERY_LEGENDARY_TREE,Legendary tree known to few. Yields Rare-Very Rare logs.,鮮為人知的傳說樹木。可獲得稀有~史詩木材。
 UI_LIFE_MASTERY_UNIQUE_ORE,A rare ore that is difficult to find. You can obtain A-grade ores.,難以尋得的稀有礦石。可採得 A 級礦石。
-UI_LIFE_MASTERY_RARE_ORE,Rare rock that is difficult to find. Yields Common-Very Rare ores.,難以尋得的稀有礦石。可採得普通~極稀有礦石。
-UI_LIFE_MASTERY_LEGENDARY_ORE,Legendary rock known to few. Yields Rare-Very Rare ores.,鮮為人知的傳說礦石。可採得稀有~極稀有礦石。
+UI_LIFE_MASTERY_RARE_ORE,Rare rock that is difficult to find. Yields Common-Very Rare ores.,難以尋得的稀有礦石。可採得普通~史詩礦石。
+UI_LIFE_MASTERY_LEGENDARY_ORE,Legendary rock known to few. Yields Rare-Very Rare ores.,鮮為人知的傳說礦石。可採得稀有~史詩礦石。
 UI_LIFE_PRODUCTION_START,Production Start,開始製作
 UI_LIFE_CRAFT_START,Start,開始
 UI_LIFE_CRAFT_STOP,Stop,停止
@@ -2844,8 +2844,8 @@ UI_QUEST_PRODUCTION_CARPENTRY,Perform Carpentry #cffc32f07#b%d/%d#nb#nc,進行�
 UI_QUEST_PRODUCTION_SMITHING,Smith Items #cffc32f07#b%d/%d#nb#nc,鍛造物品 #cffc32f07#b%d/%d#nb#nc
 UI_CHAT_COPYNAME,Copy name,複製名稱
 UI_RAINBOWRACE_WRONG_CHANNEL_1,The Rainbow Race will begin in %d minutes.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPlease enter through the Rainbow Race Officer NPC located in %s Darken.\n\nPress OK to move to %s.,彩虹競賽將於 %d 分鐘後開始。\n你無法在目前頻道參加彩虹競賽。\n\n請透過位於 %s 得肯的彩虹競賽管理者 NPC 進入。\n\n按下確認可移動至 %s。
-UI_RAINBOWRACE_WRONG_CHANNEL_2,The Rainbow Race will begin in %d minutes.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹競賽將於 %d 分鐘後開始。\n你無法在目前頻道參加彩虹競賽。\n\n按下確定可移動至 %s。
-UI_RAINBOWRACE_WRONG_CHANNEL_3,The Rainbow Race has started.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹競賽已開始。\n你無法在目前頻道參加彩虹競賽。\n\n按下確定可移動至 %s。
+UI_RAINBOWRACE_WRONG_CHANNEL_2,The Rainbow Race will begin in %d minutes.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹競賽將於 %d 分鐘後開始。\n你無法在目前頻道參加彩虹競賽。\n\n按下確認可移動至 %s。
+UI_RAINBOWRACE_WRONG_CHANNEL_3,The Rainbow Race has started.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹競賽已開始。\n你無法在目前頻道參加彩虹競賽。\n\n按下確認可移動至 %s。
 UI_RAINBOWRACE_ENTER_CONFIRM,Enter the Rainbow Race now?,要立即進入彩虹競賽嗎？
 UI_CREATENPC_TITLE,Create NPC,建立 NPC
 UI_CREATENPC_AGRESSIVE,Aggressive,主動攻擊
@@ -3231,10 +3231,10 @@ UI_DAYS_FRI,Fri,週五
 UI_DAYS_SAT,Sat,週六
 UI_DAYS_SUN,Sun,週日
 UI_SEARCHPARTY_LEVEL,Lv.,等級
-UI_RANKING_UNIT1,st,第一名
-UI_RANKING_UNIT2,nd,第二名
-UI_RANKING_UNIT3,rd,第三名
-UI_RANKING_UNIT4,th,第四名
+UI_RANKING_UNIT1,st,名
+UI_RANKING_UNIT2,nd,名
+UI_RANKING_UNIT3,rd,名
+UI_RANKING_UNIT4,th,名
 UI_KALGAS_BLACK,Black,黑
 UI_KALGAS_WHITE,White,白
 UI_KALGAS_TEAM,Team,隊伍
@@ -3270,7 +3270,7 @@ UI_TOOLTIP_DUNGEON_ENTRY,Dungeon Free Entry,副本免費進入
 UI_FWC_PASS_2025,2025 FWC Championship Pass,2025 FWC 冠軍通行證
 UI_BATTLEPASS_MISSION_CONSUMABLE_ITEM,Use Consumable Items,使用消耗品
 UI_BATTLEPASS_MISSION_GETITEM,Obtain %s,獲得%s
-UI_TOOLTIP_TITLE_FWC_COIN,Betting Coin Blessing,賭注金幣祝福
+UI_TOOLTIP_TITLE_FWC_COIN,Betting Coin Blessing,下注紀念幣祝福
 UI_TOOLTIP_FWC_COIN_DROPS,Increased FWC Coin drop,FWC 紀念幣掉落增加
 UI_ADDATTRIBUTE_START,Start,開始
 UI_ADDATTRIBUTE_HEADERITEM,Item to be upgraded,待升級物品
