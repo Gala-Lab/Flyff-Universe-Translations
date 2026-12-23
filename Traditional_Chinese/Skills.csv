@@ -102,11 +102,11 @@ PROPSKILL_TXT_000099,Strikes the enemy three times with concentrated power.,集�
 PROPSKILL_TXT_000100,Haste,風精祝福
 PROPSKILL_TXT_000101,Increases the target's Attack Speed and Casting Speed.,增加目標的攻擊速度和施法速度。
 PROPSKILL_TXT_000102,Heal Rain,聖雨洗禮
-PROPSKILL_TXT_000103,Heals nearby party members with powerful restorative energy.,生命之水降臨在每個隊伍成員的身上，使你周遭的隊友恢復生命。
+PROPSKILL_TXT_000103,Heals nearby party members with powerful restorative energy.,以強大的恢復能量治癒附近的劇團成員。
 PROPSKILL_TXT_000104,Holycross,聖十字印
 PROPSKILL_TXT_000105,Causes the next hit against the target to deal double damage.,對敵人施展一次，即可讓敵人下次受到的損害值變成兩倍。
 PROPSKILL_TXT_000106,Protect,天神之盾
-PROPSKILL_TXT_000107,Increases the target's Defense and Magic Resistance.,增加目標的防禦力和魔法防禦力。
+PROPSKILL_TXT_000107,Increases the target's Defense and Magic Resistance.,增加目標的防禦力和魔法抗性。
 PROPSKILL_TXT_000108,Holyguard,天神之護
 PROPSKILL_TXT_000109,Protects the target from incoming critical hits for a limited time.,暫時增加目標的暴擊抗性。
 PROPSKILL_TXT_000110,Spirit Fortune,戰魂賜福
@@ -133,7 +133,7 @@ PROPSKILL_TXT_000131,Strikes nearby enemies with an outward shockwave.,釋放向
 PROPSKILL_TXT_000132,Asalraalaikum,羅煞狂爆拳
 PROPSKILL_TXT_000133,A fully concentrated strike. Always consumes 100% MP.,全力集中的一擊。每次都會消耗 100% 魔力。
 PROPSKILL_TXT_000134,Flame Ball,灼炎球
-PROPSKILL_TXT_000135,Strikes the enemy with a ball of flame that may reduce the target's HP Restoration.,用火球攻擊敵人，降低目標治療能力的機率。
+PROPSKILL_TXT_000135,Strikes the enemy with a ball of flame that may reduce the target's HP Restoration.,用火球攻擊敵人，有機率降低目標的生命恢復效果。
 PROPSKILL_TXT_000136,Flame Geyser,炎柱噴發
 PROPSKILL_TXT_000137,"Engulfs the enemy in a geyser of flame, dealing damage over time.",召喚熱氣來持續傷害對方。
 PROPSKILL_TXT_000138,Swordwind,疾風之刃
@@ -152,7 +152,7 @@ PROPSKILL_TXT_000151,A medium-ranged mental attack.,中距離的精神攻擊。
 PROPSKILL_TXT_000152,Fire Strike,火神之怒
 PROPSKILL_TXT_000153,"Blasts the enemy with a ball of fire, setting them ablaze and making them more susceptible to water attacks.",以火球轟擊敵人，使其燃燒，並更容易受到水元素攻擊。
 PROPSKILL_TXT_000154,Wind Cutter,裂風刃
-PROPSKILL_TXT_000155,"Slices the enemy with cutting winds, leaving them exposed and more susceptible to fire attacks.",遠程的風攻擊。降低目標的火抗性。
+PROPSKILL_TXT_000155,"Slices the enemy with cutting winds, leaving them exposed and more susceptible to fire attacks.",以銳利的風刃切割敵人，使其更容易受到火元素攻擊。
 PROPSKILL_TXT_000156,Waterball,水靈彈
 PROPSKILL_TXT_000157,A water attack that shoots multiple water orbs at the target.,向目標發射多顆水球的水元素攻擊。
 PROPSKILL_TXT_000158,Water Well,水龍之柱
@@ -189,7 +189,7 @@ PROPSKILL_TXT_000191,Calls down a devastating bolt of lightning upon the enemy.,
 PROPSKILL_TXT_000192,Lightning Mastery,雷元素精通
 PROPSKILL_TXT_000193,Enhances the power of Electric spells.,提升雷元素的攻擊力。
 PROPSKILL_TXT_000194,Electric Shock,雷鳴落震
-PROPSKILL_TXT_000195,"Unleashes converging bolts of electricity that surge around surrounding enemies, damaging them and reducing their Magic Resistance.",召喚出雷電的力量，對周圍的敵人造成傷害並降低他們的魔法防禦力。
+PROPSKILL_TXT_000195,"Unleashes converging bolts of electricity that surge around surrounding enemies, damaging them and reducing their Magic Resistance.",釋放匯聚的雷電，在周圍敵人之間奔湧，造成傷害並降低其魔法抗性。
 PROPSKILL_TXT_000196,Stone Spear,岩槍穿刺
 PROPSKILL_TXT_000197,"Hurls a spear of stone that shatters on impact, blasting the enemy with flying stone fragments.",向敵人投擲石槍，命中時碎裂，並以飛散的碎石衝擊敵人。
 PROPSKILL_TXT_000198,Earth Mastery,地元素精通
@@ -261,7 +261,7 @@ PROPSKILL_TXT_000263,Strikes the enemy multiple times with the Yo-Yo.,使用溜�
 PROPSKILL_TXT_000264,Hit of Penya,砸錢攻擊
 PROPSKILL_TXT_000265,Consumes your own Penya to strike the enemy with devastating force.,消耗金幣，攻擊目標造成傷害。
 PROPSKILL_TXT_000266,Escape,逃脫
-PROPSKILL_TXT_000267,Removes all debuffs from yourself.,解除所有負面狀態。
+PROPSKILL_TXT_000267,Removes all debuffs from yourself.,移除自身所有減益效果。
 PROPSKILL_TXT_000268,Vital Stab,匿影刺擊
 PROPSKILL_TXT_000269,A surprise attack that can only be used under Dark Illusion.,只能在幻影術狀態下使用的奇襲攻擊。
 PROPSKILL_TXT_000270,Critical Shot,會心射擊
@@ -427,7 +427,7 @@ PROPSKILL_TXT_100078,"Your perception fractures. You take double damage, but you
 PROPSKILL_TXT_100079,Pack Tactics,獸群戰術
 PROPSKILL_TXT_100080,This monster gains increased Attack while fighting alongside allies.,此怪物與盟友並肩作戰時，攻擊力會提升。
 PROPSKILL_TXT_100081,"You are caught in a gravitational well, suffering damage over time and greatly reduced movement speed.",受到重力影響，移動速度大幅下降並持續受到傷害。
-PROPSKILL_TXT_100082,"This monster steals your life force, but takes 5% more damage.",此怪物會吸取你的生命力，但怪獸自身受到的傷害增加了 5%。
+PROPSKILL_TXT_100082,"This monster steals your life force, but takes 5% more damage.",此怪物會吸取你的生命力，但自身受到的傷害增加 5%。
 PROPSKILL_TXT_100083,Curse of the Demon Lord,深淵之咒
 PROPSKILL_TXT_100084,"The Demon Lord has cursed you with overwhelming exhaustion, greatly reducing Speed, Attack Speed, and Casting Speed, and lowering all stats.",惡魔領主以壓倒性的疲憊詛咒你，大幅降低速度、攻擊速度與施法速度，並降低所有能力值。
 PROPSKILL_TXT_100085,Blessing of the Golden Aibatt,黃金獨眼蝙蝠賜福
@@ -472,7 +472,7 @@ PROPSKILL_TXT_100123,Increases FP and MP Restoration by 10% for you and your par
 PROPSKILL_TXT_100124,Madrigal Stroll,瑪德利賈漫遊
 PROPSKILL_TXT_100125,Increases movement speed by 5% for you and your partner for 10 minutes.,你與情侶的移動速度提高 5%，持續 10 分鐘。
 PROPSKILL_TXT_100126,Field Outing,攜手踏青
-PROPSKILL_TXT_100127,Reload the Experience Lock Gauge by 5% of the maximum.,將經驗值鎖定量表恢復至最大值的 5%。
+PROPSKILL_TXT_100127,Reload the Experience Lock Gauge by 5% of the maximum.,將經驗值鎖定計量表恢復至最大值的 5%。
 PROPSKILL_TXT_100128,Party Together,同心劇團
 PROPSKILL_TXT_100129,Increases party experience by 10% for 30 minutes while you and your partner are in the same party.,當你與情侶位於同一劇團時，劇團經驗值提高 10%，持續 30 分鐘。
 PROPSKILL_TXT_100130,Golden Luck,黃金幸運
@@ -487,7 +487,7 @@ PROPSKILL_TXT_100138,Happy Jump,歡喜之躍
 PROPSKILL_TXT_100139,Increases Jump Height by 50 for you and your partner for 10 minutes.,你與情侶的跳躍高度提高 50，持續 10 分鐘。
 PROPSKILL_TXT_100140,Swift Recovery,快速恢復
 PROPSKILL_TXT_100141,Herb Gathering,採藥
-PROPSKILL_TXT_100142,Gather various herbs.,採集各種草藥。
+PROPSKILL_TXT_100142,Gather various herbs.,採集各種藥草。
 PROPSKILL_TXT_100143,Wood Cutting,伐木
 PROPSKILL_TXT_100144,Cut down trees.,砍伐樹木。
 PROPSKILL_TXT_100145,Mining,採礦
@@ -520,7 +520,7 @@ PROPSKILL_TXT_150010,Alter Ego,幻我分身
 PROPSKILL_TXT_150011,"Become invisible and spawn a clone at your position which runs in a random direction, reflects damage, and explodes upon death.",進入隱身狀態，並在原地生成一個分身。該分身將向隨機方向移動，反彈所受傷害，並在消亡時爆炸。
 PROPSKILL_TXT_150012,Maintain Ego,幻我續存
 PROPSKILL_TXT_150014,Special Yo-Yo Mastery,特化溜刃精通
-PROPSKILL_TXT_150015,"Increases auto attack damage, multistrike chance, and Yo-Yo range when used.",使用後提升普通攻擊傷害、多重打擊機率及飛輪的攻擊距離。
+PROPSKILL_TXT_150015,"Increases auto attack damage, multistrike chance, and Yo-Yo range when used.",使用後提升普通攻擊傷害、多重打擊機率及溜刃的攻擊距離。
 PROPSKILL_TXT_150016,Auto Attack,自動攻擊
 PROPSKILL_TXT_150017,Range,攻擊距離
 PROPSKILL_TXT_150018,Multistrike,多重打擊
@@ -586,7 +586,7 @@ PROPSKILL_TXT_150085,Sleep at full charge,完全蓄力時沉睡
 PROPSKILL_TXT_150087,Shield,護盾
 PROPSKILL_TXT_150088,Enhanced Blinkpool,強化風之傳送
 PROPSKILL_TXT_150089,Movement speed is temporarily increased after using Blinkpool.,使用風之傳送後，移動速度短暫提升。
-PROPSKILL_TXT_150090,Additional damage disable,控制追加傷害
+PROPSKILL_TXT_150090,Additional damage disable,控制效果時追加傷害
 PROPSKILL_TXT_150091,Additional damage weaken,虛弱效果時追加傷害
 PROPSKILL_TXT_150092,Debuff Damage Reduction,減益減傷
 PROPSKILL_TXT_150093,Shield Crush,震盾猛擊
@@ -682,7 +682,7 @@ PROPSKILL_TXT_140042,Asylum Elemental High Curse,幽禁所‧元素強力詛咒
 PROPSKILL_TXT_140043,The Asylum disrupts your connection to the elements. Your elemental power drops by 10%.,幽禁所擾亂了你與元素的聯結。你的元素威力降低 10%。
 PROPSKILL_TXT_140044,Asylum Speed Low Curse,幽禁所‧速度弱化詛咒
 PROPSKILL_TXT_140045,A subtle curse slows your movements. Your speed decreases by 5%.,一道微弱的詛咒減緩了你的動作。速度降低 5%。
-PROPSKILL_TXT_140046,Asylum Speed High Curse,幽禁所‧移動速度強力詛咒
+PROPSKILL_TXT_140046,Asylum Speed High Curse,幽禁所‧速度強力詛咒
 PROPSKILL_TXT_140047,The Asylum binds your limbs in dread. Speed is reduced by 10%.,幽禁所用恐懼束縛你的四肢。移動速度降低 10%。
 PROPSKILL_TXT_140048,Asylum Attack Low Curse,幽禁所‧攻擊力弱化詛咒
 PROPSKILL_TXT_140049,The curse dulls your strength. Attack power reduced by 5% under the Asylum's shadow.,詛咒削弱了你的力量。在幽禁所的陰影下，攻擊力降低 5%。
@@ -722,10 +722,10 @@ PROPSKILL_TXT_140091,Marked Prey,獵物印記
 PROPSKILL_TXT_140092,Normal attack critical damage increases against enemies affected by the Pit debuff from being caught in a trap.,對陷入陷阱並處於陷坑減益狀態的敵人，普通攻擊的暴擊傷害提升。
 PROPSKILL_TXT_140093,Advanced Trap,進階陷阱
 PROPSKILL_TXT_140094,Increases your traps’ range.,提升陷阱的作用範圍。
-PROPSKILL_TXT_140095,Devastating Sting,毀滅蟄刺
+PROPSKILL_TXT_140095,Devastating Sting,毀滅螫刺
 PROPSKILL_TXT_140096,Increases damage dealt by normal attacks and increases PvE damage.,提升普通攻擊造成的傷害與對怪物傷害。
 PROPSKILL_TXT_140097,Nearby Shot,遠勢強射
-PROPSKILL_TXT_140098,Increased damage for auto attacks when you more than 5m from your target.,當與目標距離超過 5 米時，普通攻擊的傷害提升。
+PROPSKILL_TXT_140098,Increased damage for auto attacks when you more than 5m from your target.,當與目標距離超過 5 公尺時，普通攻擊的傷害提升。
 PROPSKILL_TXT_140099,Feeble Arms,虛弱之臂
 PROPSKILL_TXT_140100,Monsters take less damages from you but have higher drop rates.,你對怪物造成的傷害降低，但掉落物品的機率提升。
 PROPSKILL_TXT_150142,Five Strikes,五式連破
@@ -748,7 +748,7 @@ PROPSKILL_TXT_150161,Remove a number of Disable and Weaken debuffs from your tar
 PROPSKILL_TXT_150162,Additional Buffs,追加增益
 PROPSKILL_TXT_150163,Additional Damage,追加傷害
 PROPSKILL_TXT_150165,Yo-Yo Storm,溜刃風暴
-PROPSKILL_TXT_150166,Spin your yo-yos in place to continuously attack all nearby enemies.,原地旋轉飛輪，持續攻擊周圍所有敵人。
+PROPSKILL_TXT_150166,Spin your yo-yos in place to continuously attack all nearby enemies.,原地旋轉溜刃，持續攻擊周圍所有敵人。
 PROPSKILL_TXT_150167,Extended Range,範圍延伸
 PROPSKILL_TXT_150169,CC Attack,控場攻擊
 PROPSKILL_TXT_150170,Toxic Cloud,毒霧
@@ -808,7 +808,7 @@ PROPSKILL_TXT_150228,Duration Increase,持續時間延長
 PROPSKILL_TXT_150229,Celestial Barrier,天穹結界
 PROPSKILL_TXT_150230,"Chant a hymn which provides nearby allies and yourself with elemental resistance. While chanting, using other skills will cancel chanting. The effect of the hymn increases as you keep chanting.",吟唱聖歌，為周圍友方及自身提供元素抗性。吟唱期間使用其他技能將中斷吟唱。聖歌的效果隨持續吟唱時間逐步增強。
 PROPSKILL_TXT_150234,Heaven's Step,天界步履
-PROPSKILL_TXT_150235,"Chant a hymn which provides nearby allies and yourself with increased evasion and blocking power. While chanting, using other skills will cancel chanting. The effect of the hymn increases as you keep chanting.",吟唱聖歌，為周圍友方及自身提升閃避與格擋能力。吟唱期間使用其他技能將中斷吟唱。聖歌的效果隨持續吟唱時間逐步增強。
+PROPSKILL_TXT_150235,"Chant a hymn which provides nearby allies and yourself with increased evasion and blocking power. While chanting, using other skills will cancel chanting. The effect of the hymn increases as you keep chanting.",吟唱聖歌，為周圍友方及自身提升迴避與格擋能力。吟唱期間使用其他技能將中斷吟唱。聖歌的效果隨持續吟唱時間逐步增強。
 PROPSKILL_TXT_150239,Gloria Patri,榮耀頌禱
 PROPSKILL_TXT_150240,"Chant a hymn which heals nearby allies and yourself periodically. While chanting, using other skills will cancel chanting. The effect of the hymn increases as you keep chanting.",吟唱聖歌，週期性地為周圍友方及自身恢復生命。吟唱期間使用其他技能將中斷吟唱。聖歌的治療效果隨持續吟唱時間逐步增強。
 PROPSKILL_TXT_150244,Kyrie Eleison,憐恤禱言
@@ -833,7 +833,7 @@ PROPSKILL_TXT_150266,Aura Enhancement,靈氣強化
 PROPSKILL_TXT_150267,Skill Damage Up,技能傷害提升
 PROPSKILL_TXT_150268,Nen Afterimage,念氣殘影
 PROPSKILL_TXT_150270,Power Palm,勁掌
-PROPSKILL_TXT_150271,"Attack your target, gaining Nen stacks. \n\n[Nen Enhancement]: This skill has a chance to knock the enemy down. If used during the duration of Force Grip, you will strike multiple times.",攻擊目標，獲得念氣層數。\n\n[念氣強化]：該技能有機率擊倒敵人；若在強制抓取期間使用，將進行多次打擊。
+PROPSKILL_TXT_150271,"Attack your target, gaining Nen stacks. \n\n[Nen Enhancement]: This skill has a chance to knock the enemy down. If used during the duration of Force Grip, you will strike multiple times.",攻擊目標，獲得念氣層數。\n\n[念氣強化]：該技能有機率擊倒敵人；若在念縛擒拿期間使用，將進行多次打擊。
 PROPSKILL_TXT_150272,Nen Mastery,念氣精通
 PROPSKILL_TXT_150273,Increased Effect,效果提升
 PROPSKILL_TXT_150275,Initiating Strike,起手突襲
@@ -976,12 +976,12 @@ PROPSKILL_TXT_150431,"If used while invisible, subsequent normal attacks will al
 PROPSKILL_TXT_150433,Chance to stun when used while invisible.,隱身狀態下使用時，有機率造成暈眩。
 PROPSKILL_TXT_150434,"Charge time doubles, but attack increases.",蓄力時間翻倍，但攻擊力提升。
 PROPSKILL_TXT_150435,"Maximum charge stacks are reduced to 2, but damage decreases.",最大蓄力層數降至 2 層，但傷害會降低。
-PROPSKILL_TXT_150437,Hits have a chance to immobilize enemies.,攻擊時有機率使敵人進入束縛狀態。
+PROPSKILL_TXT_150437,Hits have a chance to immobilize enemies.,攻擊時有機率使敵人陷入定身狀態。
 PROPSKILL_TXT_150438,Chance to inflict poison status increases per hit.,每次命中時，施加中毒狀態的機率提升。
 PROPSKILL_TXT_150439,"Chain attack duration increases, but the number of attacks rises from 3 to 8. Skill cooldown increases.",連擊持續時間延長，攻擊次數從 3 次提升至 8 次，但技能冷卻時間增加。
-PROPSKILL_TXT_150440,Increases damage dealt by normal attacks and PvE damage. Deals additional damage to targets within 3m.,提升普通攻擊造成的傷害與對怪物傷害。對 3 米內的目標造成額外傷害。
-PROPSKILL_TXT_150441,Increases damage dealt by normal attacks and PvE damage. Deals additional damage to targets further than 5m.,提升普通攻擊造成的傷害與對怪物傷害。對距離超過 5 米的目標造成額外傷害。
-PROPSKILL_TXT_150442,"Buff applies to party members within range, excluding yourself.",增益效果僅作用於範圍內的隊友，不包括你自己。
+PROPSKILL_TXT_150440,Increases damage dealt by normal attacks and PvE damage. Deals additional damage to targets within 3m.,提升普通攻擊造成的傷害與對怪物傷害。對 3 公尺內的目標造成額外傷害。
+PROPSKILL_TXT_150441,Increases damage dealt by normal attacks and PvE damage. Deals additional damage to targets further than 5m.,提升普通攻擊造成的傷害與對怪物傷害。對距離超過 5 公尺的目標造成額外傷害。
+PROPSKILL_TXT_150442,"Buff applies to party members within range, excluding yourself.",增益效果僅作用於範圍內的劇團成員，不包括你自己。
 PROPSKILL_TXT_150443,The chance to fire double arrows increases.,發射雙重箭矢的機率提升。
 PROPSKILL_TXT_150445,The distance over which the target is knocked back increases.,目標被擊退的距離增加。
 PROPSKILL_TXT_150446,Pushes back enemies within the area along with the target.,將範圍內的敵人連同目標一同擊退。
@@ -1038,7 +1038,7 @@ PROPSKILL_TXT_150501,Casts an aura that reduces the caster's movement speed whil
 PROPSKILL_TXT_150502,"Casts an aura that greatly reduces movement speed but increases allies’ damage reduction, critical resistance, and element resistance. Cannot be used with other auras at the same time.",施放一種光環：大幅降低移動速度，但提升友軍的傷害減免、暴擊抗性和元素抗性。無法與其他光環同時使用。
 PROPSKILL_TXT_150503,Casts an aura that greatly reduces movement speed but increases allies’ damage reduction and critical resistance. Cannot be used with other auras at the same time.,施放一種光環：大幅降低移動速度，但提升友軍的傷害減免與暴擊抗性。無法與其他光環同時使用。
 PROPSKILL_TXT_150504,Sacrifice,犧牲之盾
-PROPSKILL_TXT_150505,"Consume HP to grant a shield to party members proportional to your HP. If used while a hymn is active, the shield amount is increased by up to 15%.",消耗自身生命值，為隊友生成與你生命值成正比的護盾。若在聖歌技能生效期間使用，護盾值最多可提升 15%。
+PROPSKILL_TXT_150505,"Consume HP to grant a shield to party members proportional to your HP. If used while a hymn is active, the shield amount is increased by up to 15%.",消耗自身生命值，為劇團成員生成與你生命值成正比的護盾。若在聖歌技能生效期間使用，護盾值最多可提升 15%。
 PROPSKILL_TXT_150506,Meaning of Sacrifice,犧牲之真諦
 PROPSKILL_TXT_150507,Greater sacrifice for greater shields.,犧牲越多，護盾越強。
 PROPSKILL_TXT_150508,Sacrifice of Sharing,共擔犧牲
@@ -1052,13 +1052,13 @@ PROPSKILL_TXT_150515,Entangling Roots,纏縛根鬚
 PROPSKILL_TXT_150516,Grasping Roots,攫取根鬚
 PROPSKILL_TXT_150517,Stranglethorns,棘藤絞殺
 PROPSKILL_TXT_150518,Nature's Grasp,森羅之握
-PROPSKILL_TXT_150519,"Fire a root in front of you, binding the first enemy hit in place. If the enemy bound is affected by Stone Pillar or Swampy Area, they are Petrified, increasing the magic damage they receive and reducing the physical damage they receive, and stunning them.",向前方發射根鬚，束縛命中的第一個敵人。若被束縛的敵人處於石柱或沼澤區域影響下，則會被石化：受到的魔法傷害提升、受到的物理傷害降低，並被暈眩。
+PROPSKILL_TXT_150519,"Fire a root in front of you, binding the first enemy hit in place. If the enemy bound is affected by Stone Pillar or Swampy Area, they are Petrified, increasing the magic damage they receive and reducing the physical damage they receive, and stunning them.",向前方發射根鬚，束縛命中的第一個敵人。若被束縛的敵人處於岩柱突刺或泥沼領域影響下，則會被石化：受到的魔法傷害提升、受到的物理傷害降低，並被暈眩。
 PROPSKILL_TXT_150520,Stigma I,刃印 I
 PROPSKILL_TXT_150521,Increased Stigma,刃印層數提升
 PROPSKILL_TXT_150522,"Swift piercing attack on a single target in a straight line. Applies a stack of Stigma. If used on a target with 5 Stigma stacks, the attack will piercing all enemies.",對直線上的單個目標發動迅捷穿刺攻擊，施加一層刃印。若對擁有 5 層刃印的目標使用，該攻擊會貫穿所有敵人。
 PROPSKILL_TXT_150523,Stigma II,刃印 II
 PROPSKILL_TXT_150524,Increased Targets,增加目標數量
-PROPSKILL_TXT_150525,"Launch a chain of blades towards your target which binds onto them, spinning and attacking enemies around them, then chaining to another nearby target. Has a chance to apply a stack of Stigma. If used on a target with 5 stacks, will steal HP through hits.",向目標發射鎖鏈刀刃，將其束縛，持續旋轉攻擊周圍敵人，隨後鎖鏈會連線至附近另一目標。有機率施加一層刃印。若對擁有 5 層刃印的目標使用，攻擊時會吸取生命值。
+PROPSKILL_TXT_150525,"Launch a chain of blades towards your target which binds onto them, spinning and attacking enemies around them, then chaining to another nearby target. Has a chance to apply a stack of Stigma. If used on a target with 5 stacks, will steal HP through hits.",向目標發射鎖鏈刀刃，將其束縛，持續旋轉攻擊周圍敵人，隨後鎖鏈會連接至附近另一目標。有機率施加一層刃印。若對擁有 5 層刃印的目標使用，攻擊時會吸取生命值。
 PROPSKILL_TXT_150526,Stigma III,刃印 III
 PROPSKILL_TXT_150527,"Slam down on the target with both of your weapons, dealing damage around them. Applies a stack of Stigma. If used on a target with 5 stacks of Stigma, they will be silenced.",雙持武器猛擊目標，對其周圍造成傷害，並施加一層刃印。若對擁有 5 層刃印的目標使用，會使其沉默。
 PROPSKILL_TXT_150528,Petrify,石化
@@ -1140,7 +1140,7 @@ PROPSKILL_TXT_150603,Improved Scaling,成長係數提升
 PROPSKILL_TXT_150604,"Skill damage scaling is improved, but cooldown is increased.",技能傷害成長係數提升，但冷卻時間增加。
 PROPSKILL_TXT_150605,"Base damage is increased, but scaling is reduced.",基礎傷害提高，但加成係數降低。
 PROPSKILL_TXT_150606,Increased Lifesteal,吸血提升
-PROPSKILL_TXT_150607,Health stolen in enhanced effect is increased by 10%.,強化效果中的生命竊取提升 10%。
+PROPSKILL_TXT_150607,Health stolen in enhanced effect is increased by 10%.,強化效果中的吸血量提升 10%。
 PROPSKILL_TXT_150608,Chance to gain an extra Stigma stack.,有機率獲得額外的刃印層數。
 PROPSKILL_TXT_150609,Nen Release,念氣釋放
 PROPSKILL_TXT_150610,Remove all your Nen stacks at a cost of power.,以犧牲威力為代價，移除你所有的念氣層數。
@@ -1155,7 +1155,7 @@ PROPSKILL_TXT_150618,Enjoy Exp+15% until level 164!,享受 15% 經驗值加成�
 PROPSKILL_TXT_150619,Stun duration is increased.,暈眩持續時間延長。
 PROPSKILL_TXT_150620,Increases the target's damage.,提升目標的傷害。
 PROPSKILL_TXT_150621,Strikes the enemy and drains HP based on the damage dealt.,攻擊敵人，並根據造成的傷害吸取生命值。
-PROPSKILL_TXT_150622,A ranged wind attack that may reduce the enemy's Attack Speed and Casting Speed.,遠端風元素攻擊，有機率降低敵人的攻擊速度與施法速度。
+PROPSKILL_TXT_150622,A ranged wind attack that may reduce the enemy's Attack Speed and Casting Speed.,遠距離風元素攻擊，有機率降低敵人的攻擊速度與施法速度。
 PROPSKILL_TXT_150623,"Curses the enemy, immobilizing them with dark magic.",以暗黑魔法詛咒敵人，使其陷入定身狀態。
 PROPSKILL_TXT_150624,Deals damage over time to enemies within the area.,對區域內的敵人造成持續傷害。
 PROPSKILL_TXT_150625,Burn Damage,灼燒傷害

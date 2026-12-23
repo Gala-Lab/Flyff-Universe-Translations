@@ -20,8 +20,8 @@ WDARENA_WLD_000002,Training Center,訓練中心
 WDARENA_WLD_000003,Test your capabilities against dummies!,利用假人測試你的能力！
 WDARENA_WLD_000004,,
 WDARENA_WLD_000005,,
-WDARENA_WLD_000006,The Bronze Vagrant,青銅流浪者
-WDARENA_WLD_000007,The Bronze Elementor,青銅元素師
+WDARENA_WLD_000006,The Bronze Vagrant,青銅見習生
+WDARENA_WLD_000007,The Bronze Elementor,青銅研術者
 WDARENA_WLD_000008,The Bronze Knight,青銅騎士
 WDARENA_WLD_000009,The Bronze Psykeeper,青銅念力師
 WDARENA_WLD_000010,The Bronze Billposter,青銅爆咒師
@@ -31,7 +31,7 @@ WDARENA_WLD_000013,The Bronze Ranger,青銅浪人
 WDARENA_WLD_000014,The Bronze Ringmaster,青銅守護者
 WDCOLOSSEUM_WLD_000001,The Colosseum,鬥獸場
 WDCOLOSSEUM_WLD_000002,Colosseum Stadium,鬥獸競技場館
-WDCOLOSSEUM_WLD_000003,The Cage of Clockworks,時空毀滅者之牢
+WDCOLOSSEUM_WLD_000003,The Cage of Clockworks,時空毀滅者囚籠
 WDCOLOSSEUM_WLD_000004,Clockworks was sealed here after the Clockworks War.,在時空毀滅者戰爭過後，將時空毀滅者囚禁於此處。
 WDEVENT_WLD_000000,Duel Zone,決鬥區
 WORLD_WDGUILDWAR_WDGUILDWAR_RGN_000000,Prove yourself!\nShow them that you are the best!,證明你自己！\n向他們證明你是最強的！
@@ -59,8 +59,8 @@ WDMADRIGAL_WLD_000004,Line Flarine ↔ Darkon 1,航線 布拉里斯鎮 ↔ 得�
 WDMADRIGAL_WLD_000005,Line Flarine ↔ Mars Mine,航線 布拉里斯鎮 ↔ 瑪斯礦坑
 WDMADRIGAL_WLD_000006,Line Saint City ↔ Garden of Rhisis,航線 聖音特城 ↔ 黎席斯庭院
 WDMADRIGAL_WLD_000007,Line Saint City ↔ Fantasy Desert,航線 聖音特城 ↔ 夢幻沙漠
-WDMADRIGAL_WLD_000008,Line Darkon 1 ↔ Darken,航線 得肯第一區 ↔ 得肯
-WDMADRIGAL_WLD_000009,Line Darken ↔ Arians,航線 得肯 ↔ 亞利安澤地
+WDMADRIGAL_WLD_000008,Line Darkon 1 ↔ Darken,航線 得肯第一區 ↔ 得肯城
+WDMADRIGAL_WLD_000009,Line Darken ↔ Arians,航線 得肯城 ↔ 亞利安澤地
 WDMADRIGAL_WLD_000010,Line Arians ↔ Guardiane,航線 亞利安澤地 ↔ 守護者祭壇
 WDMADRIGAL_WLD_000011,Line Arians ↔ Deadwallderness,航線 亞利安澤地 ↔ 死寂荒原
 WDMADRIGAL_WLD_000012,Azria\nAbandoned Erons Factory,阿茲里亞\n廢棄艾磷斯工廠
@@ -97,12 +97,12 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000000,Darkon 1\nErons Factory 2,得肯第一區
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000001,Erons Factory 2. Used to produce Erons.,生產艾磷斯的第二工廠。專門生產艾磷斯的地方。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000002,The Middle of Leren Mountains,勒倫山脈中部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000003,The middle district of Leren Mountains in Flaris.\nThere is Billeting Place of the High-Dwarpets and the Plain of Bubble.,布拉里斯的勒倫山脈中部地區。\n高階杜爾沛居住地與巴布樂平原位於此地。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000004,Flarine\nCentral Flarine,布拉里斯\n中央廣場
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000004,Flarine\nCentral Flarine,布拉里斯鎮\n布拉里斯中部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000005,The main hub of activity for Flaris is in the middle of Flarine.\nThere is a station and a public office.\nThere are stores for armor and weapons.,布拉里斯的主要活動中心位於布拉里斯鎮中部。\n這裡設有航空站與城鎮服務處。\n也有防具店與武器店。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000006,Flarine\nEastern Flarine,布拉里斯\n東方廣場
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000006,Flarine\nEastern Flarine,布拉里斯鎮\n布拉里斯東部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000007,"The eastern part of Flarine.\nHere you can get food, magic materials, and job training.",布拉里斯鎮上的東方廣場\n有餐飲店、任務委託中心、魔法店、職業訓練中心。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000008,Flarine\nNorthern Flarine,布拉里斯\n北方廣場
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000009,The northern part of Flarine.\nThe Job Masters and Lodestar are here.,布拉里斯鎮上的北方廣場\n職業大師和生命光塔坐落於此。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000008,Flarine\nNorthern Flarine,布拉里斯鎮\n布拉里斯北部
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000009,The northern part of Flarine.\nThe Job Masters and Lodestar are here.,布拉里斯鎮的北部。\n職業大師和生命光塔坐落於此。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000010,Someone is watching you.,有人正在注視著你。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000011,Plain of Bubble,巴布樂平原
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000012,This area was created by the Clown God Bubble.,這個區域是小丑之神巴布樂所創造的。
@@ -113,12 +113,12 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000016,Guild combat is managed here.,管理公�
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000017,The South of Leren Mountains\nAltar of Dreadpet,勒倫山脈的南部\n特萊特怪物的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000018,Dreadpet is kept here.\nHis keepers control great magic.,特萊特怪物被關在這裡。\n看守牠的人能夠操縱強大的魔法。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000019,Darkon 1\nErons Factory 1,得肯第一區\n艾磷斯第一工廠
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000020,The First Erons Factory.\nThis factory produces 80% of all Erons.,生產艾磷斯的第一個工廠\n80% 的艾磷斯都在此地生產。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000020,The First Erons Factory.\nThis factory produces 80% of all Erons.,艾磷斯第一工廠。\n80% 的艾磷斯都在此工廠生產。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000021,Darkon\nAltar of Violet,得肯\n邪惡祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000022,There is evidence here of a major event.,這裡留存著一個重大事件的證據。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000023,The Middle of Leren Mountains,勒倫山脈中部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000024,The middle of the Leren Mountains.\nThere is Billeting Place of the High-Dwarpets and the Plain of Bubble.,勒倫山脈的中部地區。\n高階杜爾沛居住地與巴布樂平原位於此地。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000025,Billeting Place of High-Dwarpets,海倚杜爾沛居住地
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000025,Billeting Place of High-Dwarpets,高階杜爾沛居住地
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000026,The High-Dwarpets have created Billeting place.\n A certain High-Dwarpet once stored the Book of Technique here.,這是高階杜爾沛所建立的居住地。\n曾有一位高階杜爾沛在此保管技能之書。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000027,Northern River of Weeping,哭泣之河北部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000028,Haunt of Nyangnyang,喵娘的棲息地
@@ -135,13 +135,13 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000038,Another place for controlling the Dreadpe
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000039,Fountain of Dead Person,亡者之泉
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000040,"It is known that souls gather together in this place.\nAccording to tradition, the water in this place gives perennial youth and long life.",據說靈魂會聚集在這裡。\n根據傳說，這裡的泉水能讓人青春永駐、長生不老。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000041,Northern Leren Mountains,勒倫山脈北部
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000042,The northern district of the Leren Mountains.\nThe Mars Mine and the Fountain of Dead Person are here.,勒倫山脈的北部地區\n瑪斯礦坑與亡者之泉坐落與此。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000042,The northern district of the Leren Mountains.\nThe Mars Mine and the Fountain of Dead Person are here.,勒倫山脈的北部地區。\n瑪斯礦坑與亡者之泉坐落於此。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000043,Mars Mine,瑪斯礦坑
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000044,"This Mine was found and developed by mining merchants long ago.\n However, the place is overrun with Masquerpets now.",這座礦坑是很久以前由礦業商人發現並開發的。\n然而，現在這裡已被魔物佔據。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000045,The residence of Ludviehill,蘿特泰斯的豪宅
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000046,The rich of Flaris live in Ludviehill.,布拉里斯的富人們住在蘿特泰斯的豪宅裡。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000049,Saint Tree,聖音特神木
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000050,Saint Tree is really old\n This tree is one of the symbols of Saint Morning.,守護聖音特的象徵\n不知道生存了多久的時間，是一個很老久的古木。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000050,Saint Tree is really old\n This tree is one of the symbols of Saint Morning.,聖音特神木非常古老。\n這棵樹是聖音特的象徵之一。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000051,Saint Morning\nAltar of Violet,聖音特\n邪惡祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000052,"Here, as in other places, there is evidence of a major event.",這裡像其他地方一樣，有著重大事件的證據。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000053,Northern Hillid Mountains,矽立得山脈北部
@@ -152,17 +152,17 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000057,Another Altar to the Dreadpet.\nThe magic
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000058,Saint Morning\nSaint Hall,聖音特\n聖音特教堂
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000059,Saint Hall is the oldest building. It has been standing longer than anyone in town has been alive.\nPublic offices and the laboratory are located in this building.,聖音特教堂是最古老的建築，存在的時間比鎮上任何居民的年紀都長。\n城鎮服務處與研究室都位於這棟建築內。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000060,Saint Morning,聖音特
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000061,Saint Morning has gained independence from Flaris.\nThey have made a fortune from commerce.,聖音特從布拉里斯獨立出來。\n許多人因為貿易的活耀而致富。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000061,Saint Morning has gained independence from Flaris.\nThey have made a fortune from commerce.,聖音特已從布拉里斯獨立出來。\n他們靠貿易累積了大量財富。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000062,Saint Morning\nStation,聖音特\n航空站
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000063,This is the biggest station on Madrigal.\nSaint Morning could become the center of commerce for Madrigal by using this station.,這是瑪德利賈最大的航空站。\n聖音特可以藉由這座航空站成為瑪德利賈的貿易中心。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000064,Saint Morning square,聖音特廣場
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000065,Saint Morning square is a local hang out.\nThere is lots of space to open stores.,聖音特廣場，人民的聚會場所。\n空曠的場地能夠自由開店。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000066,Saint Morning\nThe Madrigal History Society.,聖音特\n瑪德利賈歷史協會。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000066,Saint Morning\nThe Madrigal History Society.,聖音特\n瑪德利賈歷史學會。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000067,Research in the History of Madrigal is being made here.,這裡進行瑪德利賈歷史的研究。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000068,Flaris\nAltar of Violet,布拉里斯\n邪惡祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000069,"There is a certain smell in the air and stones litter the landscape, evidence of a major event.",空氣中有某種氣味，地上散落著石頭，都是重大事件的證據。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000070,The Garden of Rhisis,黎席斯庭院
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000071,The Garden of Rhisis.\nThis once used to be a beautiful place but was ruined in the war with Clockworks.,黎席斯庭院\n這裡曾經是個美麗的地方，但在時空毀滅者戰役中遭受到毀壞。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000071,The Garden of Rhisis.\nThis once used to be a beautiful place but was ruined in the war with Clockworks.,黎席斯庭院。\n這裡曾經是個美麗的地方，但在與時空毀滅者的戰爭中遭到毀壞。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000072,Fantasy Desert,夢幻沙漠
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000073,"You can see stone pillars around the desert.\nAccording to rumor, there are temples that lie buried under this desert.",沙漠各處可以看到石柱。\n據說這片沙漠底下埋藏著神殿。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000074,You can hear the sound of digging close by.,附近好像聽到挖土的聲音。
@@ -173,14 +173,14 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000078,The southern Hillid Mountains.\nThe Entra
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000079,Plateau of Silence\nGravity Disorder Area,寂靜高原\n重力異常地區
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000080,"It is impossible to fly in this area of Madrigal. According to a research group, gravity is stronger here than anywhere else in the world.",唯一在瑪德利賈中不能飛行的區域，根據研究團隊研究，這裡的重力比起世界上任何地方都還要強大。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000081,Hill of Shade,闇影丘嶺
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000082,"Shade, the Clown Goddess was here.\nShe created this place in the time it takes to blink an eye.",小丑之神闇影曾到過這裡。\n她一眨眼就創造出了這個地方。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000082,"Shade, the Clown Goddess was here.\nShe created this place in the time it takes to blink an eye.",小丑女神闇影曾到過這裡。\n她一眨眼就創造出了這個地方。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000083,This is a safe place.,這裡是安全區域。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000084,Pumpkin Town\nThe Home of Mr. Pumpkin.,南瓜鎮\n南瓜先生居住地。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000085,"This town was made by people who dislike the city life of Saint Morning.\nHowever, this town was ruined because of an invasion of Mr. Pumpkins.",不喜歡居住在聖音特城鎮的人類，搬到此地開發的一個小村莊\n但是村莊在被南瓜先生襲擊後，遭到了破壞。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000085,"This town was made by people who dislike the city life of Saint Morning.\nHowever, this town was ruined because of an invasion of Mr. Pumpkins.",這座小鎮是由不喜歡聖音特城市生活的人建立的。\n然而，小鎮因南瓜先生的入侵而遭到破壞。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000086,Central Hillid Mountains,矽立得山脈中部
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000087,The central area of the Hillid Mountains.,矽立得山脈的中部地區。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000088,Darkon 3\nMagmient,得肯第三區\n美格米特
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000089,The molten terrain of Darkon 3 makes for hard travel.\nOrdinary people do not enter because of the danger.,巨大的溶炎地帶，是得肯第三區中最危險的地帶！\n普通人進入此地區會有生命的危險，因此禁止讓一般人出入。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000089,The molten terrain of Darkon 3 makes for hard travel.\nOrdinary people do not enter because of the danger.,得肯第三區的熔岩地形難以通行。\n這裡非常危險，一般人不會進入。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000090,Altar of Jester,操偶師的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000091,This altar was made for admiring the glory of Jesters.\nA priest named Homeit is managing this altar.,為了紀念操偶師們而設立的祭壇。\n祭壇由一個叫胡鎂爾的祭司管理。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000092,Darkon 3\nBrekin,得肯第三區\n布里肯遺廠
@@ -194,7 +194,7 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000099,The wasteland of Darkon 3. Smoke rises fr
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000100,Darkon 3\nAniceknight,得肯第三區\n安尼斯巨木林
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000101,The local plants have mutated and grown large.,當地的植物發生變異，長得十分巨大。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000102,Darkon 3\nHouse of Laola,得肯第三區\n拉宇的住宅
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000103,A mysterious aura has wrapped itself around the home of Laola,大魔法使拉宇的家。周圍壟罩著神秘的靈氣
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000103,A mysterious aura has wrapped itself around the home of Laola,大魔法使拉宇的家籠罩著神秘的靈氣
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000104,Altar of Ranger,浪人的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000105,This altar was made for admiring the glory of the Ranger.\nA priest named Rupim is managing this altar.,為了紀念浪人們而設立的祭壇。\n祭壇由一個叫蘆蘋的祭司管理。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000106,Altar of Psykeeper,念力師的祭壇
@@ -227,7 +227,7 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000132,Altar of Knight,騎士的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000133,The place where the Soulstone of the Knight is kept.\nThe admirers of the hero Billaon\nmake a pilgrimage  here every year.,保管騎士的靈魂之石的地方\n崇拜騎士英雄畢雷恩的人\n每年皆會到此地朝拜。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000134,Kyon Soldiers,吉翁士兵團
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000135,"The greatest soldiers in Madrigal.\nTheir numbers may not be very large,\nbut they are all highly-qualified warriors.",瑪德利賈世界最棒的精兵。\n他們的人數不多，\n但全都是高素質的戰士。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000136,Darkon 2\nDarken,得肯第二區\n得肯
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000136,Darkon 2\nDarken,得肯第二區\n得肯城
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000137,Administrative City of Darkon.\nMost of the citizens are slightly hard of hearing\nbecause of the machine noise.,得肯的行政都市。\n大多數居民都有點重聽，\n因為機器的噪音很大。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000138,Darkon 2\nCave of Envy,得肯第二區\n嫉妒洞窟
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000139,Artificial cave.\nThe area surrounding Darken became infested with Masquerpets\nafter the Clockworks War.,人工挖掘的洞穴。\n得肯城周圍在時空毀滅者戰爭後\n到處都是魔物。
@@ -235,13 +235,13 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000140,Darkon 2\nCave of Envy,得肯第二區\n�
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000141,Artificial cave.\nThe area surrounding Darken became infested with Masquerpets\nafter the Clockworks War.,人工挖掘的洞穴。\n得肯城周圍在時空毀滅者戰爭後\n到處都是魔物。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000142,Darkon 2\nCave of Envy,得肯第二區\n嫉妒洞窟
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000143,Artificial cave.\nThe area surrounding Darken became infested with Masquerpets\nafter the Clockworks War.,人工挖掘的洞穴。\n得肯城周圍在時空毀滅者戰爭後\n到處都是魔物。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000144,Darkon 1\nKhipra,得肯第一區\n克拉
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000144,Darkon 1\nKhipra,得肯第一區\n機械荒原
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000145,The wildlife around this area was destroyed during\nthe construction of the nearby Erons Factory.,這一帶的野生動植物，在興建附近的艾磷斯工廠時\n遭到了破壞。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000146,Darkon 1\nGouthan Mountains,得肯第一區\n古坦山脈
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000147,The biggest mountains in Darkon.,得肯最大的山脈。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000148,Darkon 1\nGouthan Mountains,得肯第一區\n古坦山脈
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000149,The biggest mountains in Darkon.,得肯最大的山脈。
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000150,Darkon 1\nKhipra,得肯第一區\n克拉
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000150,Darkon 1\nKhipra,得肯第一區\n機械荒原
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000151,The wildlife around this area was destroyed during\nthe construction of the nearby Erons Factory.,這一帶的野生動植物，在興建附近的艾磷斯工廠時\n遭到了破壞。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000152,Darkon 2\nThe Cage of Clockworks.,得肯第二區\n時空毀滅者囚籠。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000153,Clockworks was sealed here after the Clockworks War.,在時空毀滅者戰爭過後，將時空毀滅者囚禁於此處。
@@ -253,7 +253,7 @@ WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000158,Darkon 1\nHideout of Hanoyan,得肯第一
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000159,Altar of Jester,操偶師的祭壇
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000160,Darkon 3\nVillage of Kan,得肯第三區\n坎恩村
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000161,Herneos,海尼爾遺都
-WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000162,"Herneos was a beautiful underwater haven with magnificent architecture.\n However, Shade's hand caused great disruption.",海尼爾遺都是一座美麗的水下天堂，擁有宏偉的建築。\n然而，陰影之手卻造成了混亂。
+WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000162,"Herneos was a beautiful underwater haven with magnificent architecture.\n However, Shade's hand caused great disruption.",海尼爾遺都是一座美麗的水下天堂，擁有宏偉的建築。\n然而，闇影之手卻造成了巨大的混亂。
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000163,Eillun,艾爾倫村
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000164,Euphresia,尤芙蕾西亞
 WORLD_WDMADRIGAL_WDMADRIGAL_RGN_000165,"Euphresia was a magical, dreamlike wetland where giant glowing mushrooms and enchanted fauna thrived in perfect harmony.\nHowever, Rhisis' ancient anger unleashed a dark corruption upon the soil, twisting the peaceful forest into a treacherous, spore-choked nightmare.",尤芙蕾西亞曾是一片如夢似幻的魔法濕地，巨大的發光蘑菇與魔法生物在此和諧共生。\n然而，黎席斯遠古的怒火向大地釋放了黑暗腐化之力，將祥和的森林扭曲成危機四伏、孢子瀰漫的夢魘。

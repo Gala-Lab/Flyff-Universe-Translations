@@ -1,10 +1,10 @@
 ﻿Key,English,Traditional_Chinese
 PROPCTRL_TXT_000000,Small Treasure Chest,小寶物箱子
-PROPCTRL_TXT_000002,Small Treasure Chest(Vertical),小寶物箱子_縱向
+PROPCTRL_TXT_000002,Small Treasure Chest(Vertical),小寶物箱子 (縱向)
 PROPCTRL_TXT_000004,FlDungeon Lever,桿子
 PROPCTRL_TXT_000006,FlDungeon Gate,密殿出入口
 PROPCTRL_TXT_000008,Keakoon Prison,奇昆監獄
-PROPCTRL_TXT_000010,Chimeradon Prison,奇美拉頓監獄
+PROPCTRL_TXT_000010,Chimeradon Prison,變種蝙蝠俠監獄
 PROPCTRL_TXT_000012,Meteonyker Prison,地炎飛龍監獄
 PROPCTRL_TXT_000014,Pink Roach Egg,粉紅毒花卵
 PROPCTRL_TXT_000016,Blue Roach Egg,藍毒花卵
@@ -173,7 +173,7 @@ PROPCTRL_TXT_000193,Common Flowers 1,普通花卉 1
 PROPCTRL_TXT_000194,Common Grass 1,普通草叢 1
 PROPCTRL_TXT_000195,Common Mushroom 1,普通蘑菇 1
 PROPCTRL_TXT_000196,Common Rock 1,普通岩石 1
-PROPCTRL_TXT_000197,Common Autumn Tree,常見的秋季樹
+PROPCTRL_TXT_000197,Common Autumn Tree,普通秋季樹
 PROPCTRL_TXT_000198,Common Sakura Tree 1,普通櫻花樹 1
 PROPCTRL_TXT_000199,Common Burned Tree,普通燒毀的樹
 PROPCTRL_TXT_000200,St Morning Bench,聖音特長椅
@@ -210,7 +210,7 @@ PROPCTRL_TXT_000230,Coral Island Shellfish 1,珊瑚島貝類 1
 PROPCTRL_TXT_000231,Coral Island Coral 1,珊瑚島珊瑚 1
 PROPCTRL_TXT_000232,Coral Island Starfish 1,珊瑚島海星 1
 PROPCTRL_TXT_000233,Coral Island Table 1,珊瑚島桌子 1
-PROPCTRL_TXT_000234,Coral Island Beach Umbrella ,珊瑚島沙灘傘
+PROPCTRL_TXT_000234,Coral Island Beach Umbrella ,珊瑚島海灘陽傘
 PROPCTRL_TXT_000235,Basic Wall,基本牆面
 PROPCTRL_TXT_000236,Flaris Wall,布拉里斯牆面
 PROPCTRL_TXT_000237,Cove Wall,海灣牆面
@@ -543,9 +543,9 @@ PROPCTRL_TXT_000563,1st Anniversary Darkon Cake,一週年得肯蛋糕
 PROPCTRL_TXT_000564,2nd Anniversary Flaris Cake,二週年布拉里斯蛋糕
 PROPCTRL_TXT_000565,2nd Anniversary Saint Morning Cake,二週年聖音特蛋糕
 PROPCTRL_TXT_000566,2nd Anniversary Darkon Cake,二週年得肯蛋糕
-PROPCTRL_TXT_000567,2nd Anniversary Presents 1,二週年紀念禮物 1
-PROPCTRL_TXT_000568,2nd Anniversary Presents 2,二週年紀念禮物 2
-PROPCTRL_TXT_000569,2nd Anniversary Arch 1,二週年紀念拱門 1
+PROPCTRL_TXT_000567,2nd Anniversary Presents 1,二週年禮物 1
+PROPCTRL_TXT_000568,2nd Anniversary Presents 2,二週年禮物 2
+PROPCTRL_TXT_000569,2nd Anniversary Arch 1,二週年拱門 1
 PROPCTRL_TXT_000570,Luxury Chandelier,豪華吊燈
 PROPCTRL_TXT_000571,Luxury Table,豪華桌子
 PROPCTRL_TXT_000572,Luxury Dressing Table,豪華梳妝台
@@ -555,22 +555,22 @@ PROPCTRL_TXT_000575,Luxury Sofa,豪華沙發
 PROPCTRL_TXT_000576,Luxury Armchair,豪華扶手椅
 PROPCTRL_TXT_000577,Luxury Chair,豪華椅子
 PROPCTRL_TXT_000578,Luxury Bed,豪華床
-PROPCTRL_TXT_000579,Ordinary Herb,普通草藥
-PROPCTRL_TXT_000580,Regular Herb,一般草藥
-PROPCTRL_TXT_000581,Unique Herb,獨特草藥
-PROPCTRL_TXT_000582,Rare Herb,稀有草藥
-PROPCTRL_TXT_000583,Legendary Herb,傳奇草藥
-PROPCTRL_TXT_000584,Ordinary Tree,一般樹
-PROPCTRL_TXT_000585,Regular Tree,普通樹
+PROPCTRL_TXT_000579,Ordinary Herb,普通藥草
+PROPCTRL_TXT_000580,Regular Herb,一般藥草
+PROPCTRL_TXT_000581,Unique Herb,獨特藥草
+PROPCTRL_TXT_000582,Rare Herb,稀有藥草
+PROPCTRL_TXT_000583,Legendary Herb,傳奇藥草
+PROPCTRL_TXT_000584,Ordinary Tree,普通樹
+PROPCTRL_TXT_000585,Regular Tree,一般樹
 PROPCTRL_TXT_000586,Unique Tree,獨特樹
 PROPCTRL_TXT_000587,Rare Tree,稀有樹
 PROPCTRL_TXT_000588,Legendary Tree,傳奇樹
-PROPCTRL_TXT_000589,Ordinary Rock,一般礦石
-PROPCTRL_TXT_000590,Regular Rock,普通礦石
+PROPCTRL_TXT_000589,Ordinary Rock,普通礦石
+PROPCTRL_TXT_000590,Regular Rock,一般礦石
 PROPCTRL_TXT_000591,Unique Rock,獨特礦石
 PROPCTRL_TXT_000592,Rare Rock,稀有礦石
 PROPCTRL_TXT_000593,Legendary Rock,傳奇礦石
-PROPCTRL_TXT_000594,Alchemy Desk,煉金桌
+PROPCTRL_TXT_000594,Alchemy Desk,煉金台
 PROPCTRL_TXT_000595,Hearth,壁爐
 PROPCTRL_TXT_000596,Carpentry Workspace,木工台
 PROPCTRL_TXT_000597,Smithing Workspace,鍛造台
@@ -710,7 +710,7 @@ PROPCTRL_TXT_000733,Pastel Desk,粉彩桌
 PROPCTRL_TXT_000734,Pastel Chair,粉彩椅子
 PROPCTRL_TXT_000735,Pastel Nightstand,粉彩床頭櫃
 PROPCTRL_TXT_000736,Pastel Bathtub,粉彩浴缸
-PROPCTRL_TXT_000737,[Event] Chroma Ore,[活動] 色礦
+PROPCTRL_TXT_000737,[Event] Chroma Ore,[活動] 彩耀礦石
 PROPCTRL_TXT_000738,Statue Base,雕像底座
 PROPCTRL_TXT_000739,3rd Anniversary Flaris Cake,三週年布拉里斯蛋糕
 PROPCTRL_TXT_000740,3rd Anniversary Saint Morning Cake,三週年聖音特蛋糕
