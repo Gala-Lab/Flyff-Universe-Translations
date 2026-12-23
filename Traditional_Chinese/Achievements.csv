@@ -69,8 +69,8 @@ ACHIEVEMENT_KILL_GORRUDA_NAME,Gorruda,格魯達
 ACHIEVEMENT_KILL_GLAPHAN_NAME,Glaphan,巫獸皮皮
 ACHIEVEMENT_KILL_KIMERADON_NAME,Chimeradon,變種蝙蝠俠
 ACHIEVEMENT_KILL_BEARNUCKY_NAME,Bearnerky,獨眼野熊
-ACHIEVEMENT_KILL_MUFFRIN_NAME,Muffrin,廚師麻普
-ACHIEVEMENT_KILL_POPCRANK_NAME,Popcrank,驚嚇小丑盒
+ACHIEVEMENT_KILL_MUFFRIN_NAME,Muffrin,廚子麻普
+ACHIEVEMENT_KILL_POPCRANK_NAME,Popcrank,詭異小丑
 ACHIEVEMENT_KILL_CLOCKWORKS_NAME,Clockworks,時空毀滅者
 ACHIEVEMENT_KILL_METEONYKER_NAME,Meteonyker,地炎飛龍
 ACHIEVEMENT_KILL_MEDUMET_NAME,Medumet,美杜梅
@@ -761,12 +761,12 @@ ACHIEVEMENT_JUMP_DESC,Jump a certain number of times.,跳躍達到一定次數�
 ACHIEVEMENT_JUMP_TITLE,Jump Master,凌空百鍊
 ACHIEVEMENT_PLAY_TIME_NAME,Total Play Time,總遊玩時間
 ACHIEVEMENT_PLAY_TIME_DESC,Play for a certain number of hours to earn rewards.,達到一定的遊戲時數 (小時) 即可得到獎勵。
-ACHIEVEMENT_PLAY_TIME_LVL1,Flyff Novice!,飛飛新星
-ACHIEVEMENT_PLAY_TIME_LVL2,Flyff Fan!,飛飛知音
-ACHIEVEMENT_PLAY_TIME_LVL3,Flyff Devotee!,飛飛摯友
-ACHIEVEMENT_PLAY_TIME_LVL4,Flyff Enthusiast!,飛飛狂熱
-ACHIEVEMENT_PLAY_TIME_LVL5,Flyff Addict!,飛飛入魂
-ACHIEVEMENT_PLAY_TIME_LVL6,Flyff Fanatic!,飛飛信仰
+ACHIEVEMENT_PLAY_TIME_LVL1,Flyff Novice!,飛飛新星！
+ACHIEVEMENT_PLAY_TIME_LVL2,Flyff Fan!,飛飛知音！
+ACHIEVEMENT_PLAY_TIME_LVL3,Flyff Devotee!,飛飛摯友！
+ACHIEVEMENT_PLAY_TIME_LVL4,Flyff Enthusiast!,飛飛狂熱！
+ACHIEVEMENT_PLAY_TIME_LVL5,Flyff Addict!,飛飛入魂！
+ACHIEVEMENT_PLAY_TIME_LVL6,Flyff Fanatic!,飛飛信仰！
 ACHIEVEMENT_PLAY_TIME_TITLE,Flyff Fanatic,飛飛狂人
 ACHIEVEMENT_LEVEL_NAME,Level,等級
 ACHIEVEMENT_LEVEL_DESC,Reach a certain level to earn rewards.,達到指定等級即可得到獎勵。
@@ -783,124 +783,124 @@ ACHIEVEMENT_LEVEL_LVL10,Professional Level 1,達人一階
 ACHIEVEMENT_LEVEL_LVL11,Professional Level 2,達人二階
 ACHIEVEMENT_LEVEL_LVL12,Professional Level 3,達人三階
 ACHIEVEMENT_USE_GRAYPILL_NAME,Gray Pill,灰色藥丸
-ACHIEVEMENT_USE_GRAYPILL_DESC,"Eat 30,000 Gray Pills.","吃下 30,000 顆灰色藥丸"
+ACHIEVEMENT_USE_GRAYPILL_DESC,"Eat 30,000 Gray Pills.","吃下 30,000 顆灰色藥丸。"
 ACHIEVEMENT_USE_GRAYPILL_TITLE,Placebo,似藥非藥
-ACHIEVEMENT_USE_YELLOWPILL_NAME,Yellow Pill,小黃藥丸
-ACHIEVEMENT_USE_YELLOWPILL_DESC,"Eat 30,000 Yellow Pills.","吃下 30,000 顆小黃藥丸"
+ACHIEVEMENT_USE_YELLOWPILL_NAME,Yellow Pill,黃色藥丸
+ACHIEVEMENT_USE_YELLOWPILL_DESC,"Eat 30,000 Yellow Pills.","吃下 30,000 顆黃色藥丸。"
 ACHIEVEMENT_USE_YELLOWPILL_TITLE,Hypervitaminosis,維命盈身
-ACHIEVEMENT_USE_BLUEPILL_NAME,Blue Pill,水藍藥丸
-ACHIEVEMENT_USE_BLUEPILL_DESC,"Eat 30,000 Blue Pills.","吃下 30,000 顆水藍藥丸"
+ACHIEVEMENT_USE_BLUEPILL_NAME,Blue Pill,藍色藥丸
+ACHIEVEMENT_USE_BLUEPILL_DESC,"Eat 30,000 Blue Pills.","吃下 30,000 顆藍色藥丸。"
 ACHIEVEMENT_USE_BLUEPILL_TITLE,Sleeper,一枕沉眠
-ACHIEVEMENT_USE_REDPILL_NAME,Red Pill,熱血藥丸
-ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","吃下 30,000 顆熱血藥丸"
+ACHIEVEMENT_USE_REDPILL_NAME,Red Pill,紅色藥丸
+ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","吃下 30,000 顆紅色藥丸。"
 ACHIEVEMENT_USE_REDPILL_TITLE,Bloody,血色迷途
 ACHIEVEMENT_USE_GOLDPILL_NAME,Gold Pill,金閃閃藥丸
-ACHIEVEMENT_USE_GOLDPILL_DESC,"Eat 30,000 Gold Pills.","吃下 30,000 顆金閃閃藥丸"
+ACHIEVEMENT_USE_GOLDPILL_DESC,"Eat 30,000 Gold Pills.","吃下 30,000 顆金閃閃藥丸。"
 ACHIEVEMENT_USE_GOLDPILL_TITLE,Glimmering,金芒微綻
 ACHIEVEMENT_USE_LOLLIPOP_NAME,Lollipop,棒棒糖
-ACHIEVEMENT_USE_LOLLIPOP_DESC,"Eat 200,000 Lollipops.","吃下 200,000 根棒棒糖"
+ACHIEVEMENT_USE_LOLLIPOP_DESC,"Eat 200,000 Lollipops.","吃下 200,000 根棒棒糖。"
 ACHIEVEMENT_USE_LOLLIPOP_TITLE,Sweet Tooth,嗜甜成癮
 ACHIEVEMENT_USE_CHOCOLATE_NAME,Chocolate Bar,巧克力棒
-ACHIEVEMENT_USE_CHOCOLATE_DESC,"Eat 200,000 Chocolate Bars.","吃下 200,000 塊巧克力"
+ACHIEVEMENT_USE_CHOCOLATE_DESC,"Eat 200,000 Chocolate Bars.","吃下 200,000 塊巧克力。"
 ACHIEVEMENT_USE_CHOCOLATE_TITLE,Chocoholic,可可入魂
 ACHIEVEMENT_USE_MILK_NAME,Milk,牛奶
-ACHIEVEMENT_USE_MILK_DESC,"Drink 200,000 Cartons of Milk.","喝下 200,000 瓶牛奶"
+ACHIEVEMENT_USE_MILK_DESC,"Drink 200,000 Cartons of Milk.","喝下 200,000 瓶牛奶。"
 ACHIEVEMENT_USE_MILK_TITLE,Legendairy,乳香逸聞
 ACHIEVEMENT_USE_HOTDOG_NAME,Hot Dog,熱狗
-ACHIEVEMENT_USE_HOTDOG_DESC,"Eat 200,000 Hot Dogs.","吃下 200,000 個熱狗"
+ACHIEVEMENT_USE_HOTDOG_DESC,"Eat 200,000 Hot Dogs.","吃下 200,000 個熱狗。"
 ACHIEVEMENT_USE_HOTDOG_TITLE,Top Dog,獨占鰲頭
-ACHIEVEMENT_USE_PIZZA_NAME,Pizza,可樂餅
-ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個可麗餅"
+ACHIEVEMENT_USE_PIZZA_NAME,Pizza,披薩
+ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個披薩。"
 ACHIEVEMENT_USE_PIZZA_TITLE,Cheesy,濃酪入魂
-ACHIEVEMENT_USE_KIMBAP_NAME,Kimbap,壽司捲
-ACHIEVEMENT_USE_KIMBAP_DESC,"Eat 200,000 Kimbaps.","吃下 200,000 個壽司捲"
+ACHIEVEMENT_USE_KIMBAP_NAME,Kimbap,紫菜包飯
+ACHIEVEMENT_USE_KIMBAP_DESC,"Eat 200,000 Kimbaps.","吃下 200,000 個紫菜包飯。"
 ACHIEVEMENT_USE_KIMBAP_TITLE,High Roller,一擲千金
 ACHIEVEMENT_USE_CHICKENSTICK_NAME,Chicken Stick,炸雞腿
-ACHIEVEMENT_USE_CHICKENSTICK_DESC,"Eat 200,000 Chicken Sticks.","吃下 200,000 個炸雞腿"
+ACHIEVEMENT_USE_CHICKENSTICK_DESC,"Eat 200,000 Chicken Sticks.","吃下 200,000 個炸雞腿。"
 ACHIEVEMENT_USE_CHICKENSTICK_TITLE,Spicy,辛香烈焰
 ACHIEVEMENT_USE_STARCANDY_NAME,Star Candy,碎星糖
-ACHIEVEMENT_USE_STARCANDY_DESC,"Eat 200,000 Star Candies.","吃下 200,000 顆碎星糖"
+ACHIEVEMENT_USE_STARCANDY_DESC,"Eat 200,000 Star Candies.","吃下 200,000 顆碎星糖。"
 ACHIEVEMENT_USE_STARCANDY_TITLE,Starstruck,星芒入夢
 ACHIEVEMENT_USE_MEATSKEWER_NAME,Meat Skewer,肉串
-ACHIEVEMENT_USE_MEATSKEWER_DESC,"Eat 200,000 Meat Skewers.","吃下 200,000 隻肉串"
+ACHIEVEMENT_USE_MEATSKEWER_DESC,"Eat 200,000 Meat Skewers.","吃下 200,000 串肉串。"
 ACHIEVEMENT_USE_MEATSKEWER_TITLE,Carnivore,肉香滿袖
 ACHIEVEMENT_USE_BARBECUE_NAME,Barbecue,烤乳豬
-ACHIEVEMENT_USE_BARBECUE_DESC,"Eat 200,000 Barbecues.","吃下 200,000 個烤乳豬"
+ACHIEVEMENT_USE_BARBECUE_DESC,"Eat 200,000 Barbecues.","吃下 200,000 個烤乳豬。"
 ACHIEVEMENT_USE_BARBECUE_TITLE,Grillmaster,炙火名匠
 ACHIEVEMENT_USE_SEAFOODPANCAKE_NAME,Seafood Pancake,海鮮煎餅
-ACHIEVEMENT_USE_SEAFOODPANCAKE_DESC,"Eat 200,000 Seafood Pancakes.","吃下 200,000 個海鮮煎餅"
+ACHIEVEMENT_USE_SEAFOODPANCAKE_DESC,"Eat 200,000 Seafood Pancakes.","吃下 200,000 個海鮮煎餅。"
 ACHIEVEMENT_USE_SEAFOODPANCAKE_TITLE,Surfer,踏浪逐風
 ACHIEVEMENT_USE_FISHSOUP_NAME,Fish Soup,鮮魚濃湯
-ACHIEVEMENT_USE_FISHSOUP_DESC,"Eat 200,000 Fish Soups.","吃下 200,000 碗鮮魚濃湯"
+ACHIEVEMENT_USE_FISHSOUP_DESC,"Eat 200,000 Fish Soups.","吃下 200,000 碗鮮魚濃湯。"
 ACHIEVEMENT_USE_FISHSOUP_TITLE,Catfish,魚湯暖心
 ACHIEVEMENT_USE_SAUSAGECASSEROLE_NAME,Sausage Casserole,香腸火鍋
-ACHIEVEMENT_USE_SAUSAGECASSEROLE_DESC,"Eat 200,000 Sausage Casseroles.","吃下 200,000 個香腸火鍋"
+ACHIEVEMENT_USE_SAUSAGECASSEROLE_DESC,"Eat 200,000 Sausage Casseroles.","吃下 200,000 個香腸火鍋。"
 ACHIEVEMENT_USE_SAUSAGECASSEROLE_TITLE,Sausage Connoisseur,香腸饕客
 ACHIEVEMENT_USE_FISHSTEW_NAME,Fish Stew,燉魚湯
-ACHIEVEMENT_USE_FISHSTEW_DESC,"Eat 200,000 Fish Stews.","吃下 200,000 碗燉魚湯"
+ACHIEVEMENT_USE_FISHSTEW_DESC,"Eat 200,000 Fish Stews.","吃下 200,000 碗燉魚湯。"
 ACHIEVEMENT_USE_FISHSTEW_TITLE,Stranded,孤舟漂泊
 ACHIEVEMENT_USE_STEAMEDSEAFOOD_NAME,Steamed Seafood,清蒸海鮮
-ACHIEVEMENT_USE_STEAMEDSEAFOOD_DESC,"Eat 200,000 Steamed Seafood.","吃下 200,000 份清蒸海鮮"
+ACHIEVEMENT_USE_STEAMEDSEAFOOD_DESC,"Eat 200,000 Steamed Seafood.","吃下 200,000 份清蒸海鮮。"
 ACHIEVEMENT_USE_STEAMEDSEAFOOD_TITLE,Steamy,霧氣蒸騰
 ACHIEVEMENT_USE_MEATSALAD_NAME,Meat Salad,肉沙拉
-ACHIEVEMENT_USE_MEATSALAD_DESC,"Eat 200,000 Meat Salads.","吃下 200,000 份肉沙拉"
+ACHIEVEMENT_USE_MEATSALAD_DESC,"Eat 200,000 Meat Salads.","吃下 200,000 份肉沙拉。"
 ACHIEVEMENT_USE_MEATSALAD_TITLE,Omnivore,葷素皆宜
 ACHIEVEMENT_USE_GRATIN_NAME,Gratin,焗烤
-ACHIEVEMENT_USE_GRATIN_DESC,"Eat 200,000 Gratins.","吃下 200,000 份焗烤"
+ACHIEVEMENT_USE_GRATIN_DESC,"Eat 200,000 Gratins.","吃下 200,000 份焗烤。"
 ACHIEVEMENT_USE_GRATIN_TITLE,Shattered,碎玉成塵
 ACHIEVEMENT_USE_SEAFOODPIZZA_NAME,Seafood Pizza,海鮮披薩
-ACHIEVEMENT_USE_SEAFOODPIZZA_DESC,"Eat 200,000 Seafood Pizzas.","吃下 200,000 個海鮮披薩"
+ACHIEVEMENT_USE_SEAFOODPIZZA_DESC,"Eat 200,000 Seafood Pizzas.","吃下 200,000 個海鮮披薩。"
 ACHIEVEMENT_USE_SEAFOODPIZZA_TITLE,Salty,海鹽微香
 ACHIEVEMENT_USE_ORANGEJUICE_NAME,Orange Juice,柳橙汁
-ACHIEVEMENT_USE_ORANGEJUICE_DESC,"Drink 200,000 Cups of Orange Juice.","喝下 200,000 杯柳橙汁"
+ACHIEVEMENT_USE_ORANGEJUICE_DESC,"Drink 200,000 Cups of Orange Juice.","喝下 200,000 杯柳橙汁。"
 ACHIEVEMENT_USE_ORANGEJUICE_TITLE,Juicy,鮮榨多汁
 ACHIEVEMENT_USE_STRAWBERRYSHAKE_NAME,Strawberry Shake,草莓奶昔
-ACHIEVEMENT_USE_STRAWBERRYSHAKE_DESC,"Eat 200,000 Strawberry Shakes.","吃下 200,000 杯奶昔"
+ACHIEVEMENT_USE_STRAWBERRYSHAKE_DESC,"Eat 200,000 Strawberry Shakes.","吃下 200,000 杯草莓奶昔。"
 ACHIEVEMENT_USE_STRAWBERRYSHAKE_TITLE,Sweetheart,莓好甜心
 ACHIEVEMENT_USE_PINEAPPLECONE_NAME,Pineapple Cone,鳳梨冰
-ACHIEVEMENT_USE_PINEAPPLECONE_DESC,"Eat 200,000 Pineapple Cones.","吃下 200,000 個鳳梨冰"
+ACHIEVEMENT_USE_PINEAPPLECONE_DESC,"Eat 200,000 Pineapple Cones.","吃下 200,000 個鳳梨冰。"
 ACHIEVEMENT_USE_PINEAPPLECONE_TITLE,Fresh,清風一縷
 ACHIEVEMENT_USE_BANANAJUJUBAR_NAME,Banana Jujubar,香蕉冰
-ACHIEVEMENT_USE_BANANAJUJUBAR_DESC,"Eat 200,000 Banana Jujubars.","吃下 200,000 個香蕉冰"
+ACHIEVEMENT_USE_BANANAJUJUBAR_DESC,"Eat 200,000 Banana Jujubars.","吃下 200,000 個香蕉冰。"
 ACHIEVEMENT_USE_BANANAJUJUBAR_TITLE,Appealing,魅力難擋
 ACHIEVEMENT_USE_FRUITJUICE_NAME,Fruit Juice,綜合果汁
-ACHIEVEMENT_USE_FRUITJUICE_DESC,"Drink 200,000 Fruit Juices.","喝下 200,000 杯綜合果汁"
+ACHIEVEMENT_USE_FRUITJUICE_DESC,"Drink 200,000 Fruit Juices.","喝下 200,000 杯綜合果汁。"
 ACHIEVEMENT_USE_FRUITJUICE_TITLE,Fruity,果香滿懷
 ACHIEVEMENT_USE_FRUITICEWATER_NAME,Fruit Icewater,水果刨冰
-ACHIEVEMENT_USE_FRUITICEWATER_DESC,"Eat 200,000 Fruit Icewaters.","吃下 200,000 個水果刨冰"
+ACHIEVEMENT_USE_FRUITICEWATER_DESC,"Eat 200,000 Fruit Icewaters.","吃下 200,000 個水果刨冰。"
 ACHIEVEMENT_USE_FRUITICEWATER_TITLE,Cool,清涼一夏
 ACHIEVEMENT_USE_FRUITPARFAIT_NAME,Fruit Parfait,水果聖代
-ACHIEVEMENT_USE_FRUITPARFAIT_DESC,"Eat 200,000 Fruit Parfaits.","吃下 200,000 個水果聖代"
+ACHIEVEMENT_USE_FRUITPARFAIT_DESC,"Eat 200,000 Fruit Parfaits.","吃下 200,000 個水果聖代。"
 ACHIEVEMENT_USE_FRUITPARFAIT_TITLE,Pure,澄澈無瑕
 ACHIEVEMENT_USE_FRUITSHERBET_NAME,Fruit Sherbet,水果雪酪
-ACHIEVEMENT_USE_FRUITSHERBET_DESC,"Eat 200,000 Fruit Sherbets.","吃下 200,000 個布丁"
+ACHIEVEMENT_USE_FRUITSHERBET_DESC,"Eat 200,000 Fruit Sherbets.","吃下 200,000 個水果雪酪。"
 ACHIEVEMENT_USE_FRUITSHERBET_TITLE,Icy,冰心一片
 ACHIEVEMENT_USE_ICECREAMCAKE_NAME,Icecream Cake,冰淇淋蛋糕
-ACHIEVEMENT_USE_ICECREAMCAKE_DESC,"Eat 200,000 Icecream Cakes.","吃下 200,000 個冰淇淋蛋糕"
+ACHIEVEMENT_USE_ICECREAMCAKE_DESC,"Eat 200,000 Icecream Cakes.","吃下 200,000 個冰淇淋蛋糕。"
 ACHIEVEMENT_USE_ICECREAMCAKE_TITLE,Chilled,冷若冰霜
 ACHIEVEMENT_USE_BISCUIT_NAME,Biscuit,餅乾
-ACHIEVEMENT_USE_BISCUIT_DESC,"Eat 200,000 Biscuits.","吃下 200,000 塊餅乾"
+ACHIEVEMENT_USE_BISCUIT_DESC,"Eat 200,000 Biscuits.","吃下 200,000 塊餅乾。"
 ACHIEVEMENT_USE_BISCUIT_TITLE,Baker,烘香入夢
 ACHIEVEMENT_USE_CORAL_ISLAND_CURRY_NAME,Coral Island Curry,珊瑚島咖哩
-ACHIEVEMENT_USE_CORAL_ISLAND_CURRY_DESC,"Eat 50,000 Coral Island Curries.","吃掉 50,000 顆珊瑚島咖哩。"
+ACHIEVEMENT_USE_CORAL_ISLAND_CURRY_DESC,"Eat 50,000 Coral Island Curries.","吃下 50,000 份珊瑚島咖哩。"
 ACHIEVEMENT_USE_CORAL_ISLAND_CURRY_TITLE,Saucy,俏語辛香
 ACHIEVEMENT_USE_FRUIT_PUNCH_NAME,Fruit Punch,水果潘趣酒
-ACHIEVEMENT_USE_FRUIT_PUNCH_DESC,"Eat 200,000 Fruit Punch.","吃 200,000 杯水果潘趣酒"
+ACHIEVEMENT_USE_FRUIT_PUNCH_DESC,"Eat 200,000 Fruit Punch.","喝下 200,000 杯水果潘趣酒。"
 ACHIEVEMENT_USE_FRUIT_PUNCH_TITLE,Punta Cana,熱帶綺夢
 ACHIEVEMENT_USE_TUNASUSHI_NAME,Tuna Sushi,鮪魚壽司
-ACHIEVEMENT_USE_TUNASUSHI_DESC,"Eat 200,000 Tuna Sushi.","食用 200,000 個鮪魚壽司。"
+ACHIEVEMENT_USE_TUNASUSHI_DESC,"Eat 200,000 Tuna Sushi.","吃下 200,000 個鮪魚壽司。"
 ACHIEVEMENT_USE_TUNASUSHI_TITLE,Soy Sauce,醬油過客
 ACHIEVEMENT_STAT_STRENGTH_NAME,Strength,力量
-ACHIEVEMENT_STAT_STRENGTH_DESC,Get 253 BASE STR.,基礎力量達到 253
+ACHIEVEMENT_STAT_STRENGTH_DESC,Get 253 BASE STR.,基礎力量達到 253。
 ACHIEVEMENT_STAT_STRENGTH_TITLE,Mighty,力拔山河
 ACHIEVEMENT_STAT_STAMINA_NAME,Stamina,體力
-ACHIEVEMENT_STAT_STAMINA_DESC,Get 253 BASE STA.,基礎體力達到 253
+ACHIEVEMENT_STAT_STAMINA_DESC,Get 253 BASE STA.,基礎體力達到 253。
 ACHIEVEMENT_STAT_STAMINA_TITLE,Immortal,不朽之軀
 ACHIEVEMENT_STAT_DEXTERITY_NAME,Dexterity,敏捷
-ACHIEVEMENT_STAT_DEXTERITY_DESC,Get 253 BASE DEX.,基礎敏捷達到 253
+ACHIEVEMENT_STAT_DEXTERITY_DESC,Get 253 BASE DEX.,基礎敏捷達到 253。
 ACHIEVEMENT_STAT_DEXTERITY_TITLE,Nimble,身輕如燕
 ACHIEVEMENT_STAT_INTELLIGENCE_NAME,Intelligence,智力
-ACHIEVEMENT_STAT_INTELLIGENCE_DESC,Get 253 BASE INT.,基礎智力達到 253
+ACHIEVEMENT_STAT_INTELLIGENCE_DESC,Get 253 BASE INT.,基礎智力達到 253。
 ACHIEVEMENT_STAT_INTELLIGENCE_TITLE,Sage,睿智賢者
 ACHIEVEMENT_DAILY_PLAY_TIME_NAME,Daily Playtime,每日上線時間
 ACHIEVEMENT_DAILY_PLAY_TIME_DESC,"Unlock rewards at 10, 20, 30, and 40 minutes of playtime. Resets daily at midnight.",線上時間長達 10 分鐘、20 分鐘、30 分鐘和 40 分鐘時，即可解鎖獎勵，每日午夜重置。
@@ -954,8 +954,8 @@ ACHIEVEMENT_ALPHA_TESTER_TITLE,Alpha Tester,啟世先行
 ACHIEVEMENT_BETA_TESTER_NAME,Beta Tester Reward,Beta 測試者獎勵
 ACHIEVEMENT_BETA_TESTER_DESC,A unique reward for players who reached level 40 in Flyff Project M!,Flyff Project M 中達到 40 級的玩家將獲得一份獨特的獎勵！
 ACHIEVEMENT_BETA_TESTER_TITLE,Beta Tester,試煉先鋒
-ACHIEVEMENT_HATCHING_EGG_NAME,Egg Hatcher,孵化器
-ACHIEVEMENT_HATCHING_EGG_DESC,Hatch 100 eggs.,孵化 100 個蛋
+ACHIEVEMENT_HATCHING_EGG_NAME,Egg Hatcher,孵蛋者
+ACHIEVEMENT_HATCHING_EGG_DESC,Hatch 100 eggs.,孵化 100 個蛋。
 ACHIEVEMENT_HATCHING_EGG_TITLE,Master Hatcher,破殼名匠
 ACHIEVEMENT_FLYFFIPEDIA_NAME,Flyffipedia Creator,飛飛百科創作者
 ACHIEVEMENT_FLYFFIPEDIA_DESC,A unique reward for the player who created Flyffipedia. Thanks Swaight!,這是對建立 Flyffipedia 的玩家的專屬獎勵。謝謝 Swaight！
@@ -1015,17 +1015,17 @@ ACHIEVEMENT_RAINBOWRACE_WINS_NAME,Rainbow Race Champion,彩虹競賽冠軍
 ACHIEVEMENT_RAINBOWRACE_WINS_DESC,Unique rewards based on the number of Rainbow Race wins!,根據彩虹競賽的獲勝次數獲得獨特的獎勵！
 ACHIEVEMENT_RAINBOWRACE_WINS_TITLE,Rainbow God,彩虹之神
 ACHIEVEMENT_MASTER110_TITLE,Master,登峰造極
-ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用 fCoin 賺取額外的出席獎勵。
+ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用額外遊玩時間券 (可使用 fCoins 購買)，即可在達到每個每日遊玩時間里程碑時解鎖額外獎勵。
 ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_NAME,Bonus Login Rewards,額外登入獎勵
-ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_DESC,"Use a Bonus Login Coupon (purchasable with fCoins) to unlock bonus rewards for each day you log in. After completion, you can use another coupon to start over.",使用登入優惠券 (可使用 fCoins 購買) 即可解鎖每日登入獎勵。獎勵完成後，你可以使用另一張優惠券重新開始。
-ACHIEVEMENT_FWC_2024_BEGINNER_NAME,2024 FWC Beginner,2024 年 FWC 初賽者
-ACHIEVEMENT_FWC_2024_COMBATANT_NAME,2024 FWC Combatant,2024 年 FWC 戰鬥者
+ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_DESC,"Use a Bonus Login Coupon (purchasable with fCoins) to unlock bonus rewards for each day you log in. After completion, you can use another coupon to start over.",使用額外登入券 (可使用 fCoins 購買)，即可在每天登入時解鎖額外獎勵。獎勵完成後，你可以使用另一張額外登入券重新開始。
+ACHIEVEMENT_FWC_2024_BEGINNER_NAME,2024 FWC Beginner,2024 FWC 初學者
+ACHIEVEMENT_FWC_2024_COMBATANT_NAME,2024 FWC Combatant,2024 FWC 戰鬥者
 ACHIEVEMENT_FWC_2024_COMBATANT_DESC,Reach level 60 in the 2024 Flyff World Championship.,在 2024 年 Flyff 世界錦標賽中達到 60 級。
 ACHIEVEMENT_FWC_2024_VANQUISHER_NAME,2024 FWC Vanquisher,2024 FWC 征服者
 ACHIEVEMENT_FWC_2024_VANQUISHER_DESC,Reach level 100 in the 2024 Flyff World Championship.,在 2024 年 Flyff 世界錦標賽中達到 100 級。
-ACHIEVEMENT_FWC_2024_MASTER_NAME,2024 FWC Master,2024 年 FWC 大師
+ACHIEVEMENT_FWC_2024_MASTER_NAME,2024 FWC Master,2024 FWC 大師
 ACHIEVEMENT_FWC_2024_MASTER_DESC,Reach level 160 in the 2024 Flyff World Championship.,在 2024 年 Flyff 世界錦標賽中達到 160 級。
-ACHIEVEMENT_FWC_2024_EMPEROR_NAME,2024 FWC Emperor,2024 年 FWC 皇帝
+ACHIEVEMENT_FWC_2024_EMPEROR_NAME,2024 FWC Emperor,2024 FWC 皇帝
 ACHIEVEMENT_FWC_2024_EMPEROR_DESC,Complete all Gear Exchanges in the 2024 Flyff World Championship.,完成 2024 年 Flyff 世界錦標賽的所有裝備交換。
 ACHIEVEMENT_COUPLE_FORM_01_NAME,Couple 1,情侶 1
 ACHIEVEMENT_COUPLE_FORM_01_TITLE,Solo Escape,孤影成雙
@@ -1033,14 +1033,14 @@ ACHIEVEMENT_COUPLE_FORM_02_NAME,Couple 10,情侶 10
 ACHIEVEMENT_COUPLE_FORM_02_TITLE,Experienced,情路熟稔
 ACHIEVEMENT_COUPLE_FORM_03_NAME,Couple 100,情侶 100
 ACHIEVEMENT_COUPLE_FORM_03_TITLE,Casanova,風流情聖
-ACHIEVEMENT_COUPLE_FORM_DESC,Find a partner and form a couple.,尋找情侶並結成情侶。
+ACHIEVEMENT_COUPLE_FORM_DESC,Find a partner and form a couple.,尋找對象並結成情侶。
 ACHIEVEMENT_COUPLE_LEVEL_01_NAME,Couple Level 5,情侶等級 5
 ACHIEVEMENT_COUPLE_LEVEL_01_TITLE,Getting to Know,初見傾心
 ACHIEVEMENT_COUPLE_LEVEL_02_NAME,Couple Level 10,情侶等級 10
 ACHIEVEMENT_COUPLE_LEVEL_02_TITLE,Close Acquaintances,相知相惜
 ACHIEVEMENT_COUPLE_LEVEL_03_NAME,Couple Level 15,情侶等級 15
 ACHIEVEMENT_COUPLE_LEVEL_03_TITLE,Destined Couple,天作之合
-ACHIEVEMENT_COUPLE_LEVEL_DESC,Raise your couple's level.,提高你們情侶的等級
+ACHIEVEMENT_COUPLE_LEVEL_DESC,Raise your couple's level.,提高你們情侶的等級。
 ACHIEVEMENT_COUPLE_DURATION_01_NAME,Couple Duration 100,情侶維持 100 天
 ACHIEVEMENT_COUPLE_DURATION_01_TITLE,100 Days of Love,百日相依
 ACHIEVEMENT_COUPLE_DURATION_02_NAME,Couple Duration 200,情侶維持 200 天
@@ -1061,19 +1061,19 @@ ACHIEVEMENT_COUPLE_MOTION_DESC,Use couple emotes.,使用情侶動作。
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_NAME,Great Success!,大獲成功！
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE01,Bonus Obtained,福至心靈
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE02,Bonus-full,滿載而歸
-ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,為生活技能取得巨大成功。
+ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,使用生活技能時達成大成功。
 ACHIEVEMENT_LIFE_MASTERY_POINTS_NAME,Earn mastery points.,爭取獲得精通點數。
 ACHIEVEMENT_LIFE_MASTERY_TITLE01,Lifestyle Beginner,初涉生活
 ACHIEVEMENT_LIFE_MASTERY_TITLE02,Lifestyle Newbie,生活小成
 ACHIEVEMENT_LIFE_MASTERY_TITLE03,Lifestyle Expert,生活名家
 ACHIEVEMENT_LIFE_MASTERY_TITLE04,Lifestyle Guru,生活宗師
-ACHIEVEMENT_LIFE_MASTERY_POINTS_DESC,Raise your Lifestyle mastery.,提升你的生活風格掌控力。
-ACHIEVEMENT_HERB_GATHERING_POINTS_NAME,Master of Herb Gathering,草藥採集大師
+ACHIEVEMENT_LIFE_MASTERY_POINTS_DESC,Raise your Lifestyle mastery.,提升你的生活技能熟練度。
+ACHIEVEMENT_HERB_GATHERING_POINTS_NAME,Master of Herb Gathering,採藥大師
 ACHIEVEMENT_HERB_GATHERING_TITLE01,Newbie Gatherer,採芳新手
 ACHIEVEMENT_HERB_GATHERING_TITLE02,Gatherer,採芳人
 ACHIEVEMENT_HERB_GATHERING_TITLE03,Expert Gatherer,採芳名手
 ACHIEVEMENT_HERB_GATHERING_TITLE04,Master Gatherer,採芳宗師
-ACHIEVEMENT_HERB_GATHERING_POINTS_DESC,Raise your Herb Gathering mastery.,提升你的草藥採集熟練度。
+ACHIEVEMENT_HERB_GATHERING_POINTS_DESC,Raise your Herb Gathering mastery.,提升你的採藥熟練度。
 ACHIEVEMENT_WOOD_CUTTING_POINTS_NAME,Master of Woodcutting,伐木大師
 ACHIEVEMENT_WOOD_CUTTING_TITLE01,Newbie Lumberjack,入林新手
 ACHIEVEMENT_WOOD_CUTTING_TITLE02,Lumberjack,斧影伐木
@@ -1085,25 +1085,25 @@ ACHIEVEMENT_MINING_TITLE01,Newbie Miner,探礦新手
 ACHIEVEMENT_MINING_TITLE02,Miner,鑿石尋金
 ACHIEVEMENT_MINING_TITLE03,Expert Miner,採礦名手
 ACHIEVEMENT_MINING_TITLE04,Master Miner,採礦宗師
-ACHIEVEMENT_MINING_POINTS_DESC,Raise your Mining mastery.,提升你的採礦熟練度
+ACHIEVEMENT_MINING_POINTS_DESC,Raise your Mining mastery.,提升你的採礦熟練度。
 ACHIEVEMENT_FISHING_POINTS_NAME,Master of Fishing,釣魚大師
 ACHIEVEMENT_FISHING_TITLE01,Newbie Fisher,初試垂綸
 ACHIEVEMENT_FISHING_TITLE02,Fisher,垂釣客
 ACHIEVEMENT_FISHING_TITLE03,Expert Fisher,垂釣名手
 ACHIEVEMENT_FISHING_TITLE04,Master Fisher,垂釣宗師
-ACHIEVEMENT_FISHING_POINTS_DESC,Raise your Fishing mastery.,提升你的釣魚熟練度
+ACHIEVEMENT_FISHING_POINTS_DESC,Raise your Fishing mastery.,提升你的釣魚熟練度。
 ACHIEVEMENT_COOKING_POINTS_NAME,Master of Cooking,烹飪大師
 ACHIEVEMENT_COOKING_TITLE01,Newbie Cook,初掌煙火
 ACHIEVEMENT_COOKING_TITLE02,Cook,料理匠
 ACHIEVEMENT_COOKING_TITLE03,Expert Cook,料理名手
 ACHIEVEMENT_COOKING_TITLE04,Master Cook,料理宗師
-ACHIEVEMENT_COOKING_POINTS_DESC,Raise your Cooking mastery.,提升你的烹飪熟練度
+ACHIEVEMENT_COOKING_POINTS_DESC,Raise your Cooking mastery.,提升你的烹飪熟練度。
 ACHIEVEMENT_ALCHEMY_POINTS_NAME,Master of Alchemy,煉金術大師
 ACHIEVEMENT_ALCHEMY_TITLE01,Newbie Alchemist,初窺煉金
 ACHIEVEMENT_ALCHEMY_TITLE02,Alchemist,瓶中玄術
 ACHIEVEMENT_ALCHEMY_TITLE03,Expert Alchemist,煉金名手
 ACHIEVEMENT_ALCHEMY_TITLE04,Master Alchemist,煉金宗師
-ACHIEVEMENT_ALCHEMY_POINTS_DESC,Raise your Alchemy mastery.,提升你的煉金術熟練度
+ACHIEVEMENT_ALCHEMY_POINTS_DESC,Raise your Alchemy mastery.,提升你的煉金術熟練度。
 ACHIEVEMENT_CARPENTRY_POINTS_NAME,Master of Carpentry,木工大師
 ACHIEVEMENT_CARPENTRY_TITLE01,Newbie Carpenter,初習木藝
 ACHIEVEMENT_CARPENTRY_TITLE02,Carpenter,巧木成器
@@ -1115,24 +1115,24 @@ ACHIEVEMENT_SMITHING_TITLE01,Newbie Smith,初鍛火星
 ACHIEVEMENT_SMITHING_TITLE02,Smith,鍛鐵匠
 ACHIEVEMENT_SMITHING_TITLE03,Expert Smith,鍛造名手
 ACHIEVEMENT_SMITHING_TITLE04,Master Smith,鍛造宗師
-ACHIEVEMENT_SMITHING_POINTS_DESC,Raise your Smithing mastery.,提升你的鍛造熟練度
-ACHIEVEMENT_FWCPVP2WINNER_NAME,2024 FWC Arena Champion,2024 年 FWC 競技場冠軍
+ACHIEVEMENT_SMITHING_POINTS_DESC,Raise your Smithing mastery.,提升你的鍛造熟練度。
+ACHIEVEMENT_FWCPVP2WINNER_NAME,2024 FWC Arena Champion,2024 FWC 競技場冠軍
 ACHIEVEMENT_FWCPVP2WINNER_DESC,Win the 2024 Flyff World Championship PvP Competition.,贏得 2024 年 Flyff 世界錦標賽 PvP 比賽。
-ACHIEVEMENT_FWCPVP2SECOND_NAME,2024 FWC Arena 2nd,2024 年 FWC 競技場第二名
+ACHIEVEMENT_FWCPVP2SECOND_NAME,2024 FWC Arena 2nd,2024 FWC 競技場第二名
 ACHIEVEMENT_FWCPVP2SECOND_DESC,Get second place in the 2024 Flyff World Championship PvP Competition.,在 2024 年 Flyff 世界錦標賽 PvP 比賽中獲得第二名。
-ACHIEVEMENT_FWCPVP2THIRD_NAME,2024 FWC Arena 3rd,2024 年 FWC 競技場第三名
+ACHIEVEMENT_FWCPVP2THIRD_NAME,2024 FWC Arena 3rd,2024 FWC 競技場第三名
 ACHIEVEMENT_FWCPVP2THIRD_DESC,Get third place in the 2024 Flyff World Championship PvP Competition.,在 2024 年 Flyff 世界錦標賽 PvP 比賽中獲得第三名。
-ACHIEVEMENT_FWCPVP2FINALIST_NAME,2024 FWC Arena Finalist,2024 年 FWC 競技場決賽入圍者
-ACHIEVEMENT_FWCPVP2FINALIST_DESC,Participate in the 2024 Flyff World Championship PvP Finals.,參加 Flyff 世界錦標賽 2024 PvP 總決賽。
+ACHIEVEMENT_FWCPVP2FINALIST_NAME,2024 FWC Arena Finalist,2024 FWC 競技場決賽選手
+ACHIEVEMENT_FWCPVP2FINALIST_DESC,Participate in the 2024 Flyff World Championship PvP Finals.,參與 2024 年 Flyff 世界錦標賽 PvP 決賽。
 ACHIEVEMENT_MASTER125_NAME,Hero 125 - 140,英雄 125 - 140
 ACHIEVEMENT_MASTER125_DESC,Complete the second Hero Quest.,完成第二個英雄任務。
 ACHIEVEMENT_MASTER140_NAME,Hero 140 - 160,英雄 140 - 160
 ACHIEVEMENT_MASTER140_DESC,Complete the third Hero Quest.,完成第三個英雄任務。
-ACHIEVEMENT_CHRISTMAS_ATTENDANCE_NAME,Christmas Gift for all Flyffers,送給所有飛行者的聖誕禮物
+ACHIEVEMENT_CHRISTMAS_ATTENDANCE_NAME,Christmas Gift for all Flyffers,送給所有 Flyffer 的聖誕禮物
 ACHIEVEMENT_CHRISTMAS_ATTENDANCE_DESC,Log in each day for 30 minutes to receive rewards!,每天登入 30 分鐘即可獲得獎勵！
 ACHIEVEMENT_CHRISTMAS_INVASION,Christmas Invasion,聖誕節入侵
 ACHIEVEMENT_ATTENDANCE_NAME,Playtime Event,遊戲時間活動
-ACHIEVEMENT_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵
+ACHIEVEMENT_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵！
 ACHIEVEMENT_ATTENDANCE_LVL1,Day 1,第一天
 ACHIEVEMENT_ATTENDANCE_LVL2,Day 2,第二天
 ACHIEVEMENT_ATTENDANCE_LVL3,Day 3,第三天
@@ -1230,58 +1230,58 @@ ACHIEVEMENT_EASTER_EGG_5,Gather 5 Easter Eggs,收集 5 個復活節彩蛋
 ACHIEVEMENT_EASTER_EGG_10,Gather 10 Easter Eggs,收集 10 個復活節彩蛋
 ACHIEVEMENT_EASTER_EGG_15,Gather 15 Easter Eggs,收集 15 個復活節彩蛋
 ACHIEVEMENT_EASTER_EGG_20,Gather 20 Easter Eggs,收集 20 個復活節彩蛋
-ACHIEVEMENT_3RD_ANNIV_ATTENDANCE,3rd Anniversary Daily Login,三週年紀念出席
+ACHIEVEMENT_3RD_ANNIV_ATTENDANCE,3rd Anniversary Daily Login,三週年每日登入
 ACHIEVEMENT_FWC_2025_BEGINNER_NAME,2025 FWC Beginner,2025 FWC 初學者
 ACHIEVEMENT_FWC_2025_BRAWLER_NAME,2025 FWC Brawler,2025 FWC 鬥士
 ACHIEVEMENT_FWC_2025_WARRIOR_NAME,2025 FWC Warrior,2025 FWC 戰士
 ACHIEVEMENT_FWC_2025_SAVIOR_NAME,2025 FWC Savior,2025 FWC 救星
 ACHIEVEMENT_FWC_2025_SAVIOR_DESC,Reach level 140 in the 2025 Flyff World Championship.,在 2025 Flyff 世界錦標賽中達到 140 級。
-ACHIEVEMENT_FWC_2025_OVERLORD_NAME,2025 FWC Overlord,2025 年 FWC 霸主
+ACHIEVEMENT_FWC_2025_OVERLORD_NAME,2025 FWC Overlord,2025 FWC 霸主
 ACHIEVEMENT_FWC_2025_OVERLORD_DESC,Reach level 150 in the 2025 Flyff World Championship.,在 2025 Flyff 世界錦標賽中達到 150 級。
 ACHIEVEMENT_FWC_2025_MASTER_NAME,2025 FWC Master,2025 FWC 大師
-ACHIEVEMENT_FWC_2025_DAILY_PLAY_DESC,Use an FWC Bonus Playtime Coupon to earn rewards.\nYou can obtain the item from the 2025 FWC Championship Pass free rewards!,使用 FWC 額外遊玩時間券以獲得獎勵。\n你可以從 2025 FWC 冠軍通行證的免費獎勵中取得該道具！
-ACHIEVEMENT_FWC_2025_PVE_1ST_NAME,2025 FWC Colosseum Champion,2025 FWC 鬥技場冠軍
-ACHIEVEMENT_FWC_2025_PVE_1ST_DESC,Win the 2025 Flyff World Championship PvE Competition.,贏得 2025 Flyff 世界錦標賽 PvE 競賽。
-ACHIEVEMENT_FWC_2025_PVE_2ND_NAME,2025 FWC Colosseum 2nd,2025 FWC 鬥技場亞軍
-ACHIEVEMENT_FWC_2025_PVE_2ND_DESC,Get second place in the 2025 Flyff World Championship PvE Competition.,在 2025 Flyff 世界錦標賽 PvE 競賽中獲得第二名。
-ACHIEVEMENT_FWC_2025_PVE_3RD_NAME,2025 FWC Colosseum 3rd,2025 FWC 鬥技場季軍
-ACHIEVEMENT_FWC_2025_PVE_3RD_DESC,Get third place in the 2025 Flyff World Championship PvE Competition.,在 2025 Flyff 世界錦標賽 PvE 競賽中獲得第三名。
-ACHIEVEMENT_FWC_2025_PVE_PARTICIPANT_NAME,2025 FWC Colosseum Participant,2025 FWC 鬥技場參賽者
-ACHIEVEMENT_FWC_2025_PVE_PARTICIPANT_DESC,Participate in the 2025 Flyff World Championship PvE Competition.,參與 2025 Flyff 世界錦標賽 PvE 競賽。
+ACHIEVEMENT_FWC_2025_DAILY_PLAY_DESC,Use an FWC Bonus Playtime Coupon to earn rewards.\nYou can obtain the item from the 2025 FWC Championship Pass free rewards!,使用 FWC 額外遊玩時間券以獲得獎勵。\n你可以從 2025 FWC 冠軍通行證的免費獎勵中取得該物品！
+ACHIEVEMENT_FWC_2025_PVE_1ST_NAME,2025 FWC Colosseum Champion,2025 FWC 鬥獸場冠軍
+ACHIEVEMENT_FWC_2025_PVE_1ST_DESC,Win the 2025 Flyff World Championship PvE Competition.,贏得 2025 Flyff 世界錦標賽 PvE 比賽。
+ACHIEVEMENT_FWC_2025_PVE_2ND_NAME,2025 FWC Colosseum 2nd,2025 FWC 鬥獸場亞軍
+ACHIEVEMENT_FWC_2025_PVE_2ND_DESC,Get second place in the 2025 Flyff World Championship PvE Competition.,在 2025 Flyff 世界錦標賽 PvE 比賽中獲得第二名。
+ACHIEVEMENT_FWC_2025_PVE_3RD_NAME,2025 FWC Colosseum 3rd,2025 FWC 鬥獸場季軍
+ACHIEVEMENT_FWC_2025_PVE_3RD_DESC,Get third place in the 2025 Flyff World Championship PvE Competition.,在 2025 Flyff 世界錦標賽 PvE 比賽中獲得第三名。
+ACHIEVEMENT_FWC_2025_PVE_PARTICIPANT_NAME,2025 FWC Colosseum Participant,2025 FWC 鬥獸場參賽者
+ACHIEVEMENT_FWC_2025_PVE_PARTICIPANT_DESC,Participate in the 2025 Flyff World Championship PvE Competition.,參與 2025 Flyff 世界錦標賽 PvE 比賽。
 ACHIEVEMENT_FWC_2025_PVP_1ST_NAME,2025 FWC Arena Champion,2025 FWC 競技場冠軍
-ACHIEVEMENT_FWC_2025_PVP_1ST_DESC,Win the 2025 Flyff World Championship PvP Competition.,贏得 2025 Flyff 世界錦標賽 PvP 競賽。
+ACHIEVEMENT_FWC_2025_PVP_1ST_DESC,Win the 2025 Flyff World Championship PvP Competition.,贏得 2025 Flyff 世界錦標賽 PvP 比賽。
 ACHIEVEMENT_FWC_2025_PVP_2ND_NAME,2025 FWC Arena 2nd,2025 FWC 競技場亞軍
-ACHIEVEMENT_FWC_2025_PVP_2ND_DESC,Get second place in the 2025 Flyff World Championship PvP Competition.,在 2025 Flyff 世界錦標賽 PvP 競賽中獲得第二名。
+ACHIEVEMENT_FWC_2025_PVP_2ND_DESC,Get second place in the 2025 Flyff World Championship PvP Competition.,在 2025 Flyff 世界錦標賽 PvP 比賽中獲得第二名。
 ACHIEVEMENT_FWC_2025_PVP_3RD_NAME,2025 FWC Arena 3rd,2025 FWC 競技場季軍
-ACHIEVEMENT_FWC_2025_PVP_3RD_DESC,Get third place in the 2025 Flyff World Championship PvP Competition.,在 2025 Flyff 世界錦標賽 PvP 競賽中獲得第三名。
+ACHIEVEMENT_FWC_2025_PVP_3RD_DESC,Get third place in the 2025 Flyff World Championship PvP Competition.,在 2025 Flyff 世界錦標賽 PvP 比賽中獲得第三名。
 ACHIEVEMENT_FWC_2025_PVP_FINALIST_NAME,2025 FWC Arena Finalist,2025 FWC 競技場決賽選手
 ACHIEVEMENT_FWC_2025_PVP_FINALIST_DESC,Participate in the 2025 Flyff World Championship PvP Finals.,參與 2025 Flyff 世界錦標賽 PvP 決賽。
 ACHIEVEMENT_FWC_2025_PVP_PARTICIPANT_NAME,2025 FWC Arena Participant,2025 FWC 競技場參賽者
 ACHIEVEMENT_FWC_2025_PVP_PARTICIPANT_DESC,Participate in the 2025 Flyff World Championship PvP Qualifications.,參與 2025 Flyff 世界錦標賽 PvP 資格賽。
 ACHIEVEMENT_FWC_2025_HIGHROLLER_NAME,2025 FWC High Roller,2025 FWC 豪擲千金
-ACHIEVEMENT_FWC_2025_HIGHROLLER_DESC,An honorable title awarded to the player who earned the most Champion Coins across all servers.,頒發給全伺服器中獲得最多冠軍幣玩家的榮譽稱號。
+ACHIEVEMENT_FWC_2025_HIGHROLLER_DESC,An honorable title awarded to the player who earned the most Champion Coins across all servers.,頒發給全伺服器中獲得最多冠軍硬幣玩家的榮譽稱號。
 ACHIEVEMENT_FWC_2025_LUCKYSTREAK_NAME,2025 FWC Lucky Streak,2025 FWC 好運連連
-ACHIEVEMENT_FWC_2025_LUCKYSTREAK_DESC,An honorable title awarded to the player who almost earned the most Champion Coins across all servers.,頒發給全伺服器中差一點就獲得最多冠軍幣玩家的榮譽稱號。
+ACHIEVEMENT_FWC_2025_LUCKYSTREAK_DESC,An honorable title awarded to the player who almost earned the most Champion Coins across all servers.,頒發給全伺服器中差一點就獲得最多冠軍硬幣玩家的榮譽稱號。
 ACHIEVEMENT_FWC_2025_WHALE_NAME,2025 FWC Whale,2025 FWC 大課長
-ACHIEVEMENT_FWC_2025_WHALE_DESC,Awarded to the player who earned the most Champion Coins within their own server.,頒發給所在伺服器中獲得最多冠軍幣的玩家。
+ACHIEVEMENT_FWC_2025_WHALE_DESC,Awarded to the player who earned the most Champion Coins within their own server.,頒發給所在伺服器中獲得最多冠軍硬幣的玩家。
 ACHIEVEMENT_FWC_2025_THEUNLUCKY_NAME,2025 FWC The Unlucky,2025 FWC 倒楣透頂
-ACHIEVEMENT_FWC_2025_THEUNLUCKY_DESC,Awarded to the player who spent many FWC Coins but earned the fewest Champion Coins within their own server.,頒發給在所在伺服器中花費許多 FWC 硬幣卻獲得最少冠軍幣的玩家。
+ACHIEVEMENT_FWC_2025_THEUNLUCKY_DESC,Awarded to the player who spent many FWC Coins but earned the fewest Champion Coins within their own server.,頒發給在所在伺服器中花費許多 FWC 紀念幣卻獲得最少冠軍硬幣的玩家。
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_NAME,2025 FWC Partner Streamer,2025 FWC 合作實況主
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_ESC,Awarded to partner streamers during the 2025 Flyff World Championship.,頒發給 2025 Flyff 世界錦標賽期間的合作實況主。
-ACHIEVEMENT_UPGRADE_1,Upgrade +1,強化 +1
-ACHIEVEMENT_UPGRADE_2,Upgrade +2,強化 +2
-ACHIEVEMENT_UPGRADE_3,Upgrade +3,強化 +3
-ACHIEVEMENT_UPGRADE_4,Upgrade +4,強化 +4
-ACHIEVEMENT_UPGRADE_5,Upgrade +5,強化 +5
-ACHIEVEMENT_UPGRADE_6,Upgrade +6,強化 +6
-ACHIEVEMENT_UPGRADE_7,Upgrade +7,強化 +7
-ACHIEVEMENT_UPGRADE_8,Upgrade +8,強化 +8
-ACHIEVEMENT_UPGRADE_9,Upgrade +9,強化 +9
-ACHIEVEMENT_UPGRADE_10,Upgrade +10,強化 +10
+ACHIEVEMENT_UPGRADE_1,Upgrade +1,精煉 +1
+ACHIEVEMENT_UPGRADE_2,Upgrade +2,精煉 +2
+ACHIEVEMENT_UPGRADE_3,Upgrade +3,精煉 +3
+ACHIEVEMENT_UPGRADE_4,Upgrade +4,精煉 +4
+ACHIEVEMENT_UPGRADE_5,Upgrade +5,精煉 +5
+ACHIEVEMENT_UPGRADE_6,Upgrade +6,精煉 +6
+ACHIEVEMENT_UPGRADE_7,Upgrade +7,精煉 +7
+ACHIEVEMENT_UPGRADE_8,Upgrade +8,精煉 +8
+ACHIEVEMENT_UPGRADE_9,Upgrade +9,精煉 +9
+ACHIEVEMENT_UPGRADE_10,Upgrade +10,精煉 +10
 ACHIEVEMENT_MASTER160_NAME,Hero 160 - 180,英雄 160 - 180
 ACHIEVEMENT_MASTER160_DESC,Complete the fourth Hero Quest.,完成第四個英雄任務。
-ACHIEVEMENT_15UPDATE_ATTENDANCE_NAME,1.5 Update Playtime Event,1.5 版本遊玩活動
-ACHIEVEMENT_15UPDATE_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵
+ACHIEVEMENT_15UPDATE_ATTENDANCE_NAME,1.5 Update Playtime Event,1.5 更新遊戲時間活動
+ACHIEVEMENT_15UPDATE_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵！
 ACHIEVEMENT_15UPDATE_INTOTHEEILLUN_NAME,Into the Eillun,前進艾爾倫村
 ACHIEVEMENT_15UPDATE_INTOTHEEILLUN_DESC,Complete the main quests to earn rewards during the event!,完成主線任務，在活動期間獲得獎勵！
 ACHIEVEMENT_15UPDATE_WORKERSOFTHEKAILLUN_NAME,Workers of the Kaillun,凱倫的勞動者
@@ -1310,15 +1310,15 @@ ACHIEVEMENT_FWC_2026_BRAWLER_NAME,2026 FWC Brawler,2026 FWC 鬥士
 ACHIEVEMENT_FWC_2026_BRAWLER_DESC,Reach level 60 in the 2026 Flyff World Championship.,在 2026 年的 Flyff 世界錦標賽中達到 60 級。
 ACHIEVEMENT_FWC_2026_WARRIOR_NAME,2026 FWC Warrior,2026 FWC 戰士
 ACHIEVEMENT_FWC_2026_WARRIOR_DESC,Reach level 140 in the 2026 Flyff World Championship.,在 2026 年的 Flyff 世界錦標賽中達到 140 級。
-ACHIEVEMENT_FWC_2026_SAVIOR_NAME,2026 FWC Savior,2026 FWC 救世主
+ACHIEVEMENT_FWC_2026_SAVIOR_NAME,2026 FWC Savior,2026 FWC 救星
 ACHIEVEMENT_FWC_2026_SAVIOR_DESC,Reach level 150 in the 2026 Flyff World Championship.,在 2026 年的 Flyff 世界錦標賽中達到 150 級。
-ACHIEVEMENT_FWC_2026_OVERLORD_NAME,2026 FWC Overlord,2026 FWC 統治者
+ACHIEVEMENT_FWC_2026_OVERLORD_NAME,2026 FWC Overlord,2026 FWC 霸主
 ACHIEVEMENT_FWC_2026_OVERLORD_DESC,Reach level 165 in the 2026 Flyff World Championship.,在 2026 年的 Flyff 世界錦標賽中達到 165 級。
 ACHIEVEMENT_FWC_2026_MASTER_NAME,2026 FWC Master,2026 FWC 大師
-ACHIEVEMENT_FWC_2026_MASTER_DESC,Complete all Gear Exchanges in the 2026 Flyff World ,在 2026 年的 Flyff 世界錦標賽中完成所有裝備交換。
+ACHIEVEMENT_FWC_2026_MASTER_DESC,Complete all Gear Exchanges in the 2026 Flyff World ,在 2026 年的 Flyff 世界錦標賽中完成所有裝備交換
 ACHIEVEMENT_4TH_ANNIV_ATTENDANCE,4th Anniversary Daily Login,四週年每日登入
 ACHIEVEMENT_FWC_2026_GUILDPRIDE_NAME,2026 FWC Guild Pride,2026 FWC 公會榮耀
-ACHIEVEMENT_FWC_2026_GUILDPRIDE_DESC,Special title to commemorate the participation of 2026 FWC Guild Spotlight Video Showcase,參與 2026 FWC 公會焦點影片展示活動的紀念稱號。
+ACHIEVEMENT_FWC_2026_GUILDPRIDE_DESC,Special title to commemorate the participation of 2026 FWC Guild Spotlight Video Showcase,參與 2026 FWC 公會焦點影片展示活動的紀念稱號
 ACHIEVEMENT_KILL_DREAMFLAME01_NAME,Blossom,花精
 ACHIEVEMENT_KILL_DREAMFLAME01_TITLE,Leafbane,葉之剋星
 ACHIEVEMENT_KILL_DREAMFLAME01_LVL1,Blossom Slayer 1,花精初獵
@@ -1368,11 +1368,11 @@ ACHIEVEMENT_KILL_DREAMQEEN01_LVL2,[Queen of Thorns] Entaness Slayer 2,荊棘女�
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL3,[Queen of Thorns] Entaness Slayer 3,荊棘女王‧恩塔妮絲血戰
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL4,[Queen of Thorns] Entaness Slayer 4,荊棘女王‧恩塔妮絲破軍
 ACHIEVEMENT_KILL_DREAMQEEN01_LVL5,[Queen of Thorns] Entaness Hunter,荊棘女王‧恩塔妮絲獵魂
-ACHIEVEMENT_155UPDATE_MAINQUEST_NAME,Meet the Euphresia Dungeon,探索尤芙蕾西亞地城
+ACHIEVEMENT_155UPDATE_MAINQUEST_NAME,Meet the Euphresia Dungeon,探索尤芙蕾西亞副本
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON,Love from Goddess and Demon,女神與惡魔的眷愛
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON_DESC,Use Blessing of the Goddess or Blessing of the Demon to receive special rewards!,使用女神祝福或惡魔契印，獲得特別獎勵！
 ACHIEVEMENT_155UPDATE_PROLUMBERJACK,Pro Lumberjack,伐木專家
-ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,活動期間討伐新地城首領達指定次數，即可獲得獎勵！
+ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,活動期間討伐新副本首領達指定次數，即可獲得獎勵！
 ACHIEVEMENT_FWC_2026_JACKPOTWINNER_NAME,FWC 2026 Jackpot Winner,FWC 2026 頭獎贏家
 ACHIEVEMENT_FWC_2026_FORTUNECHASER_NAME,FWC 2026 Fortune Chaser,FWC 2026 財富追逐者
 ACHIEVEMENT_FWC_2026_ALLIN_NAME,FWC 2026 All-In,FWC 2026 孤注一擲
@@ -1381,30 +1381,30 @@ ACHIEVEMENT_FIRST_CHALLENGER_NAME,The First Challenger,首位挑戰者
 ACHIEVEMENT_FIRST_CHALLENGER_DESC,Awarded to the first player to clear the dungeon.,頒發給首位通關此副本的玩家。
 ACHIEVEMENT_FESTEST_CHALLENGER_NAME,The Fastest Challenger,最快挑戰者
 ACHIEVEMENT_FESTEST_CHALLENGER_DESC,Awarded to the player who cleared the dungeon in the shortest time.,頒發給以最短時間通關此副本的玩家。
-ACHIEVEMENT_NEON_PANG_BEST_FRIEND_NAME,Neon Pang's Best Friend,Neon Pang's Best Friend
-ACHIEVEMENT_NEON_PANG_BEST_FRIEND_DESC,"Awarded when reaching 5,000 YouTube subscribers.","Awarded when reaching 5,000 YouTube subscribers."
-ACHIEVEMENT_MASTER_OF_ETERNAL_NIGHTMARE_NAME,Master of Eternal Nightmare,Master of Eternal Nightmare
-ACHIEVEMENT_MASTER_OF_ETERNAL_NIGHTMARE_DESC,"Awarded when reaching 10,000 YouTube subscribers.","Awarded when reaching 10,000 YouTube subscribers."
-ACHIEVEMENT_FWC_2026_PVE_1ST_NAME,2026 FWC PvE Champion,2026 FWC PvE Champion
-ACHIEVEMENT_FWC_2026_PVE_1ST_DESC,Win the 2026 Flyff World Championship PvE Competition.,Win the 2026 Flyff World Championship PvE Competition.
-ACHIEVEMENT_FWC_2026_PVE_2ND_NAME,2026 FWC PvE 2nd,2026 FWC PvE 2nd
-ACHIEVEMENT_FWC_2026_PVE_2ND_DESC,Get second place in the 2026 Flyff World Championship PvE Competition.,Get second place in the 2026 Flyff World Championship PvE Competition.
-ACHIEVEMENT_FWC_2026_PVE_3RD_NAME,2026 FWC PvE 3rd,2026 FWC PvE 3rd
-ACHIEVEMENT_FWC_2026_PVE_3RD_DESC,Get third place in the 2026 Flyff World Championship PvE Competition.,Get third place in the 2026 Flyff World Championship PvE Competition.
-ACHIEVEMENT_FWC_2026_PVE_PARTICIPANT_NAME,2026 FWC PvE Participant,2026 FWC PvE Participant
-ACHIEVEMENT_FWC_2026_PVE_PARTICIPANT_DESC,Participate in the 2026 Flyff World Championship PvE Competition.,Participate in the 2026 Flyff World Championship PvE Competition.
-ACHIEVEMENT_FWC_2026_PVP_1ST_NAME,2026 FWC Arena Champion,2026 FWC Arena Champion
-ACHIEVEMENT_FWC_2026_PVP_1ST_DESC,Win the 2026 Flyff World Championship PvP Competition.,Win the 2026 Flyff World Championship PvP Competition.
-ACHIEVEMENT_FWC_2026_PVP_2ND_NAME,2026 FWC Arena 2nd,2026 FWC Arena 2nd
-ACHIEVEMENT_FWC_2026_PVP_2ND_DESC,Get second place in the 2026 Flyff World Championship PvP Competition.,Get second place in the 2026 Flyff World Championship PvP Competition.
-ACHIEVEMENT_FWC_2026_PVP_3RD_NAME,2026 FWC Arena 3rd,2026 FWC Arena 3rd
-ACHIEVEMENT_FWC_2026_PVP_3RD_DESC,Get third place in the 2026 Flyff World Championship PvP Competition.,Get third place in the 2026 Flyff World Championship PvP Competition.
-ACHIEVEMENT_FWC_2026_PVP_FINALIST_NAME,2026 FWC Arena Finalist,2026 FWC Arena Finalist
-ACHIEVEMENT_FWC_2026_PVP_FINALIST_DESC,Participate in the 2026 Flyff World Championship PvP Finals.,Participate in the 2026 Flyff World Championship PvP Finals.
-ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_NAME,FWC 2026 Partner Streamer,FWC 2026 Partner Streamer
-ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_DESC,Awarded to partner streamers during the 2026 Flyff World Championship.,Awarded to partner streamers during the 2026 Flyff World Championship.
-ACHIEVEMENT_YEAROFTHESHEEP,Year of the Sheep,Year of the Sheep
-ACHIEVEMENT_16UPDATE_ATTENDANCE_NAME,1.6 Update Attendance,1.6 Update Attendance
-ACHIEVEMENT_16UPDATE_ATTENDANCE_DESC,Login each day for 40 minutes and receive rewards!,Login each day for 40 minutes and receive rewards!
-ACHIEVEMENT_FWC_2026_COMMENTATOR_NAME,FWC 2026 Commentator,FWC 2026 Commentator
-ACHIEVEMENT_FWC_2026_COMMENTATOR_DESC,Awarded to commentators during the 2026 Flyff World Championship.,Awarded to commentators during the 2026 Flyff World Championship.
+ACHIEVEMENT_NEON_PANG_BEST_FRIEND_NAME,Neon Pang's Best Friend,霓虹胖胖的摯友
+ACHIEVEMENT_NEON_PANG_BEST_FRIEND_DESC,"Awarded when reaching 5,000 YouTube subscribers.","YouTube 訂閱人數達到 5,000 時頒發。"
+ACHIEVEMENT_MASTER_OF_ETERNAL_NIGHTMARE_NAME,Master of Eternal Nightmare,永恆夢魘主宰
+ACHIEVEMENT_MASTER_OF_ETERNAL_NIGHTMARE_DESC,"Awarded when reaching 10,000 YouTube subscribers.","YouTube 訂閱人數達到 10,000 時頒發。"
+ACHIEVEMENT_FWC_2026_PVE_1ST_NAME,2026 FWC PvE Champion,2026 FWC PvE 冠軍
+ACHIEVEMENT_FWC_2026_PVE_1ST_DESC,Win the 2026 Flyff World Championship PvE Competition.,贏得 2026 Flyff 世界錦標賽 PvE 比賽。
+ACHIEVEMENT_FWC_2026_PVE_2ND_NAME,2026 FWC PvE 2nd,2026 FWC PvE 亞軍
+ACHIEVEMENT_FWC_2026_PVE_2ND_DESC,Get second place in the 2026 Flyff World Championship PvE Competition.,在 2026 Flyff 世界錦標賽 PvE 比賽中獲得第二名。
+ACHIEVEMENT_FWC_2026_PVE_3RD_NAME,2026 FWC PvE 3rd,2026 FWC PvE 季軍
+ACHIEVEMENT_FWC_2026_PVE_3RD_DESC,Get third place in the 2026 Flyff World Championship PvE Competition.,在 2026 Flyff 世界錦標賽 PvE 比賽中獲得第三名。
+ACHIEVEMENT_FWC_2026_PVE_PARTICIPANT_NAME,2026 FWC PvE Participant,2026 FWC PvE 參賽者
+ACHIEVEMENT_FWC_2026_PVE_PARTICIPANT_DESC,Participate in the 2026 Flyff World Championship PvE Competition.,參與 2026 Flyff 世界錦標賽 PvE 比賽。
+ACHIEVEMENT_FWC_2026_PVP_1ST_NAME,2026 FWC Arena Champion,2026 FWC 競技場冠軍
+ACHIEVEMENT_FWC_2026_PVP_1ST_DESC,Win the 2026 Flyff World Championship PvP Competition.,贏得 2026 Flyff 世界錦標賽 PvP 比賽。
+ACHIEVEMENT_FWC_2026_PVP_2ND_NAME,2026 FWC Arena 2nd,2026 FWC 競技場亞軍
+ACHIEVEMENT_FWC_2026_PVP_2ND_DESC,Get second place in the 2026 Flyff World Championship PvP Competition.,在 2026 Flyff 世界錦標賽 PvP 比賽中獲得第二名。
+ACHIEVEMENT_FWC_2026_PVP_3RD_NAME,2026 FWC Arena 3rd,2026 FWC 競技場季軍
+ACHIEVEMENT_FWC_2026_PVP_3RD_DESC,Get third place in the 2026 Flyff World Championship PvP Competition.,在 2026 Flyff 世界錦標賽 PvP 比賽中獲得第三名。
+ACHIEVEMENT_FWC_2026_PVP_FINALIST_NAME,2026 FWC Arena Finalist,2026 FWC 競技場決賽選手
+ACHIEVEMENT_FWC_2026_PVP_FINALIST_DESC,Participate in the 2026 Flyff World Championship PvP Finals.,參與 2026 Flyff 世界錦標賽 PvP 決賽。
+ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_NAME,FWC 2026 Partner Streamer,FWC 2026 合作實況主
+ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_DESC,Awarded to partner streamers during the 2026 Flyff World Championship.,頒發給 2026 Flyff 世界錦標賽期間的合作實況主。
+ACHIEVEMENT_YEAROFTHESHEEP,Year of the Sheep,羊年
+ACHIEVEMENT_16UPDATE_ATTENDANCE_NAME,1.6 Update Attendance,1.6 更新簽到
+ACHIEVEMENT_16UPDATE_ATTENDANCE_DESC,Login each day for 40 minutes and receive rewards!,每日登入 40 分鐘即可獲得獎勵！
+ACHIEVEMENT_FWC_2026_COMMENTATOR_NAME,FWC 2026 Commentator,FWC 2026 賽評
+ACHIEVEMENT_FWC_2026_COMMENTATOR_DESC,Awarded to commentators during the 2026 Flyff World Championship.,頒發給 2026 Flyff 世界錦標賽期間的賽評。

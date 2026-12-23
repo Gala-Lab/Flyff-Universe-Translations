@@ -7,7 +7,7 @@ MMI_4,Message,訊息
 MMI_5,Add to my list,好友邀請
 MMI_6,Invite to join party,劇團邀請
 MMI_7,Invite to join guild,公會邀請
-MMI_8,Place of Resurrection,指定場所
+MMI_8,Place of Resurrection,復活地點
 MMI_9,Bank,銀行
 MMI_10,Duel,決鬥
 MMI_11,Request party duel,發起劇團決鬥
@@ -22,10 +22,10 @@ MMI_21,Register Bounty,登記懸賞金
 MMI_22,Bounty List,懸賞名單
 MMI_24,View equipment,查看裝備
 MMI_25,Mailbox,信箱
-MMI_26,Apply,套用
+MMI_26,Apply,申請
 MMI_27,Status,狀態
 MMI_28,Cancel,取消
-MMI_29,Enter,加入
+MMI_29,Enter,進入
 MMI_30,Ranking,排名
 MMI_31,Cheer,鼓勵
 MMI_32,Remove piercing card,移除穿洞卡
@@ -33,7 +33,7 @@ MMI_33,Lineup Setup,組織參加名單
 MMI_34,Claim Guild Penya,領取獎金和申請費用
 MMI_35,Reward Information,獎金資訊
 MMI_36,Claim MVP Penya Reward,領取 MVP 獎金
-MMI_37,Participation Information,參加資格
+MMI_37,Participation Information,參加資訊
 MMI_38,Basic Rules,基本規則
 MMI_39,Winning Conditions,勝利條件
 MMI_40,Application Fee Information,申請費用資訊
@@ -56,28 +56,28 @@ MMI_81,Leave Arena,離開自由競技場
 MMI_82,Arena Ranking,競技場排名
 MMI_83,Arena Reward,競技場獎勵
 MMI_91,Lord Ranking,領主排名
-MMI_134,Upgrading,升級
+MMI_134,Upgrading,精煉
 MMI_136,Piercing,穿洞
-MMI_167,Element Upgrading,元素升級
+MMI_167,Element Upgrading,元素精煉
 MMI_142,Store Pet,存放寵物
-MMI_272,Exchange RPS Coupon,兌換剪刀石頭布猜拳券
+MMI_272,Exchange RPS Coupon,兌換猜拳使用券
 MMI_309,Card Upgrade,卡片升級
 MMI_310,Weapon Socket Card Reshuffle,重洗武器穿洞卡
 MMI_311,Couple proposal,情侶求婚
-MMI_312,Copy Name,Copy Name
+MMI_312,Copy Name,複製名稱
 MMI_1000,Drop Filter,掉落物品篩選
-MMI_1001,Report,回報
+MMI_1001,Report,檢舉
 MMI_1002,Inspect,檢查
 MMI_1003,Unbinding,解除綁定
 MMI_1004,Exchange,交換
 MMI_1005,Combat Power Ranking,戰鬥力排名
-MMI_1006,Giant Hunt Ranking ,首領擊殺排名
+MMI_1006,Giant Hunt Ranking ,巨型怪物狩獵排名
 MMI_1007,Accessory Upgrade,飾品精煉
-MMI_1008,Mute,靜音
-MMI_1009,Unmute,解除靜音
+MMI_1008,Mute,禁言
+MMI_1009,Unmute,解除禁言
 MMI_1010,Freeze,禁止移動
 MMI_1011,Unfreeze,解除禁止移動
-MMI_1012,Shadow Mute,靜音 (不提示)
+MMI_1012,Shadow Mute,禁言 (不提示)
 MMI_1013,Pet Candy Crafting,寵物糖果製作
 MMI_1014,Exchange Dice,交換骰子
 MMI_1015,Pet Sacrificing,寵物犧牲
@@ -86,32 +86,32 @@ MMI_1017,Cosmetic Wardrobe,外觀衣櫥
 MMI_1018,Lv80 GS Apply,Lv.80 公會戰申請
 MMI_1019,Lv80 GS Status,Lv.80 公會戰狀態
 MMI_1020,Lv80 GS Cancel,Lv.80 公會戰取消
-MMI_1021,Lv80 GS Enter,加入 Lv.80 公會戰
+MMI_1021,Lv80 GS Enter,進入 Lv.80 公會戰
 MMI_1022,Lv80 GS Lineup Setup,Lv.80 公會戰名單
 MMI_1023,Lv80 GS Ranking,Lv.80 公會戰排名
 MMI_1024,Lv80 GS Information,Lv.80 公會戰資訊
 MMI_1025,Lv60 GS Apply,Lv.60 公會戰申請
 MMI_1026,Lv60 GS Status,Lv.60 公會戰狀態
 MMI_1027,Lv60 GS Cancel,Lv.60 公會戰取消
-MMI_1028,Lv60 GS Enter,加入 Lv.60 公會戰
+MMI_1028,Lv60 GS Enter,進入 Lv.60 公會戰
 MMI_1029,Lv60 GS Lineup Setup,Lv.60 公會戰名單
 MMI_1030,Lv60 GS Ranking,Lv.60 公會戰排名
 MMI_1031,Lv60 GS Information,Lv.60 公會戰資訊
-MMI_1032,Blue Chip Shop,藍籌碼商店
+MMI_1032,Blue Chip Shop,藍色籌碼商店
 MMI_1033,Valentine's Letter Exchange,情人節情書交換
 MMI_1034,Dungeon,副本
 MMI_1035,PK Chip Shop,PK 籌碼商店
 MMI_1036,Exchange,交換
-MMI_1037,Green Chip Shop,綠籌碼商店
+MMI_1037,Green Chip Shop,綠色籌碼商店
 MMI_1038,FWC Gear Exchange,FWC 裝備交換
 MMI_1039,FWC Jewel Exchange,FWC 寶石交換
 MMI_1040,Use Capsule Coins,使用膠囊幣
 MMI_1041,Music Festival Exchange,音樂祭交換
 MMI_1042,Fitting Room,試衣間
 MMI_1043,FWC PVP Registrations Board,FWC PvP 報名看板
-MMI_1047,Join FWC PVP Arena,加入 FWC PVP 競技場
-MMI_1046,FWC PVP Ranking,FWC PVP 排名
-MMI_1048,Spectate FWC PVP Contest,觀看 FWC PVP 比賽
+MMI_1047,Join FWC PVP Arena,加入 FWC PvP 競技場
+MMI_1046,FWC PVP Ranking,FWC PvP 排名
+MMI_1048,Spectate FWC PVP Contest,觀看 FWC PvP 比賽
 MMI_1049,Rock Paper Scissors,剪刀石頭布
 MMI_1050,W-Token Shop,W 代幣商店
 MMI_1051,Costume Box Upgrade,時裝盒升級
@@ -120,7 +120,7 @@ MMI_1055,Dismantle Item,分解物品
 MMI_1056,Purchase Guild Ship,購買公會飛船
 MMI_1057,Enter Guild Ship,進入公會飛船
 MMI_1058,Enter Your House,進入你的小屋
-MMI_1059,Select House Template,選擇小屋範本
+MMI_1059,Select House Template,選擇小屋模板
 MMI_1060,Visit Friend's House,拜訪好友的小屋
 MMI_1061,Edit,編輯
 MMI_1062,Remove,移除
@@ -129,8 +129,8 @@ MMI_1064,Exchange Necklaces,交換項鍊
 MMI_1065,Rainbow Race,彩虹競賽
 MMI_1066,Create Ultimate Weapon,製作究極武器
 MMI_1069,Open Guest Book,打開留言簿
-MMI_1070,Orphanage Keeper Shop,孤兒守護者商店
-MMI_1071,Kalgas Assault Registration,卡爾加斯突擊戰登記
+MMI_1070,Orphanage Keeper Shop,孤兒院看守人商店
+MMI_1071,Kalgas Assault Registration,卡爾加斯突擊戰報名
 MMI_1072,Kalgas Assault Enter,進入卡爾加斯突擊戰
 MMI_1073,Kalgas Assault Rank,卡爾加斯突擊戰排名
 MMI_1074,Kalgas Assault Info,卡爾加斯突擊戰資訊
@@ -161,7 +161,7 @@ MMI_1098,Customize,個人化
 MMI_1099,Enter Couple House,進入情侶小屋
 MMI_1100,Select Couple House Template,選擇情侶小屋模板
 MMI_1101,Wandering Shop,流浪商店
-MMI_1102,Master's Chip 1 Material Shop,大師籌碼商店 - 煉金
+MMI_1102,Master's Chip 1 Material Shop,大師籌碼 1 材料商店
 MMI_1103,Product Upgrade,製作品升級
 MMI_1104,Life Mastery Ranking,生活精通排名
 MMI_1105,Life Mastery Ranking Reward,生活精通排名獎勵
@@ -186,14 +186,14 @@ MMI_2029,PTS Exchange (Jewelry),PTS 交換 (飾品)
 MMI_2030,PTS Exchange (Other Equipment),PTS 交換 (其他裝備)
 MMI_2031,Reset Cooldowns,重置冷卻時間
 MMI_2032,PTS Exchange (New Equipment),PTS 交換 (新裝備)
-MMI_2033,Item Exchange,道具交換
+MMI_2033,Item Exchange,物品交換
 MMI_1118,The Last Beacon,最後的烽火
 MMI_1119,Re-join Last Beacon match,重新加入最後的烽火比賽
 MMI_1122,Lv165 GS Apply,Lv.165 公會戰申請
 MMI_1123,Lv165 GS Status,Lv.165 公會戰狀態
-MMI_1124,Lv165 GS Cancel,Lv.165 公會戰取消申請
+MMI_1124,Lv165 GS Cancel,Lv.165 公會戰取消
 MMI_1125,Lv165 GS Join,Lv.165 公會戰入場
-MMI_1126,Lv165 GS Line Up,Lv.165 公會戰陣容
+MMI_1126,Lv165 GS Line Up,Lv.165 公會戰名單
 MMI_1127,Lv165 GS Ranking,Lv.165 公會戰排名
 MMI_1128,Lv165 GS Information,Lv.165 公會戰資訊
 MMI_1129,Yellow Chip Shop 2,黃色籌碼商店 2
@@ -202,5 +202,5 @@ MMI_1131,Kalgas Chip Shop 2,卡爾加斯籌碼商店 2
 MMI_1132,Mysterious Castle Enter,進入神秘的城堡
 MMI_1133,Mysterious Castle Reward,神秘的城堡獎勵
 MMI_1134,Kebaras 2 Costumes,卡巴拉斯 2 服裝
-MMI_1135,Master's Chip 2 Material Shop,Master's Chip 2 Material Shop
-MMI_1136,Exchange [OLD] Lifestyle Items,Exchange [OLD] Lifestyle Items
+MMI_1135,Master's Chip 2 Material Shop,大師籌碼 2 材料商店
+MMI_1136,Exchange [OLD] Lifestyle Items,兌換 [舊] 生活技能物品

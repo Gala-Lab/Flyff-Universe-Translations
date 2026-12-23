@@ -6,17 +6,17 @@ CLIENT_FAQ_INC_000003,They are out in the fields. Make sure to fight only those 
 CLIENT_FAQ_INC_000004,How can I designate a target and deselect it?,如何選定或取消目標呢？
 CLIENT_FAQ_INC_000005,"Double click a target with your mouse to attack it, click once just to target it, and click ESC to deselect it.",以滑鼠點選一次可選取目標，雙擊目標即可攻擊，按 Esc 鍵可取消選取。
 CLIENT_FAQ_INC_000006,How can I attack continuously?,如何進行連續攻擊？
-CLIENT_FAQ_INC_000007,Ensure that the Auto Attack setting in checked in the Option Window.,請確認已在選項視窗中勾選「自動攻擊」設定。
+CLIENT_FAQ_INC_000007,Ensure that the Auto Attack setting in checked in the Option Window.,請確認已在選項視窗中勾選自動攻擊設定。
 CLIENT_FAQ_INC_000008,How do you use the skills?,如何使用技能？
-CLIENT_FAQ_INC_000009,Press K for the Skills menu and drag skill icons that you want to use into the action slot on the lower right side of your screen.,按 K 鍵開啟技能選單，將想使用的技能圖示拖曳至畫面右下方的連技欄。
+CLIENT_FAQ_INC_000009,Press K for the Skills menu and drag skill icons that you want to use into the action slot on the lower right side of your screen.,按 K 鍵開啟技能選單，將想使用的技能圖示拖曳至畫面右下方的連續技能欄。
 CLIENT_FAQ_INC_000010,How do you use the skills continuously?,如何連續使用技能？
-CLIENT_FAQ_INC_000011,Place skills in the action slot and press C when targeting something to use those skills. Moves that are shaped like puzzle pieces need to be placed together.,將技能放入連技欄，選取目標後按 C 鍵即可依序施放。拼圖形狀的技能必須依相接的形狀排列。
+CLIENT_FAQ_INC_000011,Place skills in the action slot and press C when targeting something to use those skills. Moves that are shaped like puzzle pieces need to be placed together.,將技能放入連續技能欄，選取目標後按 C 鍵即可依序施放。拼圖形狀的技能必須依相接的形狀排列。
 CLIENT_FAQ_INC_000012,How do I gain my health back?,如何恢復生命值？
-CLIENT_FAQ_INC_000013,Food and certain other items will restore your health when you double click them. The amount of HP each item restores is noted in the item description.,雙擊食物或特定道具即可恢復生命值，各物品的恢復量可在道具說明中查看。
+CLIENT_FAQ_INC_000013,Food and certain other items will restore your health when you double click them. The amount of HP each item restores is noted in the item description.,雙擊食物或特定物品即可恢復生命值，各物品的恢復量可在物品說明中查看。
 CLIENT_FAQ_INC_000014,How do I get a Job?,如何轉職？
-CLIENT_FAQ_INC_000015,"When you reach level 15, talk to Julia in Flarine to get your job transfer quests. The Mercenary and Assist quests start in Flaris, the Magician quest starts in Saint Morning, and the Acrobat quest starts in Darken.",達到 15 級後，可與布拉里斯的朱莉亞交談，取得轉職任務。勇者與神職者的任務從布拉里斯開始，魔法使的任務從聖音特開始，雜技師的任務則從得肯開始。
+CLIENT_FAQ_INC_000015,"When you reach level 15, talk to Julia in Flarine to get your job transfer quests. The Mercenary and Assist quests start in Flaris, the Magician quest starts in Saint Morning, and the Acrobat quest starts in Darken.",達到 15 級後，可與布拉里斯的喬艾倫交談，取得轉職任務。勇者與神職者的任務從布拉里斯開始，魔法使的任務從聖音特開始，雜技師的任務則從得肯開始。
 CLIENT_FAQ_INC_000016,How come I do not gain anymore experience at level 15.,為什麼到了 15 級就無法再獲得經驗值？
-CLIENT_FAQ_INC_000017,"When you reach level 15 and you can't gain Exp anymore, you have to complete your 1st job transfer quest to gain Exp again. Go see the job trainer and complete the quest for the job you want when you reach level 15.",等級到了 15 級之後，就無法再獲得經驗值了，必須去執行第一次『轉職任務』，在成功轉職之後才能再繼續獲得經驗值。等級 15 級之後，一定要去和想要轉的職業的教官見面，並執行任務。
+CLIENT_FAQ_INC_000017,"When you reach level 15 and you can't gain Exp anymore, you have to complete your 1st job transfer quest to gain Exp again. Go see the job trainer and complete the quest for the job you want when you reach level 15.",等級到了 15 級之後，就無法再獲得經驗值了，必須去執行第一次轉職任務，在成功轉職之後才能再繼續獲得經驗值。等級 15 級之後，一定要去和想要轉的職業的教官見面，並執行任務。
 CLIENT_FAQ_INC_000018,,
 CLIENT_FAQ_INC_000019,"In case you cannot acquire a skill, check your character level and the preceding skill to make sure you meet the requirements for that skill.",在技能學習上，必須先滿足可習得的角色等級及前置技能。所以無法習得技能時，請確定是否滿足習得條件。
 CLIENT_FAQ_INC_000020,How do I fly?,如何飛行？
@@ -26,11 +26,11 @@ CLIENT_FAQ_INC_000023,There are two main ways to move the camera. Old Version: P
 CLIENT_FAQ_INC_000024,How do I return to my default camera position?,如何恢復預設視角？
 CLIENT_FAQ_INC_000025,Old Version: Double click the mouse wheel. New Version: Double click the right mouse button.,舊版本：雙擊滑鼠滾輪按鈕。新版本：雙擊滑鼠右鍵。
 CLIENT_FAQ_INC_000026,"While flying, the camera is hard to move.",飛行時視角的移動真不方便。
-CLIENT_FAQ_INC_000027,"While flying, double click on the right mouse button or use the arrow keys",飛行時，可以雙擊滑鼠右鍵或使用方向鍵。
+CLIENT_FAQ_INC_000027,"While flying, double click on the right mouse button or use the arrow keys",飛行時，可以雙擊滑鼠右鍵或使用方向鍵
 CLIENT_FAQ_INC_000028,How can I use Emoticons?,如何使用表情動作？
 CLIENT_FAQ_INC_000029,Click 'F9' to take a rest and click 'F9' again to stand up. You can also press 'O' and choose the sit emote and drag it to the bar.,按 F9 鍵即可坐下休息，再按一次 F9 鍵即可站起。也可以按 O 鍵開啟動作視窗，選擇坐下動作並拖曳至快捷欄。
 CLIENT_FAQ_INC_000030,How do you trade with other characters?,角色之間要如何交易？
-CLIENT_FAQ_INC_000031,"Left click on a character while holding down Alt and choose the Trade menu. Using items as well as dropping items, along with NPC shops, are not available while trading.",請靠近要進行交易的角色，並按住鍵盤上的『ALT』鍵，然後使用滑鼠選定角色。此時會出現一列選項，選擇『交易』的選項即可進行交易。正在進行交易時，將無法使用物品、NPC 交易與丟棄物品。
+CLIENT_FAQ_INC_000031,"Left click on a character while holding down Alt and choose the Trade menu. Using items as well as dropping items, along with NPC shops, are not available while trading.",請按住 ALT 鍵並以滑鼠左鍵點選角色，再選擇交易選單。正在進行交易時，將無法使用物品、NPC 交易與丟棄物品。
 CLIENT_FAQ_INC_000032,Where can I get a quest?,任務要去哪裡接？
 CLIENT_FAQ_INC_000033,If you want to find out about taking on a quest you can do so by talking with the NPCs.,與 NPC 交談，即可了解有哪些任務可以承接。
 CLIENT_FAQ_INC_000034,What is a duel?,什麼是決鬥？
@@ -40,12 +40,12 @@ CLIENT_FAQ_INC_000037,The more you win tournament the more famous you become. If
 CLIENT_FAQ_INC_000038,Why are some player names red? Can I attack everyone?,為什麼有些玩家的名字是紅色的？我可以攻擊所有人嗎？
 CLIENT_FAQ_INC_000039,"PK and Karma increase as you kill other players. Your character will be penalized as your PK and Karma increase. A PK character's name is displayed in red. Your PK rate can be redeemed by completing a Confession quest, and your Karma lowers as you kill monsters and / or get killed.",擊敗其他玩家會提高 PK 值與惡名；數值越高，角色受到的懲罰越重，PK 角色的名稱也會顯示為紅色。完成懺悔任務可降低 PK 值；擊敗怪物或角色遭擊敗則可降低惡名。
 CLIENT_FAQ_INC_000040,"If I encounter a bug, what can I do?",遇到遊戲錯誤時該怎麼辦？
-CLIENT_FAQ_INC_000041,When you encounter any bugs please inform us by posting the bug on our forums at $WEBSITE$,遇到遊戲錯誤時，請至官方論壇 $WEBSITE$ 發文回報。
+CLIENT_FAQ_INC_000041,When you encounter any bugs please inform us by posting the bug on our forums at $WEBSITE$,遇到遊戲錯誤時，請至官方論壇 $WEBSITE$ 發文回報
 CLIENT_FAQ_INC_000042,What is a guild?,何謂公會？
-CLIENT_FAQ_INC_000043,"A Guild is a community that is much larger than a Party. Many functions are available as your guild level increases such as a Guild Bank, a Guild Cloak, and 1 on 1 Guild Battle.",公會是比劇團更大的社群。隨著公會等級提升，可使用公會銀行、公會披風及一對一公會戰等功能。
+CLIENT_FAQ_INC_000043,"A Guild is a community that is much larger than a Party. Many functions are available as your guild level increases such as a Guild Bank, a Guild Cloak, and 1 on 1 Guild Battle.",公會是比劇團更大的社群。隨著公會等級提升，可使用公會銀行、公會披風及 1 對 1 公會戰等功能。
 CLIENT_FAQ_INC_000044,Where can we form a guild?,公會要在哪裡創呢？
-CLIENT_FAQ_INC_000045,"To make a Guild, your character's level should be 40 or higher. Once you are level 40 go talk to NPC Helena in Saint Morning and complete the guild quest she gives you.",想創立公會就要去聖音特城的 [城鎮服務處] 找 NPC 海蓮娜說話。創公會時，角色的等級必須 40 級以上，等級到了 40 級之後，透過任務就能夠創立公會。
+CLIENT_FAQ_INC_000045,"To make a Guild, your character's level should be 40 or higher. Once you are level 40 go talk to NPC Helena in Saint Morning and complete the guild quest she gives you.",想創立公會就要去聖音特城的城鎮服務處找 NPC 海蓮娜說話。創公會時，角色的等級必須 40 級以上，等級到了 40 級之後，透過任務就能夠創立公會。
 CLIENT_FAQ_INC_000046,How about a Party?,劇團是什麼？
 CLIENT_FAQ_INC_000047,You can form a party to casually join together with other players.,你可以建立劇團，輕鬆地與其他玩家組隊遊玩。
-CLIENT_FAQ_INC_000048,How to invite other players?,如何邀請其他成員？
+CLIENT_FAQ_INC_000048,How to invite other players?,如何邀請其他玩家？
 CLIENT_FAQ_INC_000049,Click on another player and select Invite to join party.,點選玩家並選擇邀請加入劇團。

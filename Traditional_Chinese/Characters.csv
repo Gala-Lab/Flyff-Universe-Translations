@@ -18,11 +18,11 @@ CHARACTER_INC_000068,Iske,愛美麗
 CHARACTER_INC_000070,Ispim,因斯萍
 CHARACTER_INC_000072,Isruel,伊絲露
 CHARACTER_INC_000075,Ismeralda,艾絲美蘭達
-CHARACTER_INC_000083,Flaris Pang,布拉里胖胖
+CHARACTER_INC_000083,Flaris Pang,布拉里斯胖胖
 CHARACTER_INC_000091,Jeff,傑夫
 CHARACTER_INC_000099,[High-Dwarpet] Tucani,[高階杜爾沛] 哆卡
-CHARACTER_INC_000101,[Jester Wise-man] Radyon,[智愚賢者] 雷迪恩
-CHARACTER_INC_000103,[Ranger Wise-man] Kimel,[遊俠賢者] 基梅爾
+CHARACTER_INC_000101,[Jester Wise-man] Radyon,[操偶師賢者] 雷迪恩
+CHARACTER_INC_000103,[Ranger Wise-man] Kimel,[浪人賢者] 基梅爾
 CHARACTER_INC_000111,[Pepoview] Brodeay,[帕佩族] 布羅威
 CHARACTER_INC_000113,[Pepoview] Ruminerr,[帕佩族] 拉美納
 CHARACTER_INC_000115,[Pepoview] Ellangdl,[帕佩族] 艾郎德
@@ -34,7 +34,7 @@ CHARACTER_INC_000127,Helena,海蓮娜
 CHARACTER_INC_000129,Martin,馬丁
 CHARACTER_INC_000135,Bill,比爾
 CHARACTER_INC_000141,Tina,蒂娜
-CHARACTER_INC_000144,Fuel,加速燃料
+CHARACTER_INC_000144,Fuel,渦輪燃料
 CHARACTER_INC_000147,Bulrox,布隆
 CHARACTER_INC_000153,Bozman,巴曼
 CHARACTER_INC_000159,Colack,克勒
@@ -57,8 +57,8 @@ CHARACTER_INC_000234,Magician,魔法使
 CHARACTER_INC_000236,Phacham,葩琴
 CHARACTER_INC_000260,Achaben,安迪
 CHARACTER_INC_000261,Collector,採集器
-CHARACTER_INC_000262,Poster,魔法符咒
-CHARACTER_INC_000263,Magic Tools,魔法用品
+CHARACTER_INC_000262,Poster,符咒
+CHARACTER_INC_000263,Magic Tools,魔法道具
 CHARACTER_INC_000264,Arrow,箭矢
 CHARACTER_INC_000266,Almani,阿爾瑪尼
 CHARACTER_INC_000267,Broom,掃帚
@@ -74,7 +74,7 @@ CHARACTER_INC_000290,Ollien,席琳娜
 CHARACTER_INC_000292,Roocky,文生
 CHARACTER_INC_000298,Remine,雷米娜
 CHARACTER_INC_000304,Krinton,克林特
-CHARACTER_INC_000305,Shields,盾
+CHARACTER_INC_000305,Shields,盾牌
 CHARACTER_INC_000310,Dr. Est,Dr. 法小紀
 CHARACTER_INC_000312,Dr. Estly,Dr. 法小林
 CHARACTER_INC_000314,Dr. Estern,Dr. 法小廷
@@ -83,7 +83,7 @@ CHARACTER_INC_000318,Kablloc,卡布洛
 CHARACTER_INC_000324,Chenbing,趁風
 CHARACTER_INC_000330,Jinitte,傑奴塔
 CHARACTER_INC_000336,Tandy,丹狄
-CHARACTER_INC_000338,Blinkwing,傳送卷軸
+CHARACTER_INC_000338,Blinkwing,傳送翅膀
 CHARACTER_INC_000339,Class Goods,職業用品
 CHARACTER_INC_000342,[Acrobat Drillmaster] Hent,[雜技師訓練教官] 涵特
 CHARACTER_INC_000344,[Acrobat Master] Pyre,[雜技大師] 飛蕊
@@ -101,7 +101,7 @@ CHARACTER_INC_000366,Hans,傑佛瑞
 CHARACTER_INC_000368,Guardian Master,城鎮守衛隊長
 CHARACTER_INC_000372,Shun,順
 CHARACTER_INC_000378,Rocbin,羅賓
-CHARACTER_INC_000382,Shield,盾
+CHARACTER_INC_000382,Shield,盾牌
 CHARACTER_INC_000384,Ciel,希艾拉
 CHARACTER_INC_000390,Yuna,優娜
 CHARACTER_INC_000396,Heron,華倫泰神父
@@ -117,17 +117,17 @@ CHARACTER_INC_000414,Nein,羅殷
 CHARACTER_INC_000418,Banker Pang,銀行員胖胖
 CHARACTER_INC_000420,Guild Siege Merchant,公會戰商人
 CHARACTER_INC_000430,Furan,后蘭
-CHARACTER_INC_000434,[Guild Siege Manager] Frankie,[公會戰指揮] 芙蘭基
-CHARACTER_INC_000436,[Guild Siege Manager] Donaris,[公會戰指揮] 多拿里斯
+CHARACTER_INC_000434,[Guild Siege Manager] Frankie,[公會戰管理員] 芙蘭基
+CHARACTER_INC_000436,[Guild Siege Manager] Donaris,[公會戰管理員] 多拿里斯
 CHARACTER_INC_000438,[Santa] Buruto,[聖誕] 布魯陀
 CHARACTER_INC_000440,[Santa] Aramy,[聖誕] 亞羅梅
 CHARACTER_INC_000442,[Santa] Atto,[聖誕] 亞妥
 CHARACTER_INC_000444,[Probationer Cook] Juglin,[見習廚師] 笛林亞特
 CHARACTER_INC_000454,Hachal,夏格凱巴
 CHARACTER_INC_000458,[Great Magician] Laola,[大魔法使] 拉宇
-CHARACTER_INC_000460,[Dreadpet Manager] Himadel,喜馬多
-CHARACTER_INC_000462,[Dreadpet Manager] Gornus,勾勒努斯
-CHARACTER_INC_000464,[Dreadpet Manager] Kanane,卡哪內
+CHARACTER_INC_000460,[Dreadpet Manager] Himadel,[特萊特怪物管理者] 喜馬多
+CHARACTER_INC_000462,[Dreadpet Manager] Gornus,[特萊特怪物管理者] 勾勒努斯
+CHARACTER_INC_000464,[Dreadpet Manager] Kanane,[特萊特怪物管理者] 卡哪內
 CHARACTER_INC_000466,[Mercenary Drillmaster] Mustang,[勇者訓練教官] 摸斯騰
 CHARACTER_INC_000468,[Mercenary Master] Andy,[勇者大師] 安迪凱
 CHARACTER_INC_000470,[High-Dwarpet] Langdrong,[高階杜爾沛] 克羅
@@ -149,7 +149,7 @@ CHARACTER_INC_000500,[Magician Instructor] Lopaze,[魔法使訓練助教] 螺波
 CHARACTER_INC_000502,Helgar,海佳樂
 CHARACTER_INC_000504,Heltung,核騰摩克
 CHARACTER_INC_000506,Strange Collector,詭異的蒐藏家
-CHARACTER_INC_000508,[BowlMerchant] Bowler,保羅克
+CHARACTER_INC_000508,[BowlMerchant] Bowler,[碗商人] 保羅克
 CHARACTER_INC_000510,JeongHwa,真華
 CHARACTER_INC_000512,Porgo,柏洛格
 CHARACTER_INC_000514,[Mayor of Saint City],[聖音特市長]
@@ -219,7 +219,7 @@ CHARACTER_INC_000712,[Arena Manager] Lay,[自由競技場管理員] 雷伊
 CHARACTER_INC_000736,Lord Manager,領主管理員
 CHARACTER_INC_000738,Card Master,卡片大師
 CHARACTER_INC_000742,[Jewel Manager] Peach,[寶石專家] 波奇
-CHARACTER_INC_000951,[Rock Scissor Paper NPC] Demian,[剪刀，石頭，布 NPC] 頑童丹丹
+CHARACTER_INC_000951,[Rock Scissor Paper NPC] Demian,[剪刀石頭布 NPC] 頑童丹丹
 CHARACTER_INC_000847,[Mentor] Inisis,[大師傅] 伊希尼斯
 CHARACTER_INC_001067,Reonan,雷奧南
 CHARACTER_INC_001069,Nerco,尼羅可
@@ -238,12 +238,12 @@ CHARACTER_INC_100002,Letana,雷塔納
 CHARACTER_INC_100003,Nemra,涅姆菈
 CHARACTER_INC_100004,YaoRin,姚琳
 CHARACTER_INC_100005,Zaoma,奏瑪
-CHARACTER_INC_100008,Dekane,迪肯
+CHARACTER_INC_100008,Dekane,迪坎
 CHARACTER_INC_100009,Launch Buff Pang,啟動 [新手指導員] 胖胖
 CHARACTER_INC_100010,Gigaka,機嘎卡
 CHARACTER_INC_100011,Miriun,美立安
 CHARACTER_INC_100012,Auxilior,輔助者
-CHARACTER_INC_100013,Mawrang,馬巫郎
+CHARACTER_INC_100013,Mawrang,貓朗
 CHARACTER_INC_100014,Buur,布爾
 CHARACTER_INC_100015,Gloves,手套
 CHARACTER_INC_100016,Kumah,庫瑪
@@ -253,14 +253,14 @@ CHARACTER_INC_100019,Haom,豪姆
 CHARACTER_INC_100020,Mysterious Robed Girl,黎席斯的使者‧潔米
 CHARACTER_INC_000697,[Chip Merchant] Waforu,[籌碼商人] 瓦普勒
 CHARACTER_INC_100021,Azria Pang,阿茲里亞胖胖
-CHARACTER_INC_001260,Lifeguard Jennifer,活動管理員 珍妮佛
+CHARACTER_INC_001260,Lifeguard Jennifer,救生員 珍妮佛
 CHARACTER_INC_100022,[Lv80 Guild Siege Manager] Atlas,[Lv.80 公會戰管理員] 阿特拉斯
 CHARACTER_INC_100023,[Lv60 Guild Siege Manager] Olivia,[Lv.60 公會戰管理員] 奧利維亞
 CHARACTER_INC_100024,Polar Bear,北極熊
 CHARACTER_INC_100025,Fu Lion King,福氣獅子王
-CHARACTER_INC_100026,Cupid,邱比特
+CHARACTER_INC_100026,Cupid,丘比特
 CHARACTER_INC_100027,[Master Quests] Leila,[大師任務] 蕾拉
-CHARACTER_INC_000722,Secret Room Manager,東部神秘的房間管理員
+CHARACTER_INC_000722,Secret Room Manager,密室管理員
 CHARACTER_INC_000723,Leren Chasm Guard,勒倫峽谷守衛
 CHARACTER_INC_000724,Rhisis Catacombs Guard,黎席斯墓窟守衛
 CHARACTER_INC_000725,Envy Depths Guard,嫉妒深淵守衛
@@ -272,7 +272,7 @@ CHARACTER_INC_100029,Pink Easter Bunny,粉色復活節兔兔
 CHARACTER_INC_100030,Galaxy Scout,銀河斥候
 CHARACTER_INC_100031,Birthday Baker,生日蛋糕烘焙師
 CHARACTER_INC_100032,[FWC Manager] Ava,[FWC 管理員] 艾娃
-CHARACTER_INC_100033,Gacha Machine,扭蛋機
+CHARACTER_INC_100033,Gacha Machine,轉蛋機
 CHARACTER_INC_100034,Bach,巴赫
 CHARACTER_INC_100035,Private Leo,列兵里奧
 CHARACTER_INC_100036,Noah,諾亞
@@ -280,13 +280,13 @@ CHARACTER_INC_100037,Conch,海螺
 CHARACTER_INC_100038,Traveling Merchant,流浪商人
 CHARACTER_INC_400000,[Token Merchant] Andrew,[代幣商人] 安德魯
 CHARACTER_INC_100039,Molu,莫魯
-CHARACTER_INC_100040,Costume Box,外觀箱子
+CHARACTER_INC_100040,Costume Box,時裝盒
 CHARACTER_INC_100041,Pragas,普拉加斯
 CHARACTER_INC_100042,Beltung,貝爾通
 CHARACTER_INC_100043,Gujane,谷賈內
 CHARACTER_INC_000729,The Wilds Guard,荒野叢境守衛
 CHARACTER_INC_000730,Rainbow Race Officer,彩虹競賽管理者
-CHARACTER_INC_002000,Mysterious Islander,神祕島民
+CHARACTER_INC_002000,Mysterious Islander,神秘島民
 CHARACTER_INC_002001,Pau Pau,包包
 CHARACTER_INC_002002,Kammie,卡米
 CHARACTER_INC_002003,BoBu,波布
@@ -297,7 +297,7 @@ CHARACTER_INC_000771,Charlie,查理
 CHARACTER_INC_000772,[Guild Ship Manager] Lousiana,[公會飛船管理員] 路易斯安娜
 CHARACTER_INC_000773,Santa,聖誕老人
 CHARACTER_INC_100044,Diosa,迪奧莎
-CHARACTER_INC_100200,Kalgas Assault Manager,卡爾加斯突擊管理員
+CHARACTER_INC_100200,Kalgas Assault Manager,卡爾加斯突擊戰管理員
 CHARACTER_INC_003200,[Personal House NPC] Casanova,甜美男 (經驗加成)
 CHARACTER_INC_003201,[Personal House NPC] Misun,美孫 (物品掉落率)
 CHARACTER_INC_003202,[Personal House NPC] Punk,龐克 (背包擴充)
@@ -310,7 +310,7 @@ CHARACTER_INC_003208,[Personal House NPC] Rulu,露露 (經驗減損)
 CHARACTER_INC_003209,[Personal House NPC] Demon,惡魔 (生命恢復)
 CHARACTER_INC_003210,[Personal House NPC] Gevil,吉維爾 (魔力恢復)
 CHARACTER_INC_003211,[Personal House NPC] Sevil,賽維爾 (活力恢復)
-CHARACTER_INC_003212,[Personal House NPC] Lala,菈菈 (副本入場)
+CHARACTER_INC_003212,[Personal House NPC] Lala,菈菈 (副本免費入場)
 CHARACTER_INC_003213,[Personal House NPC] Tino,提諾 (商店延長)
 CHARACTER_INC_003214,[Personal House NPC] Cachu,卡丘 (劇團經驗)
 CHARACTER_INC_003215,[Personal House NPC] Pang,胖胖 (增益)
@@ -321,7 +321,7 @@ CHARACTER_INC_003219,[Guild Ship NPC] Lamew,拉繆 (活力)
 CHARACTER_INC_003220,[Guild Ship NPC] Quarter,奎特 (生命)
 CHARACTER_INC_003221,[Guild Ship NPC] Duron,杜隆 (神器) (生命)
 CHARACTER_INC_003222,[Guild Ship NPC] Dolphie,多菲 (神器) (防禦)
-CHARACTER_INC_003223,[Guild Ship NPC] Fuba,富巴 (神器) (回復)
+CHARACTER_INC_003223,[Guild Ship NPC] Fuba,富巴 (神器) (恢復)
 CHARACTER_INC_003224,[Guild Ship NPC] Bako,巴可 (神器) (成員生命)
 CHARACTER_INC_003225,[Guild Ship NPC] Wick,威克 (神器) (成員攻擊)
 CHARACTER_INC_003226,[Guild Ship NPC] Wina,維娜 (神器) (成員防禦)
@@ -370,10 +370,10 @@ CHARACTER_INC_003256,[Personal House NPC] Mac (A Grade),麥克 (A 級)
 CHARACTER_INC_140000,Couple Rings,情侶對戒
 CHARACTER_INC_100104,[Life Master] Livi,[生活大師] 莉薇
 CHARACTER_INC_100105,Gathering Tool,採集工具
-CHARACTER_INC_100190,Alchemy,Alchemy
-CHARACTER_INC_100191,Carpentry,Carpentry
-CHARACTER_INC_100192,Cooking,Cooking
-CHARACTER_INC_100193,Smithing,Smithing
+CHARACTER_INC_100190,Alchemy,煉金
+CHARACTER_INC_100191,Carpentry,木工
+CHARACTER_INC_100192,Cooking,烹飪
+CHARACTER_INC_100193,Smithing,鍛造
 CHARACTER_INC_100106,Sovann,索萬
 CHARACTER_INC_100107,[Event] Mr.Kang,[活動] 康先生
 CHARACTER_INC_100108,Hyuna,泫雅
@@ -420,19 +420,19 @@ CHARACTER_INC_150037,Lumi,露米
 CHARACTER_INC_150038,Ivelyn,伊芙琳
 CHARACTER_INC_150039,Selin,塞琳
 CHARACTER_INC_150040,Kaela,凱拉
-CHARACTER_INC_150041,[Pet Tamer] Livia,[寵物馴練師] 麗薇雅
+CHARACTER_INC_150041,[Pet Tamer] Livia,[召喚獸訓練師] 麗薇雅
 CHARACTER_INC_150042,Taila,泰拉
 CHARACTER_INC_150043,Weevs,維夫斯
 CHARACTER_INC_150044,[Mysterious] ??? ,[未知] ???
 CHARACTER_INC_150045,[Expedition] Beck,[遠征隊] 貝克
 CHARACTER_INC_150046,Asylum Guard,幽禁所守衛
-CHARACTER_INC_150047,Mysterious Adventurer,神祕冒險者
+CHARACTER_INC_150047,Mysterious Adventurer,神秘冒險者
 CHARACTER_INC_150048,Jarl (Dying),[族長] 雅爾 (瀕死)
 CHARACTER_INC_150049,[PTS Manager] Mewdev,[PTS 管理員] Mewdev
 CHARACTER_INC_150050,Miorang,米奧朗
 CHARACTER_INC_150051,Cheirang,琪朗
-CHARACTER_INC_150052,[Village Chief] Huntrang,[村長] 魂鬥郎
-CHARACTER_INC_150053,[Arena Manager] Aerin,[競技場管理員] 艾琳
+CHARACTER_INC_150052,[Village Chief] Huntrang,[村長] 亨特朗
+CHARACTER_INC_150053,[Arena Manager] Aerin,[競技場管理員] 艾芮恩
 CHARACTER_INC_150100,[Event] Getcha,[活動] 葛恰
 CHARACTER_INC_150054,[Lv165 Guild Siege Manager] Prune,[Lv.165 公會戰管理員] 普倫
 CHARACTER_INC_155001,[Captain] Baron,[隊長] 巴倫
@@ -440,5 +440,5 @@ CHARACTER_INC_155002,[Eillun Farmer] Sprout,[艾爾倫農夫] 斯普勞特
 CHARACTER_INC_155003,[Eillun Farmer] Thorn,[艾爾倫農夫] 索恩
 CHARACTER_INC_155004,[Eillun Farmer] Dr. Root,[艾爾倫農夫] 魯特博士
 CHARACTER_INC_155005,Musha,穆夏
-CHARACTER_INC_150056,Tallahassee,Tallahassee
-CHARACTER_INC_150055,Defense House,Defense House
+CHARACTER_INC_150056,Tallahassee,塔拉哈西
+CHARACTER_INC_150055,Defense House,防守房屋
