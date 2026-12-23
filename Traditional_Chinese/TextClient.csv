@@ -22,7 +22,7 @@ TEXTCLIENT_LOGGINGOUT,Logging out in %d sec(s).,在 %d 秒後登出。
 TEXTCLIENT_CHARACTERCHANGE,Changing character in %d sec(s).,在 %d 秒後更換角色。
 TEXTCLIENT_LINKACCOUNT,Linking account in %d sec(s).,在 %d 秒後連結帳號。
 TEXTCLIENT_LOGOUT,Do you want to disconnect?,你想中斷連線嗎？
-TEXTCLIENT_LOGOUT_GUEST,#cffff0000You will lose your guest character.#nc Please link an account.,#cffff0000你將失去訪客角色。#nc 請連結帳號。
+TEXTCLIENT_LOGOUT_GUEST,#cffff0000You will lose your guest character.#nc Please link an account.,#cffff0000你將失去訪客角色。#nc請連結帳號。
 TEXTCLIENT_EXIT,Do you want to exit the program?,要離開遊戲程式嗎？
 TEXTCLIENT_DISCONNECTED,Disconnected from the server.,已與伺服器中斷連線。
 TEXTCLIENT_CREATIONDISABLED,Character creation is disabled on this server.,無法在此伺服器建立角色。
@@ -454,7 +454,7 @@ TEXTCLIENT_WRONGSUPITEM,Wrong supplement item.,錯誤的精煉材料。
 TEXTCLIENT_USE_PIERCING_MENU,You can use this item with Piercing menu at Weapon Shop.,你可以在武器店的穿洞視窗中使用此物品。
 TEXTCLIENT_USE_ACCESSORY_MENU,You can use this item with Accessory Upgrade menu at Weapon Shop.,你可以在武器店的飾品精煉視窗中使用此物品。
 TEXTCLIENT_USE_UPGRADE_MENU,You can use this item with Upgrade menu at Armor Shop.,你可以在防具店的精煉視窗中使用此物品。
-TEXTCLIENT_USE_INVENTORY_WINDOW,Double click on this item in Inventory window to use it.,在背包中點選兩次使用它。
+TEXTCLIENT_USE_INVENTORY_WINDOW,Double click on this item in Inventory window to use it.,在背包中雙擊使用它。
 TEXTCLIENT_NOTELEUPGRADE,Item cannot be upgraded using this element.,該物品無法使用此元素精煉。
 TEXTCLIENT_UPGRADE_ERROR_TWOELEMENT,You cannot put two different elements on one item.,你不能在同一個物品上使用兩個不同的元素。
 TEXTCLIENT_WRONGUPLEVEL,Using wrong item to upgrade.,使用錯誤的精煉材料。
@@ -1079,13 +1079,13 @@ TEXTCLIENT_GUILDBANKSCROLL_NOGUILD,You can’t use this item because you are not
 TEXTCLIENT_CANNOT_USE_OTHER_ACTIONS,You cannot use the item during other actions.,你無法在其他操作中使用該物品。
 TEXTCLIENT_CANNOT_USE_CURRENT_STATE,You cannot use the item in the current state.,你在目前狀態下無法使用該物品。
 TEXTCLIENT_ACCEL_FUEL_PRIORITY01,"You are currently using Acceleration Fuel. When you use this item, the existing effect will not be applied any more. Are you sure you want to use this?",你目前正在使用渦輪燃料。使用此物品後，現有效果將不再生效。你確定要使用此物品嗎？
-TEXTCLIENT_ACCEL_FUEL_PRIORITY02,"You are currently using Nitro Booster. When you use this item, the existing effect will still take priority. Are you sure you want to use this?",你目前正在使用硝基助推進器。使用此物品時，現有效果仍會優先生效。你確定要使用此物品嗎？
+TEXTCLIENT_ACCEL_FUEL_PRIORITY02,"You are currently using Nitro Booster. When you use this item, the existing effect will still take priority. Are you sure you want to use this?",你目前正在使用硝基推進器。使用此物品時，現有效果仍會優先生效。你確定要使用此物品嗎？
 TEXTCLIENT_DAILY_LOTTERY_COUNT,You've used all the roulette chances today.,你今天已經用完了所有輪盤的機會。
 TEXTCLIENT_TRANS_LOTTERY_TRANS,You can't use the roulette while being transformed.,你無法在變身時使用輪盤。
 TEXTCLIENT_TRANS_LOTTERY_WING,You can't use the roulette while using the wing effect.,你無法在使用翅膀效果時使用輪盤。
 TEXTCLIENT_TRANS_LOTTERY_FLY,You can't use the roulette while flying.,你無法在飛行中使用輪盤。
 TEXTCLIENT_TRANS_LOTTERY_DUNGEON,You can't use the roulette in this dungeon.,你無法在此副本中使用輪盤。
-TEXTCLIENT_BANKEXTRABAG_INUSE,You are already using Bank Extra Bag.,你已使用銀行背包擴充。
+TEXTCLIENT_BANKEXTRABAG_INUSE,You are already using Bank Extra Bag.,你已使用銀行空間擴充。
 TEXTCLIENT_BANKEXTRABAG_USED,Bank is now expanded.,銀行現已擴充。
 TEXTCLIENT_CANNOT_USE_COMBAT,You cannot use the item during combat.,你無法在戰鬥中使用該物品。
 TEXTCLIENT_RAINBOWRACE_ITEMUSED,%s Used %s on you!,%s 已對你使用 %s！
@@ -1334,7 +1334,7 @@ TEXTCLIENT_MATOURNAMENT_HAVENOT_MASTER,party leader has to participate to the Ma
 TEXTCLIENT_MATOURNAMENT_CAPTION_WAITINGOPPONENT,Waiting for opponent.. ,等待對手中。
 TEXTCLIENT_MATOURNAMENT_CAPTION_PREPARE,Preparation phase. Match will start in ,準備階段。比賽將在以下時間後開始：
 TEXTCLIENT_MATOURNAMENT_CAPTION_FIGHT,End combat  ,戰鬥結束
-TEXTCLIENT_MATOURNAMENT_CAPTION_ENDING,Match has ended! You will be teleported on Madrigal in,比賽結束！你將在以下時間後傳送回瑪德利賈：
+TEXTCLIENT_MATOURNAMENT_CAPTION_ENDING,Match has ended! You will be teleported on Madrigal in,比賽結束！你將被傳送至瑪德利賈，剩餘：
 TEXTCLIENT_MATOURNAMENT_NOT_REGISTRABLE_TIME,Registration is not available at this time.,目前無法報名。
 TEXTCLIENT_MATOURNAMENT_NOPARTY,You are not in a party.,你目前沒有加入劇團。
 TEXTCLIENT_MATOURNAMENT_NOTPARTYLEADER,You are not the party leader.,你不是劇團團長。

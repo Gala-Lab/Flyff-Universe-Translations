@@ -154,7 +154,7 @@ UI_DIALOG_TITLE,Conversation,對話
 UI_DIALOG_ABOUT,Ask about %s,詢問 %s
 UI_OPTION_TAB_GAME,Game,遊戲
 UI_OPTION_TAB_CONTROLS,Controls,控制
-UI_OPTION_TAB_VIDEO,Graphics,顯示
+UI_OPTION_TAB_VIDEO,Graphics,圖形
 UI_OPTION_TAB_GRAPHICS,Video,影像
 UI_OPTION_TAB_AUDIO,Audio,音效
 UI_OPTION_PM,Whispers and Messages,密語和訊息
@@ -276,7 +276,7 @@ UI_NOTICE_DISCORD,Join our Discord server,加入我們的 Discord 伺服器
 UI_TOOLTIP_COMBO,Use skills in the Action Slot,使用連續技能欄中的技能
 UI_OPTION_ANTIALIAS,Antialiasing,抗鋸齒
 UI_OPTION_LIGHTS,Lights,光源
-UI_TOOLTIP_HOTKEY,[Hotkey %s],[熱鍵 %s]
+UI_TOOLTIP_HOTKEY,[Hotkey %s],[快捷鍵 %s]
 UI_STATUS_HP,HP,生命
 UI_STATUS_FP,FP,活力
 UI_STATUS_MP,MP,魔力
@@ -549,7 +549,7 @@ UI_GUILDRANK_TAB_GUILD_UNITED,Best Guild of Unity,最佳聯合公會
 UI_GUILDRANK_TAB_GUILD_PENYA,Richest Guild,最富有公會
 UI_GUILDRANK_RANKING,Rank,排名
 UI_GUILDRANK_GUILDNAME,Guild Name,公會名稱
-UI_GUILDRANK_LEADERNAME,Guild Master,公會長名稱
+UI_GUILDRANK_LEADERNAME,Guild Master,公會長
 UI_GUILDRANK_WINLOSE,Win / Lose,贏 / 輸
 UI_GUILDRANK_AVGLEVEL,Average Level,平均等級
 UI_GUILD_WAR_DECLARE,Duel,決鬥
@@ -591,8 +591,8 @@ UI_DROP_FILTER_1,Armor,防具
 UI_DROP_FILTER_2,Accessories,飾品
 UI_DROP_FILTER_3,Power Dice,能量骰子
 UI_DROP_FILTER_4,Minerals,天然礦物
-UI_DROP_FILTER_5,Element Cards,元素卡片
-UI_DROP_FILTER_6,Socket Cards,穿洞卡片
+UI_DROP_FILTER_5,Element Cards,元素卡
+UI_DROP_FILTER_6,Socket Cards,穿洞卡
 UI_DROP_FILTER_7,Quest,任務
 UI_DROP_FILTER_8,Booty,戰利品
 UI_DROP_FILTER_CAT_MATERIAL,Materials,材料
@@ -693,8 +693,8 @@ UI_PIERCING_MATERIAL,Power Dice,能量骰子
 UI_PIERCING_PROTECTSCROLL,GProtect,穿洞防爆卷軸
 UI_PIERCING_CONFIRMATION,Do you want to pierce this item?,你想要為這個物品穿洞嗎？
 UI_PIERCING_UNSAFE,"Without a Scroll of GProtect, the item will be destroyed if piercing fails.",如果沒有使用穿洞防爆卷軸，穿洞失敗時物品會被破壞。
-UI_PIERCING_REMOVE_TITLE,Remove Piercing Card,移除穿洞卡片
-UI_PIERCING_REMOVE_MSG,Remove the selected piercing card from this item? #b#cffff0000The removed card will be destroyed.#nc#nb,是否移除裝備上選擇的穿洞卡片？#b#cffff0000移除的卡片將會消失。#nc#nb
+UI_PIERCING_REMOVE_TITLE,Remove Piercing Card,移除穿洞卡
+UI_PIERCING_REMOVE_MSG,Remove the selected piercing card from this item? #b#cffff0000The removed card will be destroyed.#nc#nb,是否移除裝備上選擇的穿洞卡？#b#cffff0000移除的卡片將會消失。#nc#nb
 UI_PIERCING_REMOVE_OK,Remove,移除
 UI_UPGRADE_PROBTOOLTIP,The success rate increases with each failed attempt.,每次失敗後，成功率將會提高。
 UI_UPGRADE_ATTEMPTS,Upgrade attempts: %d,精煉次數：%d
@@ -795,7 +795,7 @@ UI_CREATEITEM_TYPE,Type,種類
 UI_CREATEITEM_SEX,Sex,性別
 UI_CREATEITEM_JOB,Job,職業
 UI_CREATEITEM_LEVEL,Level,等級
-UI_CREATEITEM_QTY,Qty,數量：
+UI_CREATEITEM_QTY,Qty,數量
 UI_CREATEITEM_ITEM,Item,物品
 UI_CREATEITEM_CREATE,Create,創造
 UI_GUILD_WAR_GIVEUP_TITLE,Surrender,投降
@@ -975,7 +975,7 @@ UI_GUILDCOMBAT_LOG_DEFENDER,Defender,關鍵人物
 UI_GUILDCOMBAT_RESULT_TITLE,Guild Siege Results,公會戰結果
 UI_GUILDCOMBAT_RESULT_GUILD,Guild Rankings,公會排名
 UI_GUILDCOMBAT_RESULT_MEMBER,Player Rankings,玩家排名
-UI_GUILDCOMBAT_RESULT_RANK,Rankings,總排名
+UI_GUILDCOMBAT_RESULT_RANK,Rankings,排名
 UI_GUILDCOMBAT_RESULT_LOG,Battle Log,戰鬥紀錄
 UI_GUILDCOMBAT_RESULT_STATS,Statistics,統計
 UI_STATS_TITLE,Statistics,統計
@@ -1120,12 +1120,12 @@ UI_KEYBIND_CAMERA_DOWN,Rotate Down,往下旋轉
 UI_KEYBIND_ZOOM_IN,Zoom In,放大
 UI_KEYBIND_ZOOM_OUT,Zoom Out,縮小
 UI_KEYBIND_ZOOM_LEVEL,Toggle Zoom,切換縮放
-UI_KEYBIND_TASKBAR,Taskbar Functions,工作列功能
-UI_KEYBIND_TASKBAR_N,Taskbar %d,工作列 %d
-UI_KEYBIND_TASKBAR_SLOT,Taskbar Slot %d,工作列欄位 %d
-UI_KEYBIND_TASKBAR2_SLOT,2nd Bar Slot %d,第二工作列欄位 %d
-UI_KEYBIND_TASKBAR3_SLOT,3rd Bar Slot %d,第三工作列欄位 %d
-UI_KEYBIND_TASKBAR2,Additional Taskbars,額外工作列
+UI_KEYBIND_TASKBAR,Taskbar Functions,快捷欄功能
+UI_KEYBIND_TASKBAR_N,Taskbar %d,快捷欄 %d
+UI_KEYBIND_TASKBAR_SLOT,Taskbar Slot %d,快捷欄格位 %d
+UI_KEYBIND_TASKBAR2_SLOT,2nd Bar Slot %d,第二快捷欄格位 %d
+UI_KEYBIND_TASKBAR3_SLOT,3rd Bar Slot %d,第三快捷欄格位 %d
+UI_KEYBIND_TASKBAR2,Additional Taskbars,額外快捷欄
 UI_KEYBIND_FULLSCREEN,Toggle Fullscreen,切換全螢幕
 UI_KEYBIND_MAIN_MENU,Main Menu,主選單
 UI_KEYBIND_TOGGLE_UI,Hide/Show UI,隱藏/顯示 UI
@@ -1135,12 +1135,12 @@ UI_KEYBIND_NONE,Not Bound,未設定
 UI_KEYBIND_UNBIND,Unbind key,清除按鍵設定
 UI_KEYBIND_TITLE,Keys,快捷鍵
 UI_KEYBIND_RESET,Reset,重設
-UI_UPGRADECARD_TITLE,Upgrade Suit Socket Cards,衣服穿洞卡片升級
-UI_UPGRADECARD_REGISTER,Insert suit cards.,放入衣服穿洞卡片。
-UI_UPGRADECARD_INFO,Fuse 10 suit cards for a chance to get 1 higher-grade card.,融合 10 張衣服穿洞卡片，有機會獲得 1 張更高級的穿洞卡片。
-UI_RESHUFFLECARD_TITLE,Weapon Socket Card Reroll,武器穿洞卡片重置
-UI_RESHUFFLECARD_REGISTER,Insert weapon cards to use as materials.,放入武器穿洞卡片。
-UI_RESHUFFLECARD_INFO,Fuse 3 weapon cards to receive 1 card of the same grade.,融合 3 張武器穿洞卡片，以獲得 1 張相同等級的穿洞卡片。
+UI_UPGRADECARD_TITLE,Upgrade Suit Socket Cards,衣服穿洞卡升級
+UI_UPGRADECARD_REGISTER,Insert suit cards.,放入衣服穿洞卡。
+UI_UPGRADECARD_INFO,Fuse 10 suit cards for a chance to get 1 higher-grade card.,融合 10 張衣服穿洞卡，有機會獲得 1 張更高級的穿洞卡。
+UI_RESHUFFLECARD_TITLE,Weapon Socket Card Reroll,武器穿洞卡重置
+UI_RESHUFFLECARD_REGISTER,Insert weapon cards to use as materials.,放入武器穿洞卡。
+UI_RESHUFFLECARD_INFO,Fuse 3 weapon cards to receive 1 card of the same grade.,融合 3 張武器穿洞卡，以獲得 1 張相同等級的穿洞卡。
 UI_RESHUFFLECARD_CONFIRM,Rerolling will consume the material cards. Proceed?,重置將消耗作為材料的卡片。要繼續嗎？
 UI_CONVERTSOULLINK_TITLE,Convert to Soul-Linked,轉換為綁定
 UI_CONVERTSOULLINK_INFO,"The item will become soul-linked and can no longer be sold to NPCs. You can use this process to stack identical items that otherwise cannot be stacked due to differing properties. Note: Soul-linked items cannot be traded, and this action cannot be undone.",該物品將變為綁定物品，無法再出售給 NPC。你可以使用此方法堆疊綁定狀態不同的相同物品 (原本無法堆疊的物品)。請注意：綁定物品無法交易，且此操作無法撤銷。
@@ -1415,7 +1415,7 @@ UI_GACHA_DESC_INFO,For more information please check our General Sales Condition
 UI_GACHA_LASTITEM,Last item,最後一個物品
 UI_GACHA_PREVIEW,PREVIEW,預覽
 UI_GACHA_SOLDOUT,Sold out,已售完
-UI_WELCOME_MSG,Welcome to the world of		\nFlyff Online!,歡迎來到		\n飛飛線上版！
+UI_WELCOME_MSG,Welcome to the world of		\nFlyff Online!,歡迎來到		\nFlyff Online 的世界！
 UI_WELCOME_BTN,Let's go!,出發！
 UI_TUTORIAL_MSG,Do you want the tutorial?,你想要教學嗎？
 UI_TOOLTIP_DST_INCOMINGDMG,Incoming Damage,承受傷害
@@ -1525,7 +1525,7 @@ UI_CASHSHOP_BONUS,Bonus,獎勵
 UI_CASHSHOP_TOTAL,Total,總額
 UI_CASHSHOP_FRAME_TITLE,Top-Up,儲值
 UI_CASHSHOP_MINIMIZE,Minimize,最小化
-UI_GACHA_DESC_SELECT,Please select which item you want to receive and then press Open. You can only receive #bone item#nb.,請選擇你想要獲得的物品然後按下開啟，你只能獲得#b一個物品#nb。
+UI_GACHA_DESC_SELECT,Please select which item you want to receive and then press Open. You can only receive #bone item#nb.,請選擇你想獲得的物品然後按下開啟，你只能獲得#b一個物品#nb。
 UI_CASHSHOP_CASHBACK_DESC,#b[Server Group Purchase Event]#nb\nYou will get back a % of the fCoins spent on this product depending on how many products have been purchased on this server during the event period! Check our website for more information.,#b[伺服器團購活動]#nb\n根據活動期間該伺服器上購買此商品的數量，你將依此商品花費的 fCoins 百分比獲得返還！請查看我們的網站以了解更多資訊。
 UI_CASHSHOP_CASHBACK_CURRENT,Server Purchases: %d = #b%d%% fCoins Back#nb,伺服器購買數：%d = #b%d%% fCoins 回饋#nb
 UI_CASHSHOP_CASHBACK_STEP,%d purchases: %d%% fCoins Back,%d 購買量：%d%% fCoins 回饋
@@ -1561,7 +1561,7 @@ UI_SELECTSERVER_EU,Europe,歐洲
 UI_SELECTSERVER_ASIA,Asia,亞洲
 UI_SELECTSERVER_LABEL,Select your Server and Channel:,選擇你的伺服器和頻道：
 UI_GUILDBANK_BAGS,Bags,背包
-UI_GUILDBANK_BAGS_TIP,Use Guild Extra Bags to expand the Guild Bank.,使用公會銀行背包擴充來擴大公會銀行。
+UI_GUILDBANK_BAGS_TIP,Use Guild Extra Bags to expand the Guild Bank.,使用公會銀行空間擴充來擴大公會銀行。
 UI_UPGRADECARD_UNSAFE,"Without a Scroll of EProtect, the material cards will be destroyed if fusion fails.",如果沒有使用卡片防爆卷軸，合成失敗時材料卡片會被破壞。
 UI_WORLD_LOCK,Locked,鎖住
 UI_WORLD_UNLOCK,Unlocked,解鎖
@@ -1861,8 +1861,8 @@ UI_CASHSHOP_MAXPURCHASE_DAILY,Maximum daily purchases per character: %d,每位�
 UI_BATTLEPASS_MISSION_CLEARDUNGEON2,Clear Dungeon %s,通關副本 %s
 UI_BATTLEPASS_MISSION_PK,Kill Players on the PK Channel,在 PK 頻道上擊殺玩家
 UI_BATTLEPASS_MISSION_PREMIUMAREA,Use a Ticket Item,使用入場券物品
-UI_BATTLEPASS_MISSION_PIERCINGCARD,Insert a Piercing Card,插入穿洞卡片
-UI_BATTLEPASS_MISSION_PIERCINGCARD2,Insert a Piercing Card into %s,插入穿洞卡片到 %s
+UI_BATTLEPASS_MISSION_PIERCINGCARD,Insert a Piercing Card,插入穿洞卡
+UI_BATTLEPASS_MISSION_PIERCINGCARD2,Insert a Piercing Card into %s,插入穿洞卡到 %s
 UI_EVENTS_TITLE,Events,活動
 UI_EVENTS_BANNER_TAB,Events,活動
 UI_TOOLTOP_EVENTUSED,Used in a Costume Collection event,已用於時裝收藏活動
@@ -1879,13 +1879,13 @@ UI_COSTUMECOLLECTION_GRP1_SET1,Alien Octopus\nCostume Set,外星章魚\n時裝�
 UI_COSTUMECOLLECTION_GRP1_SET2,Rider\nCostume Set,騎士\n時裝套裝
 UI_COSTUMECOLLECTION_GRP1_SET3,Baby Shark\nCostume Set,鯊鯊寶寶\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2,Existing Costumes,現有時裝
-UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13 動力盔甲\n時裝套裝
+UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13 鋼鐵\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2_SET2,Space Samurai\nCostume Set,太空武士\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2_SET3,Casual Hanbok\nCostume Set,休閒韓服\n時裝套裝
 UI_COSTUMECOLLECTION_GRP3,Event Costumes,活動時裝
 UI_COSTUMECOLLECTION_GRP3_SET1,Spy\nCostume Set\n(7Days),情報員\n時裝套裝\n(7 天)
 UI_COSTUMECOLLECTION_GRP3_SET2,Giraffe\nCostume Set\n(7Days),長頸鹿\n時裝套裝\n(7 天)
-UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),蒸汽龐克\n時裝套裝\n(7 天)
+UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),蒸氣龐克\n時裝套裝\n(7 天)
 UI_COSTUMECOLLECTION_PART1,Hat,帽子
 UI_COSTUMECOLLECTION_PART2,Suit,衣服
 UI_COSTUMECOLLECTION_PART3,Gloves,手套
@@ -2003,7 +2003,7 @@ UI_APP_SWITCHEQUIP_SWITCHLIST,Presets,裝備配置
 UI_APP_SWITCHEQUIP_ERROR_NAME,You must enter a preset name!,你必須輸入裝備配置名稱！
 UI_APP_SWITCHEQUIP_ERROR_NAMEFORMAT,The preset name you entered is invalid!,你輸入的裝備配置名稱無效！
 UI_APP_SWITCHEQUIP_NEWSWITCH,Create new,建立
-UI_APP_SWITCHEQUIP_SHORTCUT,Taskbar shortcut (drag and drop),工作列捷徑 (拖放)
+UI_APP_SWITCHEQUIP_SHORTCUT,Taskbar shortcut (drag and drop),快捷欄捷徑 (拖放)
 UI_APP_SWITCHEQUIP_PRESETNAME,Preset Name,裝備配置名稱
 UI_APP_SWITCHEQUIP_DELETE_TEXT,Are you sure you want to delete the %s preset?,你確定要刪除 %s 裝備配置嗎？
 UI_APP_SWITCHEQUIP_DELETE_SELECT,You need to select a preset.,你需要選擇一個裝備配置。
@@ -2099,8 +2099,8 @@ UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s 結束於：#b%s#nb (UTC �
 UI_REMOTE_SHOP_TITLE,Remote Shop,遠端商店
 UI_HALLOWEENPASS,Halloween Pass,萬聖節通行證
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,購買背包擴充
-UI_SEARCH_BANK_EXTRA_BAG,Bank Extra Bag,銀行背包擴充
-UI_EXTRA_BAG_FMT,Bank Extra Bag Time Remaining: %s,銀行背包擴充剩餘時間：%s
+UI_SEARCH_BANK_EXTRA_BAG,Bank Extra Bag,銀行空間擴充
+UI_EXTRA_BAG_FMT,Bank Extra Bag Time Remaining: %s,銀行空間擴充剩餘時間：%s
 UI_RAINBOWRACE_ITEMS,Rainbow Items,彩虹競賽物品
 UI_RAINBOWRACE_ITEMS_INFO,Fly through items throughout the race to use them against others!,在比賽過程中收集各種物品，並用它們來對抗其他玩家！
 UI_RAINBOWRACE_POINTS,Rank %d / %d (%d points),排名 %d / %d (%d 分)
@@ -2144,7 +2144,7 @@ UI_TOOLTIP_DST_SLOW_RATE,Dmg Slow Rate,緩速觸發率
 UI_TOOLTIP_DST_ARCANE,Arcane Insight Chance,奧術洞悉觸發率
 UI_MSGBOX_DISMANTLE,Dismantle,分解
 UI_PLAYERHOUSINGBUY_TITLE,Select House Template,選擇小屋模板
-UI_PLAYERHOUSINGBUY_INFO,Select a template for your house.\n\n#b#cffff0000Changing your house template will remove all currently placed decorations and NPCs! Save them to a preset to restore them later.#nc#nb,選擇小屋模板。\n\n#b#cffff0000更換小屋模板會移除目前放置的所有裝飾品與 NPC！請先將配置儲存為預設，以便日後還原。#nc#nb
+UI_PLAYERHOUSINGBUY_INFO,Select a template for your house.\n\n#b#cffff0000Changing your house template will remove all currently placed decorations and NPCs! Save them to a preset to restore them later.#nc#nb,選擇小屋模板。\n\n#b#cffff0000更換小屋模板會移除目前放置的所有裝飾品與 NPC！請先將它們儲存為配置，以便日後還原。#nc#nb
 UI_PLAYERHOUSINGBUY_CONFIRM,Select Template,選擇模板
 UI_PLAYERHOUSINGBUY_MSGBOX_INFO,"Select this template?\n#bNote:#nb If you already own a house, this action will remove all currently placed decorations and NPCs.",要選擇此模板嗎？\n#b注意：#nb若已擁有小屋，此操作會移除目前放置的所有裝飾品與 NPC。
 UI_PLAYERHOUSINGVISIT_TITLE,Visit a Friend's House,拜訪好友小屋
@@ -2183,16 +2183,16 @@ UI_GUILD_POWER_GUILDHOUSE,Guild Ship Management,公會飛船管理
 UI_MAP_GHARTIFACT_TOOLTIP,A Guild Ship Artifact is somewhere here...,公會飛船神器在某處…
 UI_GUILD_TAB_HOUSING_NOOWNED,Your guild does not own a Guild Ship.,你的公會不擁有公會飛船。
 UI_GUILD_TAB_HOUSING_INFO,"If your guild owns a Guild Ship, every other Saturday you must place an Artifact at one of the designated locations. Placing an Artifact costs #b#u%s Penya#nu#nb.\n\nIf your guild does not own a Guild Ship, you can register for the next Artifact Battle for #b#u%s Penya#nu#nb for a chance to obtain one.\nYou can only apply or cancel up to 1 hour before the battle begins.\n\n\nOnce the Artifact is placed, your guild must defend it on the PK channel against other players. If you fail to defend it, you will lose ownership of the Guild Ship.\n\nIf you successfully defend it, #ba portion of the registration fee will be refunded.#nb",若公會擁有公會飛船，必須每隔一週的星期六在指定地點放置神器。放置神器需支付 #b#u%s 金幣#nu#nb。\n\n若公會沒有公會飛船，可支付 #b#u%s 金幣#nu#nb報名參加下一場神器之戰，爭取取得飛船。\n申請或取消的期限為戰鬥開始前 1 小時。\n\n\n放置神器後，公會必須在 PK 頻道抵禦其他玩家並守住神器。若防守失敗，將失去公會飛船的所有權。\n\n若防守成功，#b將退還部分報名費。#nb
-UI_HOUSINGSETUP_PRESETS,Presets,預設
+UI_HOUSINGSETUP_PRESETS,Presets,配置
 UI_HOUSINGSETUP_MANAGE,Management,管理
-UI_HOUSINGPRESET_INFO,You can manage housing presets for this house template in this window. Click a preset to preview object and NPC placements.\n\n#b#uNote:#nb#nu Applying a preset will remove all currently placed decorations and NPCs. Only the NPCs you have placed will be saved to the preset list. Decorations or NPCs that have expired will not be placed when applying a preset.,你可以在此視窗中管理這個小屋模板的預設配置。點選預設即可預覽物件與 NPC 的位置。\n\n#b#u注意：#nb#nu套用預設會移除目前放置的所有裝飾品與 NPC。只有你放置的 NPC 會儲存至預設清單；套用預設時，不會放置已過期的裝飾品或 NPC。
-UI_HOUSINGPRESET_HDR,Preset List,預設列表
+UI_HOUSINGPRESET_INFO,You can manage housing presets for this house template in this window. Click a preset to preview object and NPC placements.\n\n#b#uNote:#nb#nu Applying a preset will remove all currently placed decorations and NPCs. Only the NPCs you have placed will be saved to the preset list. Decorations or NPCs that have expired will not be placed when applying a preset.,你可以在此視窗中管理這個小屋模板的配置。點選配置即可預覽物件與 NPC 的位置。\n\n#b#u注意：#nb#nu套用配置會移除目前放置的所有裝飾品與 NPC。只有你放置的 NPC 會儲存至配置列表；套用配置時，不會放置已過期的裝飾品或 NPC。
+UI_HOUSINGPRESET_HDR,Preset List,配置列表
 UI_HOUSINGPRESET_NEW,New,新的
 UI_HOUSINGPRESET_DELETE,Delete,刪除
 UI_HOUSINGPRESET_APPLY,Apply,套用
-UI_HOUSINGPRESETS_MSGBOX_INFO,Preset Name,預設名稱
+UI_HOUSINGPRESETS_MSGBOX_INFO,Preset Name,配置名稱
 UI_HOUSINGPRESETS_ERROR_NAME,You have to set a name.,你必須設定名稱。
-UI_HOUSINGPRESETS_ERROR_NAME_INVALID,The name you set for the preset is incorrect!,你為預設設定的名稱不正確！
+UI_HOUSINGPRESETS_ERROR_NAME_INVALID,The name you set for the preset is incorrect!,你為配置設定的名稱不正確！
 UI_UPGRADE_GENERALTAB,General Upgrade,一般精煉
 UI_UPGRADE_ELEMENTTAB,Element Upgrade,元素精煉
 UI_UPGRADE_PIERCINGTAB,Piercing,穿洞精煉
@@ -2258,7 +2258,7 @@ UI_QUEST_KILL_MONSTER_COUNT,Defeat Monsters #cffc32f07#b%d/%d#nb#nc,擊殺怪物
 UI_STORAGE_EXPIRED,(Expired),(已到期)
 UI_STORAGE_GETALL,Retrieve All,取回全部
 UI_STORAGE_GETALL_TIP,Retrieve all items to your inventory,取回全部物品到你的背包中
-UI_STORAGE_LIST,Contains %d items:,包含 %d 個物品：
+UI_STORAGE_LIST,Contains %d items:,內含 %d 個物品：
 UI_STORAGE_MORE,And %d more,還有 %d 個
 UI_STORAGE_VIEW,Shift+Left-click or Right-click to view the contents.,按住 Shift 鍵並按滑鼠左鍵或按滑鼠右鍵檢視內容。
 UI_STORAGE_VIEW_INV,Shift+Left-click to view the contents.,按住 Shift 鍵並點選滑鼠左鍵檢視內容。
@@ -2303,7 +2303,7 @@ UI_CHARINFO_HOUSING_EXPIRATION,Expires in,剩餘時間
 UI_CHARINFO_HOUSING_BONUSES,Current bonuses,目前加成
 UI_CHARINFO_HOUSING_NOHOUSE,No house yet.,尚未擁有小屋。
 UI_CHARINFO_HOUSING_EXPIRED,Expired.,已到期。
-UI_HOUSINGPRESETSAPPLY_MSGBOX_INFO,This preset contains non-permanent decorations or NPCs. Apply this preset anyway?\n#b#cff78e12fNote: Decorations and NPCs with the shortest remaining duration are prioritized.#nb#nc,此預設包含非永久性裝飾品或 NPC。仍然應用此預設嗎？\n#b#cff78e12f注意：優先考慮剩餘持續時間最短的裝飾品和 NPC。#nb#nc
+UI_HOUSINGPRESETSAPPLY_MSGBOX_INFO,This preset contains non-permanent decorations or NPCs. Apply this preset anyway?\n#b#cff78e12fNote: Decorations and NPCs with the shortest remaining duration are prioritized.#nb#nc,此配置包含非永久性裝飾品或 NPC。仍然應用此配置嗎？\n#b#cff78e12f注意：優先考慮剩餘持續時間最短的裝飾品和 NPC。#nb#nc
 UI_GUILDHOUSING_ARTIFACTBATTLE_TIMELEFT,Artifact Battle Ends In,神器之戰將結束於
 UI_GUILD_LOG_BTN,Log,紀錄
 UI_GUILDLOG_TITLE,Guild Log,公會紀錄
@@ -2804,13 +2804,13 @@ UI_LIFE_SHOP_REFRESH_TITLE,Shop Refresh,商店刷新
 UI_LIFE_WANDERING_SHOP_REFRESH_MSG,Use a Wandering Merchant Refresh Ticket to refresh the shop inventory?,要使用流浪商人刷新券來刷新商店庫存嗎？
 UI_LIFE_SHOP_REFRESH_BUTTON_TOOLTIP,Use %s to refresh the shop inventory,使用 %s 刷新商店庫存
 UI_LIFE_WANDERING_SHOP_TOGGLE_PRICE,Buy with %s,使用 %s 購買
-UI_LIFE_MASTERY_RANKING_TITLE,Mastery Rankings,精通排行榜
+UI_LIFE_MASTERY_RANKING_TITLE,Mastery Rankings,精通排名
 UI_LIFE_MASTERY_RANKING_RANK,Rank,排名
 UI_LIFE_MASTERY_RANKING_CHARNAME,Character Name,角色名稱
 UI_LIFE_MASTERY_RANKING_JOB,Job,職業
 UI_LIFE_MASTERY_RANKING_POINT,Mastery Points,精通點數
 UI_LIFE_MASTERY_RANKING_CLOSE,Close,關閉
-UI_LIFE_MASTERY_RANKING_REWARD_TITLE,Mastery Ranking Rewards,精通排行獎勵
+UI_LIFE_MASTERY_RANKING_REWARD_TITLE,Mastery Ranking Rewards,精通排名獎勵
 UI_LIFE_MASTERY_RANKING_REWARD_CLAIM_REWARD,Claim Rewards,領取獎勵
 UI_LIFE_MASTERY_RANKING_REWARD_DESC_ITEM_COUNT,%s x %d,%s x %d
 UI_LIFE_MASTERY_RANKING_REWARD_DESC_TITLE_ITEM_COUNT,"[%s]Title, %s x %d",[%s] 稱號，%s x %d
@@ -3180,7 +3180,7 @@ UI_DEBUG_SCENE_DEPTH_DEBUG,Scene depth debug,場景深度除錯
 UI_DEBUG_SCENE_REFLECT_DEBUG,Scene reflection debug,場景反射除錯
 UI_DEBUG_POST_COLOR_DEBUG,Post color debug,後處理色彩除錯
 UI_TITLE_GAME,Game,遊戲
-UI_TITLE_GRAPHICS,Graphics,圖形選項
+UI_TITLE_GRAPHICS,Graphics,圖形
 UI_TITLE_DEBUG,Debug,除錯
 UI_FIXED_HOUR,Fixed hour: ,固定時間：
 UI_TITLE_SHD_DEBUGGING,Shader Debugging,著色器除錯
@@ -3333,7 +3333,7 @@ UI_TOOLTIP_CLOSE_DMG,Damage Within 3M,3 公尺範圍內的傷害
 UI_TOOLTIP_FAR_DMG,Damage Further Than 5M,5 公尺範圍以外的傷害
 UI_DUNGEON_MODLEVEL,Lv.%d,Lv.%d
 UI_DUNGEON_MODIFIERS_DESC,\n\nCurrent bonuses:,\n\n目前加成：
-UI_TOOLTIP_AUTO_STACKS,Auto Attack Stack Chance,普攻堆疊層數機率
+UI_TOOLTIP_AUTO_STACKS,Auto Attack Stack Chance,普攻疊加層數機率
 UI_TOOLTIP_YOYORANGE,Yo-Yo Range,溜刃範圍
 UI_TOOLTIP_REQ_HP_RATE,HP: %d (%d%%),生命：%d (%d%%)
 UI_TOOLTIP_DST_HP_DEC_RATE,HP Consumption Decrease,減少生命消耗
@@ -3389,7 +3389,7 @@ UI_DUNGEONTIMERECAP_HELP_3,You reach Bronze Tier if you arrive at the boss room 
 UI_TOOLTIP_VS_POISON_DEF,Damage from Poisoned Enemies,來自中毒敵人的傷害
 UI_TOOLTIP_VS_POISON_ATK,Damage against Poisoned Enemies,對中毒敵人的傷害
 UI_TOOLTIP_STEALTH_CLEANSE,Chance to Cleanse Toxins on Stealth,隱身時淨化毒素機率
-UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息堆疊機率
+UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息疊加機率
 UI_TOOLTIP_VS_BURN_DEF,Damage from Burned Enemies,來自燃燒敵人的傷害
 UI_TOOLTIP_VS_WATER_DEF,Damage from Watered Enemies,來自潮濕敵人的傷害
 UI_TOOLTIP_VS_SUFFOCATE_DEF,Damage from Suffocated Enemies,來自窒息敵人的傷害
@@ -3558,7 +3558,7 @@ UI_WAVEDEFENSE_JOIN_MSG,%s invites you to join wave defense match. Accept the in
 UI_WAVEDEFENSE_JOINMATCH_TITLE,Join Wave Defense Match,加入波次防守戰
 UI_WAVEDEFENSE_JOINMATCH_MSG,You are about to join match %s. Confirm?,即將加入比賽 %s。是否確認？
 UI_WAVEDEFENSE_JOINMATCH_PWD,Password,密碼
-UI_WAVEDEFENSE_RANKING,Ranking,排行榜
+UI_WAVEDEFENSE_RANKING,Ranking,排名
 UI_WAVEDEFENSE_MILESTONE_HEADER,Milestones,里程碑
 UI_WAVEDEFENSE_MILESTONE_DESC,Clear waves with your team and claim exclusive rewards!,與隊友一同擊退各波敵人，領取專屬獎勵！
 UI_WAVEDEFENSE_MILESTONE,Clear %d total waves,累計通過 %d 波
@@ -3614,7 +3614,7 @@ UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorre
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,今日剩餘次數：%d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,我的今日最高分：%d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,最低等級：%d
-UI_LEFTORRIGHT_RANKING,Ranking,排行榜
+UI_LEFTORRIGHT_RANKING,Ranking,排名
 UI_LEFTORRIGHT_SCORE,Score: %d,分數：%d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
 UI_LEFTORRIGHT_COMBO,Combo: %d,連擊：%d
@@ -3628,7 +3628,7 @@ UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),我的排名：%d (前 %d%%
 UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,我的排名：-
 UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,我的最高分：%d
 UI_LEFTORRIGHT_CLOSE,Close,關閉
-UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,左或右排行榜
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,左或右排名
 UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最後更新：%s
 UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,今天尚無參加者。
 UI_LEFTORRIGHT_TIME_TITLE,Time:,時間：
@@ -3685,12 +3685,12 @@ UI_TEAMFINDER_DETAILS_TITLE,Team Finder Details,隊伍搜尋詳情
 UI_TEAMFINDER_YOURROLE,Your Role,你的定位
 UI_TEAMFINDER_MESSAGELEADER,Message Leader,傳送訊息給團長
 UI_TEAMFINDER_EXPIRY,Remaining time:,剩餘時間：
-UI_TEAMFINDER_PRESETS,Presets,預設
+UI_TEAMFINDER_PRESETS,Presets,配置
 UI_TEAMFINDER_PRESET_SAVE,Save,儲存
 UI_TEAMFINDER_PRESET_APPLY,Apply,套用
 UI_TEAMFINDER_PRESET_REMOVE,Remove,移除
 UI_TEAMFINDER_PRESET_NAME,Name,名稱
-UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,儲存預設
-UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,請輸入預設的名稱。若使用現有名稱，將會覆寫該預設。
+UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,儲存配置
+UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,請輸入配置的名稱。若使用現有名稱，將會覆寫該配置。
 UI_TEAMFINDER_DELETE,Delete,刪除
 UI_APP_CONTENT_GUIDE_TIP,Open the guide about in game content.,開啟遊戲內容的指南。

@@ -18,7 +18,7 @@ CLIENT_HELP_INC_000015,,
 CLIENT_HELP_INC_000016,,
 CLIENT_HELP_INC_000017,,
 CLIENT_HELP_INC_000018,,
-CLIENT_HELP_INC_000019,How do I fly?,飛行
+CLIENT_HELP_INC_000019,How do I fly?,如何飛行？
 CLIENT_HELP_INC_000020,"To fly, simply equip a flying board or broom and then press the Space bar. You will automatically accelerate until your reach your maximum speed. To stop, press the Space bar again.",裝備飛行滑板或掃帚後，按下空白鍵即可開始飛行。飛行器會自動加速至最高速度，再按一次空白鍵即可停止。
 CLIENT_HELP_INC_000021,"You can steer while flying with your mouse or with the W,A,S,D keys.",你可以在飛行時使用滑鼠或 W、A、S、D 鍵進行轉向。
 CLIENT_HELP_INC_000022,You can buy fuel to increase the speed of your broom or board. Double-click the fuel and press the X key to activate or de-activate the fuel.,你可以購買燃料來提高掃帚或滑板的速度。雙擊燃料後，按 X 鍵即可啟用或停用燃料。
@@ -41,7 +41,7 @@ CLIENT_HELP_INC_000038,Equipping items,裝備物品
 CLIENT_HELP_INC_000039,"To equip an item, open your inventory then double-click the item you want to equip. It will then automatically replace the item you currently have equipped in that slot. Double-click on equipped item to unequip it.",開啟背包後，雙擊想裝備的物品，即可自動替換同一欄位中目前裝備的物品。雙擊已裝備的物品即可卸下。
 CLIENT_HELP_INC_000040,Using Items,使用物品
 CLIENT_HELP_INC_000041,You can use an item by double-clicking it. You can also place items in your Extra Bags by simply opening them and then dragging it over. The item drops to the ground if you place the item outside your inventory.,直接在物品上雙擊滑鼠左鍵，即可使用物品。你也可以將物品放入背包擴充，只需打開背包，然後將物品拖入即可。若將物品拖曳到背包外面，物品就會掉落到地上。
-CLIENT_HELP_INC_000042,You can place an item in the quick task bar located at the bottom of your screen. It is possible to use it instantly with the corresponding Hot Key or by clicking with your Mouse. Right click an item to remove the item from the quick slot.,你可以將物品放入畫面下方的快捷欄，按下對應熱鍵或以滑鼠點選即可立即使用。在快捷欄的物品上按右鍵即可移除該快捷設定。
+CLIENT_HELP_INC_000042,You can place an item in the quick task bar located at the bottom of your screen. It is possible to use it instantly with the corresponding Hot Key or by clicking with your Mouse. Right click an item to remove the item from the quick slot.,你可以將物品放入畫面下方的快捷欄，按下對應快捷鍵或以滑鼠點選即可立即使用。在快捷欄的物品上按右鍵即可移除該快捷設定。
 CLIENT_HELP_INC_000043,,
 CLIENT_HELP_INC_000044,Chatting,聊天
 CLIENT_HELP_INC_000045,"Pressing enter will toggle the Chat Menu display on if you have closed it for any reason. Once the Chat Menu is open simply press Enter one time to toggle the chat function. Once you have typed your message simply press Enter again to send your message out. You will also see buttons for Whisper, Shout, Party, and Guild. These buttons will filter your message directly to those respective groups. There are also options for filtering your incoming chats, and viewing System Messages.",若你因任何原因關閉了聊天視窗，只要按下 Enter 鍵即可再次顯示。聊天視窗開啟後，再按一次 Enter 鍵即可開始輸入訊息；輸入完成後，再按一次 Enter 鍵即可送出。你也會看到密語、大喊、劇團與公會等按鈕，這些按鈕可將訊息直接發送到對應的聊天頻道。此外，你也可以設定接收訊息的過濾方式，並查看系統訊息。
@@ -71,8 +71,8 @@ CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you ha
 CLIENT_HELP_INC_000069,Chat Menu,聊天視窗
 CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",按下 Enter 鍵即可啟用聊天視窗並輸入文字。你可以使用一般聊天、密語、大喊、劇團聊天與公會聊天。點選系統按鈕，即可查看顯示過的系統訊息。
 CLIENT_HELP_INC_000071,"If you want to copy a message and paste it with the Shortcut key then type the message into the chat window, don’t press enter, then drag the balloon mark located on the left side of the chat window to your quick slot.",若想複製訊息並用快捷鍵貼上，請先在聊天視窗輸入訊息，不要按 Enter 鍵，再將聊天視窗左側的對話框圖示拖曳到快捷欄。
-CLIENT_HELP_INC_000072,Navigator,導航系統
-CLIENT_HELP_INC_000073,Press the N Button to toggle this Menu. The Navigator is the mini-map located at the upper-right of your screen.,按下 N 鍵即可開啟或關閉此視窗。導航系統是位於畫面右上方的小地圖。
+CLIENT_HELP_INC_000072,Navigator,導航
+CLIENT_HELP_INC_000073,Press the N Button to toggle this Menu. The Navigator is the mini-map located at the upper-right of your screen.,按下 N 鍵即可開啟或關閉此視窗。導航是位於畫面右上方的小地圖。
 CLIENT_HELP_INC_000074,"NPC's will appear as purple dots, while other players will appear as white dots. NPC Shops will be displayed with an icon that indicates what shop they are. If you are turning in a quest look for a yellow and black dot. Yellow and orange dots indicate enemy mobs. If you use your mouse to roll over a dot, it will tell you the name of that specific target.",NPC 將顯示為紫色圓點，而其他玩家將顯示為白色圓點。NPC 商店將顯示為圖示，用來標示商店類型。如果你需要提交任務，請尋找黃色和黑色的圓點。黃色和橙色圓點表示敵方生物。若將滑鼠移到想查看的點上，會顯示該特定目標的名稱。
 CLIENT_HELP_INC_000075,There are a few buttons on the Mini-Map to help you as well. You can zoom the mini-map in and out using the + and - icons. The drop down will allow you to filter what appears on your Mini-Map.,小地圖上也有一些按鈕可以幫助你。你可以使用 + 和 - 圖示放大和縮小小地圖，下拉選單可以讓你選擇你想看到的內容。
 CLIENT_HELP_INC_000076,Skill Menu,技能視窗
@@ -87,7 +87,7 @@ CLIENT_HELP_INC_000084,Quest Menu,任務視窗
 CLIENT_HELP_INC_000085,"By pressing the Q Button, you can check the progress of your current quests and other valuable information about your quests. This Menu is divided into tabs to better help you organize your quests. If you select a quest from the list it will be added to your on screen display to help you better track your progress quickly.",按下 Q 鍵後，你可以查看目前任務的進度，以及其他與任務相關的重要資訊。此視窗分為多個分頁，方便你整理任務內容。若你從清單中選取某個任務，該任務會顯示在畫面上，讓你更快速地追蹤進度。
 CLIENT_HELP_INC_000086,Emotes Menu,動作欄
 CLIENT_HELP_INC_000087,This window displays emoticons and emotes that you can use to express yourself.,視窗中顯示動作和情緒圖示。
-CLIENT_HELP_INC_000088,You can open this Menu by pressing O. You can left click the icon to use it instantly or drag it the shortcut window and use it later.,按 O 鍵所開啟的視窗中，有許多的動作和臉譜。用滑鼠左鍵點選想使用的動作或情緒，另外也可以拖曳到熱鍵中使用。
+CLIENT_HELP_INC_000088,You can open this Menu by pressing O. You can left click the icon to use it instantly or drag it the shortcut window and use it later.,按 O 鍵所開啟的視窗中，有許多的動作和臉譜。用滑鼠左鍵點選想使用的動作或情緒，另外也可以拖曳到快捷欄中使用。
 CLIENT_HELP_INC_000089,,
 CLIENT_HELP_INC_000090,Party Menu,劇團視窗
 CLIENT_HELP_INC_000091,"This window manages your party. There are basic parties and advanced parties. Basic parties are groups that you share exp and items with, while an advanced party uses various party skills. When a basic party reaches level 10 you can change it to an advanced party and use party skills.",此視窗用於管理劇團。劇團分為臨時劇團與巡迴劇團：臨時劇團可讓成員分享經驗值與物品，巡迴劇團則可使用各種劇團技能。臨時劇團達到 10 級後，即可轉為巡迴劇團並使用劇團技能。
@@ -115,14 +115,14 @@ CLIENT_HELP_INC_000112,Trade Menu,交易視窗
 CLIENT_HELP_INC_000113,"If you either initiate a Trade or Accept another players Trade Request, you will be presented with this menu. From here you can trade Penya and other various items. The trade will have to be confirmed before it is completed.",當你發起交易，或接受其他玩家的交易請求時，就會出現此視窗。你可以在這裡交易金幣與各種物品。交易必須經過確認才會完成。
 CLIENT_HELP_INC_000114,Bank Menu,銀行選單
 CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya without taking up space in your inventory. You can access your bank from the [Public Office] NPC in each major city.,此選單可讓你存放各種物品與金幣，不會占用背包空間。你可以透過各大城市的 [城鎮服務處] NPC 使用銀行。
-CLIENT_HELP_INC_000116,Task Bar,熱鍵欄
-CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",此章節說明畫面最下方的列。這裡包含開始選單、系統欄位與快捷欄。
+CLIENT_HELP_INC_000116,Task Bar,快捷欄
+CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",此章節說明畫面最下方的列。這裡包含開始選單、系統欄位與連續技能欄。
 CLIENT_HELP_INC_000118,Start Menu,開始選單
-CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,此選單可讓玩家使用所有遊戲選項與各種遊戲功能。許多有熱鍵的選單也可以從開始選單開啟。
-CLIENT_HELP_INC_000120,System Slots,系統熱鍵
+CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,此選單可讓玩家使用所有遊戲選項與各種遊戲功能。許多有快捷鍵的選單也可以從開始選單開啟。
+CLIENT_HELP_INC_000120,System Slots,系統欄位
 CLIENT_HELP_INC_000121,"This refers to the slots to the right of the Start Menu. These slots are used so that users can quickly access skills, save text strings, or other various tasks they want to repeat.",這些欄位位於開始選單的右側，可用來快速施放技能、儲存文字訊息，或執行其他經常重複的操作。
-CLIENT_HELP_INC_000122,Hot Keys,綜合熱鍵
-CLIENT_HELP_INC_000123,This refers to the nine slots in the middle of the bottom bar labeled F1-F9. These slots are linked to the corresponding Function keys and can be triggered accordingly. Reserve these for your most important funtions!,指的是底部熱鍵欄中央標示為 F1-F9 的九個欄位。這些欄位對應功能鍵，可用來快速觸發。請保留給最重要的功能使用！
+CLIENT_HELP_INC_000122,Hot Keys,快捷鍵
+CLIENT_HELP_INC_000123,This refers to the nine slots in the middle of the bottom bar labeled F1-F9. These slots are linked to the corresponding Function keys and can be triggered accordingly. Reserve these for your most important funtions!,指的是底部快捷欄中央標示為 F1-F9 的九個欄位。這些欄位對應功能鍵，可用來快速觸發。請保留給最重要的功能使用！
 CLIENT_HELP_INC_000124,Action Slot,連續技能欄
 CLIENT_HELP_INC_000125,The Action Slot is located in the lower right corner of the screen.,連續技能欄位於畫面右下角。
 CLIENT_HELP_INC_000126,What is the Action Slot,什麼是連續技能欄
@@ -651,7 +651,7 @@ CLIENT_HELP_INC_000649,You can use the Guild Storage only on the 1st Channel of 
 CLIENT_HELP_INC_000650,Info-Pang,情報胖胖
 CLIENT_HELP_INC_000651,You may have noticed when you first logged into the game that you were greeted by the Info-Pang in the lower right corner of your screen. This section briefly explains the Info-Pang and how to use him.,你可能已經注意到，當你第一次登入遊戲時，螢幕右下角的情報胖胖會向你打招呼，這裡簡要介紹情報胖胖及其使用方法。
 CLIENT_HELP_INC_000652,What is it?,情報胖胖是什麼？
-CLIENT_HELP_INC_000653,"The Info-Pang will guide you through all of the basics including controls, hotkeys, menus, and even some game functions. Once you have completed a section, you can always access it if you need to review it. Simply right click on the Info-Pang and select Check the List.",情報胖胖會引導你了解所有基礎內容，包括操作方式、熱鍵、選單，甚至部分遊戲功能。完成某個章節後，若你之後想再次查看，隨時都能重新開啟。只要對情報胖胖按滑鼠右鍵，並選擇查看清單即可。
+CLIENT_HELP_INC_000653,"The Info-Pang will guide you through all of the basics including controls, hotkeys, menus, and even some game functions. Once you have completed a section, you can always access it if you need to review it. Simply right click on the Info-Pang and select Check the List.",情報胖胖會引導你了解所有基礎內容，包括操作方式、快捷鍵、選單，甚至部分遊戲功能。完成某個章節後，若你之後想再次查看，隨時都能重新開啟。只要對情報胖胖按滑鼠右鍵，並選擇查看清單即可。
 CLIENT_HELP_INC_000654,Access the Info-Pang,開啟情報胖胖
 CLIENT_HELP_INC_000655,"The Info-Pang will be activated by default when you log into the game. If you would like to turn the Info-Pang off, Right Click on the Info-Pang and select Hide. If later you would like to recall the Info-Pang you can do that by accessing the Start Menu, selecting Helper, and then selecting Info-Pang.",登入遊戲時會自動啟動情報胖胖。如果想關閉情報胖胖，請對它按滑鼠右鍵並選擇隱藏。之後若想再次叫出情報胖胖，可以從開始選單選擇助手，再選擇情報胖胖。
 CLIENT_HELP_INC_000656,Duel among users,玩家之間的決鬥
@@ -707,8 +707,8 @@ CLIENT_HELP_INC_100001,"There are many kinds of missions: Daily Rewards, Time-Li
 CLIENT_HELP_INC_100002,Flyff Pass,Flyff 通行證
 CLIENT_HELP_INC_100003,"Complete daily, weekly and season missions to receive rewards!\n\nDon't forget to claim your rewards before the end of the Flyff Pass season.\n\nPoints earned through the Season missions are not included in the weekly limit.",完成每日、每週與賽季任務即可獲得獎勵！\n\n別忘了在 Flyff 通行證賽季結束前領取獎勵。\n\n透過賽季任務獲得的積分不計入每週上限。
 CLIENT_HELP_INC_100004,Equipment Switch,裝備切換
-CLIENT_HELP_INC_100005,"Create equipment presets, allowing you to have your sets, weapons, and accessories readily available. With a simple shortcut, you can effortlessly equip them without any hassle.",建立裝備預設，讓你隨時使用你的套裝、武器和飾品。透過簡單的快捷方式，你可以輕鬆地裝備它們，沒有任何麻煩。
-CLIENT_HELP_INC_100006,Create ultimate weapon,打造究極武器
+CLIENT_HELP_INC_100005,"Create equipment presets, allowing you to have your sets, weapons, and accessories readily available. With a simple shortcut, you can effortlessly equip them without any hassle.",建立裝備配置，讓你隨時使用你的套裝、武器和飾品。透過簡單的快捷方式，你可以輕鬆地裝備它們，沒有任何麻煩。
+CLIENT_HELP_INC_100006,Create ultimate weapon,製作究極武器
 CLIENT_HELP_INC_100007,Kalgas Assault Revival,卡爾加斯突擊戰復活
 CLIENT_HELP_INC_100008,"In the Kalgas Assault, each respawn from death takes a certain amount of time and increases with the number of respawns (up to 1 minute).\nSpending Kalgas Coin will make you respawn with no waiting time, and the item can be purchased in Flyff Shop.\nKalgas Silver Coins can only be used once, while Kalgas Gold Coins can be used for unlimited revives.\n*Kalgas Gold Coins require an increased amount each time they are used (up to 20).",在卡爾加斯突擊戰中，每次死亡重生都需要一定的時間，並隨著重生次數的增加而增加 (最多 1 分鐘)。\n花費卡爾加斯幣可以讓你重生，無需等待，並且該物品可以在 Flyff 商店購買。\n卡爾加斯銀幣只能使用一次，而卡爾加斯金幣可以無限次復活。\n*卡爾加斯金幣每次使用時需要增加數量 (最多 20 個)。
 CLIENT_HELP_INC_100009,Couple Menu,情侶選單
