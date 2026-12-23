@@ -1,25 +1,25 @@
 ﻿Key,English,Traditional_Chinese
-NPC_WHOAREYOU,Who are you?,介紹
-NPC_GOODBYE,Goodbye!,道別
+NPC_WHOAREYOU,Who are you?,你是誰？
+NPC_GOODBYE,Goodbye!,再見！
 NPC_CARGO,CARGO,貨運
 NPC_WHATSGOINGON,What's going on?,近況
-NPC_EXIT,Exit,離開方法
+NPC_EXIT,Exit,離開
 NPC_HOWTOFLY,How to Fly,飛行操作
 NPC_COMBATFLYING,Combat Flying,飛行戰鬥
 NPC_IDCARD,ID CARD,通行卡
-NPC_WHATABOUTTHEMINE,What about the mine?,迪坎礦坑
+NPC_WHATABOUTTHEMINE,What about the mine?,那座礦坑呢？
 NPC_MOVE,Move,移動
 NPC_FORHONOR,For Honor!,為了榮耀！
 NPC_FORFUN,For Fun!,為了好玩！
 NPC_MEHJUSTBECAUSE,"Meh, just because?",嗯，只是想試試？
 NPC_YES_ENTER,Yes_Enter,是_進入
 NPC_NO_ENTER,No_Enter,不_入場
-NPC_WHEREAMI,Where am I?,場所
-NPC_MAKEANAPPOINTMENT,Make an appointment,指定場所
-NPC_FINALIZESTATSELECTION,Finalize Stat selection,能力值初始化
+NPC_WHEREAMI,Where am I?,我在哪裡？
+NPC_MAKEANAPPOINTMENT,Make an appointment,預約
+NPC_FINALIZESTATSELECTION,Finalize Stat selection,確認能力值選擇
 NPC_DEKANEMINE,Dekane Mine,迪坎礦坑
 NPC_CELL,Cell,飛兒
-NPC_AZRIAMINE,Azria Mine,阿茲里亞礦
+NPC_AZRIAMINE,Azria Mine,阿茲里亞礦坑
 NPC_CURSEDSYMBOL,Cursed Symbol,詛咒徽記
 NPC_GIVESYMBOL,Give the Symbol,交出徽記
 NPC_HAELLETTER,Hael's Letter,哈爾的信
@@ -30,52 +30,52 @@ NPC_BREWINGPOTIONS,Brewing Potions,調製藥水
 NPC_THECURE,The Cure,解藥
 NPC_GUIDETOFLYING,Guide to Flying,飛行操作指南
 NPC_GUIDETOCOMBATFLYING,Guide to Combat Flying,飛行戰鬥指南
-NPC_SHOPS,Shops?,購買
-NPC_DEATH,Death?,死亡
+NPC_SHOPS,Shops?,商店？
+NPC_DEATH,Death?,死亡？
 NPC_RECEIVEADDITIONALREWARDS,Receive additional rewards,領取額外獎勵
-NPC_000044,"Welcome to Keakoon, human! I've got a favor to ask... C'mere!",科科科，善良的人類啊，可以幫我一個忙嗎？
+NPC_000044,"Welcome to Keakoon, human! I've got a favor to ask... C'mere!",歡迎來到奇昆，人類！我有件事想請你幫忙……過來！
 NPC_000045,Fathers Package,父親的行李
-NPC_000046,"Hrrmph! How strange... How did a human like you manage to get in here, anyway?",科科科，你們人類會來到這裡，真是太稀奇了啊！
-NPC_000047,"Thank you for saving my father, human. So what brings you here?",真的很謝謝你幫助了我的父親。來找我有什麼事嗎？
-NPC_000048,"Please, save my father. He's imprisoned east of here! Hurry!",我父親被關在奇昆村莊最右邊的監獄裡面。欸，快點救他出來啦！
-NPC_000049,"Hrrmph, listen... I don't know how you found this place, and I don't care. Leave now! This place is too dangerous for your kind.",科科科，我不知道你們人類是如何來到這裡的，這裡可不是你該來的地方。這裡很危險，快快回去吧。
-NPC_000050,"Hrrmph! I am Drian - Son of Nevil, the Patriarch of Keakoon. You people look down on us, but you're the inferior ones!",科科科，我是奇昆族的酋長的兒子 [得安]，你們人類總覺得我們很笨，可是在我們的眼中，人類才是更無能的一方！
-NPC_000051,"This place is too dangerous for the likes of you, silly human. Go home!",科科科，總之這裡很危險，快快回去吧！
+NPC_000046,"Hrrmph! How strange... How did a human like you manage to get in here, anyway?",科科科！真奇怪……像你這樣的人類，到底是怎麼進來的？
+NPC_000047,"Thank you for saving my father, human. So what brings you here?",人類，謝謝你救了我的父親。那麼，是什麼風把你吹來的？
+NPC_000048,"Please, save my father. He's imprisoned east of here! Hurry!",拜託，救救我父親。他被關在這裡東邊的地方！快點！
+NPC_000049,"Hrrmph, listen... I don't know how you found this place, and I don't care. Leave now! This place is too dangerous for your kind.",科科科，聽著……我不知道你是怎麼找到這裡的，我也不在乎。馬上離開！這裡對你們人類來說太危險了。
+NPC_000050,"Hrrmph! I am Drian - Son of Nevil, the Patriarch of Keakoon. You people look down on us, but you're the inferior ones!",科科科！我是奇昆族族長藍彼的兒子得安。你們人類瞧不起我們，但其實你們才是比較低等的一方！
+NPC_000051,"This place is too dangerous for the likes of you, silly human. Go home!",這裡對你這種人來說太危險了，愚蠢的人類。回家去吧！
 NPC_000052,Here is the package my father left me... Hrrmph!,父親留給我的行李，就在這裡，科科科！
-NPC_000053,*Sigh* this might take a while...,唉……事情真難搞啊……
+NPC_000053,*Sigh* this might take a while...,*嘆氣* 這可能得花上一段時間……
 NPC_000054,"What? A human?! Here?!? Muahahahah!!! You're either brave or not all there in the head, buddy.",什麼？人類？！竟敢來這裡？！哇哈哈哈！朋友，你不是膽大包天，就是腦袋不太清醒。
 NPC_000055,"Ewww!! A hew-mann... Your kind is not welcome here. Get out of my sight, vermin!",噁！！是人類……這裡不歡迎你們這種人。給我滾開，害蟲！
 NPC_000056,Who am I? Hah! Liked I'd consort with the likes of a human. Get lost!,我是誰？哈！說得好像我會跟人類這種傢伙來往似的。滾開！
-NPC_000057,"Beat it, human! You're not welcome here!",沒錯！你快點回家比較好。這裡不是你們人類該來的地方！
-NPC_000058,*Whistles*,……
+NPC_000057,"Beat it, human! You're not welcome here!",滾開，人類！這裡不歡迎你！
+NPC_000058,*Whistles*,*吹口哨*
 NPC_000059,"Gwarrll! You just gonna stand there, or are you gonna get me out of here? You know, people don't necessarily like to be stared at...",格瓦爾！你就呆站在這，還是讓我離開這裡？你知道每個人都不喜歡被盯著瞧……
-NPC_000060,"Garr!! I've not seen a human in years! I am Nevil, the honorable Patriarch of Keakoon.",喀喀喀……哦，好久沒看過人類了！我是奇昆族的酋長 [藍彼] 噠。
-NPC_000061,"*Snort!* A human, eh? Very interesting... I haven't seen one of you weirdos in years! See ya later!",喀喀喀，好久沒見到人類了啊，有機會下次再見囉！
+NPC_000060,"Garr!! I've not seen a human in years! I am Nevil, the honorable Patriarch of Keakoon.",喀喀喀！！我已經好幾年沒見到人類了！我是奇昆族尊貴的族長藍彼。
+NPC_000061,"*Snort!* A human, eh? Very interesting... I haven't seen one of you weirdos in years! See ya later!",*哼！* 是人類啊？真有意思……我已經好幾年沒見過你們這種怪胎了！再會！
 NPC_000062,Feel free to come see me whenever you are in need of magical goods.,需要魔法用品嗎？請找我吧。
-NPC_000063,Nice to meet you. Have you also come to research the magical fields surrounding the islands?,你會來到這座島，是不是你也跟我一樣對於魔法磁力的研究感興趣呢？很高興認識你。
-NPC_000064,My name is Ciel and I am doing research on the various magical phenomena in the area.,我的名字是 [希艾拉]，看起來這個區域發生了與魔法有關的異常現象，所以過來研究了。
+NPC_000063,Nice to meet you. Have you also come to research the magical fields surrounding the islands?,很高興認識你。你也是來研究這些島嶼周圍的魔法磁場嗎？
+NPC_000064,My name is Ciel and I am doing research on the various magical phenomena in the area.,我叫希艾拉，正在研究這一帶的各種魔法現象。
 NPC_000065,Farewell!,祝你好運！
 NPC_000066,Come to me if you seek absolution.,懺悔罪惡，請求原諒的人呀，過來吧。
 NPC_000067,Are you here for confession?,來找我懺悔的嗎？
-NPC_000068,Your aura shines brightly. May it never again lose its brilliance.,你的表情看起來很陽光啊。願你人生的路途也會如此光明。
+NPC_000068,Your aura shines brightly. May it never again lose its brilliance.,你的靈氣閃耀著光芒。願它永遠不再失去光彩。
 NPC_000069,I am a shepherd who helps sinners find their way back to the path of righteousness. Come to me if you wish to be cleansed.,我是引導罪人重返正道的 [華倫泰神父]。若你想洗清罪愆，就來與我談談吧。
-NPC_000070,Get the key from one of the criminal Masquerpets. Once you get the key you can enter the Warp Zone in the mountains.,從罪犯魔物中取得鑰匙吧。只要拿到鑰匙就能夠從傳送空間進到山裡面。
-NPC_000071,"Good luck to you, stranger. Try not to get caught again, okay?",再會了陌生人，不要再犯錯了，好嗎？
+NPC_000070,Get the key from one of the criminal Masquerpets. Once you get the key you can enter the Warp Zone in the mountains.,從罪犯魔物身上取得鑰匙吧。只要拿到鑰匙，就能進入山裡的傳送空間。
+NPC_000071,"Good luck to you, stranger. Try not to get caught again, okay?",祝你好運，陌生人。別再被抓了，好嗎？
 NPC_000072,"You will not survive here without a shield, friend.",朋友，沒有盾牌可沒辦法在這裡生存。
-NPC_000073,Huh? Do you want something from me? Then speak up!,嗯？想要我的東西嗎？那你就說吧！
-NPC_000074,"My name is Rocbin and I came here for a number of reasons, none of which I would like to discuss with you at this time. Now shoo!",我叫 [羅賓]。我會來到這裡有很多原因，現在我不太想跟你說這些。你給我安靜！
+NPC_000073,Huh? Do you want something from me? Then speak up!,嗯？你找我有事嗎？那就說吧！
+NPC_000074,"My name is Rocbin and I came here for a number of reasons, none of which I would like to discuss with you at this time. Now shoo!",我叫羅賓。我來到這裡有很多原因，不過現在一個都不想跟你說。好了，快走開！
 NPC_000075,Take care! ,保重！
-NPC_000076,Looking to work on your terrible equipment? Allow me to assist you!,你看看你那糟糕的裝備？快讓我來幫你吧！
-NPC_000077,Hahaha! You look like the rest of those felons. What brings you here?,哈哈哈！你看你的樣子就像是犯了罪。是什麼風把你吹來這？
+NPC_000076,Looking to work on your terrible equipment? Allow me to assist you!,想改善你那糟糕的裝備嗎？讓我來幫你吧！
+NPC_000077,Hahaha! You look like the rest of those felons. What brings you here?,哈哈哈！你看起來就跟其他那些重刑犯沒兩樣。是什麼風把你吹來這？
 NPC_000078,"Greetings, adventurer! I am Shun, your friendly neighborhood arms dealer. I don't care who you are, a customer is a customer. Come right over and buy my gear!",你好，冒險家！我是 [順]。你們友善的武器商人。我不在乎你是誰，客人就是客人，快過來買我的裝備！
-NPC_000079,Hehehe! Alright I hope we can hang out together someday.,嘿嘿嘿！好吧，希望我們哪天能一起去喝一杯。
+NPC_000079,Hehehe! Alright I hope we can hang out together someday.,嘿嘿嘿！好吧，希望我們哪天能一起出去玩。
 NPC_000080,I sell supplies to the weary adventurer. I've got everything you need!,我販售補給品給疲憊的冒險者。我有你需要的所有物品！
 NPC_000081,You look like you have something to tell me...,你看起來像是有話想對我說……
 NPC_000082,My name is Yuna. I believe you will find my food and medicine reasonably priced.,我叫 [優娜]。我相信你會發現我的食物跟補品的價格非常合理唷。
-NPC_000083,"Come one, come all! Visit Achaben's General Shop for your adventuring needs! *cough*",照過來，照過來！快來安迪的雜貨店滿足你的冒險需求！
+NPC_000083,"Come one, come all! Visit Achaben's General Shop for your adventuring needs! *cough*",照過來，照過來！快來安迪的雜貨店，滿足你的冒險需求！*咳*
 NPC_000084,May I help you?,我能幫你什麼呢？
-NPC_000085,"*Cough* I am happy to have a *wheeez* customer! If you need it, we have it... *cough* *huck* You wouldn't happen to have some cough medicine, would you?",真高興我有顧客了！如果你需要它，而我剛好也有它……你會不會剛好也有一些止咳藥吧？有嗎？
-NPC_000086,"*Ha-CHEW!* Sorry about that, allow me to clear my throat. *AHEM* My name is Achaben, and I run the General Shop here in Darken City. *cough*",抱歉，讓我清個嗓子，我叫安迪，在得肯經營雜貨店。
+NPC_000085,"*Cough* I am happy to have a *wheeez* customer! If you need it, we have it... *cough* *huck* You wouldn't happen to have some cough medicine, would you?",*咳* 真高興有 *喘* 客人上門！你需要的，我們都有…… *咳* *咳咳* 你會不會剛好有止咳藥呢？
+NPC_000086,"*Ha-CHEW!* Sorry about that, allow me to clear my throat. *AHEM* My name is Achaben, and I run the General Shop here in Darken City. *cough*",*哈啾！* 抱歉，讓我清個嗓子。*清喉嚨* 我叫安迪，在得肯經營雜貨店。*咳*
 NPC_000087,Thank you for your patronage! Come back and visit sometime! Bring some cough medicine!,謝謝光臨！有空回來看看！還有帶點止咳藥！
 NPC_000088,#b#cff0001ffFlying Information#nc#nb is available here! I also have #b#cffff0000flying boards and brooms#nc#nb in stock!,#b#cff0001ff飛行資訊#nc#nb 這邊提供！另外還有#b#cffff0000飛行滑板跟掃帚#nc#nb 的商品唷！
 NPC_000089,What do you want to do?,你想要做什麼？
@@ -85,8 +85,8 @@ NPC_000092,"1. First, you'll need to buy a broom or a board and be at least leve
 NPC_000093,3. Press the Space Bar to accelerate your flying vehicle. Press the Space Bar key again while moving to stop. Think of the accelerator like a toggle button for *Go* and *Stop*.,3. 按空白鍵開始加速飛行器。移動時再次按下空白鍵就會停下。將按鍵想像為加速與停止的切換按鈕。
 NPC_000094,"4. To navigate, you can simply hold the Right Mouse Button down and angle the camera in the direction that you want to go.\n Alternatively, you can also use the W, A, S and D controls to turn.",4. 若要改變飛行方向，按住滑鼠右鍵並將鏡頭轉向想前往的位置即可。\n你也可以使用 W、A、S、D 鍵來轉向。
 NPC_000095,"5. Additionally, you can simply tap the Right Mouse Button twice to lock the camera to the mouse pointer. This allows you to navigate without holding down the right mouse button. Clicking twice again will turn off this effect.",5. 此外，連按兩下滑鼠右鍵即可將鏡頭鎖定於滑鼠游標，讓你不必持續按住右鍵也能控制方向。再次連按兩下右鍵即可解除。
-NPC_000096,6. Anyone can fly in Madrigal. You simply have to acquire a flying vehicle!\n 7. There are numerous makes and models of flying vehicles. Trying shopping around in player shops or click the Use Premium Item Shop icon next to the Start Button.,6. 任何人都可以在瑪德利賈飛行。你只需要獲得一輛飛行器。\n7. 飛行器有許多品牌跟型號。嘗試在玩家商店購物或使用商城物品商店購入。
-NPC_000097,"I hope the information I gave you was helpful. You're on your own now, aviator! See you in the clouds!",以上是基本的飛行介紹，剩下的就靠你自己了，雲端上見吧！
+NPC_000096,6. Anyone can fly in Madrigal. You simply have to acquire a flying vehicle!\n 7. There are numerous makes and models of flying vehicles. Trying shopping around in player shops or click the Use Premium Item Shop icon next to the Start Button.,6. 任何人都可以在瑪德利賈飛行。你只需要取得飛行器！\n7. 飛行器有許多品牌和型號。你可以逛逛玩家商店，或點選開始按鈕旁的商城圖示。
+NPC_000097,"I hope the information I gave you was helpful. You're on your own now, aviator! See you in the clouds!",希望我提供的資訊對你有幫助。接下來就靠你自己了，飛行員！雲端上見吧！
 NPC_000098,"1. Occasionally, you will run into some pesky masquerpets while flying. You will see a red box surrounding them.",1. 偶爾，你會在飛行中遇到討厭的魔物。你會看到牠們周圍出現紅色方框。
 NPC_000099,"2. You can target these creatures with the Left Mouse Button. If you lose sight of them while flying, a green arrow appears on the edge of the screen to indicate which direction you need to turn. ",2. 按下滑鼠左鍵即可鎖定這些生物。若飛行時看不見目標，畫面邊緣會出現綠色箭頭，指出應轉向的方向。
 NPC_000100,"3. To attack the creature, simply get as close as you can and press the Left Mouse Button or the Insert Key.\n 4. If you want to follow the monster automatically, press the Z Key.",3. 若要攻擊生物，請盡量靠近目標，再按下滑鼠左鍵或 Insert 鍵。\n4. 若要自動跟隨怪物，請按下 Z 鍵。
@@ -95,33 +95,33 @@ NPC_000102,"6. When you destroy a flying masquerpet, any dropped loot will be pl
 NPC_000103,"7. That about covers it for your flying combat training, cadet! Just one more thing... Don't crash and burn! Hahaha, just a little pilot humor.",7. 戰鬥飛行訓練大致就是這樣了，學員！還有最後一件事……可別墜機啊！哈哈哈，只是飛行員的小幽默。
 NPC_000104,Have fun out there and be safe! Don't forget to check your six!,祝你玩得愉快，注意安全！別忘了留意身後！
 NPC_000105,"Goodbye, adventurer! Feel free to stop by again if you have any questions about flying.",再見了，冒險者！如果你對飛行還有任何疑問，請隨時再次光臨。
-NPC_000106,The Red Bang Troupe will never break through our defenses as long as I'm here!,只要我在這裡守護著，紅色崩崩是絕對不會闖進來的啦！
+NPC_000106,The Red Bang Troupe will never break through our defenses as long as I'm here!,只要有我在這裡，紅色崩崩竊盜團就絕對無法突破我們的防線！
 NPC_000107,"Hello, traveler. I have some missions for you!",你好，旅行者！我有一些任務給你！
 NPC_000108,"Greetings, traveler! You are welcome to visit the Erons Factory as long as I, Amadolka, am here. It can get pretty dangerous out here so watch your back!",嗨！冒險者！只要我亞瑪多一直在這的話，歡迎你來參觀艾磷斯工廠。這裡可能會變得非常危險，所以要小心！
 NPC_000109,My name is Amadolka Liviehindekinas. I am in charge of security here at the Erons Factory. Why do you ask?,我的名字叫亞瑪多‧奇利比希。我是負責守護艾磷斯工廠治安的人。你問這個幹什麼？
-NPC_000110,"Be careful out there, traveler! I'll stand guard here!",在外面小心點，冒險者！放心去冒險吧！這裡由我來守護就足夠了啦！
+NPC_000110,"Be careful out there, traveler! I'll stand guard here!",在外面小心點，旅行者！這裡由我來守衛！
 NPC_000111,I'm such a coward! *Cries*,我真是個膽小鬼！*嗚嗚*
-NPC_000112,The curse has been removed for the 3rd time now. Please don't get cursed again or it will be the last time for sure.,現在詛咒已經被解除第三次了。請不要再被詛咒，否則這是最後一次了。
+NPC_000112,The curse has been removed for the 3rd time now. Please don't get cursed again or it will be the last time for sure.,現在詛咒已經被解除第三次了。請不要再被詛咒，否則下次肯定就是最後一次了。
 NPC_000113,I'm the Mysterious Teller of Tales! Wanna hear something spooky?,我是神秘的說書人！想聽一些恐怖的事情嗎？
 NPC_000114,Stop by anytime you wanna hear a spooky story!,想聽恐怖故事的話，隨時歡迎再來！
 NPC_000115,ID Card,通行卡
-NPC_000116,Hello there! How are you today!,哈囉，哈囉，有事嗎？
-NPC_000117,"Uhh, yes? If you've got something to say, say it. Otherwise leave me alone. I'm very busy securing these steel panels by tapping my foot repeatedly.",呃，怎麼了？假如你有話要說，那就快說吧。我正忙著用腳固定敲擊這些鋼板。不然就別煩我。
+NPC_000116,Hello there! How are you today!,你好啊！今天過得好嗎？
+NPC_000117,"Uhh, yes? If you've got something to say, say it. Otherwise leave me alone. I'm very busy securing these steel panels by tapping my foot repeatedly.",呃，怎麼了？有話要說就快說，不然就別煩我。我正忙著不停用腳踩踏，把這些鋼板固定好。
 NPC_000118,That's none of your business and I'll thank you to stay out of my personal affairs.,那不關你的事，還有我會感謝你不插手我私人事務。
 NPC_000119,"Alright, hope to see you soon!",好吧！希望快點見到你！
 NPC_000120,"Oh! You're asking about the ID Card that grants access to the Trillipy room in the mines, right? You should find Andre. I heard he spends most of his time in a forest filled with many ancient trees.",喔！你是在問能進入礦坑毒甲蜈蚣房間的通行卡，對吧？去找安德烈吧。聽說他大多時候都待在一座長滿古樹的森林裡。
 NPC_000121,"Hail and well met, adventurers! My name is Bolpor and I'm the best chef in town!",歡迎歡迎！冒險者！我叫艾爾夫是鎮上最棒的廚師唷！
 NPC_000122,What do you want already?! I've got things to do!,你還想要什麼？我還有事情要忙呢！
 NPC_000123,"I'm the best chef in town, you got that? Anyone that tells you different is more than welcome to discuss it with my butcher knife. There will be more than just *chicken* on a stick on my menu...",我是鎮上最厲害的廚師，懂了嗎？誰敢有不同意見，歡迎來和我的剁肉刀談談。到時候，菜單上的串燒可就不只有雞肉了……
-NPC_000124,"My name is Bolpor Centaurn, the best darn chef in Darken. I'm also the best looking. I didn't get this handsome overnight, you know.",我是在得肯經營餐飲店的艾爾夫，請多多捧場。
+NPC_000124,"My name is Bolpor Centaurn, the best darn chef in Darken. I'm also the best looking. I didn't get this handsome overnight, you know.",我叫艾爾夫，是得肯最棒的廚師，也是最帥的。你要知道，我可不是一夜之間就變得這麼帥。
 NPC_000125,"See ya later, alligator! Mmm, alligator... that gives me an idea for a new dish!",回頭見啦，鱷魚！嗯，鱷魚……這讓我想到一道新菜！
-NPC_000126,"Only the bravest adventurer can hope to succeed on the path of the Knight Hero, Billaon. Are you worthy?",只有最勇敢的冒險家才有希望在騎士英雄畢雷恩的道路上取得成功，你準備好了嗎？
+NPC_000126,"Only the bravest adventurer can hope to succeed on the path of the Knight Hero, Billaon. Are you worthy?",只有最勇敢的冒險者，才有希望在騎士英雄畢雷恩的道路上取得成功。你有資格嗎？
 NPC_000127,We must never forget the sacrifice of the Heroes. We are here to train those who wish to follow their path in hopes of a worthy successor.,我們絕不能忘記英雄們的犧牲。我們在這裡訓練想追隨他們道路的人，希望能找到合適的繼承者。
-NPC_000128,"I am Guardian Boneper. I'm here to protect the will of Billaon, the Knight Hero, at all costs. We are seeking those who are worthy enough to follow the path of the Knight Hero.",我是守護騎士英雄畢雷恩的騎士守護者波內佩拉，我們正在尋找那些值得追隨騎士英雄之路的人。
+NPC_000128,"I am Guardian Boneper. I'm here to protect the will of Billaon, the Knight Hero, at all costs. We are seeking those who are worthy enough to follow the path of the Knight Hero.",我是守護者波內佩拉，不惜一切代價守護騎士英雄畢雷恩的遺志。我們正在尋找有資格走上騎士英雄之路的人。
 NPC_000129,"May the courage of Billaon be with you, adventurer.",希望畢雷恩的勇氣一直與你同在，冒險者。
 NPC_000130,We are here to protect the will of the Heroes. Are you worthy to become a successor of the Billposter Hero?,我們在這裡守護英雄們的遺志。你有資格成為爆咒師英雄的繼承者嗎？
 NPC_000131,"I fear that those who follow Shade, Iblis and Bubble too closely will be destroyed by them in the end. Follow the path of the Heroes and you will not lose your way.",我擔心那些過於追隨闇影、伊普里司和巴布樂的人，最後終將被他們毀滅。追隨英雄的道路，你就不會迷失方向。
-NPC_000132,"My name is Guardian Capafe. I am here as a guide and I protect the will of Roentel, the Billposter Hero.",我是 [爆咒師守護者] 卡班沛，守護著爆咒師英雄羅瓦特的意志。
+NPC_000132,"My name is Guardian Capafe. I am here as a guide and I protect the will of Roentel, the Billposter Hero.",我是守護者卡班沛，在這裡擔任嚮導，並守護爆咒師英雄羅瓦特的遺志。
 NPC_000133,The power of Roentel will protect and guide you.,羅瓦特的力量會守護並指引你。
 NPC_000134,Rare metals and minerals reside deep within the Dekane Mine.,迪坎礦坑深處蘊藏著稀有金屬與礦物。
 NPC_000135,You looking for some adventure? Why not discover the mystery of the curse of Darkon? ,想找點冒險嗎？何不去解開得肯詛咒之謎呢？
@@ -130,23 +130,23 @@ NPC_000137,"Fine, leave if you want to! I don't need your help, fool! ",好啊�
 NPC_000138,"Have you ever heard the name Neverant? Few know it now, but long ago it was the top-ranking mining guild in Darkon. I used to be a member of that guild.",你聽過尼弗蘭特這個名字嗎？現在知道的人不多了，但很久以前，它是得肯排名第一的採礦公會。我曾是那個公會的成員。
 NPC_000139,"Today, the Neverant Guild is no more. It's hierarchy was torn apart by a terrible curse that emanated from the mine itself. Ironic, isn't it?",如今，尼弗蘭特公會已經不在了。一道從礦坑散發出來的可怕詛咒，使公會四分五裂。很諷刺，不是嗎？
 NPC_000140,Check out the Dekane Mine west of here if you want. I won't step foot near there.,如果你想去的話，可以去這裡西邊的迪坎礦坑看看。我可不敢踏進那裡半步。
-NPC_000141,Chenbing's Shield Shop is open for business! The best finely-crafted nomad shields Penya can buy!,趁風的盾牌店開始營業了！金幣就可以買到最好的精心製作的遊牧盾牌！這裡是有賣上等的防具，請好好挑選！
+NPC_000141,Chenbing's Shield Shop is open for business! The best finely-crafted nomad shields Penya can buy!,趁風的盾牌店開張了！這裡有金幣買得到的最好、做工最精細的遊牧民盾牌！
 NPC_000142,"Well, what are you gonna do for me? Hmmm?",那麼，你能幫我做什麼？嗯？
 NPC_000143,"We, the Khan Union, are traveling merchants. Our fine craftsmanship is well-known throughout Madrigal. So whaddya say? Interested in taking a peek at my inventory? ",我們可汗聯盟是四處旅行的商人，精湛手藝在瑪德利賈遠近馳名。怎麼樣？有興趣看看我的商品嗎？
-NPC_000144,"I am Chenbing Khan and I sell the best, finely-crafted, and affordable shields you'll find anywhere in Madrigal.",我是趁風‧卡恩，販賣全瑪德利賈品質最好、做工精細又實惠的盾牌。
+NPC_000144,"I am Chenbing Khan and I sell the best, finely-crafted, and affordable shields you'll find anywhere in Madrigal.",我是趁風‧可汗，販賣全瑪德利賈品質最好、做工精細又實惠的盾牌。
 NPC_000145,Take care! Tell your friends about us!,保重！記得跟你的朋友介紹我們！
 NPC_000146,"So, have you completed that which you needed to in order to proceed?",那麼，你完成前進所需的準備了嗎？
 NPC_000147,What do you want?,有需要什麼嗎？
 NPC_000148,You couldn't possibly hope to understand what lies beyond this gate. I don't care how much research you've done. ,無論你做過多少研究，都不可能真正理解這道門後面有什麼。
 NPC_000149,Don't concern yourself with such things. Who I am is of no consequence to you. All you need to know is that I am here to protect this gate.,別操心那些事。我是誰對你並不重要，你只要知道我在這裡守護這道門就夠了。
-NPC_000150,"Farewell, strange one.",祝你好運喔。
-NPC_000151,"Hey, you there! Help me! Let me out of here right now! Argh!!!",喂！那邊有沒有人可以救救我啊！！！
+NPC_000150,"Farewell, strange one.",再會了，怪人。
+NPC_000151,"Hey, you there! Help me! Let me out of here right now! Argh!!!",喂，那邊的！救救我！現在就放我出去！啊！！！
 NPC_000152,"Oh thank Rhisis, I knew someone would come! Oh thank you, thank you, thank you! Well, what are you doing just standing around? Let me out, darn it!!",哦，謝謝黎席斯，我知道有人會來！噢，謝謝，謝謝，謝謝！好吧，你站在那裡做什麼？放我出去，可惡！！
 NPC_000153,"Me? I, Colar Devoka, am the best actor in the Pepoview Troupe! Well, I was, but now I am stuck out here and this filthy cage waiting to be eaten by those filthy Leyenas.",我？我凱樂拉‧德沃卡，是帕佩族劇團最棒的演員！呃，以前是。現在我被困在這個骯髒的籠子裡，等著被那些骯髒的血狼吃掉。
-NPC_000154,What?! HEY! I thought you were going to release me. I'll get you for this!,喂！怎麼就這樣走掉了啊？把我救出來再走啦！臭 XX 蛋！
+NPC_000154,What?! HEY! I thought you were going to release me. I'll get you for this!,什麼？！喂！我還以為你要放我出去。這筆帳我一定會跟你算！
 NPC_000155,Follow the teachings of Lillip and you will discover the secrets of the elements.,追隨黎利的教誨，你就會發現元素的奧秘。
 NPC_000156,"Hello, friend. Listen, whatever happens in this world, you must not lose hope. As long as we follow the path of the Heroes, we will persevere.",你好，朋友。聽著，無論這個世界發生什麼事，都不能失去希望。只要追隨英雄們走過的道路，我們就能堅持下去。
-NPC_000157,"My name is Condram Griters and I am one of 8 priests of Lillip, the Elementor Hero. I am teaching the wisdom of Lillip to his successors. I act as a guide to those who follow the path of Lillip.",我的名字是柯登皮斯，八位研術者其中一位守祭司，研術者英雄黎利的師弟！我正在向他的繼任者傳授黎利的智慧，為那些追隨黎利的人提供指導。
+NPC_000157,"My name is Condram Griters and I am one of 8 priests of Lillip, the Elementor Hero. I am teaching the wisdom of Lillip to his successors. I act as a guide to those who follow the path of Lillip.",我叫柯登皮斯，是研術者英雄黎利的 8 位祭司之一。我正在將黎利的智慧傳授給他的繼承者，並為追隨黎利之路的人擔任嚮導。
 NPC_000158,"Farewell, young one. May Lillip guide and protect you.",再會了，年輕人。願黎利指引並守護你。
 NPC_000159,"Heren, your legacy will carry on and your courage will not be forgotten.",赫倫，你的遺志將延續下去，你的勇氣不會被遺忘。
 NPC_000160,"The might of the Blade will stand against those who seek to destroy us. Heren, the Blade Hero, has left a great legacy. ",暗殺者的力量將對抗企圖毀滅我們的人。暗殺者英雄赫倫留下了偉大的遺志。
@@ -156,24 +156,24 @@ NPC_000163,"I honor the spirit of Offerep, the Psykeeper Hero.",我向念力師�
 NPC_000164,"Their last battle will resonate throughout eternity. The Heroes sacrificed themselves to save all of Madrigal. We are forever in their debt. Take with you the teachings of Offerep, adventurer.",他們最後的戰鬥將永遠迴響。英雄們犧牲了自己，拯救了整個瑪德利賈。我們永遠欠他們一份恩情。帶著歐布華的教誨前行吧，冒險者。
 NPC_000165,"My name is Cylor Mesmor and I am the Psykeeper Master. I guide those wishing to become Psykeepers. I have committed many sins in the past, and through the grace of Offerep, I have been forgiven.",我是念力師首領賽樂，負責引導立志成為念力師的人。我過去曾犯下許多罪過，但在歐布華的恩典下獲得了寬恕。
 NPC_000166,Only through careful study will you learn the wisdom of the Psykeeper.,唯有用心鑽研，才能領會念力師的智慧。
-NPC_000167,Madrigal's ecosystem is so strange and mysterious! I love it!,瑪德利賈的生態界非常神奇！
-NPC_000168,"The masquerpets you see here around us were once the machines used in the Erons Factory down south. However, the exposure to waste coming from the factory turned them into the monsters they are today.",你在我們周圍看到的魔物曾經是南方艾磷斯工廠使用的機器。然而，接觸來自工廠的廢物使他們變成了今天的怪物。
+NPC_000167,Madrigal's ecosystem is so strange and mysterious! I love it!,瑪德利賈的生態系真是奇特又神秘！我好喜歡！
+NPC_000168,"The masquerpets you see here around us were once the machines used in the Erons Factory down south. However, the exposure to waste coming from the factory turned them into the monsters they are today.",你在我們周圍看到的魔物曾經是南方艾磷斯工廠使用的機器。然而，接觸來自工廠的廢物使牠們變成了今天的怪物。
 NPC_000169,I'm surprised you haven't heard of me. I'm Dr. Est and I research Madrigal's ecosystem. My 2 brothers and I are thrilled to learn as much as we can about Madrigal. Have you met my brothers?,你竟然沒聽過我，真令人意外。我是 Dr. 法小紀，專門研究瑪德利賈的生態。我和兩個兄弟都很熱衷於探索瑪德利賈的一切。你見過我的兄弟嗎？
-NPC_000170,"Watch yourself out there, friend. Some creatures can be quite dangerous!",小心喔！這裡的魔物很危險！
-NPC_000171,The will of Hynan will lead you to victory.,浪人的英雄海楠會幫你的。
-NPC_000172,This is what you must to do.,你應該要幫我。
+NPC_000170,"Watch yourself out there, friend. Some creatures can be quite dangerous!",朋友，在外面要小心。有些生物可是相當危險的！
+NPC_000171,The will of Hynan will lead you to victory.,海楠的意志會引領你走向勝利。
+NPC_000172,This is what you must to do.,這就是你必須做的事。
 NPC_000173,"The Heroes fought hard to protect us from Shade's evil masquerpet army. We owe them all our livelihood. That is why I have devoted my life in service to Hynan, the brave Ranger Hero.",英雄們為保護我們免受闇影邪惡魔物大軍的傷害而奮戰。我們欠他們所有的恩情，這就是為什麼我畢生致力於為勇敢的浪人英雄海楠服務。
-NPC_000174,"I am Eliff, the Ranger Master. I have devoted my life to Hynan's legacy, and my duty is to pass along all that I have learned from him. I have sworn to uphold this promise until my last, dying breath. ",我是負責幫你走浪人之路的……我是浪人大師艾梨布。我畢生致力於海楠的遺志，我的職責是將我從他那裡學到的一切傳遞下去。我發誓要堅持這個承諾，直到我最後一口氣。
-NPC_000175,"Hynan watches over us all. Go in peace, my friend.",[海楠] 會祝福你的……安心去吧！我的朋友。
-NPC_000176,Aenn's blessing on this world will be remembered forever.,守護者英雄艾恩為人們所帶來的祝福將被永遠的記得。
-NPC_000177,"Aenn, the Ringmaster Hero, was one of the most important of all of our brave Heroes. Aenn's rejuvenating magic blessed our brave heroes in battle.",艾恩，守護者英雄，是我們所有勇敢的英雄中最重要的一位，艾恩復活的魔法在戰鬥中祝福了我們勇敢的英雄。
+NPC_000174,"I am Eliff, the Ranger Master. I have devoted my life to Hynan's legacy, and my duty is to pass along all that I have learned from him. I have sworn to uphold this promise until my last, dying breath. ",我是浪人大師艾梨布。我畢生致力於延續海楠的遺志，我的職責是將從他那裡學到的一切傳承下去。我發誓會堅守這個承諾，直到最後一口氣。
+NPC_000175,"Hynan watches over us all. Go in peace, my friend.",海楠看顧著我們所有人。平安地去吧，我的朋友。
+NPC_000176,Aenn's blessing on this world will be remembered forever.,艾恩為這個世界帶來的祝福，將永遠被銘記。
+NPC_000177,"Aenn, the Ringmaster Hero, was one of the most important of all of our brave Heroes. Aenn's rejuvenating magic blessed our brave heroes in battle.",守護者英雄艾恩是眾多勇敢英雄中最重要的人物之一。艾恩的回春魔法曾在戰鬥中庇佑我們勇敢的英雄。
 NPC_000178,"Hi! It is very nice to meet you. My name is Ellend Eledyo and I am the Ringmaster Master. Pretty cool title, huh? I love it, and what's more, I love guiding pupils on the path of the Ringmaster Hero, Aenn.",你好！很高興認識你。我的名字是愛嵐‧依莉迪歐，我是守護者首領。很酷的名號吧？我喜歡它，更重要的是，我喜歡引導學生走上守護者英雄艾恩的道路。
 NPC_000179,Pray to Aenn for protection and you will have it.,向艾恩祈求保護，你就會得到它。
 NPC_000180,A great creature is imprisoned here. Are you ready to challenge him?,這裡囚禁著一隻強大的生物。你準備好挑戰牠了嗎？
 NPC_000181,"Why do you wish to challenge Clockworks?\n1 [For Honor!][IDS_NPC_ForHonor] \n2 [For Fun!][IDS_NPC_ForFun] \n3 [Meh, just because?][IDS_NPC_MehJustBecause]",為什麼你想挑戰時空毀滅者？\n1.[為了榮耀！][IDS_NPC_ForHonor]\n2.[為了好玩！][IDS_NPC_ForFun]\n3.[嗯，只是想試試？][IDS_NPC_MehJustBecause]
-NPC_000182,"Are you sure you're ready for this? Alright, successor, would you like to challenge Clockworks again?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc",你確定準備好了嗎？好吧，繼任者，想再次挑戰時空毀滅者嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000所有參與的公會成員必須靠近你才能進入。#nc
+NPC_000182,"Are you sure you're ready for this? Alright, successor, would you like to challenge Clockworks again?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc",你確定準備好了嗎？好吧，繼承者，想再次挑戰時空毀滅者嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000所有參與的公會成員必須靠近你才能進入。#nc
 NPC_000183,"You defeated Clockworks? Excellent work, successor!",你打敗了時空毀滅者？幹得好，繼承者！
-NPC_000184,"Only the honorable combatant is worthy of facing Clockworks. You are brave, successor. \nAre you ready to challenge Clockworks?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc",只有光榮的戰士才有辦法面對時空毀滅者。展現勇氣吧，英雄的繼承人。\n你準備好挑戰時空毀滅者了嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000所有參與的公會成員必須靠近你才能夠進入。#nc
+NPC_000184,"Only the honorable combatant is worthy of facing Clockworks. You are brave, successor. \nAre you ready to challenge Clockworks?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc",只有光榮的戰士才有資格面對時空毀滅者。你很勇敢，繼承者。\n你準備好挑戰時空毀滅者了嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000所有參與的公會成員必須靠近你才能進入。#nc
 NPC_000185,This isn't a game you fool! Clockworks will tear you to pieces! Come back when you decide to be serious about this.,這可不是遊戲，你這傻瓜！時空毀滅者會把你撕成碎片！等你願意認真看待這件事再回來。
 NPC_000186,"Just because? JUST BECAU... Ah, forget it. You're obviously not mature enough to handle this.",只是因為？只、只是因……啊，算了。你顯然還不夠成熟，應付不了這件事。
 NPC_000187,There are other brave souls locked in fierce combat with Clockworks at the moment. Their deaths will be swift. You must wait.,目前有其他勇敢的靈魂正和時空毀滅者激戰。他們很快就會倒下，請稍候。
@@ -181,39 +181,39 @@ NPC_000188,"Make sure you are adequately prepared to face Clockworks. If you are
 NPC_000189,"It's alright, young successor. Only the bravest of souls can hope to stand against the great Clockworks. We'll keep him imprisoned here until the right person is ready to face him.",沒關係，年輕的繼承者。只有最勇敢的靈魂才有希望對抗強大的時空毀滅者。在真正合適的人準備面對牠以前，我們會繼續把牠囚禁在這裡。
 NPC_000190,"Roentel, Roentel, where for art thou, Roentel!?",羅瓦特，羅瓦特，為什麼你是羅瓦特！？
 NPC_000191,"Nothing will ever change if we forget the blessings of those who sacrificed themselves to protect all of us. Those who do not learn from the past, are doomed to repeat it.",若我們忘記那些為保護眾人而犧牲者留下的恩澤，一切永遠不會改變。不從過去汲取教訓的人，注定重蹈覆轍。
-NPC_000192,"My name is Fera Jeen Condram Griters, and I am one of the 8 priests of Roentel, the Billlposter Hero. I am teaching the strength of Roentel to his future successors. Are you lost?",我的名字是菲拉‧吉恩，是爆咒師英雄羅瓦特的 8 位守祭司之一。我正在向他未來的繼任者傳授羅瓦特的力量。你迷路了嗎？
-NPC_000193,"You will find your way, and Roentel will guide you.",願羅瓦特的力量能與你同在。
+NPC_000192,"My name is Fera Jeen Condram Griters, and I am one of the 8 priests of Roentel, the Billlposter Hero. I am teaching the strength of Roentel to his future successors. Are you lost?",我的名字是菲拉‧吉恩，是爆咒師英雄羅瓦特的 8 位祭司之一。我正在向他未來的繼承者傳授羅瓦特的力量。你迷路了嗎？
+NPC_000193,"You will find your way, and Roentel will guide you.",你會找到自己的路，羅瓦特會指引你。
 NPC_000194,The Misty Season has begun .,薄霧之季開始了。
 NPC_000195,Have you had Beaujolais? It is the best wine in the world! It tastes just like spring sunshine.,你喝過博若萊葡萄酒嗎？那是世界上最棒的葡萄酒！嚐起來就像春天的陽光。
-NPC_000196,I am Enologist Furan. I am in charge of the Madrigal Wine Society.,我叫艾魯芝特，是瑪德利賈紅酒協會的負責人。
+NPC_000196,I am Enologist Furan. I am in charge of the Madrigal Wine Society.,我是釀酒師后蘭，負責管理瑪德利賈葡萄酒協會。
 NPC_000197,"Here, this mysterious wine is call the Blood of the Gods. Remember that!",拿去，這種神秘的葡萄酒叫做眾神之血。要記住喔！
 NPC_000198,"#b#cff8a004fCome one, come all! Everything you need for the #cfffc0000Guild Siege#nc#nb #b#cff8a004fis right here! Come and get it!#nc#nb",#b#cff8a004f來吧，大家都來吧！#cfffc0000公會戰#nc#nb #b#cff8a004f所需的一切物品都在這裡！快來看看吧！#nc#nb
 NPC_000199,*AHEM* Please make sure that you have everything you need for the Guild Siege. I'd hate for you to go in unprepared. Short fights are boring!,*清喉嚨* 請確認公會戰需要的物品都準備齊全。我可不想看到你毫無準備就進場，太快結束的戰鬥很無聊！
 NPC_000200,"Hello there! I am the Guild Siege Merchant. I'm here to sell any and all goods that our contestants require. If you need anything, just ask!",你好！我是公會戰商人，在這裡販賣參賽者需要的各種商品。有任何需要，儘管說！
 NPC_000201,"Good luck out there, champ!",祝你好運，冠軍！
 NPC_000202,"Hmmm, no. This is no good. I need more information. I wish someone could help me.",嗯，不行，這樣不夠。我需要更多資訊。真希望有人能幫我。
-NPC_000203,"Madrigal holds much history, and many secrets, some of which should stay hidden. Don't go sticking your nose where it doesn't belong if you know what's good for ya'.",瑪德利賈有太多的秘密了，聽說其中有些秘密絕對不能讓任何人知道……真好笑啊。
-NPC_000204,I am Hachal Gedvas. I was kicked out of the Madrigal History Society. Now I roam the Plain of Bubble in search of Madrigals many secrets.,我是夏格凱巴。我被瑪德利賈歷史協會趕了出來。現在我在巴布樂平原四處遊走，尋找瑪德利賈的眾多祕密。
-NPC_000205,Be careful out there. Watch your step!,祝你一路順風喔，呵呵呵！
+NPC_000203,"Madrigal holds much history, and many secrets, some of which should stay hidden. Don't go sticking your nose where it doesn't belong if you know what's good for ya'.",瑪德利賈有悠久的歷史，也有許多秘密，其中有些還是別揭開比較好。要是你知道好歹，就別把鼻子伸到不該伸的地方。
+NPC_000204,I am Hachal Gedvas. I was kicked out of the Madrigal History Society. Now I roam the Plain of Bubble in search of Madrigals many secrets.,我是夏格凱巴。我被瑪德利賈歷史學會趕了出來。現在我在巴布樂平原四處遊走，尋找瑪德利賈的眾多秘密。
+NPC_000205,Be careful out there. Watch your step!,在外面要小心。注意腳步！
 NPC_000239,Aenn 's Teardrops have helped to deliver peace to this world.,艾恩淚珠為這個世界帶來了和平。
 NPC_000240,"They've gone now, but the lives saved by their sacrifice will be forever remembered.",他們已經離去，但因他們犧牲而得救的生命，將永遠被銘記。
-NPC_000241,"I am known as Heedan Joe, one of the 8 Priests of Aenn, the Ringmaster hero. It is my duty to deliver the blessings of Aenn to future successors.",我是艾恩的師弟，提供給繼承人一切所需的資訊！我被稱為海登喬伊，是艾恩的 8 位祭司之一，守護者英雄。將艾恩的祝福傳遞給未來的繼任者是我的職責。
+NPC_000241,"I am known as Heedan Joe, one of the 8 Priests of Aenn, the Ringmaster hero. It is my duty to deliver the blessings of Aenn to future successors.",我是海登，守護者英雄艾恩的 8 位祭司之一。將艾恩的祝福傳遞給未來的繼承者，是我的職責。
 NPC_000242,"Aenn will always be with you, my friend.",朋友，艾恩會永遠與你同在。
-NPC_000243,"You there, do you wish to follow in the footsteps of Curenen, the Jester Hero?",操偶師英雄 [凱奈] 的繼承人啊，你已經準備好走操偶師之路了嗎？
+NPC_000243,"You there, do you wish to follow in the footsteps of Curenen, the Jester Hero?",那邊的你，想追隨操偶師英雄凱奈的腳步嗎？
 NPC_000244,"What you do from this point forward, is entirely up to you. Whether I help you or not, is also up to you.",從現在開始要怎麼做，完全由你決定。至於我是否會幫你，也取決於你的選擇。
 NPC_000245,"Some people admire the Heroes, while some criticize them for their actions. However, regardless of what they did or didn't do, they saved us all and we must be thankful for that.",有人景仰英雄，也有人批評他們的作為。然而，無論他們做過或沒做過什麼，終究拯救了我們所有人，我們必須心懷感激。
-NPC_000246,"I am the Jester Guardian Heingard, the protector of the will of the Jester Hero, Curenen.",我是 [操偶師守護者] 海音卡蘿德，守護著操偶師英雄的意志。
-NPC_000247,May the strength of Curenen be with you always.,操偶師英雄 [凱奈] 祝福你。
-NPC_000248,*Ugh* I've got a headache the size of Madrigal!,*喔呦* 天啊，我頭疼到像瑪德利賈大陸一樣大！
-NPC_000249,"It is your duty, don't forget that.",這就是你的任務。
-NPC_000250,"I am so glad to be working in Flarine. There is this strange sound coming that cave over there, though. It sounds like a giant creature of some sort. I'd stay away from there if I were you...",我很高興在布拉里斯工作。不過，那邊的山洞里傳來了奇怪的聲音。聽起來像是某種巨型的生物。如果我是你，我會遠離那裡……
+NPC_000246,"I am the Jester Guardian Heingard, the protector of the will of the Jester Hero, Curenen.",我是 [操偶師守護者] 海音卡蘿德，守護著操偶師英雄凱奈的意志。
+NPC_000247,May the strength of Curenen be with you always.,願凱奈的力量永遠與你同在。
+NPC_000248,*Ugh* I've got a headache the size of Madrigal!,*唉* 我的頭痛得跟整個瑪德利賈一樣大！
+NPC_000249,"It is your duty, don't forget that.",這是你的職責，別忘了。
+NPC_000250,"I am so glad to be working in Flarine. There is this strange sound coming that cave over there, though. It sounds like a giant creature of some sort. I'd stay away from there if I were you...",我很高興在布拉里斯工作。不過，那邊的山洞裡傳來了奇怪的聲音。聽起來像是某種巨型的生物。如果我是你，我會遠離那裡……
 NPC_000251,"Well, you certainly are curious, aren't you? I'm Hent, the Acrobat Trainer of Flarine. It's a pleasure to meet you! Say, do you have any aspirin? ",你還真是好奇呢。我是涵特，布拉里斯的雜技訓練師，很高興認識你！對了，你有阿斯匹靈嗎？
 NPC_000252,Farewell!,祝你好運！
 NPC_000253,"Curenen, hear me now! I wish to follow your will!",凱奈，請聽我說！我願追隨你的遺志！
-NPC_000254,"There's something you need to do, adventurer.",這應該是你要做的事情。
+NPC_000254,"There's something you need to do, adventurer.",冒險者，有件事需要你去做。
 NPC_000255,The sky wept and the earth trembled when the Heroes began the final battle.,英雄們展開最終決戰時，天空為之哭泣，大地為之震動。
-NPC_000256,"As one of the 8 Priests of Altar, I honor the Jester Hero Curenen. My duty is to protect the will of Curenen and to help successors of the Jester Hero realize their dreams.",作為祭團的 8 位守祭司之一，向操偶師英雄凱奈致敬。我的職責是保護凱奈的意志，幫助操偶師英雄的繼承者實現他們的夢想。
-NPC_000257,May the blessing of Curenen be with you always.,凱奈會祝福你的。
+NPC_000256,"As one of the 8 Priests of Altar, I honor the Jester Hero Curenen. My duty is to protect the will of Curenen and to help successors of the Jester Hero realize their dreams.",作為祭壇的 8 位祭司之一，我向操偶師英雄凱奈致敬。我的職責是守護凱奈的遺志，幫助操偶師英雄的繼承者實現夢想。
+NPC_000257,May the blessing of Curenen be with you always.,願凱奈的祝福永遠與你同在。
 NPC_000258,"Only the wisdom of Lillip, the Elementor Hero, can save us from certain doom.",只有研術者英雄黎利的智慧，才能將我們從必然的毀滅中拯救出來。
 NPC_000259,"Eight stars stood strong against those who would seek our demise. At the very last moment, the eight stars shone as one.",八顆星挺身抵抗企圖毀滅我們的敵人。就在最後一刻，八顆星合而為一，綻放光芒。
 NPC_000260,"Hello, my name is Horison Keloan, the Elementor Master. I'm a descendant of the very first Elementor Master and my job is to help guide adventurers on the path of Lillip.",你好，我是研術者首領赫雷森‧凱列藍，也是第一代研術者首領的後裔。我的職責是引導冒險者踏上黎利之路。
@@ -221,16 +221,16 @@ NPC_000261,"Remember the stars, adventurer. Remember the stars.",記住那些星
 NPC_000262,"Heren, please spread your heroic presence throughout the world.",赫倫！請以你的英雄力量庇佑全世界吧。
 NPC_000263,I believe the tears of Rhisis will flow from the sky to wake the Heroes in our time of need. ,我相信黎席斯的眼淚會從天而降，在我們需要幫助的時候喚醒英雄們。
 NPC_000264,"Jeperdy Soce is the name, my child. I'm one the 8 priests of Heren, the Blade Hero. I am delivering the will of Heren to his potential successors.",孩子，我叫傑佛迪索斯，是暗殺者英雄赫倫的八位祭司之一。我正在將赫倫的遺志傳達給可能的繼承者。
-NPC_000265,"May the grace of Heren shine on you, my child.",赫倫會賜予你最高的祝福。
+NPC_000265,"May the grace of Heren shine on you, my child.",孩子，願赫倫的恩典照耀你。
 NPC_000266,Welcome to Jinitte's Restaurant! I serve the best food in Madrigal!,你好！歡迎來到傑奴塔餐廳！我提供瑪德利賈最棒的料理！
 NPC_000267,"Greetings, traveler! The Khan Union is quite well known throughout Madrigal for our high quality foods, goods, weapons, and armor. Are you in need of supplies?",你好，旅人！可汗聯盟以優質的食物、商品、武器與防具聞名整個瑪德利賈。你需要補給嗎？
 NPC_000268,"My name is Jinitte Khan. I, and my friends here, are all part of the Khan Union. We are traveling nomads who sell our goods to locals.",我叫傑奴塔‧可汗。我和這裡的夥伴都隸屬可汗聯盟，是四處旅行、向當地人販售商品的遊牧商人。
-NPC_000269,Welcome to Kablloc's Weapon Shop! I carry the best weapons in town!,這裡是賣最佳武器的卡布洛武器店！
+NPC_000269,Welcome to Kablloc's Weapon Shop! I carry the best weapons in town!,歡迎來到卡布洛武器店！我這裡有全鎮最棒的武器！
 NPC_000270,"You want to know who I am? Really? Wow, not too many people care to ask who I am... Well then! I'm Kablloc Khan and I'm a nomad!",你真的想知道我是誰？哇，很少有人會在意這個……那好吧！我是遊牧民卡布洛‧可汗！
 NPC_000271,"Do you wish to follow the Ranger Hero, Hynan? Are you ready to undergo the harsh trials to become a Hero?",你想跟隨浪人英雄海楠嗎？你準備好接受嚴酷的考驗成為英雄了嗎？
 NPC_000272,New life springs forth wherever the seeds are cast. The way to new life has been opened by the Heroes.,種子灑落之處，就有新生命萌芽。英雄們已經開啟了通往新生的道路。
 NPC_000273,"I am the Ranger Guardian, Kailreard. It is my duty to protect the will of the Ranger Hero, Hynan.",我是浪人的守護者，我的名字是卡伊雷雅德。守護浪人英雄海楠的意志是我的職責。
-NPC_000274,"May the glory of Hynan be with you, always.",海楠會賜予你祝福的。
+NPC_000274,"May the glory of Hynan be with you, always.",願海楠的榮耀永遠與你同在。
 NPC_000275,Only a Knight wielding the strength of Billaon will succeed.,唯有擁有畢雷恩力量的騎士才能成功。
 NPC_000276,Shade must not be allowed to torment us and our way of life.,絕不能讓闇影繼續折磨我們、摧毀我們的生活。
 NPC_000277,My name is Karandur Eope from the Eope family. I am a Knight Master and in charge of leading you to the way of the Hero. ,我的名字是卡拉杜‧愛朋，來自愛朋家族。我是騎士首領，負責帶領你走向英雄之路。
@@ -238,40 +238,40 @@ NPC_000278,May the sword of Billaon cut through those who wish to destroy us.,�
 NPC_000279,This is a terrible location for my shield shop! Why can't I be closer to the mayor?!,這個盾牌店的位置糟透了！為什麼不能離市長近一點？！
 NPC_000280,I don't understand why we have to sell our goods over here. We hardly get any customers. Bolpor and Haven have prime locations! It's just not fair!,我不懂為什麼要在這種地方賣東西，幾乎沒有客人上門。艾爾夫和海音的店面位置都超好！太不公平了！
 NPC_000281,"Krinton's the name, and shields are my game. I make the toughest shields in town. I am following in the footsteps of Lucky, the original proprietor of this store.",我叫克林特，最拿手的就是盾牌。我打造的盾牌可是全鎮最堅固的；我正追隨這間店最初的老闆拉奇的腳步。
-NPC_000282,"Thank you, come again! But don't expect any discounts...",下次再來喔。可是沒有打折啦！哈哈……
+NPC_000282,"Thank you, come again! But don't expect any discounts...",謝謝，歡迎再來！可是別指望有折扣……
 NPC_000283,Mmmm I love the way my flowers smell. So pure and sweet.,嗯，我好喜歡我種的花的香味，純淨又甜美。
 NPC_000284,What do you think of my flower garden? I've been working on it for a very long time. It's so peaceful here that it's easy to forget all the terrible things going on in the world.,你覺得我的花園怎麼樣？我花了很長時間照料它。這裡寧靜得讓人很容易忘記世上正在發生的種種惡事。
 NPC_000285,"I am the Great Magician Laola. I may look young, but I am at least 200 years older than you, my child. Never judge a person by their looks. I've had a long life, and many adventures.",我是大魔法使拉宇。我看起來或許年輕，但至少比你年長 200 歲，孩子。不要以貌取人。我的人生很長，也經歷過許多冒險。
 NPC_000286,Be careful out there. There are many dangerous creatures around.,在外面要小心，附近有很多危險的生物。
 NPC_000287,I live for the thrill of the adventure! Woooo!,我就是為了冒險的刺激而活！嗚呼！
-NPC_000288,"Hey, you there! I've got a job for you. No questions, just do it! Hahaha!",喂！這是你要做的啦！什麼？你說你為什麼要做喔？嘿嘿……沒有原因啦！反正你要做就是了！
+NPC_000288,"Hey, you there! I've got a job for you. No questions, just do it! Hahaha!",喂，那邊的！我有份工作給你。別問問題，做就對了！哈哈哈！
 NPC_000289,The Arrows of the Clown Goddess will fall from the sky and dye the world red. I have foreseen it. What? You're darn right I have a defeatist attitude. Have you seen what Shade can do?,小丑女神的箭矢將從天而降，把世界染成鮮紅。我已經預見了。什麼？我當然很悲觀，你沒見識過闇影的力量嗎？
 NPC_000290,"I'm Leikyen, if you must know. We High-Dwarpets are very different from the normal Dwarpets. However, both Dwarpets and High-Dwarpets are FAR superior to humans such as yourself.",既然你想知道，我是利綺安。我們高階杜爾沛和一般的杜爾沛很不一樣。不過，不管是哪一種，都遠比你這樣的人類優秀。
 NPC_000291,Was it something I said?,我說錯什麼了嗎？
-NPC_000292,"Billaon, our Hero. We will follow your spirit.",騎士的英雄畢雷恩，我會永遠支持你的。
+NPC_000292,"Billaon, our Hero. We will follow your spirit.",畢雷恩，我們的英雄。我們會追隨你的精神。
 NPC_000293,"He will smile, and the world will smile back. He is in our thoughts, our dreams, our hopes. He will not fail us, or leave us unprotected. He, is Billaon.",他會微笑，世界也會微笑。他在我們的思想、我們的夢想、我們的希望中。他不會讓我們失望，也不會讓我們不受保護。他就是畢雷恩。
-NPC_000294,"My name is Lobiet Lee and I am one of the 8 priests of Billaon, the Knight Hero. I am here to deliver the will of Billaon to his future successor.",我的名字是拉薇特‧黎，我是騎士英雄畢雷恩的 8 位祭司之一。我來這裡是為了將畢雷恩的遺志傳達給他未來的繼任者。
+NPC_000294,"My name is Lobiet Lee and I am one of the 8 priests of Billaon, the Knight Hero. I am here to deliver the will of Billaon to his future successor.",我的名字是拉薇特‧黎，我是騎士英雄畢雷恩的 8 位祭司之一。我來這裡是為了將畢雷恩的遺志傳達給他未來的繼承者。
 NPC_000295,"Billaon will be watching over you, always.",畢雷恩會永遠看顧著你。
 NPC_000296,"Oh, I am so sleepy! Do you have a question? Then you should ask me, Pang!",好睏喔。有不懂的地方就要問胖胖喔！
-NPC_000297,Choose what you want to do.,想知道什麼呢？
+NPC_000297,Choose what you want to do.,選擇你想做的事。
 NPC_000298,Hello this is the place where silly humans visit.,你好，這裡是愚蠢的人類會來的地方。
 NPC_000299,"Hello I am Darkon Pang, the youngest of the Pang brothers. We manage the Lodelights.",你好，我是得肯胖胖，胖胖兄弟中年紀最小的。我們管理生命光柱。
 NPC_000300,"Choose the Lodelight where you want to revive.\nIf you want to revive somewhere else, just designate the place. Got it?",選擇你想復活的生命光柱。\n如果想在其他地方復活，只要指定那個地方就好。懂了嗎？
 NPC_000301,"Bye! See you soon, after you die that is!",慢走喔，下次重生時再見吧！
 NPC_000302,"Hello I am Darkon Pang, the youngest of the Pang brothers. We are technically twins but I am still the youngest. We manage the Lodelights.",你好，我是得肯胖胖，胖胖兄弟中年紀最小的。嚴格來說我們是雙胞胎，但我還是最小的。我們管理生命光柱。
-NPC_000303,"The soul of Jester hero, Curenen, will protect them.",操偶師的英雄凱奈啊，使他們安息吧。
-NPC_000304,They may disappear but they will be victorious And then the world will be saved.,他們會消失，可是他們會勝利，而且會救這個世界。
-NPC_000305,I am the Jester Master It is my duty to lead you to the way of the hero.,我會引導你們到操偶師之路。
-NPC_000306,May the blessing of Curenen be with you always.,凱奈會祝福你的。
+NPC_000303,"The soul of Jester hero, Curenen, will protect them.",操偶師英雄凱奈的靈魂會保護他們。
+NPC_000304,They may disappear but they will be victorious And then the world will be saved.,他們或許會消失，但終將勝利，世界也會因此得救。
+NPC_000305,I am the Jester Master It is my duty to lead you to the way of the hero.,我是操偶大師，我的職責是引導你走上英雄之路。
+NPC_000306,May the blessing of Curenen be with you always.,願凱奈的祝福永遠與你同在。
 NPC_000307,Welcome to the #b#cffff0000Darken Quest Office#nc#nb! Looking for work? I may have a job for you...,歡迎來到#b#cffff0000得肯任務委託中心#nc#nb！正在找工作嗎？我或許有任務可以交給你……
 NPC_000308,Welcome to the Quest Office! The local citizens have issued the following quests. Please select the quest you wish to take from the list below.,歡迎來到任務委託中心！以下是當地居民提出的委託，請從清單中選擇想接受的任務。
-NPC_000309,"My apologies, there are no quests available for an adventurer of your talent and skill at this time. ",沒有多餘的任務可以提供給你了……下次再來吧。
+NPC_000309,"My apologies, there are no quests available for an adventurer of your talent and skill at this time. ",很抱歉，目前沒有適合你這種才能與本領的冒險者的任務。
 NPC_000310,My name is Luriff and I run the Quest Office in Darkon. These quests came from the local citizens and we list them here for you. Are you looking for some work?,我叫皮姬，負責經營得肯的任務委託中心。這些都是當地居民提出的委託，我們整理後列在這裡。你正在找工作嗎？
 NPC_000311,To throw my life into the fire of the red lotus blossom would be spectacular!,把我的生命投入紅蓮之火，一定非常壯觀！
 NPC_000312,Hmm.. Do you have anything to ask of me?,嗯……有什麼話要對我說嗎？
-NPC_000313,I apologize.. but this heat is just too oppressive. I need to lie down for a while. Please see me again when it is cooler.,大熱天有人跟我講話的話，我會覺得很煩耶。等天氣涼一點的時候再來找我吧。
+NPC_000313,I apologize.. but this heat is just too oppressive. I need to lie down for a while. Please see me again when it is cooler.,抱歉……這天氣實在熱得讓人受不了，我得躺一會兒。等涼爽一點再來找我吧。
 NPC_000314,My name is Nein and refining metal is what I love to do.,我叫羅殷，精煉金屬是我最喜歡做的事。
-NPC_000315,Good bye. Be careful not to succumb to the oppressive heat.,再見啦，外面太陽很大，要小心喔。
+NPC_000315,Good bye. Be careful not to succumb to the oppressive heat.,再見。小心別被這股悶熱擊倒了。
 NPC_000316,"Do you have anything to ask at #b#cffff0000Office#nc#nb?Then you should visit me, Olien.",有事要詢問#b#cffff0000城鎮服務處#nc#nb嗎？那就來找我席琳娜吧。
 NPC_000317,Is there anything you can do? Oh ho ho!,有你可以做的事嗎？哈哈！
 NPC_000318,Is there something you want to know? I will probably give you the most simple answer so you may just want to think about it on your own. Okay?,有什麼想知道的嗎？我大概只會給你最簡單的答案，所以你也可以先自己想想看，好嗎？
@@ -280,26 +280,26 @@ NPC_000320,"Farewell, adventurer.",請慢走喔。
 NPC_000321,"Offerep, please strengthen this world with your strong spirit.",歐布華，請用你堅強的精神讓這個世界更堅強。
 NPC_000322,They will lose everything they love. They will get angry. And they will stand up.,他們會失去所愛的一切。他們會憤怒，然後站起來。
 NPC_000323,"My name is Pereb Endrile, and I am one the 8 priests of Offerep the Psykeeper hero. I am delivering the spirit of Offerep to his future successor.",我的名字是安得利爾，我是念力師英雄歐布華的 8 位祭司之一，負責將歐布華的精神傳達給未來的繼承者。
-NPC_000324,The spirit of Offerep will strengthen you.,歐布華會守護著你的。
+NPC_000324,The spirit of Offerep will strengthen you.,歐布華的精神會讓你更堅強。
 NPC_000325,Hey! Hey! I have something good Just take a look!,有不錯的東西喔，要不要進來看看！
 NPC_000326,"So, what are you going to do for me? Hmmm?",那麼，你能幫我做什麼？嗯？
-NPC_000327,The world has become so dangerous. It was not like this when I was young. Damn! This is why we need shields. Why not buy one?,外面的世界太危險了，一定要買些防具才行，你說是吧？
+NPC_000327,The world has become so dangerous. It was not like this when I was young. Damn! This is why we need shields. Why not buy one?,世界變得好危險，我年輕時可不是這樣。可惡！所以我們才需要盾牌。要不要買一面？
 NPC_000328,"Actually I have sold lots of different things in my life, but now I am selling the shields here in Erons Factory. Nice to meet you, my name is Phacham Dudury.",事實上，我這輩子賣過很多不同的東西，但現在我在艾磷斯工廠賣盾牌，很高興認識你，我叫葩琴。
-NPC_000329,Bye! Visit me when you come here again! Ha ha ha!,再見囉！有什麼需要就再來找我吧！
-NPC_000330,Arise now.. from the darkness. You now bear the shining name - the title of Acrobat!,請你從黑暗中清醒吧！偉大的雜技師啊！
-NPC_000331,Here you are. Time to fulfill your duty.,這是你的任務啦。
-NPC_000332,Everything is the Acrobat. The Acrobat is everything. Take a moment to ponder what I have said.,雜技師是你的所有，你的所有就是雜技師。
+NPC_000329,Bye! Visit me when you come here again! Ha ha ha!,再見！下次來這裡時再來找我吧！哈哈哈！
+NPC_000330,Arise now.. from the darkness. You now bear the shining name - the title of Acrobat!,現在，從黑暗中覺醒吧……你已擁有這個閃耀的名號——雜技師！
+NPC_000331,Here you are. Time to fulfill your duty.,這個給你。該履行你的職責了。
+NPC_000332,Everything is the Acrobat. The Acrobat is everything. Take a moment to ponder what I have said.,一切都是雜技師，雜技師就是一切。花點時間想想我說的話吧。
 NPC_000333,"My name is Pyre and I am the Acrobat Master. Nice to meet you. Ha ha ha I am in charge of helping the vagrants, who want to, become an Acrobat.",我是雜技大師飛蕊，很高興認識你。哈哈哈，我負責協助想成為雜技師的見習生。
-NPC_000334,Good bye. Never forget the way of the Acrobat. Ha ha ha,再見啦，希望你心裡也存在雜技師喔
+NPC_000334,Good bye. Never forget the way of the Acrobat. Ha ha ha,再見。永遠別忘了雜技師之道。哈哈哈
 NPC_000335,"No one can stop you from jumping into it, even though you know that it is extremely hot.",明明知道裡面很熱，可是你還是要進去的話，我也沒辦法啦。
 NPC_000336,Cell,飛兒
 NPC_000337,What? What do you want?,嗯？找我有事嗎？
 NPC_000338,I know you were here before. I believe you have the ability to overcome the dangers.,我知道你以前來過這裡。我相信你有能力克服那些危險。
 NPC_000339,Speaking to me is already dangerous as it is. What do you want?,光是跟我說話就已經很危險了。你想幹什麼？
 NPC_000340,Everything is the same. Or is there something special about you? Ha ha Everything is the same.,一切都一樣。還是說，你有什麼特別之處？哈哈，一切都一樣。
-NPC_000341,"You MUST be crazy if you want to know about the mine behind me! If you really wish to enter the mine, talk to Cell. He is somewhere in Darkon.",嗯……你好像對我後面的礦坑很有興趣喔。難道你想去送死嗎？我建議你還是先去找 [飛兒] 吧。
+NPC_000341,"You MUST be crazy if you want to know about the mine behind me! If you really wish to enter the mine, talk to Cell. He is somewhere in Darkon.",你想打聽我身後的礦坑？你一定是瘋了！如果真的想進去，就去找飛兒談談吧。他在得肯的某個地方。
 NPC_000342,..,……
-NPC_000343,Oh Cell! He is really a bother. I have written this message for him. Please deliver it to him.,啊！飛兒！煩死我了！把這個東西拿去給他吧。
+NPC_000343,Oh Cell! He is really a bother. I have written this message for him. Please deliver it to him.,喔，飛兒啊！他真的很煩人。我寫了這封信給他，請幫我交給他。
 NPC_000344,"Do you want to get the best weapon in Madrigal? Then come here, you will not regret it.",想要瑪德利賈最佳武器嗎？到這看看，你一定不會後悔的。
 NPC_000345,"Come on, choose one. Which one do you want?",來，選一個吧。你想要哪一個？
 NPC_000346,"Even though I am very young, many people say that I am the best weapon manufacturer in all of Madrigal.",別看我年紀小，很多人都說我是瑪德利賈最棒的武器工匠喔。
@@ -312,20 +312,20 @@ NPC_000352,I hope the courage of Roentel will be delivered to you.,希望羅瓦�
 NPC_000353,"You, who wants to follow the Ringmaster hero Aenn. Do you believe in the will of the hero?",想要追隨守護者英雄艾恩的你，你相信英雄的意志嗎？
 NPC_000354,The world will be divided into two factions. Those who follow the heroes and those that follow those who the heroes face.,世界將分成兩派：追隨英雄的人，以及追隨英雄之敵的人。
 NPC_000355,"My name is Romvoette Guardian I am protecting the will of Aenn, the Ringmaster hero.",我是守護者隆波艾達，守護著守護者英雄艾恩的遺志。
-NPC_000356,The teardrops of Aenn will protect you.,艾恩會守護你的一切。
+NPC_000356,The teardrops of Aenn will protect you.,艾恩的淚珠會保護你。
 NPC_000357,The best armors are here. I am Rocky the Armor artist.,來來來，最棒的防具都在這邊！！我是盔甲藝術家文生。
 NPC_000358,Hey! Can you do anything about this?,嘿！這個你有辦法處理嗎？
 NPC_000359,You have a good eye for great shields. And these are the best.,你挑盾牌的眼光很好。這些可是最棒的。
-NPC_000360,My name is Rocky Forward. I am the Armor Artist that runs this Armor shop! Ha ha ha!,我的名字是文生，我經營這家防具店的盔甲藝術家！哈哈哈！再多看看吧，一定有你滿意的東西！
-NPC_000361,Hope to see you soon alive! Ha ha ha!,歡迎再來喔！
-NPC_000362,"Oh Hynan, I will follow your great will.",英雄海楠啊，賜給我們偉大的力量吧。
+NPC_000360,My name is Rocky Forward. I am the Armor Artist that runs this Armor shop! Ha ha ha!,我的名字是文生，是經營這家防具店的盔甲藝術家！哈哈哈！
+NPC_000361,Hope to see you soon alive! Ha ha ha!,希望很快能再見到活著的你！哈哈哈！
+NPC_000362,"Oh Hynan, I will follow your great will.",海楠啊，我會追隨你偉大的意志。
 NPC_000363,"When night falls and daylight disappears, the heroes will rise.",當夜幕降臨、日光消失時，英雄們將會崛起。
-NPC_000364,I am honoring the Ranger hero Hynan as one of the 8 Priests of Altar. I am in charge of passing on the will of the Ranger to you.,我尊敬浪人英雄海楠為祭團八位其一的守祭的守祭司，我會引導你們走向浪人之路。
-NPC_000365,May the blessing of Hynan be with you always.,英雄海楠會祝福你的。
+NPC_000364,I am honoring the Ranger hero Hynan as one of the 8 Priests of Altar. I am in charge of passing on the will of the Ranger to you.,作為祭壇的 8 位祭司之一，我向浪人英雄海楠致敬。我的職責是將浪人的遺志傳承給你。
+NPC_000365,May the blessing of Hynan be with you always.,願海楠的祝福永遠與你同在。
 NPC_000366,"You, who want to follow the Blade hero Heren, are you ready to follow the hero?",想追隨暗殺者英雄赫倫的人啊，你準備好追隨英雄了嗎？
 NPC_000367,The Clowns will have their amusement. And their amusement will destroy the world.,小丑們將會盡情取樂，而他們的樂趣將毀滅世界。
 NPC_000368,"My name is Sencyrit Guardian. I am protecting the will of Heren, who is the Blade hero.",我是守護者桑希里特，守護著暗殺者英雄赫倫的遺志。
-NPC_000369,Heren will bless you forever.,赫倫會祝福你的，請放心吧。
+NPC_000369,Heren will bless you forever.,赫倫會永遠祝福你。
 NPC_000370,"You, who want to follow the Psykeeper hero Offerep, do you honor the will of hero?",想追隨念力師英雄歐布華的人啊，你尊崇英雄的遺志嗎？
 NPC_000371,Everything will end like it began.,一切都會像開始時那樣結束。
 NPC_000372,"My name is Shyniff Guardian. I am protecting the will of Offerep, the Psykeeper hero.",我是守護者夏尼普，守護著念力師英雄歐布華的遺志。
@@ -334,33 +334,33 @@ NPC_000374,Everything you want is here in the Weapon Shop of Stima!,你們想要
 NPC_000375,What would you do for me?,你能幫我做什麼？
 NPC_000376,"Being a travelling salesman was too hard so I settled here. My shop is still small, but I have a good feeling about this place.",四處行商實在太辛苦，所以我在這裡落腳了。店面雖然還小，但我對這個地方很有信心。
 NPC_000377,My name is Stima Ogonel. I travel from place to place selling weapons. Nice to meet you.,我叫司提瑪‧歐格奈爾，四處旅行販售武器。很高興認識你。
-NPC_000378,It was very nice to meet you. I hope I can see you again.,下次再見囉。
-NPC_000379,Are you ready?,嫩嫩的見習生！準備好了嗎？
+NPC_000378,It was very nice to meet you. I hope I can see you again.,很高興認識你，希望能再見到你。
+NPC_000379,Are you ready?,你準備好了嗎？
 NPC_000380,It is your duty!,這就是你的任務！
 NPC_000381,I am a proud training instructor of Madrigal!,我是瑪德利賈引以為傲的訓練教官！
-NPC_000382,I am here to show vagrants the way.,身為訓練教官，我會引導你們成長之路。
+NPC_000382,I am here to show vagrants the way.,我在這裡為見習生指引道路。
 NPC_000383,Attention! Salute!,立正！敬禮！
 NPC_000389,"You, who want to become the successor of the Elementor hero Lillip, do you believe in the will of the hero?",想成為研術者英雄黎利繼承者的人啊，你相信英雄的遺志嗎？
 NPC_000390,You will be one of the 8 that watch the stars for a sign of their arrival.,你將成為觀測星象的 8 人之一，等待他們到來的徵兆。
-NPC_000391,"My name is Wendien Guardian. I am protecting the will of Lillip, the Elementor hero.",我是 [研術者守護者] 文嫡凌。
+NPC_000391,"My name is Wendien Guardian. I am protecting the will of Lillip, the Elementor hero.",我是守護者文嫡凌，守護著研術者英雄黎利的遺志。
 NPC_000392,You will be enlightened with the wisdom of Lillip.,黎利的智慧將會啟發你。
 NPC_000393,You will be enlightened with the wisdom of Lillip.,黎利的智慧將會啟發你。
 NPC_000394,"A piece of advice? A Mercenary's weapon is their livelihood. You must dedicate your life to the blade, and in turn, it will protect you. ",給你一個建議？勇者的武器就是他們的生計。你必須把一生獻給劍刃，它就會反過來保護你。
 NPC_000395,"Hello, I'm Andy Kimu, the Mercenary Master of Flarine. The pay is good, but they make me wear this ridiculous looking robe. It's so itchy! I stroke my beard all day just to keep my mind off of it.",你好，我是布拉里斯的勇者大師安迪凱。薪水不錯，但他們要我穿這件可笑的長袍，癢死了！我整天摸鬍子，就是為了轉移注意力。
 NPC_000396,"Rhisis will be with you, always, young one.",年輕人，黎席斯會永遠與你同在。
-NPC_000397,Hmm Aha! Why not ask the vagrants? Maybe they can handle this.,嗯……啊！你去拜託其他冒險者如何？那些人應該可以幫你解決問題的。
+NPC_000397,Hmm Aha! Why not ask the vagrants? Maybe they can handle this.,嗯……啊！要不要去拜託見習生？或許他們能處理這件事。
 NPC_000398,Merry Christmas! I hope everything goes well this time!,聖誕快樂！希望這次一切順利！
-NPC_000399,My name is Saint Aramy and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老公公聖音特亞羅梅。歡迎啊
+NPC_000399,My name is Saint Aramy and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老公公亞羅梅，瑪德利賈聖誕協會的聖誕老公公之一。很高興認識你
 NPC_000400,Hey! Merry Christmas!,喔耶！聖誕快樂！
 NPC_000401,Hmm It is very hard to track Noie's Planet in the Amedus galaxy. Maybe I have to use the chaos theory.,嗯，要在阿梅杜斯銀河裡追蹤諾也的行星很困難。也許我得用上混沌理論。
 NPC_000402,"*Hmmm... carry the two, divide by zero, and subtract the square root of fourte... Wait a minute. Divide by zero? That's impossible! This would be so much easier if I had more than just this flimsy abacus.",*嗯……進位二，再除以零，然後減去十四的平方根……等等，除以零？這不可能！要是我手邊不只有這把破算盤，事情就簡單多了。
 NPC_000403,"Hi there! My name is Ata Milleniut and I am learning Astronomy from Noie, my mentor. Hey, do you think you could analyze this fractal curve?",你好！我是艾塔米力諾，正在跟隨導師諾也學習天文學。對了，你能分析一下這條碎形曲線嗎？
-NPC_000404,Argh! Where was I? Distractions...,沒其他事情的話，那我去忙喔。這曲線的角度是……
+NPC_000404,Argh! Where was I? Distractions...,可惡！我剛才算到哪裡了？老是被打斷……
 NPC_000405,Brothers! What should I do? Huh? Christmas.. Christmas will be Ruined!,兄弟們！我該怎麼辦？嗯？聖誕節……聖誕節要毀了！
 NPC_000406,I hope you have a wonderful Christmas!,祝你有個美好的聖誕節！
-NPC_000407,My name is Saint Atto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老公公聖音特亞妥。歡迎啊
+NPC_000407,My name is Saint Atto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老公公亞妥，瑪德利賈聖誕協會的聖誕老公公之一。很高興認識你
 NPC_000408,Merry Christmas! Merry Christmas!,聖誕快樂！聖誕快樂！
-NPC_000409,"The perfect shields of the Bobo family are only here, in the Shield Shop of Boboku!",名牌盾牌！！全都在波弟盾牌店！
+NPC_000409,"The perfect shields of the Bobo family are only here, in the Shield Shop of Boboku!",波波家族的完美盾牌，只有波哥盾牌店才有！
 NPC_000410,What should I ask you to do?,我該請你做什麼呢？
 NPC_000411,"You won't find a better armor selection in all of Flaris, I'll guarantee you that! ",我保證，你在整個布拉里斯都找不到比這裡更好的防具！
 NPC_000412,"Who am I? You must be joking. I'm only the most famous armorer in Flarine! I'm Boboko Bobo and I run the Bobo family Armor Shop for new Mercenaries, Acrobats and Assists.",我是誰？你一定是在開玩笑吧。我可是布拉里斯最有名的防具師！我是波弟‧波波，經營波波家族的防具店，專門服務新手勇者、雜技師和神職者。
@@ -371,12 +371,12 @@ NPC_000416,"*sighs* Oh, sorry! I was daydreaming about Julia over there. She's s
 NPC_000417,"Greetings from the Bobo Family, stranger! I am Boboku Bobo. I run the Weapon Shop here in Flarine. Have a look around and don't forget to visit my brother's shops!",來自波波家族的問候，陌生人！我是在布拉里斯經營武器店的波哥。四處看看，別忘了去我弟弟的商店看看！
 NPC_000418,Thanks for stopping by! Tell Julia I said hello!,謝謝光臨！幫我跟喬艾倫問好！
 NPC_000419,"Do not worry, where there is a will, there is a way.",別擔心，有志者事竟成。
-NPC_000420,Have you been a very good boy this year? Then you should be rewarded with a big present Ha ha ha,今年也做了很多善事嗎？那一定可以得到好的禮物囉，哈哈
-NPC_000421,My name is Saint Buruto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老公公聖音特布魯陀
+NPC_000420,Have you been a very good boy this year? Then you should be rewarded with a big present Ha ha ha,你今年有當個乖孩子嗎？那就該得到一份大禮物當獎勵，哈哈哈
+NPC_000421,My name is Saint Buruto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老公公聖音特布魯陀。很高興認識你
 NPC_000422,Ha ha ha! Merry Christmas!,呵呵呵！聖誕快樂！
 NPC_000423,"Mommy, I am hungry.",媽媽，我肚子好餓喔。
-NPC_000424,"I moved here with my father I do not have citizenship yet, but I will very soon.",這次跟隨爸爸搬到這裡來了。雖然還沒拿到居留證，可是過不久就可以拿到了。
-NPC_000425,"My name is ChiChi Horis, and this is my father Paul Horis.",我是潘赫里斯的女兒姬姬赫里斯。
+NPC_000424,"I moved here with my father I do not have citizenship yet, but I will very soon.",我和爸爸一起搬到這裡來了。雖然還沒拿到公民身分，不過很快就會有了。
+NPC_000425,"My name is ChiChi Horis, and this is my father Paul Horis.",我叫姬姬‧赫里斯，這是我的父親潘‧赫里斯。
 NPC_000426,Good bye,再見囉
 NPC_000427,The new year has come!,新的一年到了！
 NPC_000428,"How strange, I cannot remember the Happy New Year song.",真奇怪，我想不起新年快樂歌怎麼唱。
@@ -389,7 +389,7 @@ NPC_000434,New year has come!,新年到了！
 NPC_000435,"How strange, I do not remember the Happy New Year song.",真奇怪，我想不起新年快樂歌怎麼唱。
 NPC_000436,"Trust in Aenn, and your path shall be lit with the light of a thousand candles.",相信艾恩，你的道路將被一千支蠟燭照亮。
 NPC_000437,"The Heroes sacrificed themselves to defeat Shade, but she will one day return. We must prepare.",英雄們犧牲自己才擊敗闇影，但她總有一天會再次歸來。我們必須做好準備。
-NPC_000438,"My name is Clamb Cobonet, the Ringmaster Wise Man. I am here to preserve the legacy of Aenn, the Ringmaster Hero and to light the path for those that wish to follow in Aenn's footsteps. Have faith, young one, Aenn watches over you.",我的名字是可伯內特，守護者賢者，我來這裡是為了保護守護者英雄艾恩的遺志，並為那些希望追隨艾恩腳步的人照亮道路。
+NPC_000438,"My name is Clamb Cobonet, the Ringmaster Wise Man. I am here to preserve the legacy of Aenn, the Ringmaster Hero and to light the path for those that wish to follow in Aenn's footsteps. Have faith, young one, Aenn watches over you.",我的名字是可伯內特，守護者賢者，我來這裡是為了保護守護者英雄艾恩的遺志，並為那些希望追隨艾恩腳步的人照亮道路。要有信心，年輕人，艾恩守護著你。
 NPC_000439,"Follow the path of Aenn, and you will never be forgotten.",跟隨艾恩的道路，你將永遠不會被遺忘。
 NPC_000440,Bubble watches over all aspiring heroes. ,巴布樂守護著所有心懷抱負的英雄。
 NPC_000441,The shields of the Heroes have defended Madrigal from the wrath of Shade. We are forever grateful for their bravery and wish to preserve their memory for all time.,英雄們的盾牌曾守護瑪德利賈免受闇影之怒。我們永遠感激他們的勇氣，也希望他們的事蹟能被永久傳頌。
@@ -401,14 +401,14 @@ NPC_000446,"My name is Cuzrill Rembright and I am the Elementor Wise Man. I pres
 NPC_000447,"Trust in the legacy of the Heroes, adventurer. For it is all that can save us now.",相信英雄們的遺志吧，冒險者。如今只有它能拯救我們。
 NPC_000448,Welcome to #b#cff0000ffDior Station#nc#nb! You can find #b#cffff0000flying information#nc#nb here.,歡迎來到#b#cff0000ff寶雅航空站#nc#nb！這裡提供#b#cffff0000飛行資訊#nc#nb。
 NPC_000449,"Please, if you can help me, I will be in your debt.",拜託，如果你能幫我，我會很感激你的。
-NPC_000450,My family has managed the Flarine Station for generations. I am proud to continue that tradition. ,我的家族世代管理布拉里斯站。我很自豪能夠延續這項傳統。
+NPC_000450,My family has managed the Flarine Station for generations. I am proud to continue that tradition. ,我的家族世代管理布拉里斯航空站。我很自豪能夠延續這項傳統。
 NPC_000451,"My name is Dior Christin. I've lived in Flarine all my life and I love this place. Look at me, I can't stop bouncing! Anyway, I manage the station here so let me know if you have any questions! ",我的名字叫寶雅‧克莉絲汀。我一生都住在布拉里斯，我非常喜歡這個地方。看著我，我總是雀躍不已！無論如何，我在這經營航空站，如果你有任何問題，請告訴我！
 NPC_000452,"1. First, you'll need to buy a broom or a board and be at least level 20 in order to fly\n 2. Next, double-click the board or broom in your inventory or simply move it to a hot key to climb aboard.",1. 首先，你必須購買掃帚或飛行板，並達到至少 20 級才能飛行。\n2. 接著，在背包中連按兩下飛行板或掃帚，或將它移到快捷欄後使用，即可搭乘。
 NPC_000453,3. Press the Space Bar to accelerate your flying vehicle. Press the Space Bar key again while moving to stop. Think of the accelerator like a toggle button for *Go* and *Stop*.,3. 按空白鍵開始加速飛行器。移動時再次按下空白鍵就會停下。將按鍵想像為加速與停止的切換按鈕。
 NPC_000454,"4. To navigate, you can simply hold the Right Mouse Button down and angle the camera in the direction that you want to go.\n Alternatively, you can also use the W, A, S and D controls to turn.",4. 若要改變飛行方向，按住滑鼠右鍵並將鏡頭轉向想前往的位置即可。\n你也可以使用 W、A、S、D 鍵來轉向。
 NPC_000455,"5. Additionally, you can simply tap the Right Mouse Button twice to lock the camera to the mouse pointer. This allows you to navigate without holding down the right mouse button. Clicking twice again will turn off this effect.",5. 此外，連按兩下滑鼠右鍵即可將鏡頭鎖定於滑鼠游標，讓你不必持續按住右鍵也能控制方向。再次連按兩下右鍵即可解除。
-NPC_000456,6. Anyone can fly in Madrigal. You simply have to acquire a flying vehicle!\n 7. There are numerous makes and models of flying vehicles. Trying shopping around in player shops or click the Use Premium Item Shop icon next to the Start Button.,6. 任何人都可以在瑪德利賈飛行。你只需要獲得一輛飛行器。\n7. 飛行器有許多品牌跟型號。嘗試在玩家商店購物或使用商城物品商店購入。
-NPC_000457,"I hope the information I gave you was helpful. You're on your own now, aviator! See you in the clouds!",以上是基本的飛行介紹，剩下的就靠你自己了，雲端上見吧！
+NPC_000456,6. Anyone can fly in Madrigal. You simply have to acquire a flying vehicle!\n 7. There are numerous makes and models of flying vehicles. Trying shopping around in player shops or click the Use Premium Item Shop icon next to the Start Button.,6. 任何人都可以在瑪德利賈飛行。你只需要取得飛行器！\n7. 飛行器有許多品牌和型號。你可以逛逛玩家商店，或點選開始按鈕旁的商城圖示。
+NPC_000457,"I hope the information I gave you was helpful. You're on your own now, aviator! See you in the clouds!",希望我提供的資訊對你有幫助。接下來就靠你自己了，飛行員！雲端上見吧！
 NPC_000458,"1. Occasionally, you will run into some pesky masquerpets while flying. You will see a red box surrounding them.",1. 偶爾，你會在飛行中遇到討厭的魔物。你會看到牠們周圍出現紅色方框。
 NPC_000459,"2. You can target these creatures with the Left Mouse Button. If you lose sight of them while flying, a green arrow appears on the edge of the screen to indicate which direction you need to turn. ",2. 按下滑鼠左鍵即可鎖定這些生物。若飛行時看不見目標，畫面邊緣會出現綠色箭頭，指出應轉向的方向。
 NPC_000460,"3. To attack the creature, simply get as close as you can and press the Left Mouse Button or the Insert Key.\n 4. If you want to follow the monster automatically, press the Z Key.",3. 若要攻擊生物，請盡量靠近目標，再按下滑鼠左鍵或 Insert 鍵。\n4. 若要自動跟隨怪物，請按下 Z 鍵。
@@ -423,12 +423,12 @@ NPC_000468,"I am Domek Ilujian, the Billposter Wise Man. I am here to record the
 NPC_000469,"Farewell, traveler. If we do not learn from our past, we are doomed to repeat it.",再會了，旅行者。若不從過去汲取教訓，我們就注定會重蹈覆轍。
 NPC_000470,#b#cff8a004fCheck in here to review the weekly results of the #cfffc0000Guild Siege!#nc#nb,#b#cff8a004f可在此確認每週#cfffc0000公會戰結果！#nc#nb
 NPC_000471,Only the most cunning of guilds can hope to achieve victory in the Guild Sieges. Are you ready for the challenge?,只有最有謀略的公會，才有希望在公會戰中取勝。你準備好迎接挑戰了嗎？
-NPC_000472,"Hello, it's very nice to meet you! I am the Rewards Manager for the Guild Siege Center. I can reward prize money, return application fees, or even show you this week's ranking for the Guild Siege.",你好，很高興認識你！我是公會戰中心的獎勵管理員，可以發放獎金、退還報名費，也能讓你查看本週公會戰的排名。
+NPC_000472,"Hello, it's very nice to meet you! I am the Rewards Manager for the Guild Siege Center. I can reward prize money, return application fees, or even show you this week's ranking for the Guild Siege.",你好，很高興認識你！我是公會戰中心的獎勵管理員，可以發放獎金、退還申請費用，也能讓你查看本週公會戰的排名。
 NPC_000473,Good luck to you! I hope I see you on the ranking charts!,祝你好運！希望能在排行榜上看到你！
-NPC_000474,"Madrigal's ecosystem is truly fascinating! The more you discover, the greater the mystery!",瑪德利賈的生態界越是研究越覺得神奇！
+NPC_000474,"Madrigal's ecosystem is truly fascinating! The more you discover, the greater the mystery!",瑪德利賈的生態系真是迷人！發現得越多，謎團就越大！
 NPC_000475,"Researching Madrigal's vast ecosystem, particularly that of the Masquerpets, is very rewarding. I get to work outdoors, and examine all of the strange creatures created by the Clown Goddess of Fear and Rage, Shade.",研究瑪德利賈廣闊的生態，尤其是魔物，真的非常有成就感。我能在戶外工作，觀察那些由恐懼與憤怒的小丑女神闇影所創造的奇異生物。
-NPC_000476,"My name is Dr. Estly and I am studying Madrigal's Ecosystem with my 2 brothers. Have you ever heard of Clockworks? He is the most amazing creature I have ever had the chance to study! Very, very dangerous, though.",我是法小林博士，正和兩位兄弟一起研究瑪德利賈的生態系。你聽過時空毀滅者嗎？那是我有機會研究過最驚人的生物！不過也非常、非常危險。
-NPC_000477,"Thanks for stopping by, friend. Let me know if you ever need any information on a specific creature.",想知道魔物的知識，隨時來找我吧。
+NPC_000476,"My name is Dr. Estly and I am studying Madrigal's Ecosystem with my 2 brothers. Have you ever heard of Clockworks? He is the most amazing creature I have ever had the chance to study! Very, very dangerous, though.",我是 Dr. 法小林，正和兩位兄弟一起研究瑪德利賈的生態系。你聽過時空毀滅者嗎？那是我有機會研究過最驚人的生物！不過也非常、非常危險。
+NPC_000477,"Thanks for stopping by, friend. Let me know if you ever need any information on a specific creature.",謝謝你過來，朋友。如果需要特定生物的資訊，隨時告訴我。
 NPC_000478,"Assists are way better than Mercenaries! Quiet Mustang! *chuckles* Hey you, c'mere if you want to learn about Assists!",神職者比勇者強多了！安靜啦，摸斯騰！*輕笑* 嘿，想了解神職者就過來吧！
 NPC_000479,"What is that crazy Mustang babbling about now... Ah, no matter. Every party needs an Assist. Any schmuck can wack a monster in the head, but we can do that AND play a support role! Do you like popularity? Than this is the job for you!",那個瘋子摸斯騰又在胡說什麼了……啊，算了。每個劇團都需要神職者。隨便一個笨蛋都能敲怪物的頭，但我們不只會敲，還能負責支援！想受歡迎嗎？那這就是適合你的職業！
 NPC_000480,"I am Captain Elic Eward of the Madrigal Job Training Center. If you want to become an Assist, I can help you.",我是瑪德利賈的訓練教官艾里維得。如果想成為神職者的話，請來找我，我一定會幫你成為真正的神職者。
@@ -436,7 +436,7 @@ NPC_000481,"Remember, every party needs an Assist! Don't leave home without us!"
 NPC_000482,Yay! I am so happy! Bubble smiles on us!,我好高興喔。巴布樂正對著我們微笑！
 NPC_000483,"I may not look like much, but I'm very powerful. I'm ready for anything! The Soldiers of Kion will prevail!",別看我不起眼，我可是很強的，任何挑戰都難不倒我！吉翁傭兵團必勝！
 NPC_000484,"My name is Eoners Archer and I am one of the hired soldiers of Kion. We are here to protect the citizens of Flarine, as long as the money is right. \n*wink*",我的名字是恩內爾思，我是吉翁的僱傭兵之一。只要錢到位，我們就會在這保護所有布拉里斯的公民。\n*眨眼*
-NPC_000485,Love to Kion!!,為了傭兵團的光榮勝利！！
+NPC_000485,Love to Kion!!,獻給吉翁滿滿的愛！！
 NPC_000486,"Welcome to Flarine! Please, enjoy your stay!",歡迎來到布拉里斯！祝你玩得愉快！
 NPC_000487,"Flarine is the capital city of Madrigal. It may be a small city, but it's certainly the most beautiful. Feel free to come see me if you ever need anything.",布拉里斯是瑪德利賈的首府。它可能是一個小城市，但它肯定是最美麗的。如果你需要任何東西，請隨時來找我。
 NPC_000488,I am the mayor of Flarine. The well-being of the citizens is my highest priority. Is there anything I can help you with?,我是布拉里斯的市長，公民的福祉是我的首要任務。有什麼我可以幫助你的嗎？
@@ -444,8 +444,8 @@ NPC_000489,#b#cff8a004fWe have a #cfffc0000Guild Siege #b#cff8a004fevery Saturda
 NPC_000493,"*scribbles* Ah, yes! This is good stuff... I'm such a great writer! Now I just need a good protagonist...",*奮筆疾書* 啊，對！這個好……我真是個偉大的作家！現在只缺一個好主角了……
 NPC_000494,"I am writing one of my best novels yet! It's action-packed, fast paced, dark, and even a little scary! It's about this hero who enters a dark cave and... well wait, if I tell you, you might steal my idea! Who are you anyway!?",我正在寫我至今最棒的小說！充滿動作、節奏明快、氣氛黑暗，還有一點可怕！故事是說一位英雄走進黑暗的洞穴，然後……等等，告訴你的話，你可能會偷走我的點子！你到底是誰啊！？
 NPC_000495,Pleased to meet you! My name is Gergantes Hambert. I live here in Flarine and I love it. I am a famous novelist as well as the Chairman of the Publication Society. Do you like to read?,很高興認識你！我的名字是凱樂帝函特。我住在布拉里斯，我喜歡這裡。我是一位著名的小說家，也是出版協會的主席。你喜歡讀書嗎？
-NPC_000496,"My next novel will be a best seller, I'm sure! Keep an eye out for it!",請期待我的下一個作品吧！絕對不會讓你失望的，呵呵呵！
-NPC_000497,"We, the Soldiers of Kion, are family! ",我們是吉翁傭兵團！
+NPC_000496,"My next novel will be a best seller, I'm sure! Keep an eye out for it!",我的下一部小說一定會大賣！敬請期待！
+NPC_000497,"We, the Soldiers of Kion, are family! ",我們吉翁傭兵團是一家人！
 NPC_000498,"Don't speak to me as if you know me, stranger. I am the most feared martial artist in all of Madrigal. I can take you down with one finger!",別用一副認識我的口氣跟我說話，陌生人。我可是瑪德利賈最令人聞風喪膽的武術家，一根手指就能放倒你！
 NPC_000499,"My name is Ghalade Elore, if you must know. I am one of the hired Kion Soldiers for Flarine. I am a legend in the world of martial arts, as I've followed in the footsteps of Roentel. Don't cross me.",如果你一定要知道的話，我叫葛列德‧艾洛爾。我是布拉里斯僱用的傭兵團士兵之一。我是武術界的傳奇人物，因為我跟隨了羅瓦特的腳步。別惹我。
 NPC_000500,Glory to Kion,為傭兵團的光榮而戰
@@ -453,23 +453,23 @@ NPC_000501,Tucani! Would you PLEASE stop singing that stupid song? I have a head
 NPC_000502,"Humans look down us because we used to do their work for them. But as 'smart' as humans may be, we are far stronger. We are by no means, inferior. Understand?",人類看不起我們，是因為我們以前替他們工作。但不管人類自以為多「聰明」，我們都強壯得多，一點也不比人類差。懂嗎？
 NPC_000503,"Yeah, not gonna happen. If you didn't already figure it out, we don't particularly like you people. So unless you have some sort of business to discuss, I suggest you leave. Now.",嗯，不可能。如果你還沒發現，我們並不怎麼喜歡你們這種人。所以除非有正事要談，否則我建議你離開。現在就走。
 NPC_000504,It's about time you left...,你也該走了……
-NPC_000505,Only the bravest of adventurers should dare to enter. Are you prepared?,正在等待你們的冒險，有勇氣的人們過來吧。
+NPC_000505,Only the bravest of adventurers should dare to enter. Are you prepared?,只有最勇敢的冒險者才敢進入。你準備好了嗎？
 NPC_000506,"You are brave, young one. Go with honor.",你很勇敢，年輕人。帶著榮耀前進吧。
 NPC_000507,"If you have any doubts whatsoever, you should just quit now. Too much blood has been spilled already over all of this.",如果你有任何疑慮，現在就該放棄。為了這一切，已經流了太多血。
-NPC_000508,You are indeed foolish if you think you can go in there alone. You must bring friends if you wish to have a even a small chance at victory.,太無知了。一個人是無法對付的……所以我不能放你進去。
+NPC_000508,You are indeed foolish if you think you can go in there alone. You must bring friends if you wish to have a even a small chance at victory.,如果你以為能獨自進去，那就太愚蠢了。想要有一絲勝算，就必須帶朋友一起來。
 NPC_000509,You are not yet ready to challenge the beast within this lair. You are foolish if you think I would allow you to enter.,你還沒準備好挑戰這巢穴中的野獸。如果你以為我會放你進去，那就太傻了。
 NPC_000510,Travel to Northern Flarine and speak with the Novelist there. I cannot help you. ,前往北布拉里斯並與那裡的小說家交談。我幫不了你。
 NPC_000511,"No, not yet. You are not qualified to challenge this creature yet. Now please, leave in peace.",不，還不行。你還沒有資格挑戰這隻生物。現在請平靜地離開吧。
 NPC_000512,"So you want to know who I am, my child? I exist... and yet, I do not exist. That is all you need to know and I will tell you no more.",孩子，你想知道我是誰嗎？我存在……卻又不存在。你只需要知道這些，我不會再告訴你更多。
-NPC_000513,"Farewell, brave one.",再見了！有勇氣的人們。
+NPC_000513,"Farewell, brave one.",再會了，勇敢的人。
 NPC_000514,"Worry not, Hormes. We will not fail. ",別擔心，霍魯美斯。我們不會失敗的。
 NPC_000515,"It's hard to interpret the ancient texts. They are extremely old and in poor condition. What we have discerned, is that the fight for peace is far from over, and we must prepare ourselves for what's coming.",這些古代文獻年代久遠、保存狀況也很差，解讀起來相當困難。目前能確定的是，爭取和平的戰鬥還遠未結束，我們必須為即將到來的一切做好準備。
 NPC_000516,"My name is Guabrill Elldoradin, the Blade Wise Man. We've all come together to guide to adventurer's such as your self on the path of the Heroes. Will you stand up for Madrigal, young one?",我是 [暗殺者賢者] 加布里。我們齊聚於此，是為了引導像你這樣的冒險者走上英雄之路。年輕人，你願意為瑪德利賈挺身而出嗎？
-NPC_000517,The Heroes will never be forgotten. Stories of their sacrifice will be told for generations to come.,英雄的偉大事蹟，任誰都無法遺忘的。
+NPC_000517,The Heroes will never be forgotten. Stories of their sacrifice will be told for generations to come.,英雄們永遠不會被遺忘。他們犧牲的故事將世代流傳。
 NPC_000518,"#b#cff8a004fWelcome, competitors! The #cfff60000Guild Siege Application Center #cff8a004fis open for business!#nc#nb",#b#cff8a004f歡迎，各位競爭者！#cfff60000公會戰申請中心#cff8a004f已開放受理！#nc#nb
 NPC_000519,"If your guild has reached the point where you think you have the strength and numbers to compete against another guild, then you’re in the right place. Prove to everyone that you’re able to become a legend like Badza! ",若你的公會已有足夠的實力與人數，能和其他公會一較高下，那你就來對地方了。向所有人證明，你們也能成為像巴札一樣的傳奇！
 NPC_000520,"It's a pleasure to make your acquaintance. I am the Guild Siege Master of Flarine. Speak with me if you need general Guild Siege information, want to apply, form your party, or enter the arena.",我是布拉里斯的公會戰管理員，想了解公會戰資訊、申請、組隊或入場的話，來找我就對了。
-NPC_000521,For Glory!,為了公會的名譽，加油！
+NPC_000521,For Glory!,為了榮耀！
 NPC_000522,I smell human... gross!,我聞到人類的味道……噁！
 NPC_000523,"We are superior to humans in all ways. You're lucky I'm even speaking to you. Now, what is it you want? Can't you see I'm busy?",我們在各方面都比人類優秀，肯跟你說話就算你走運了。好了，你想幹什麼？沒看到我在忙嗎？
 NPC_000524,"Who wants to know? You? Haha! Right, like I owe you anything at all, human. Why don't you make like a tree, and get out of here?",是誰想知道？你嗎？哈哈！說得好像我欠你什麼似的，人類。你怎麼不趕快滾開？
@@ -477,37 +477,37 @@ NPC_000525,"Thanks for leaving, chump!",謝謝你終於要走了，笨蛋！
 NPC_000526,"So you want to know who I am, my child? I exist... and yet, I do not exist. That is all you need to know and I will tell you no more.",孩子，你想知道我是誰嗎？我存在……卻又不存在。你只需要知道這些，我不會再告訴你更多。
 NPC_000527,"Shade will return, this much is certain. We can only hope to be ready for her.",闇影一定會回來，這點毫無疑問。我們只能盼望自己做好準備。
 NPC_000528,"We await the day of our impending doom. The day will come, and pass. We must stand together.",我們等待著末日降臨。那一天會到來，也會過去。我們必須團結一致。
-NPC_000529,"My name is Hormes Kudo, the Knight Wise Man. I lead those who wish to become a Knight successor, and I help to preserve the memory of the Heroes.",我叫霍魯美斯‧凱德，是騎士賢者。我引導有志成為騎士傳承者的人，並協助守護英雄們的記憶。
+NPC_000529,"My name is Hormes Kudo, the Knight Wise Man. I lead those who wish to become a Knight successor, and I help to preserve the memory of the Heroes.",我叫霍魯美斯‧凱德，是騎士賢者。我引導有志成為騎士繼承者的人，並協助守護英雄們的記憶。
 NPC_000530,Rhisis watch over you.,黎席斯守護著你。
 NPC_000531,Draw your weapon and cut down everything that stands in your way! A Mercenary fears nothing!,拔出你的武器，斬斷擋在面前的一切！勇者無所畏懼！
 NPC_000532,"The three most important things for a successful Mercenary are instinct, courage, and level headedness. If you possess these qualities, then you have what it takes to be a Mercenary.",成為優秀勇者最重要的三項特質，是直覺、勇氣與冷靜。只要具備這些特質，你就有成為勇者的資格。
 NPC_000533,"Hello, my friend. It is my pleasure to make your acquaintance. My name is Hyuit Jenive and I am a sergeant of the Madrigal Job Training Center. I help train Vagrants to become Mercenaries, after Mustang signs off on them, of course. ",你好，朋友，很高興認識你。我叫輝里傑，是瑪德利賈職業訓練中心的助教。我協助見習生成為勇者，當然，得先通過摸斯騰的認可。
-NPC_000534,"Keep your pride, courage and hope!",千萬不要忘了勇氣與鬥志！
-NPC_000535,"Welcome! If you need any help or information, please don't hesitate to ask.",有什麼疑問嗎？那就問我吧，我會幫你解答的。
+NPC_000534,"Keep your pride, courage and hope!",保持你的自尊、勇氣與希望！
+NPC_000535,"Welcome! If you need any help or information, please don't hesitate to ask.",歡迎！如果需要任何幫助或資訊，請儘管開口。
 NPC_000539,"Hi there, I have a quest for you!",那邊那一位，我有任務要交給你！
 NPC_000540,Welcome to Madrigal. You look lost! Is there anything I can help you with?,歡迎來到瑪德利賈。你看起來像是迷路了！有什麼我能幫忙的嗎？
-NPC_000541,"I am Is, and I am one of the guides in Flarine City. If you need any help or information, just ask me or my twin sisters!",我是艾絲，我是 布拉里斯鎮 的嚮導之一。如果你需要任何幫助或資訊，可以找我或者詢問我的雙胞胎姐妹！
+NPC_000541,"I am Is, and I am one of the guides in Flarine City. If you need any help or information, just ask me or my twin sisters!",我是艾絲，是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，可以詢問我或我的雙胞胎姐妹！
 NPC_000542,"There are several of us throughout Flarine and we all look alike so try not to get confused, tee hee! We confuse ourselves sometimes so it's alright if you do.",布拉里斯各處都有我們的人，而且我們長得都很像，可別搞混了，嘻嘻！我們有時候連自己都會搞混，所以你搞混了也沒關係。
 NPC_000543,"Anyway, stop by and see me anytime if you need any help or information. That's what we're all here for!",總之，需要幫助或資訊的話，隨時來找我。我們就是為此而在這裡的！
 NPC_000544,"Flarine is the most beautiful city in Madrigal, in my humble opinion. It's always spring here and I love it. Just be careful of all the Masquerpets outside the city.",在我看來，布拉里斯是瑪德利賈最美的城市。這裡總是像春天一樣，我很喜歡。不過城外有很多魔物，還是要小心喔。
-NPC_000545,"If you're going to explore the wilds of Flaris, make sure you stock up on supplies from one of our many vendors here before you leave. ",確保你在我們所有攤販這裡得到你所需要的支援之後，再到野外探索吧。
-NPC_000546,"There are many shops in the city that sell everything from food and drink, to weapons and armor. Have a look around to see what we have available!",都市裡有很多商店，比較特別的建築物前面，都會有很多商人在吵著販賣自製物品喔！
+NPC_000545,"If you're going to explore the wilds of Flaris, make sure you stock up on supplies from one of our many vendors here before you leave. ",如果你要到布拉里斯的野外探索，出發前記得先向城裡的攤販買齊補給品。
+NPC_000546,"There are many shops in the city that sell everything from food and drink, to weapons and armor. Have a look around to see what we have available!",城裡有許多商店，從食物、飲料到武器、防具應有盡有。四處看看有什麼吧！
 NPC_000547,"You can also purchase exotic items from the many private shops in the area. These shops are usually run by other adventurers, such as yourself.",你也可以到附近的許多個人商店購買稀奇的物品。這些商店通常是由其他像你一樣的冒險者經營的。
 NPC_000548,People from all over Madrigal visit this city every day to shop and enjoy the sights. It is so beautiful here. Is there anything else I can assist you with? ,每天都有來自瑪德利賈各地的人們到這座城市購物、欣賞風景。這裡真的很漂亮。還有什麼我能幫你的嗎？
 NPC_000549,"If your Health Points (HP) reach zero, you will die. Not to worry, though, you have several options when this happens.",如果你的生命力 (HP) 降到零，你就會死亡。不過別擔心，遇到這種情況時，你有幾種選擇。
 NPC_000550,"If you select Lodestar, you will be summoned back to town and resurrected. Alternatively, players who've chosen the Assist Job can often resurrect you where you died.",如果你選擇生命光塔，你將被傳送回城鎮並復活。或者由神職者職業的玩家在你倒下的地方復活你。
 NPC_000551,"In addition to this, you can also purchase a Scroll of Resurrection by selecting the Premium Item Shop icon on your task bar. This allows you to resurrect in place.",此外，你也可以點選工作列上的商城圖示，購買復活卷軸，就能在原地復活。
-NPC_000554,"Goodbye, adventurer. Enjoy your stay in Flarine!",祝你有一個快樂的冒險旅程！
-NPC_000558,"I am Iske Trinity, and I am one of the guides in Flarine City. I also run a beauty shop. If you need any help or information, just ask me or my twin sisters!",我是愛美麗‧特里尼蒂，是布拉里斯城的嚮導之一。我還經營一家美容店。如果你需要任何幫助或資訊，請詢問我或我的雙胞胎姐妹！
-NPC_000564,"My name is Ismerelda Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我叫伊斯梅拉達‧特里尼蒂，是布拉里斯城的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姐妹！
-NPC_000570,"I am Ispim Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我是布拉里斯鎮的解說員因斯萍，如果你需要任何幫助或資訊，請詢問我或我的雙胞胎姐妹！
-NPC_000576,"I am Isruel Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我是伊絲露‧特里尼蒂，是布拉里斯城的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姐妹！
+NPC_000554,"Goodbye, adventurer. Enjoy your stay in Flarine!",再見了，冒險者。祝你在布拉里斯玩得愉快！
+NPC_000558,"I am Iske Trinity, and I am one of the guides in Flarine City. I also run a beauty shop. If you need any help or information, just ask me or my twin sisters!",我是愛美麗‧特里尼蒂，是布拉里斯鎮的嚮導之一。我還經營一家美容店。如果你需要任何幫助或資訊，請詢問我或我的雙胞胎姐妹！
+NPC_000564,"My name is Ismerelda Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我叫伊斯梅拉達‧特里尼蒂，是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姐妹！
+NPC_000570,"I am Ispim Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我是因斯萍‧特里尼蒂，是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姐妹！
+NPC_000576,"I am Isruel Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我是伊絲露‧特里尼蒂，是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姐妹！
 NPC_000579,*sigh* I miss Kimberly so much. I can barely focus on my duties...,*嘆氣* 我好想念金貝勒，根本沒辦法專心工作……
 NPC_000580,"Would you do me a favor, please?",能幫我個忙嗎？
-NPC_000581,"Ugh, I still get so many complaints about the machines I sold to Saint City and Darken City. I may have used substandard building materials from the Dekane Mine. Ah well...",最近聽說賣到聖音特和得肯的機器一直故障，可能是我用了來自迪坎礦坑的劣質建材吧……唉……
-NPC_000582,"My name is Jeff Prosis and I am the Machine Developer of Flarine. Kimberley, my wife, is a guide in Saint City.",我是布拉里斯開發負責研究員傑夫，在聖音特的解說員金貝勒是我的老婆啦。
+NPC_000581,"Ugh, I still get so many complaints about the machines I sold to Saint City and Darken City. I may have used substandard building materials from the Dekane Mine. Ah well...",唉，我賣給聖音特和得肯的機器，到現在還是一直有人來抱怨。我可能用了迪坎礦坑的劣質建材吧。唉，算了……
+NPC_000582,"My name is Jeff Prosis and I am the Machine Developer of Flarine. Kimberley, my wife, is a guide in Saint City.",我叫傑夫，是布拉里斯的機械開發師。我的妻子金貝勒是聖音特的嚮導。
 NPC_000583,"Say hello to my wife, Kimberly, in Saint City if you happen to see her, will you?",如果在聖音特城見到我老婆金貝勒，幫我跟她問好，好嗎？
-NPC_000584,"Iblis above! Ddukguk has disappeared! Oh, what should I do now. Please, somebody help me!!!",年糕湯……年糕湯不見了……啊，我以後要怎麼辦啊！有誰可以幫我啊！！！
+NPC_000584,"Iblis above! Ddukguk has disappeared! Oh, what should I do now. Please, somebody help me!!!",伊普里司在上！年糕湯不見了！啊，我現在該怎麼辦？拜託，誰來幫幫我！！！
 NPC_000585,"I have wanted to be a cook since I was a child and now, in my old age, I can finally live my dream. I have never been more happy.",我從小就想當廚師，到了這把年紀，終於能實現夢想。我從來沒有這麼幸福過。
 NPC_000586,My name is Juglin Girliart and I am helping Losha cook.,我叫笛林亞特，在這裡幫蘿夏做菜。
 NPC_000587,Happy New Year!,新年快樂！
@@ -515,37 +515,37 @@ NPC_000588,Welcome to the #b#cffff0000Office#nc#nb of Flarine. How can I be of s
 NPC_000589,"So what can you do for me, huh?",那麼，你能幫我做什麼？
 NPC_000590,"*Sigh* Boboku is so manly, strong and kind. But I could never date him because his belly is too big!",*嘆氣* 波哥好有男子氣概，又強壯又親切。但我絕對沒辦法和他交往，因為他的肚子太大了！
 NPC_000591,My name is Julia Trinity and I manage the Office of Flarine. How can I help you today?,我叫喬艾倫，負責管理布拉里斯的城鎮服務處。今天有什麼能為你效勞的嗎？
-NPC_000592,"Spread the blessing of Rhisis throughout Madrigal! Sprinkle the tears of Rhisis upon the ground. Welcome to the club, Assist!",將黎席斯的祝福傳播到整個瑪德利賈！將黎席斯的眼淚撒在地上。歡迎來到俱樂部，神職者！
+NPC_000592,"Spread the blessing of Rhisis throughout Madrigal! Sprinkle the tears of Rhisis upon the ground. Welcome to the club, Assist!",將黎席斯的祝福傳遍整個瑪德利賈！將黎席斯的眼淚灑向大地。歡迎加入我們的行列，神職者！
 NPC_000593,"An Assist should naturally have a giving heart. It's one of the fundamental teachings of Aenn, the Ringmaster Hero.",神職者本來就該有一顆奉獻的心。這是守護者英雄艾恩的基本教義之一。
-NPC_000594,They call me Kidmen Nicore. I'm a Sergeant at the Madrigal Job Training Center and I hope to guide brave souls as they follow the path to becoming an Assist.,我是瑪德利賈職業訓練中心的凱德尼克。我將引導你成為完美的神職者，加油。
+NPC_000594,They call me Kidmen Nicore. I'm a Sergeant at the Madrigal Job Training Center and I hope to guide brave souls as they follow the path to becoming an Assist.,大家叫我凱德尼克。我是瑪德利賈職業訓練中心的助教，希望能引導勇敢的人走上神職者之路。
 NPC_000595,"Be careful out there, young one. I sense great potential in you.",在外面要小心，年輕人。我感覺到你有很大的潛力。
-NPC_000596,"We must lead these brave adventurers on the right path, Radyon.",哈哈哈，就是我們指引他們，並讓他們走回正路的！對！就是我們。
-NPC_000597,"Hello, my friend. There is something I require your assistance with. Will you help me?",有件事情要你幫忙，你願意嗎？
+NPC_000596,"We must lead these brave adventurers on the right path, Radyon.",雷迪恩，我們必須引導這些勇敢的冒險者走上正確的道路。
+NPC_000597,"Hello, my friend. There is something I require your assistance with. Will you help me?",你好，朋友。有件事情需要你幫忙，你願意幫我嗎？
 NPC_000598,The Heroes saved us all from certain doom. We are forever grateful for their bravery. Will you follow the path of the Heroes?,英雄們將我們從必然的毀滅中拯救出來，我們永遠感激他們的勇氣。你願意追隨英雄們的道路嗎？
 NPC_000599,"My name is Sage Kimel and I am here as a guide to those seeking the knowledge of the Heroes. Sage Radion is the greatest Wise Man of all of us. If you seek knowledge, go to him.",我叫基梅爾，是為尋求英雄知識的人引路的賢者。大賢者拉迪溫是我們當中最偉大的。如果你想求得知識，就去找他吧。
-NPC_000600,The Heroes live on through all of us.,英雄永遠存活在人民的心中。
+NPC_000600,The Heroes live on through all of us.,英雄們透過我們所有人繼續活著。
 NPC_000601,"Hello there, traveler! This area, the plain of Bubble, was created by Bubble himself, long ago.",你好，旅人！這片巴布樂平原是巴布樂本人在很久以前創造的。
 NPC_000602,The earth trembled as the battle between Shade and the Heroes was fought viciously. Scars from this battle can be seen all over madrigal.,闇影與英雄們激戰時，大地為之震動。那場戰鬥留下的傷痕，在瑪德利賈各地都看得到。
 NPC_000603,"Welcome, my name is Kurmin Hersan and I watch over the Plain of Bubble. It's an amazing area filled with life. It is a powerful place that seems to fill your soul with love and euphoria.",歡迎，我是守護巴布樂平原的庫魯米‧韓森。這裡充滿生命，是一片不可思議的土地；它蘊含的力量彷彿能讓靈魂充滿愛與喜悅。
 NPC_000604,"Oh man! All this shoveling, all day long! Can't I have a break?!",唉！整天挖呀挖的！就不能讓我休息一下嗎？！
-NPC_000605,"*Langdrong grins at you*\nYou want me to say hello to you? Haha, never! I may live like you humans but I am nothing like you! So nyah!",*壞笑*\n你好啊？以為我會這樣說嘛？哈……我做的事情雖然跟人類很像，但是我跟完全不同啦！
-NPC_000606,Me? You want to know who I am? Hahaha! What a shame the feeling isn't mutual. I am High-Dwarpet Langdrong Clo and I'm the keeper of the Mercenaries Book of Technique. Happy?,我？哈哈，真懂事啊。我很欣賞你的那個想了解我的心，嘻嘻。我是杜爾沛，名叫克羅。擔任保管勇者的東西。
+NPC_000605,"*Langdrong grins at you*\nYou want me to say hello to you? Haha, never! I may live like you humans but I am nothing like you! So nyah!",*克羅對你咧嘴一笑*\n你想要我跟你打招呼？哈哈，才不要！我過的生活或許跟你們人類很像，但我跟你們完全不同！哼！
+NPC_000606,Me? You want to know who I am? Hahaha! What a shame the feeling isn't mutual. I am High-Dwarpet Langdrong Clo and I'm the keeper of the Mercenaries Book of Technique. Happy?,我？你想知道我是誰？哈哈哈！可惜我對你一點興趣也沒有。我是高階杜爾沛克羅，負責保管勇者的技能之書。滿意了嗎？
 NPC_000607,Steer clear of the other Dwarpets. They may not be as nice as I am.,離其他杜爾沛遠一點，他們可能不像我這麼好。
 NPC_000608,My name is Flaris Pang. I am the oldest son of the Pang family. We have managed the Lodelights for generations.,我叫布拉里斯胖胖，是胖胖家族的長子。我們家族世世代代都在管理生命光柱。
 NPC_000609,Need a moment? Grab a chocolate bar from Losha's Premium Foods Shop!,想休息一下嗎？到蘿夏的高級餐飲店買條巧克力棒吧！
 NPC_000610,"I wonder, can you do something for me? I could really use your help.",不知道你能不能幫我做點事？我真的很需要你的幫忙。
 NPC_000611,"Hello, welcome to Losha's Premium Foods Shop! We are here to serve the citizens of Flarine with the most tasty treats Penya can buy! So whaddya say, are ya' hungry?",你好，歡迎來到蘿夏的高級餐飲店！我們為布拉里斯的市民提供金幣買得到的最美味餐點！怎麼樣，肚子餓了嗎？
-NPC_000612,"My name is Losha Encline. Apprentice Sotta, my little sister Loyah, and myself all live together and help to run my Food Shop. I've been told I'm the best cook in Madrigal! Care to try a Kimbap?",我的名字是蘿夏‧恩克萊，索達學徒、我的妹妹樂亞和我住在一起，幫助經營我的餐飲店。我可是瑪德利賈最好的廚師！想嚐嚐紫菜包飯嗎？
+NPC_000612,"My name is Losha Encline. Apprentice Sotta, my little sister Loyah, and myself all live together and help to run my Food Shop. I've been told I'm the best cook in Madrigal! Care to try a Kimbap?",我的名字是蘿夏‧恩克萊，索達學徒、我的妹妹樂亞和我住在一起，幫助經營我的餐飲店。大家都說我是瑪德利賈最棒的廚師！想嚐嚐紫菜包飯嗎？
 NPC_000613,"Thank you, come again!",謝謝，歡迎再來！
-NPC_000614,Hungry? Visit my sister Losha's Food Shop! *YUM*,要不要嘗試瑪德利賈的天才廚師的美食？！
+NPC_000614,Hungry? Visit my sister Losha's Food Shop! *YUM*,肚子餓了嗎？來我姐姐蘿夏的餐飲店吧！*好吃*
 NPC_000615,"My sister and I make a lot of super yummy food! One day, I hope to open a shop of my own, but I still have a lot to learn. Will you try some of our delicious Chicken Sticks? The secret's in the sauce!",姐姐和我會做很多超美味的料理！我希望有一天能開自己的店，不過還有很多東西要學。要不要嚐嚐我們的美味炸雞腿？祕訣就在醬汁裡！
 NPC_000616,"My name is Loyah Encline, and I'm a cook for my elder sister Losha's Food Shop. We're working on a new recipe for Mushpoie Stew, but I can't tell you the ingredients. It's a family secret!",我叫樂亞‧恩克萊，是姐姐蘿夏餐飲店的廚師。我們正在研發魔人菇菇燉湯的新配方，不過材料不能告訴你，那可是家族祕方！
-NPC_000617,Bon Appetit!,謝謝你的光臨，歡迎再來！
+NPC_000617,Bon Appetit!,祝你用餐愉快！
 NPC_000618,Are you a Vagrant? Do you need weapons or armor? I've got what you need!,你是見習生嗎？需要武器或防具嗎？你要的我這裡都有！
 NPC_000619,"Hello, potential customer! Thanks for stopping by! Please, feel free to look at my collection of Vagrant weapons and armor. Careful though, you touch it, you buy it!",你好，未來的客人！謝謝光臨，請隨意看看我收藏的見習生武器與防具。不過要小心，碰了就得買！
 NPC_000620,"My name is Luda and I run the Vagrant Store of Flarine. I opened this shop after Boboku and Boboko stopped selling Vagrant items. Now I corner the market, hahaha!",我叫路達，在布拉里斯經營見習生用品店。波哥和波弟不再賣見習生用品後，我就開了這家店。現在市場被我獨占了，哈哈哈！
 NPC_000621,Be careful out there. I wouldn't want to lose a potential customer! *Chuckles*,在外面要小心，我可不想失去一位潛在的客人！*輕笑*
-NPC_000622,"Come one, come all! Get your supplies here! You're gonna need it!",這裡有賣很多東西喔，希望你會喜歡！
+NPC_000622,"Come one, come all! Get your supplies here! You're gonna need it!",來來來，大家快來！在這裡備齊補給品吧！你一定用得到！
 NPC_000623,"Listen carefully, here's what I need you to do.",仔細聽好，這就是我要你做的事。
 NPC_000624,"Going somewhere? You look a little unprepared, so I'd think twice about leaving Flarine without stocking up on supplies. Good thing for you, I'm here. So, whaddya need?",要出門嗎？你看起來準備得不太夠，離開布拉里斯前最好先備齊補給品。還好有我在。那麼，你需要什麼？
 NPC_000625,"Who am I? I'm Lui Keraldine, of course. My friends call me Handsome Lui. Since we're not friends, why don't you just call me Lui. If you buy something from my General Store here, I *might* let you call me Handsome.",我是誰？當然是路伊‧凱拉爾丁。朋友都叫我帥哥路伊；既然我們還不是朋友，你就叫我路伊吧。要是你在我的雜貨店買點東西，我或許會准你叫我帥哥。
@@ -555,24 +555,24 @@ NPC_000628,"Assists are masters of healing wounds in combat, enhancing abilities
 NPC_000629,My name is Maki Ah and I am the Assist Master of Flarine. I'm here to guide young Vagrants on the path to becoming an Assist.,我叫瑪吉，是布拉里斯的神職者大師。我在這裡引導年輕的見習生成為神職者。
 NPC_000630,May Bubble watch over you.,願巴布樂庇佑你。
 NPC_000631,"Are you as intrigued by magic as I am? Well, look no further! I have wands, staves, blinkwings and Magician Armor in stock now!",你和我一樣對魔法著迷嗎？那就別再找了！魔杖、法杖、傳送翅膀和魔法使防具，現在都有貨！
-NPC_000632,Please solve this mystery as soon as possible.,請儘快處理，麻煩了。
-NPC_000633,"My mentor, Mule, got himself into some trouble. I highly doubt I'll ever see him again. I've taken it upon myself to continue running his magic shop. It's the least I could do. ",我的導師，謬給自己惹了麻煩。我非常懷疑我是否還能再見到他。我已經擔起繼續經營他的魔法店的重任。至少這是我能做的的事情。
+NPC_000632,Please solve this mystery as soon as possible.,請儘快解開這個謎團。
+NPC_000633,"My mentor, Mule, got himself into some trouble. I highly doubt I'll ever see him again. I've taken it upon myself to continue running his magic shop. It's the least I could do. ",我的導師謬給自己惹了麻煩，我很懷疑還能不能再見到他。我決定接手繼續經營他的魔法店，這是我至少能做的事。
 NPC_000634,"My name is Marche Hordin and I run the Magic Shop here in Flarine. Teehee, I also have a crush on this hunk named Bradley! Oh um, excuse me, would you like to buy something? Please let me know if I can be of assistance.",我叫魔力夢夢，在布拉里斯經營魔法商店。嘻嘻，我還偷偷喜歡上一位叫布萊德利的帥哥！啊，抱歉……你想買點東西嗎？需要幫忙儘管告訴我。
-NPC_000635,Thank you for visiting my magic shop! Be careful out there!,謝謝光臨！
-NPC_000636,The history of Madrigal... strange to say the least. I must discover the secrets!,啊……瑪德利賈的歷史……一個太奇怪了……嗯……好像有陰謀……一定有陰謀！
+NPC_000635,Thank you for visiting my magic shop! Be careful out there!,謝謝光臨我的魔法店！在外面要小心！
+NPC_000636,The history of Madrigal... strange to say the least. I must discover the secrets!,瑪德利賈的歷史……說奇怪還算客氣了。我一定要找出其中的秘密！
 NPC_000637,"Do you know anything about the history of Madrigal? No? Well I've been uncovering some fascinating information as of late. It seems that much of our history has been conveniently covered up. Interesting, huh?",你對瑪德利賈的歷史了解多少？不知道嗎？我最近發現了一些很有意思的事。看來我們有很多歷史都被刻意掩蓋了。有趣吧？
 NPC_000638,"Nice to meet you. My name is Martinyc Tictraibet. I know, it's a difficult name to pronounce, isn't it? Anyway, I'm a historian and I've made it my life's work to discover the secrets of Madrigal and document it's history.",很高興見到你。我的名字是馬特尼提特。我知道，這是一個很難發音的名字，不是嗎？不管怎樣，我是一名歷史學家，我畢生的工作就是發現瑪德利賈的秘密並記錄它的歷史。
 NPC_000639,"If you learn of any interesting facts about Madrigal's history, be sure to stop by again!",如果你知道任何關於瑪德利賈歷史的有趣故事，記得再來找我！
 NPC_000640,Welcome to the #b#cffff0000Flarine Quest Office#nc#nb! Looking for work? I may have a job for you...,歡迎來到#b#cffff0000布拉里斯任務委託中心#nc#nb！正在找工作嗎？我或許有任務可以交給你……
-NPC_000641,"My name is Mikyel and I am the manager of the Flarine Quest Office. When our citizens post a hunting order or another task, it is my job to find the right candidate for the job. Check back in from time to time to see if I have anything available!",我是布拉里斯的任務委託中心仲介人米奇爾，我會從布拉里斯的居民們接受一些委託來請冒險家們進行任務！
-NPC_000642,*Hic!* All those other jobs are useless. USELESS! You hear me? A Mercenary can cut through anything!,*嗝！*其他所有工作都是沒用的。沒用的！你聽見了嗎？勇者是可以斬斷一切！
-NPC_000643,"Ah, fresh meat! Who the heck are you and why are you talking to me? Only aspiring Mercenaries can have the privilege of speaking with the Great Mustang!",嘿，小子！你到底是誰還有為什麼要跟我說話？只能擁有抱負的勇者才能有幸與摸斯騰交談！
-NPC_000644,"I am Captain Mustang Loid of the Madrigal Job Training Center. You would be lucky to be trained by someone as handsome and talented as myself. Now, shoo!",我是瑪德利賈世界的專業訓練所的教官摸斯騰蘿得。你受到我的訓練應該會覺得很光榮吧！哈哈！
-NPC_000645,"Oh good, you're leaving. ",再見了！膽小鬼！！哈哈哈。
+NPC_000641,"My name is Mikyel and I am the manager of the Flarine Quest Office. When our citizens post a hunting order or another task, it is my job to find the right candidate for the job. Check back in from time to time to see if I have anything available!",我叫米奇爾，是布拉里斯任務委託中心的管理員。當居民張貼狩獵委託或其他工作時，我的職責就是替那份工作找出合適的人選。記得偶爾回來看看，也許我這裡會有新的委託！
+NPC_000642,*Hic!* All those other jobs are useless. USELESS! You hear me? A Mercenary can cut through anything!,*嗝！* 其他職業都沒用。沒用！聽到了嗎？勇者什麼都能斬斷！
+NPC_000643,"Ah, fresh meat! Who the heck are you and why are you talking to me? Only aspiring Mercenaries can have the privilege of speaking with the Great Mustang!",啊，新來的！你到底是誰，為什麼要跟我說話？只有立志成為勇者的人，才有資格和偉大的摸斯騰說話！
+NPC_000644,"I am Captain Mustang Loid of the Madrigal Job Training Center. You would be lucky to be trained by someone as handsome and talented as myself. Now, shoo!",我是瑪德利賈職業訓練中心的教官摸斯騰蘿得。能讓我這麼帥氣又有才華的人訓練你，算你走運。好了，快走開！
+NPC_000645,"Oh good, you're leaving. ",喔，太好了，你要走了。
 NPC_000646,"Cheer up child, there will be brighter days ahead of you!",孩子，打起精神來，更美好的日子就在前方！
 NPC_000647,"I want to move to Flarine with my husband, but we have not received our citizenship yet. I heard that will happen soon.",我想和我先生搬到布拉里斯，但我們還沒拿到公民身分。聽說很快就會有結果了。
-NPC_000648,"I am Nina Horis, Paul is my husband.",我是潘赫里斯的妻子妮娜赫里斯。
-NPC_000649,Good luck to you wherever you go. Thank you.,祝你一路順風喔。
+NPC_000648,"I am Nina Horis, Paul is my husband.",我是妮娜‧赫里斯，潘是我的丈夫。
+NPC_000649,Good luck to you wherever you go. Thank you.,無論你去哪裡，都祝你好運。謝謝。
 NPC_000650,Looks like the weather today is going to be mostly sunny with a small chance of showers!,今天的天氣看來大致晴朗，偶爾會有小陣雨！
 NPC_000651,"So what can you do for me, huh?",那麼，你能幫我做什麼？
 NPC_000652,"Now that we've built this observatory, we can forecast the weather! I spent a long time building it, but it was certainly worth it. Are you interested in Astrology, young one?",建好這座天文台後，我們就能預報天氣了！我花了很長的時間建造，但絕對值得。年輕人，你對占星學有興趣嗎？
@@ -580,28 +580,28 @@ NPC_000653,"That's a question I don't get asked often. Although, that may be bec
 NPC_000654,Safe travels! Stop by if you need to check on the weather!,一路平安！想知道天氣的話，隨時過來！
 NPC_000655,Welcome to Flarine!,歡迎來到布拉里斯！
 NPC_000656,"The Library is located to my right and the reception desk is to my left. You can speak with Julia for to access your bank, view ranking information, or browse your Guild Warehouse.",圖書館在我的右手邊，櫃檯在左手邊。想使用銀行、查看排名或公會銀行，可以找喬艾倫。
-NPC_000657,"We Public Officials work directly with the mayor to better Flarine. We are here to serve you. If you have any questions, just ask!",我在協助市長的公務員，使布拉里斯發展的更好。我們公務員每天都在努力的做事，請不要忘記喔！
+NPC_000657,"We Public Officials work directly with the mayor to better Flarine. We are here to serve you. If you have any questions, just ask!",我們公務人員直接和市長合作，讓布拉里斯變得更好。我們是來為你服務的，有任何問題儘管問！
 NPC_000658,Thank you for visiting the Public Office. #b#cffff0000For Flarine!#nc#nb,感謝你造訪城鎮服務處。#b#cffff0000為了布拉里斯！#nc#nb
 NPC_000659,I shall cut down our enemy with one swift thrust!,我會用迅速的一刺擊倒敵人！
 NPC_000660,"What do you want?! Can't you see I'm busy? We've got a lot of training to do! Begone, pest!",你想幹什麼？！沒看到我正忙著嗎？我們還有一大堆訓練要做！快滾開，別來煩我！
 NPC_000661,"They call me Phoho Andere and I am one of the hired Soldiers of Kion. No one, I repeat, NO ONE is better with a blade than I am! Care to test that theory with a little wager? Hmm?",我叫波和‧安德烈，是吉翁僱用的士兵之一。沒有人，我再說一次，沒有人比我更會使劍！要不要下點賭注，親自驗證看看？嗯？
 NPC_000662,For Kion!,為了吉翁！
 NPC_000663,"Mammy, it is cold!",媽媽，我好冷喔！
-NPC_000664,"We are moving here to be with my father, but I do not like it here.",這次要跟隨爸爸搬到這裡住，但是我不是很喜歡這個地方，但是……但是……
-NPC_000665,"My name is Pipi Horis, Paul is my father.",我是潘赫里斯的兒子琵琵赫里斯。
+NPC_000664,"We are moving here to be with my father, but I do not like it here.",我們要搬到這裡跟爸爸一起住，可是我不喜歡這裡。
+NPC_000665,"My name is Pipi Horis, Paul is my father.",我叫琵琵‧赫里斯，潘是我的父親。
 NPC_000666,"We must find new Heroes, Kimel. It's our only hope.",我們必須找到新的英雄，基梅爾。這是我們唯一的希望。
 NPC_000667,Ancients texts speak of 8 meteors that will fall from the sky the day the world comes to an end. These ancient texts say nothing of what will become of us after this event. Will we be saved? Destroyed? ,古代文獻記載，世界末日那天會有 8 顆流星從天而降，卻沒有提到之後我們會如何。我們會得救，還是會毀滅？
 NPC_000668,"The Great Wise Man, Radion, has decreed that we preserve the memory of the Heroes, and work towards defending ourselves against Shade once more. I am Sage Radyon, Radion's humble servant.",大賢者拉迪溫下令，要我們保存英雄們的記憶，並為再次抵禦闇影做好準備。我是賢者雷迪恩，拉迪溫謙卑的僕人。
 NPC_000669,"Goodbye, brave one.",再會了，勇敢的人。
 NPC_000670,I love my money. Can anyone else out there bathe themselves in Penya? Ha! I didn't think so!,我愛我的錢。還有誰能用金幣洗澡嗎？哈！我就知道沒有！
-NPC_000671,"Psha! I have no desire to talk to the poor. Leave my property now before I call the authorities! What, are you deaf? I said LEAVE! I have esteemed guests LibraX and Condulus coming over! ",哎唷，滾開啦，我怎麼可能會跟一個乞丐聊天啊。絕對不可能的啦，哈哈哈！
+NPC_000671,"Psha! I have no desire to talk to the poor. Leave my property now before I call the authorities! What, are you deaf? I said LEAVE! I have esteemed guests LibraX and Condulus coming over! ",呸！我才不想跟窮人說話。在我叫人來抓你之前，馬上離開我的地盤！怎麼，你聾了嗎？我說滾！我的貴賓 LibraX 和 Condulus 就要來了！
 NPC_000672,"I told you to leave. *Sigh* Very well, if it'll get you to leave me alone I'll tell you. My name is Rudvilhil Tailerz and my passion is collecting. Collecting rare artifacts is my obsession! Well, aside from money, of course. ",我叫你離開。*嘆氣* 好吧，如果告訴你就能讓我清靜，我就說。我是蘿特泰斯，熱愛收藏，對稀有文物尤其著迷！當然，除了錢以外。
 NPC_000673,What? Who doesn't like money?,什麼？有誰不愛錢？
-NPC_000674,Soldiers! Raise the blue flag of JeongHwa! We exist for the people! We fight for the people!,士兵！高舉藍旗！我們為人民而存在！我們為人民而戰！
-NPC_000675,"The dark will be weakened wherever they step, and then new light shall shine!",英雄的出現，如同黑暗中的曙光一般！
-NPC_000676,My name is Ryupang Silog I am Managing the House of Offerep and I lead the Blue Flag of JeongHwa soldiers,我叫魯班，我是歐布華家族的總管，我領導著士兵的藍旗
-NPC_000677,Faith and trust will always lead us.,我們因信任而連繫在一起的。
-NPC_000678,How about conquering that mountain peak today? Hahaha I am just kidding!,今天來征服那座山吧！
+NPC_000674,Soldiers! Raise the blue flag of JeongHwa! We exist for the people! We fight for the people!,士兵們！高舉真華的藍旗！我們為人民而存在！我們為人民而戰！
+NPC_000675,"The dark will be weakened wherever they step, and then new light shall shine!",他們踏足之處，黑暗都將削弱，新的光芒將會閃耀！
+NPC_000676,My name is Ryupang Silog I am Managing the House of Offerep and I lead the Blue Flag of JeongHwa soldiers,我叫魯班，負責管理歐布華之家，並率領真華藍旗的士兵
+NPC_000677,Faith and trust will always lead us.,信念與信任將永遠引領我們。
+NPC_000678,How about conquering that mountain peak today? Hahaha I am just kidding!,今天來征服那座山峰如何？哈哈哈，我開玩笑的！
 NPC_000679,The sky will turn dark and there will be a big storm. Then 8 lights will illuminate the ground and whoever views this will be saved.,天空將變暗，暴風雨也會來臨。接著 8 道光芒會照亮大地，看見這一幕的人將會得救。
 NPC_000680,My name is Segho Pesin the Climber I manage the Drill Hall of Roentel My dream is to conquer every mountain in Madrigal!,我是登山者佩辛，負責管理羅瓦特訓練所。我的夢想是征服瑪德利賈的每一座山！
 NPC_000681,Each day has a new target! Hah!,每天都有新的目標！哈！
@@ -612,7 +612,7 @@ NPC_000685,"I am known as Radion Angamel the Great Wise Man. When you've lived a
 NPC_000686,"Go with the Heroes, my child.",孩子，願英雄們與你同行。
 NPC_000687,"I love SUSHI! I could eat it all day, every day!",我最愛壽司了！我可以每天從早吃到晚！
 NPC_000688,"Making Sushi is a fine art, you see. You don't just boil some rice, cut up some raw fish, and wrap it in seaweed, ya' know? You have to put your heart into it. You have to LOVE it!",做壽司可是一門精細的藝術。不是煮點飯、切些生魚，再用海苔包起來就行了，懂嗎？你得投入真心，得真正熱愛它！
-NPC_000689,"Hey there, you look a little hungry! My name is Sotta Segaku and I am the best sushi cook in al of Madrigal! Hang tight, I'll whip up some Naga Rolls just for you!",嗨你好！你看起來有點餓！我是索達，在瑪德利賈我是最厲害的壽司師傅。等一下！我幫你做些壽司吧！
+NPC_000689,"Hey there, you look a little hungry! My name is Sotta Segaku and I am the best sushi cook in al of Madrigal! Hang tight, I'll whip up some Naga Rolls just for you!",嗨，你看起來有點餓！我叫索達，是全瑪德利賈最棒的壽司師傅！等一下，我馬上為你做些那伽壽司！
 NPC_000690,You'll ever find better sushi anywhere in Madrigal!,你在瑪德利賈絕對找不到比這更棒的壽司了！
 NPC_000691,"Listen up, Soldiers of Kion! We've got a new directive from the Mayor of Flarine! It's time to train!",吉翁傭兵團聽令！布拉里斯市長下達了新指示！該開始訓練了！
 NPC_000692,Are you looking for work? We can always use another hired hand here. You look like you have some skill. Show me what you got!,你在找工作嗎？我們這裡隨時都需要幫手。看來你有些本事，讓我見識一下吧！
@@ -624,59 +624,59 @@ NPC_000697,"My name is Tomba Hammer and I am a soldier of Kion. This hammer goes
 NPC_000698,Glory to Kion,為傭兵團的光榮而戰
 NPC_000699,"~*I've, been working on the dirt pile, all the live long day!*~",~*我一直在挖土堆，從早挖到晚！*~
 NPC_000700,"It's rough out there, here, take this!",外面很危險，來，拿著這個！
-NPC_000701,"We, the High-Dwarpets, are different from the common Dwarpets. Don't even compare us with them, you hear me? That's a sure fire way to have your molecules melted into slime.",可不要把我們高階杜爾沛當成一般的杜爾沛喔！你把我們拿去跟他們比較，就等於是汙辱我們。
+NPC_000701,"We, the High-Dwarpets, are different from the common Dwarpets. Don't even compare us with them, you hear me? That's a sure fire way to have your molecules melted into slime.",我們高階杜爾沛和一般的杜爾沛不一樣。別拿我們跟他們比，聽到了嗎？那樣做，包準會讓你的分子融成一灘黏液。
 NPC_000702,"Oh really? You want to know who I am? Well let me tell you, 'friend'. I have been kicked and hated by humans since I was born, so I don't particularly like your kind. Happy?",真的嗎？你想知道我是誰？那我就告訴你吧，「朋友」。我從出生起就被人類踢打、憎恨，所以我不怎麼喜歡你們。滿意了嗎？
-NPC_000703,Good riddance!,慢走啊！
+NPC_000703,Good riddance!,走得好！
 NPC_000704,Want to play with me?,要跟我玩嗎？
 NPC_000705,Pick something you can do. Something you can really do.,選一件你能做的事。你真的做得到的事。
-NPC_000706,Want to play with me? Ok!,啊？要跟我玩喔？哈哈哈！好啊，大家一起來玩吧！
+NPC_000706,Want to play with me? Ok!,想跟我玩嗎？好！
 NPC_000707,"I am the noble, elegant, and sophisticated Ancimys.",我是高貴、優雅又有品味的安奇米斯。
 NPC_000708,My name is Ann Peltrot I am in charge of guiding Saint City and managing the Garden of Rhisis.,我是聖音特解說員安妮，同時也管理黎席斯庭院。
-NPC_000709,"This is Saint City, the holy morning city\n Is it not peaceful? I am really proud to live here\n As happy as I am to be here, there are still a lot of Masquerpets outside the walls.",這裡是散發神聖晨光的城鎮－聖音特！\n你也覺得這裡是個美麗又和平的城鎮吧？我很高興能夠在這裡出生！\n但是城外有很多可怕的魔物喔。
-NPC_000710,Feel free to wander around and gather as much information as you can. \n It is a good time to meet all of the merchants and prepare for your travels.,你可以在城內慢慢的逛逛！搜集一些情報後，再往城外走走也不遲！\n建議你可以去一些商店，看看是否有旅行時需要的東西。
+NPC_000709,"This is Saint City, the holy morning city\n Is it not peaceful? I am really proud to live here\n As happy as I am to be here, there are still a lot of Masquerpets outside the walls.",這裡是聖音特，神聖晨光之城\n很寧靜吧？我真的很自豪能住在這裡\n雖然在這裡很開心，但城牆外還是有很多魔物。
+NPC_000710,Feel free to wander around and gather as much information as you can. \n It is a good time to meet all of the merchants and prepare for your travels.,你可以隨意逛逛，盡量多蒐集一些情報。\n現在正是認識所有商人、為旅程做準備的好時機。
 NPC_000711,Hi! I am Bill. Come get everything you need in my General Shop.,歡迎你來到比爾的雜貨店！有各式各樣的物品喔。
 NPC_000712,What can you do for me?,你能幫我做什麼？
-NPC_000713,"Tina and I love each other very much. But we are seeing each other secretly because Karin and Bulrox, my mentor, do not get along. ",卡琳的女兒和我關係很好，不過卡琳和我老師布隆有點磨擦，所以我們只能偷偷地交往。
+NPC_000713,"Tina and I love each other very much. But we are seeing each other secretly because Karin and Bulrox, my mentor, do not get along. ",蒂娜和我非常相愛。但卡琳和我的導師布隆處不來，所以我們只能偷偷見面。
 NPC_000714,My name is Bill Bergenass and I run the General Shop in Saint City.,我是在聖音特經營雜貨店的比爾。
 NPC_000715,Good bye! Please come again!,謝謝光臨，請下次再來喔！
-NPC_000716,Do you want something special? This is a very special bowl.,想要很特別的東西嗎？這裡就有很特別的東西。
-NPC_000717,"What kind of bowl are you looking for? I made all the bowls here, so they are very special.",需要什麼樣的東西呢？這裡的東西都是我親手製造的，是很特別的東西喔。
+NPC_000716,Do you want something special? This is a very special bowl.,想要特別的東西嗎？這是一個非常特別的碗。
+NPC_000717,"What kind of bowl are you looking for? I made all the bowls here, so they are very special.",你在找什麼樣的碗？這裡的碗全都是我親手做的，所以非常特別。
 NPC_000718,Hahaha My name is <Bowler Clo> and I am running a small bowl shop.,哈哈哈，我是<保羅克>，經營著一家小小的碗盤店。
-NPC_000719,Please visit whenever you need a special bowl.,需要很特別的東西的時候，來找我就對了。
-NPC_000720,Shields that have both strength and beauty can be found here in my Shield Shop!,完美的盾牌都在巴曼盾牌店！
+NPC_000719,Please visit whenever you need a special bowl.,需要特別的碗時，歡迎隨時來找我。
+NPC_000720,Shields that have both strength and beauty can be found here in my Shield Shop!,兼具強度與美觀的盾牌，都在我的盾牌店！
 NPC_000721,What can you do for me?,你能幫我做什麼？
-NPC_000722,"It seems like Bulrox does not like me. Is it bad to make shields beautiful? I think there is nothing wrong with beauty, am I right?",布隆好像不太喜歡我耶。追求盾牌的完美難道不對嗎？
+NPC_000722,"It seems like Bulrox does not like me. Is it bad to make shields beautiful? I think there is nothing wrong with beauty, am I right?",布隆好像不太喜歡我。把盾牌做得漂亮不好嗎？我覺得漂亮沒什麼不對，你說是吧？
 NPC_000723,My name is Bozman Hangteiler and I run the Shield Shop in Saint City.,我是在聖音特經營盾牌店的巴曼。
-NPC_000724,Thank you for visiting me. See you next time!,謝謝光臨！
-NPC_000725,"I will let you watch the best play, performed by Pepoview",最完美的劇團，帕佩團給你超快感的愉悅喔
+NPC_000724,Thank you for visiting me. See you next time!,謝謝光臨。下次再見！
+NPC_000725,"I will let you watch the best play, performed by Pepoview",我會讓你欣賞帕佩族演出的最精彩戲劇
 NPC_000726,I really like stories about heroes. So I am collecting books about them. Do you know the Book of Hero Combat? The book is really great!,我很喜歡聽英雄的故事，所以我正在蒐集英雄的書本。你有聽過英雄戰書嗎？是一本很讚的書喔。哈哈哈！
-NPC_000727,"Pepoview is the best known troupe in Madrigal! I am Brodeay, one of the leaders. Nice to meet you.",我們帕佩團在瑪德利賈世界很出名喔。我是團長布羅威，很高興見到你喔。
-NPC_000728,"Our troupe is always the best! If you come to one of our shows, I will let you watch for free.",改天有時間的話，來看我們的公演吧！你來的話，我免費讓你看！哈哈。
-NPC_000729,Come and see what superior weapon crafting is like at Weapon Shop of Bulrox!,想找力量強大的最佳武器，就來找我布隆喔！
+NPC_000727,"Pepoview is the best known troupe in Madrigal! I am Brodeay, one of the leaders. Nice to meet you.",帕佩族劇團是瑪德利賈最知名的劇團！我是團長之一布羅威，很高興認識你。
+NPC_000728,"Our troupe is always the best! If you come to one of our shows, I will let you watch for free.",我們的劇團永遠是最棒的！如果你來看我們的演出，我就讓你免費看。
+NPC_000729,Come and see what superior weapon crafting is like at Weapon Shop of Bulrox!,來布隆武器店，見識一下什麼才是頂級的武器工藝吧！
 NPC_000730,What can you do for me?,你能幫我做什麼？
 NPC_000731,"Bill? It seems like he is seeing Tina secretly. Well, it does not matter to me because I like her. She is such a kind and polite girl! The real problem is that fat and obstinate woman! Darn!",比爾？他好像在偷偷和蒂娜交往。嗯，我是無所謂，因為我喜歡蒂娜，她真是個親切又有禮貌的女孩！真正的問題是那個又胖又固執的女人！可惡！
-NPC_000732,"My name is Bulrox SHynante and I run the Weapon Shop in Saint City. Bill is my best pupil. He is very, very smart Hahaha",我是在聖音特經營武器店的布隆，我的學生比爾真是個天才，哈哈
-NPC_000733,Good bye. There is nothing you cannot defeat with my weapons!,慢走喔。只要帶我做的武器，其他就不需要擔心了！
+NPC_000732,"My name is Bulrox SHynante and I run the Weapon Shop in Saint City. Bill is my best pupil. He is very, very smart Hahaha",我叫布隆，在聖音特經營武器店。比爾是我最優秀的學生，他非常非常聰明，哈哈哈
+NPC_000733,Good bye. There is nothing you cannot defeat with my weapons!,再見。有了我的武器，就沒有你打不倒的敵人！
 NPC_000734,Shields for sale! Please form a single line.,我專門販賣盾牌，需要購買的人排隊。
 NPC_000735,You are in the right place if you are looking for a good shield. We only sell the highest quality ones.,想找好盾牌，你就來對地方了。我們只賣最高級的盾牌。
-NPC_000736,My name is Colack I opened this shop when Bozman started selling armor for Acrobats.,我是巴曼的徒弟克勒，我從巴曼老師那裡繼承了這家商店，專門販賣盾牌。
+NPC_000736,My name is Colack I opened this shop when Bozman started selling armor for Acrobats.,我叫克勒，巴曼開始販賣雜技師的防具時，我開了這家店。
 NPC_000737,Please visit me again!,歡迎常常來看看喔！
-NPC_000738,"Saint City, the most beautiful place in Madrigal! The ecology here is the blessing of God itself!!",在瑪德利賈最漂亮的聖音特！這裡的生態界真的很美喔！！
-NPC_000739,Please solve these as soon as possible.,這應該是你要幫我做的事情。
+NPC_000738,"Saint City, the most beautiful place in Madrigal! The ecology here is the blessing of God itself!!",聖音特，瑪德利賈最美的地方！這裡的生態簡直是上天的恩賜！！
+NPC_000739,Please solve these as soon as possible.,請儘快解決這些事情。
 NPC_000740,"There are various Masquerpets here in Saint City, so I always have lots to do Ha ha ha",因聖音特有各種魔物，所以我的工作變得好忙好忙……
 NPC_000741,My name is Dr. Estern I am studying the ecology of Madrigal with my 2 brothers.,我叫 Dr. 法小廷，我和 2 位兄弟正在研究瑪德利賈的生態。
-NPC_000742,Please enjoy the beauty and mystery of nature.,可多多體驗一下神奇的大自然。
+NPC_000742,Please enjoy the beauty and mystery of nature.,請盡情享受大自然的美麗與奧秘。
 NPC_000743,Ha ha ha The history of Madrigal is really mysterious. Do you agree? Ha ha ha,哈哈哈，瑪德利賈的歷史越想知道就越神奇，你不覺得嗎？哈哈哈
-NPC_000744,"History should not be hidden at all, whether it is unpleasant or not.",歷史是不會隱藏東西的，一定要把它解開才可以。不管它是一個失敗的歷史、或是一個成功的歷史。
-NPC_000745,My name is Gothante Destratin and I am the chairman of the Madrigal Historical Society. You can just call me Gothante.,我是 [瑪德利賈歷史學會主席] 高譚提拉。你直接叫我高譚提就行了。
-NPC_000746,"You have to know the history no matter what, right? Ha ha ha",至少要知道最基本的歷史，我說的對吧？哈哈哈
-NPC_000747,"Everyone who wants to be a Magician, please come to me! My name is Hee and I will show you how to be the best Magician.",準法師們，請進來，我會告訴你什麼是法師的最高境界。
-NPC_000748,"Being a Magician is the greatest job ever. Magicians are always smarter and more powerful. You agree with me, right?",最高的知識，最大的破壞力，最炫的華麗，這些是只有法師才會擁有的。
+NPC_000744,"History should not be hidden at all, whether it is unpleasant or not.",無論令人愉快與否，歷史都不該被隱藏。
+NPC_000745,My name is Gothante Destratin and I am the chairman of the Madrigal Historical Society. You can just call me Gothante.,我是瑪德利賈歷史學會主席高譚提拉。你直接叫我高譚提拉就行了。
+NPC_000746,"You have to know the history no matter what, right? Ha ha ha",不管怎樣都得了解歷史，對吧？哈哈哈
+NPC_000747,"Everyone who wants to be a Magician, please come to me! My name is Hee and I will show you how to be the best Magician.",想成為魔法使的人，請來找我！我叫喜雷，我會教你如何成為最優秀的魔法使。
+NPC_000748,"Being a Magician is the greatest job ever. Magicians are always smarter and more powerful. You agree with me, right?",魔法使是有史以來最棒的職業。魔法使總是更聰明，也更強大。你也同意吧？
 NPC_000749,"I am Master Hee Lyu, and I am a Job Master. I am in charge of finding new Magicians, but this job is very boring.",我是大師喜雷，職業大師。我負責尋找新的魔法使，不過這份工作很無聊。
-NPC_000750,The light of the Magicians will protect you for all time.,法師的光芒，一定會守護你的。
-NPC_000751,Welcome to Saint City. Saint Hall is our most beautiful structure. Enjoy the architecture!,這就是聖音特教堂，是瑪德利賈最美的建築物！
-NPC_000752,"Congratulations, your are now the illustrious leader of your very own guild!",辛苦你了！恭喜新創公會！
-NPC_000753,"Uh-oh, there seems to be a problem. Are you sure you are the party leader, have 3 party members, and have waited more than 2 days since leaving your last guild? ",哎呀，似乎有問題。你確定自己是劇團長、擁有 3 名劇團成員，且離開上一個公會已超過 2 天了嗎？
+NPC_000750,The light of the Magicians will protect you for all time.,魔法使的光芒將永遠守護你。
+NPC_000751,Welcome to Saint City. Saint Hall is our most beautiful structure. Enjoy the architecture!,歡迎來到聖音特。聖音特教堂是我們最美的建築，盡情欣賞吧！
+NPC_000752,"Congratulations, your are now the illustrious leader of your very own guild!",恭喜你，你現在是自己公會的傑出公會長了！
+NPC_000753,"Uh-oh, there seems to be a problem. Are you sure you are the party leader, have 3 party members, and have waited more than 2 days since leaving your last guild? ",哎呀，似乎有問題。你確定自己是劇團團長、擁有 3 名劇團成員，且離開上一個公會已超過 2 天了嗎？
 NPC_000754,"Saint Hall is a very important structure. It is the Main Office and the symbol of Saint City. It was built long ago, and was the very first structure in our fair city. Cool, huh?",聖音特教堂是非常重要的建築。它是主要辦公處，也是聖音特的象徵。很久以前建成時，還是這座城市最早的建築呢。很厲害吧？
 NPC_000755,"You do not have 3,000,000 Penya. The tax for creating a new guild is 3,000,000 Penya. Please return to me when you have the money.","你沒有 3,000,000 金幣。建立新公會的稅金為 3,000,000 金幣。請準備好後再回來。"
 NPC_000756,My name is Helena Obette and I am the Assistant Manager of the Office of Saint City. How can I help you today?,我是聖音特城鎮服務處的副管理員海蓮娜‧奧貝特。今天有什麼能為你效勞的嗎？
@@ -684,76 +684,76 @@ NPC_000757,Thanks for stopping by! Enjoy your stay in Saint City!,謝謝光臨�
 NPC_000758,Such a beautiful day! It's a shame to have to work!,天氣這麼好，還要工作真是可惜！
 NPC_000759,"If you come across any rare and precious artifacts in your travels, I can take a look at it and appraise it for you. Just remember good 'ol Helgar!",如果你在旅途中發現稀有珍貴的文物，我可以幫你看看並鑑定。記得來找老海佳樂！
 NPC_000760,"My name is Helgar and I'm a connoisseur of rare and precious artifacts. I used to be an archeologist, but then I found out that appraising artifacts for certain stinky rich people is a much better gig. It certainly pays the bills! Hahaha! ",我叫海佳樂，是稀有珍貴文物的鑑賞家。我以前是考古學家，後來發現替某些臭有錢人鑑定文物是更好的差事，至少很能賺錢！哈哈哈！
-NPC_000761,Safe travels! Stop by if you run across any rare artifacts!,祝你一路順風喔！
+NPC_000761,Safe travels! Stop by if you run across any rare artifacts!,一路平安！如果發現稀有文物，就過來找我吧！
 NPC_000762,Gah! An Aibatt's genetic structure is so perplexing! It's like... winged-cyclops DNA!,嘎！獨眼蝙蝠的基因結構真是令人費解！它就像……有翼獨眼巨人 DNA！
 NPC_000763,"The Madrigal Laboratory is here inside Saint Hall. It is the biggest science institute in all of Madrigal. The flying boards and brooms that we all use were developed here! Pretty cool, huh?",瑪德利賈實驗室就在聖音特教堂裡，是瑪德利賈最大的研究中心。我們使用的飛行板和飛天掃帚也都是在這裡開發的！很厲害吧？
-NPC_000764,"My name is Heltung Mondugane and I am the Chief Researcher of Project 2 here at the Madrigal Laboratory. I would show you around the lab, but we are running some Top Secret experiments at the moment.",我的名字是核騰‧蒙杜根，是瑪德利賈研究所第二計畫的首席研究員。我很想帶你參觀研究所，但我們目前正在進行最高機密實驗。
+NPC_000764,"My name is Heltung Mondugane and I am the Chief Researcher of Project 2 here at the Madrigal Laboratory. I would show you around the lab, but we are running some Top Secret experiments at the moment.",我的名字是核騰‧蒙杜根，是瑪德利賈實驗室第二計畫的首席研究員。我很想帶你參觀實驗室，但我們目前正在進行最高機密實驗。
 NPC_000765,"Ciao! Hey, if you come across any new species of Masquerpet, let me know!",再會！嘿，要是發現任何新種的魔物，記得告訴我！
-NPC_000766,My name is Herth Emaldhan and I am a guide in Saint City.,我是聖音特城鎮服務員海斯。
-NPC_000767,My name is Janne Orgriman and I am a guide in Saint City.,我是聖音特城鎮服務員傑勒。
-NPC_000768,"Please find my child! Please, Please,",拜託你，幫我找一下我的孩子！！拜託……拜託……我的……孩子……嗚嗚……
+NPC_000766,My name is Herth Emaldhan and I am a guide in Saint City.,我是聖音特的嚮導海斯。
+NPC_000767,My name is Janne Orgriman and I am a guide in Saint City.,我是聖音特的嚮導傑勒。
+NPC_000768,"Please find my child! Please, Please,",請幫我找回我的孩子！拜託，拜託，
 NPC_000769,My baby was so cute I can still hear her voice.,我的孩子好可愛，我到現在還聽得見她的聲音。
-NPC_000770,My name is JeongHwa Song I moved here to Saint City a few years ago.,我是去年搬到聖音特的市民，名叫真華松，本來是一個流浪人，後來定居在這裡了。
+NPC_000770,My name is JeongHwa Song I moved here to Saint City a few years ago.,我叫真華松，幾年前搬到聖音特。
 NPC_000771,The name of my daughter is Jingyoung. Please let me know if you find her.,我女兒的名字是真英，如果有見到她的話，一定要告訴我喔。
-NPC_000772,Healthy body for healthy mind! Here are some delicious foods made by Karin! They are good for your health!,為了健康需要吃我卡琳親自做的食物喔！
+NPC_000772,Healthy body for healthy mind! Here are some delicious foods made by Karin! They are good for your health!,健康的身體，造就健康的心靈！這裡有卡琳親手做的美味料理，對身體很好喔！
 NPC_000773,What can you do for me?,你能幫我做什麼？
-NPC_000774,"I do not like Bulrox, and I do not like Bill. How could my daughter like that kind of.. Ugh! It is making me crazy!",布隆跟比爾，這 2 個傢伙我都不喜歡，為何我的女兒愛上他呢？
+NPC_000774,"I do not like Bulrox, and I do not like Bill. How could my daughter like that kind of.. Ugh! It is making me crazy!",我不喜歡布隆，也不喜歡比爾。我女兒怎麼會喜歡那種……唉！真是快把我逼瘋了！
 NPC_000775,"My name is Karin Sharafobhan and I run the Food Shop here in Saint City. My daughter, Tina, is the beauty of Saint City.",我是在聖音特經營餐飲店的卡琳，聖音特美女蒂娜是我的女兒喔。
-NPC_000776,Good bye! Enjoy healthy food all the time!,謝謝光臨！要多吃一點，才會有足夠的體力喔！
-NPC_000777,My name is Kimberley Prosis and I am a guide here in Saint City And Jeff in Flarine is my husband. Maybe you have met him.,我是聖音特解說員金貝勒，布拉里斯的傑夫就是我先生。
-NPC_000778,We offer quests put out by the citizens of Saint City. These quests are for anyone who is level 27 or higher.,有很多委託任務等著你喔。27 級以上的玩家來挑戰吧。
-NPC_000779,Welcome! My name is Lancomi and I am the head of the quest center in Saint City. We collect quests from the citizens and then list them here for you.,我是聖音特任務委託中心的仲介人藍可美。我會從聖音特居民那裡，提供一些委託任務給冒險家們進行任務喔。
-NPC_000780,My name is Leann Hentte and I am a guide here in Saint City.,我是聖音特解說員溫蒂。
+NPC_000776,Good bye! Enjoy healthy food all the time!,再見！隨時都要享用健康的食物喔！
+NPC_000777,My name is Kimberley Prosis and I am a guide here in Saint City And Jeff in Flarine is my husband. Maybe you have met him.,我叫金貝勒，是聖音特的嚮導。布拉里斯的傑夫是我先生，說不定你見過他。
+NPC_000778,We offer quests put out by the citizens of Saint City. These quests are for anyone who is level 27 or higher.,我們提供聖音特市民委託的任務，27 級以上的人都可以承接。
+NPC_000779,Welcome! My name is Lancomi and I am the head of the quest center in Saint City. We collect quests from the citizens and then list them here for you.,歡迎！我叫藍可美，是聖音特任務委託中心的負責人。我們向居民收集委託，再列在這裡供你選擇。
+NPC_000780,My name is Leann Hentte and I am a guide here in Saint City.,我是聖音特的嚮導溫蒂。
 NPC_000781,My name is Saint Pang. I am the second child of the Pang family. We have been managing the Lodelight for generations.,我是聖音特胖胖，胖胖家族的次子。我們家族世世代代都在管理生命光柱。
-NPC_000782,Honor the will of Rhisis! Show the anger of Rhisis! Be the curse of Rhisis!,接受黎席斯的意志吧！接受黎席斯的忿怒吧！接受黎席斯的詛咒吧！
+NPC_000782,Honor the will of Rhisis! Show the anger of Rhisis! Be the curse of Rhisis!,榮耀黎席斯的意志！展現黎席斯的憤怒！成為黎席斯的詛咒！
 NPC_000783,Being a Magician requires strong spirit. You cannot be a real Magician if you do not train your spirit well.,成為魔法使需要堅定的精神。若沒有好好鍛鍊精神，就無法成為真正的魔法使。
 NPC_000784,I am Sergeant Lopaze Jenip of the Madrigal Job Training Center I will help you to become the best Magician.,我是瑪德利賈職業訓練中心的助教螺波提尼，我會協助你成為最出色的魔法使。
 NPC_000785,Strong spirit! This is the symbol of the Magician. Please do not forget that.,堅定的精神！這就是魔法使的象徵，請別忘記。
-NPC_000786,"Do you want to use great and powerful magic? Then you should visit me, Martin!",如果想經驗精采的魔法，就來找我馬丁喔！
+NPC_000786,"Do you want to use great and powerful magic? Then you should visit me, Martin!",想使用偉大又強大的魔法嗎？那就來找我馬丁吧！
 NPC_000787,"Here, there are lots of things to ask you Ha ha ha",這裡有很多事要拜託你，哈哈哈
 NPC_000788,"I heard that Mule got into trouble In terms of magic skill, Mule was much better than me. What a pity, I think Marche is having a hard time because of the incident.",聽說謬惹上了麻煩。論魔法實力，謬遠勝於我，真可惜。我想魔力夢夢也因為這起事件過得很辛苦。
-NPC_000789,My name is Martin Scornsiege and I run the Magic Shop in Saint City I am also the chairman of the Society for the Study of Magic Ha ha ha,我是在聖音特經營魔法店的馬丁，也是聖音特魔法協會會長喔
+NPC_000789,My name is Martin Scornsiege and I run the Magic Shop in Saint City I am also the chairman of the Society for the Study of Magic Ha ha ha,我叫馬丁，在聖音特經營魔法店，同時也是魔法研究學會的會長，哈哈哈
 NPC_000790,Good bye I hope your path will be lit by magical power.,慢走喔。願魔力常伴隨你左右。
 NPC_000791,"Oh, cool! Wow! I really want to have one!",哇！好帥喔。我超想要那個的！
 NPC_000792,"Hehehe I like special things that nobody else has and pretty girls, too! Hehehe",我就是喜歡獨一無二的東西及漂亮的女生，哈哈哈！
-NPC_000793,"Hey, there! I am Mayun Song People are always saying I am impolite but this is just my style, man! Whatever..",嘿！看這裡！我是梅歐恩，其他人總是說我沒禮貌，但這就是我的風格，我是不會住手的。
+NPC_000793,"Hey, there! I am Mayun Song People are always saying I am impolite but this is just my style, man! Whatever..",嘿，你好！我是梅歐恩。大家總說我沒禮貌，但這就是我的風格，老兄！隨便啦……
 NPC_000794,See ya!,你慢走吧！
-NPC_000795,Welcome to the Saint City Station! We provide detailed and safe flying services!,歡迎光臨聖音特航空站！我們會提供安全的服務！
+NPC_000795,Welcome to the Saint City Station! We provide detailed and safe flying services!,歡迎光臨聖音特航空站！我們提供周到又安全的飛行服務！
 NPC_000796,"Our blood will soak the ground, and our shouts will echo across the skies. Then everything shall fall to their will.",我們的鮮血將浸濕大地，我們的吶喊將響徹天際。然後，一切都將臣服於他們的意志。
-NPC_000797,"My name is Parine Hoavent and I am the scion of Lillip. At the moment, I am learning how to manage the Station from Tina.",我是霍華‧芬特，目前跟蒂娜姐學管理航空站的方法。
-NPC_000798,We offer special services for our customers here at Saint City Station!,這裡是聖音特航空站，很高興為你服務！
-NPC_000799,It is strange. It is weird. Hmm,好奇怪喔……前後根本不對啊？！
-NPC_000800,"Oh! I was thinking so deeply that I did not know you were there. Yes, it is nice to meet you.",哎呀！嚇我一跳啊，我正在想其他事情，所以沒注意到你來。不好意思啊。
-NPC_000801,My name is Porgo Berldent and I am the mayor of the Society for Studying Disappearances in Saint City Ha ha ha,我是聖音特失蹤兒童協會的會長，叫做 [柏洛格]。
+NPC_000797,"My name is Parine Hoavent and I am the scion of Lillip. At the moment, I am learning how to manage the Station from Tina.",我是霍華‧芬特，黎利的後裔。目前正在跟蒂娜學習管理航空站。
+NPC_000798,We offer special services for our customers here at Saint City Station!,我們聖音特航空站為顧客提供特別的服務！
+NPC_000799,It is strange. It is weird. Hmm,真奇怪，太詭異了。嗯……
+NPC_000800,"Oh! I was thinking so deeply that I did not know you were there. Yes, it is nice to meet you.",喔！我想得太入神了，沒發現你在這裡。對，很高興認識你。
+NPC_000801,My name is Porgo Berldent and I am the mayor of the Society for Studying Disappearances in Saint City Ha ha ha,我叫柏洛格，是聖音特失蹤事件研究協會的會長，哈哈哈
 NPC_000802,Would you work for our society? It is okay if you do not want to.,你願意為我們協會工作嗎？不想也沒關係。
-NPC_000803,Hello! Hehehe,呵呵呵，哈哈哈，嘻嘻嘻！
+NPC_000803,Hello! Hehehe,你好！嘿嘿嘿
 NPC_000804,There are so many rare and precious things in the world I will never die until I collect all of them. Never!,這世上有很多珍貴的稀有物品，在蒐集到所有的東西之前，我絕對不會死掉的，絕對不會！
-NPC_000805,I am collecting everything rare and precious in the world. Some people call me the Strange Collector.,我只蒐集珍貴又稀有的物品……很多人都叫我是 [詭異的蒐藏家]。
-NPC_000806,Good bye! Please find me if you have anything rare and precious!,慢走啊！如果有看到特別的東西的話，記得要拿給我看看喔！
+NPC_000805,I am collecting everything rare and precious in the world. Some people call me the Strange Collector.,我蒐集世上一切珍貴稀有的物品。有些人叫我「詭異的蒐藏家」。
+NPC_000806,Good bye! Please find me if you have anything rare and precious!,再見！如果你有稀有又珍貴的東西，記得來找我喔！
 NPC_000807,"Oh! Please be careful, this is a very important one! It is an ancient document!!",喔！請小心，這個非常重要！這是古代文書！！
-NPC_000808,"The ancient documents should be treated very carefully, because they are very old and fragile.",要好好的保管古代文書，因為它們的書皮太老舊了，一不小心就會破掉的。
-NPC_000809,My name is Rovanett Ganelis I am in charge of keeping the ancient documents here at the public library in Saint City.,我是 [古代文書管理者] 魯巴迦麗，負責聖音特國立圖書館的古代文書。
-NPC_000810,Please visit again whenever you need to see any of the documents.,我這有很多很棒的文書，有需要的話來找我吧。
+NPC_000808,"The ancient documents should be treated very carefully, because they are very old and fragile.",古代文書要非常小心地對待，因為它們又舊又脆弱。
+NPC_000809,My name is Rovanett Ganelis I am in charge of keeping the ancient documents here at the public library in Saint City.,我是魯巴迦麗，負責保管聖音特公共圖書館的古代文書。
+NPC_000810,Please visit again whenever you need to see any of the documents.,需要查閱任何文書的話，隨時歡迎再來。
 NPC_000811,"Everyone in Saint City, are you happy? I am doing the best I can.",聖音特城的各位，你們幸福嗎？我正在盡我所能。
-NPC_000812,I am making a tour to hear the opinions of people in Saint City. May I help you?,我為了傾聽聖音特市民們的心聲，而在這裡徘徊，有什麼事情嗎？
+NPC_000812,I am making a tour to hear the opinions of people in Saint City. May I help you?,我正在四處走訪，傾聽聖音特市民的意見。有什麼我能幫忙的嗎？
 NPC_000813,I am the mayor of Saint City. I am in charge of pretty much everything here.,我是管理整個聖音特的市長。
 NPC_000814,For Saint City!,聖音特萬歲！
 NPC_000815,All the information you need about flying is here at the Station.,關於飛行的所有資訊，都在航空站這裡。
-NPC_000816,I would like to ask you to do something for me.,能幫我個忙嗎？可以嗎？
+NPC_000816,I would like to ask you to do something for me.,我想請你幫我做一件事。
 NPC_000817,"Bill and I love each other very much, but my mother is not getting along with him. So we are seeing each other secretly.",我和比爾非常相愛，但我媽媽和他處不來，所以我們只能偷偷見面。
 NPC_000818,My name is Tina Sharafobhan and I manage the Station in Saint City. The woman who runs the Food Shop is my mother.,我叫蒂娜，負責管理聖音特城的航空站。經營餐飲店的人就是我媽媽。
 NPC_000819,I hope you enjoy your flying!,飛行愉快喔！
 NPC_000820,"You know, they say acting is 'reacting'. Not sure why I need to dig a hole, though.",你知道嗎，有人說演戲就是「做出反應」。不過我不懂為什麼要挖洞。
 NPC_000821,My hands are covered with blisters! Anyone have any gloves?,我的手上都是水泡！有人有手套嗎？
 NPC_000822,Who ever thought that trying to dig through solid stone was a good idea should be shot.,到底是誰覺得挖堅硬的石頭是個好主意啊，真該抓起來。
-NPC_000823,"We're rehearsing for our play, 'Romao and Juliat'. What do you think about my acting? Do you like it?",我現在正在演練「再見了！茱麗葉」喔。如何啊？很讚吧？
-NPC_000824,"Greetings, theatre patron! We are all members of the Pepoview Troupe! We are renowned throughout Madrigal for our brilliant performances. I'm sorry to cut this short, but I must get back to rehearsal. Bye! ",我們是聞名瑪德利賈的帕佩族劇團！不好意思，我得先回去排練了！
-NPC_000825,On with the show!,帕佩族劇團的演出，現在開始！
+NPC_000823,"We're rehearsing for our play, 'Romao and Juliat'. What do you think about my acting? Do you like it?",我們正在排練戲劇「羅蜜歐與茱麗葉」。你覺得我的演技怎麼樣？喜歡嗎？
+NPC_000824,"Greetings, theatre patron! We are all members of the Pepoview Troupe! We are renowned throughout Madrigal for our brilliant performances. I'm sorry to cut this short, but I must get back to rehearsal. Bye! ",你好，親愛的觀眾！我們都是帕佩族劇團的成員！我們以精彩的演出聞名瑪德利賈。不好意思，話只能說到這裡，我得回去排練了。再見！
+NPC_000825,On with the show!,演出開始！
 NPC_000826,"Oh, Juliat. You are as beautiful as a wet dog.",喔，茱麗葉。你就像落水狗一樣美麗。
 NPC_000827,"Juliat, I beg you, close your window. You're scaring the children!",茱麗葉，求求你把窗戶關上，你嚇到孩子們了！
 NPC_000828,"Juliat, there's someone else. I'm leaving you for your brother!",茱麗葉，我愛上別人了。我要為了你哥哥離開你！
 NPC_000829,"Our love is like a splinter. Unwanted, sharp, and painful!",我們的愛就像一根刺，不請自來、尖銳又痛苦！
-NPC_000830,"We're rehearsing for our play, 'Romao and Juliat'. What do you think about my acting? Do you like it?",我現在正在演練「再見了！茱麗葉」喔。如何啊？很讚吧？
+NPC_000830,"We're rehearsing for our play, 'Romao and Juliat'. What do you think about my acting? Do you like it?",我們正在排練戲劇「羅蜜歐與茱麗葉」。你覺得我的演技怎麼樣？喜歡嗎？
 NPC_000831,"Oh, happy dagger! Goodbye Romao!",喔，幸福的匕首！永別了，羅蜜歐！
 NPC_000832,"My window will be open for you, forever.",我的窗戶永遠為你敞開。
 NPC_000833,"Romao, I will always love you. Please come back! What about our buffs?!",羅蜜歐，我會永遠愛你。請回來吧！我們的增益效果怎麼辦？！
@@ -765,28 +765,28 @@ NPC_000838,"I really need to finish these accounting numbers for the troupe. Man
 NPC_000839,"Oh, Iblis above! We have so much to do before our next performance. Will we be ready?",伊普里司在上！下次演出前還有這麼多事要做，我們來得及準備好嗎？
 NPC_000840,Where's my daughter? Has anyone seen her?,我女兒在哪裡？有人看到她嗎？
 NPC_000841,Pepoview! Pepoview! I love the cheer of the crowd after a good performance.,帕佩族！帕佩族！我最喜歡精彩演出後觀眾的歡呼聲了。
-NPC_000842,Would you do me a favor?,有件事情想要拜託你，請問你有空嗎？
+NPC_000842,Would you do me a favor?,可以請你幫我一個忙嗎？
 NPC_000843,The whole world has been plunged into confusion and the only thing we can hear is groaning.,整個世界陷入混亂，我們只聽得見呻吟聲。
-NPC_000844,Are you ready to carry this burden for your whole life? Do you have the confidence to be a Magician?,要拿著很重的包裹生活著，有信心嗎？有信心成為一個魔法使嗎？
+NPC_000844,Are you ready to carry this burden for your whole life? Do you have the confidence to be a Magician?,你準備好一輩子背負這份重擔了嗎？你有信心成為魔法使嗎？
 NPC_000845,It depends on you whatever you choose. But there will be less of a struggle if you listen to your feelings.,要選什麼由你決定。不過，傾聽自己的感受，會走得輕鬆一點。
 NPC_000846,I am Major Wingyei Spero of the Madrigal Job Training Center. You are in the right place if you want to feel the strong magic power of a Magician.,我是瑪德利賈職業訓練中心的教官偉依。如果你想感受魔法使強大的魔力，就來對地方了。
-NPC_000847,Believe in your own will!,請相信自己的意志，兄弟們！加油！
-NPC_000848,"Do you want to use splendid magic? Then you should visit the Magic Shop that I, Haven, own!",想使用精彩魔法就來找我海音喔！
-NPC_000849,"Whatever you choose, you should follow through.",不管選什麼，你自己要負責喔。
+NPC_000847,Believe in your own will!,相信你自己的意志！
+NPC_000848,"Do you want to use splendid magic? Then you should visit the Magic Shop that I, Haven, own!",想使用精彩的魔法嗎？那就來我海音經營的魔法店吧！
+NPC_000849,"Whatever you choose, you should follow through.",不管選什麼，都應該堅持到底。
 NPC_000850,"To be honest I like Achaben. But I am not sure if he will accept me, because I am older than him.",我在暗戀安迪，不過不知道他會不會接受，因為我比他要大幾歲。
 NPC_000851,My name is Haven Bgeoner. I run the Magic Shop here in Darken.,我是在得肯經營魔法店的海音。
 NPC_000852,Take care,一切小心喔
-NPC_000853,Here are various goods crafted by nomads! Come to the General Shop!,這裡是賣很多東西的卡恩雜貨店！
+NPC_000853,Here are various goods crafted by nomads! Come to the General Shop!,這裡有遊牧民製作的各式商品！歡迎來到雜貨店！
 NPC_000854,What will you do for me?,你能幫我做什麼？
-NPC_000855,"We are just nomad merchants, but we, the Khan Union, are well known for our various products in Madrigal.",卡恩商人組織在瑪德利賈賣很多商品而聞名的。
-NPC_000856,My name is Tandy Khan and I am selling various goods.,我叫丹狄‧卡恩，販賣各種商品。
+NPC_000855,"We are just nomad merchants, but we, the Khan Union, are well known for our various products in Madrigal.",我們雖然只是遊牧商人，但可汗聯盟以各式各樣的商品聞名瑪德利賈。
+NPC_000856,My name is Tandy Khan and I am selling various goods.,我叫丹狄‧可汗，販賣各種商品。
 NPC_000857,Enjoy your flight!,飛行愉快喔！
 NPC_000858,I will do my best for the happiness of the people in Darkon! Please trust me.,我會為了得肯人民的幸福盡我所能！請相信我。
 NPC_000859,What can you do for me?,你能幫我做什麼？
-NPC_000860,I am making the rounds in order to hear the opinions of people in Darken. May I help you?,我是為得肯的人服務，有什麼問題儘管跟我說吧。
+NPC_000860,I am making the rounds in order to hear the opinions of people in Darken. May I help you?,我正在四處走訪，傾聽得肯市民的心聲。有什麼我能幫忙的嗎？
 NPC_000861,I am the Mayor of Darken City.,我是得肯市長。
 NPC_000862,For Darken!,得肯萬歲！
-NPC_000863,"Hmm It seems that you are not the party leader, or you have less than 3 party members. Also, it may not have been more than 2 days since you left your old guild.",嗯……看來你不是劇團長，或劇團成員少於 3 人。另外，你離開舊公會可能還未超過 2 天。
+NPC_000863,"Hmm It seems that you are not the party leader, or you have less than 3 party members. Also, it may not have been more than 2 days since you left your old guild.",嗯……看來你不是劇團團長，或劇團成員少於 3 人。另外，你離開舊公會可能還未超過 2 天。
 NPC_000864,"Are you ready to create your new guild? If you are not, please go I am very busy right now.",你準備好創立新公會了嗎？如果還沒準備好就先離開，我現在很忙。
 NPC_CREATEGUILD,Create Guild,創立公會
 NPC_KEEPGOING,Keep Going,繼續進行
@@ -799,7 +799,7 @@ NPC_000874,"If you bring me the rubies of Joy, Anger and Sorrow, I will allow yo
 NPC_000875,"Are you too afraid to confront Iblis Leanes? Very well, as you wish.",你害怕面對伊普里司‧里恩斯嗎？好吧，隨你。
 NPC_000876,"I have no interest in getting to know you, stranger. Just bring me the rubies, and I will take you to the tomb.",我沒興趣認識你，陌生人。把紅寶石帶來，我就帶你去陵墓。
 NPC_000877,Iblis Leanes awaits a new challenger. Will you avenge the souls he bewitched?,伊普里司‧里恩斯正等待新的挑戰者。你願意為受牠蠱惑的靈魂復仇嗎？
-NPC_000879,"Ugh, I am so BORED! Isn't there anyone out there that can make me laugh? Isn't there anything fun to do?",啊！！！好無聊喔！沒有好玩的事情嗎？我快無聊死了啦！
+NPC_000879,"Ugh, I am so BORED! Isn't there anyone out there that can make me laugh? Isn't there anything fun to do?",唉，好無聊喔！難道沒有人能逗我笑嗎？沒有什麼好玩的事嗎？
 NPC_000880,"If you happen across any strange keys during your travels, do you mind trying them on this lock? Thanks!",如果你在旅途中碰巧找到奇怪的鑰匙，可以拿來試試這把鎖嗎？謝謝！
 NPC_000881,"Hey, you there! Listen, I need some entertainment. It's pretty cramped in here. Do you know any jokes? Please, anything! I'd even settle for a 'Knock-knock' joke at this point!",嘿，就是你！聽著，我需要找點樂子。這裡實在太擠了。你會講笑話嗎？拜託，什麼都好！事到如今，就算只是敲門笑話我也接受！
 NPC_000882,"I am most certainly not a well-known Magician that accidentally locked himself inside of a Magic Box. Nope, that's not me, and I haven't seen anyone like that. Nope. Anywho, so an Acrobat, a Mercenary and an Aibatt walk into a bar... ",我絕對不是一個不小心把自己關在魔法盒裡的著名魔術師。不，那不是我，我也沒見過這樣的人。沒有。無論如何，雜技師、勇者和獨眼蝙蝠走進酒吧……
@@ -807,52 +807,52 @@ NPC_000883,"Gee, I hope there's enough air in here... Farewell!",呃，希望這
 NPC_000884,I will give you a bead if you bring me sesame cake.,收集芝麻年糕可兌換晶球喔。
 NPC_000885,I will give you a Red Bead if you bring me 700 sesame cake.,收集 700 個芝麻年糕可兌換紅晶球。
 NPC_000886,"I am Evil Tobby, the oldest of the Iblis brothers.",我是兄弟中的老大，叫伊普爾托比。
-NPC_000887,Happy Thanksgivingday! Hmmm maybe not so happy.,中秋節快樂。
-NPC_000888,I told you I will give you a bead if you bring me some sesame cakes.,收集芝麻年糕可兌換晶球喔。
+NPC_000887,Happy Thanksgivingday! Hmmm maybe not so happy.,感恩節快樂！嗯……也許沒那麼快樂。
+NPC_000888,I told you I will give you a bead if you bring me some sesame cakes.,我說過了，帶一些芝麻年糕來，我就會給你晶球。
 NPC_000889,I will give you an Orange Bead if you bring me 700 sesame cakes.,帶 700 個芝麻年糕給我，我就會給你橙晶球。
 NPC_000890,"I am Evil Dorry, the second oldest of the Iblis brothers.",我是兄弟中的老二，叫伊普爾多利。
-NPC_000891,Happy Thanksgivingday!? Yeah right!,中秋節快樂！
-NPC_000892,I told you I will give you a bead if you bring me sesame cakes.,收集芝麻年糕可兌換晶球喔。
+NPC_000891,Happy Thanksgivingday!? Yeah right!,感恩節快樂！？才怪！
+NPC_000892,I told you I will give you a bead if you bring me sesame cakes.,我說過了，帶芝麻年糕來，我就會給你晶球。
 NPC_000893,I will give you a Yellow Bead if you bring me 400 sesame cakes.,收集 400 個芝麻年糕可兌換黃晶球。
 NPC_000894,"I am Evil Nana, the third oldest of the Iblis brothers.",我是兄弟中的老三，叫伊普爾娜娜。
-NPC_000895,Happy Thanksgivingday!? Maybe.,中秋節快樂。
-NPC_000896,I told you I will give you a bead if you bring me some sesame cakes.,收集芝麻年糕可兌換晶球喔。
+NPC_000895,Happy Thanksgivingday!? Maybe.,感恩節快樂！？也許吧。
+NPC_000896,I told you I will give you a bead if you bring me some sesame cakes.,我說過了，帶一些芝麻年糕來，我就會給你晶球。
 NPC_000897,I will give you a Green Bead if you bring me 200 sesame cakes.,收集 200 個芝麻年糕可兌換綠晶球。
 NPC_000898,"I am Evil Tubby, the fourth oldest of the Iblis brothers.",我是兄弟中的老四，叫伊普爾杜比。
-NPC_000899,Happy Thanksgivingday!? No not really.,中秋節快樂。
-NPC_000900,I told you I will give you a bead if you bring me some sesame cakes.,收集芝麻年糕可兌換晶球喔。
+NPC_000899,Happy Thanksgivingday!? No not really.,感恩節快樂！？不，不太快樂。
+NPC_000900,I told you I will give you a bead if you bring me some sesame cakes.,我說過了，帶一些芝麻年糕來，我就會給你晶球。
 NPC_000901,I will give you a Blue Bead if you bring me 100 sesame cakes.,收集 100 個芝麻年糕可兌換藍晶球。
 NPC_000902,"I am Evil Pho, the youngest of the Iblis brothers.",我是兄弟中的老么，叫伊普爾波。
-NPC_000903,Happy Thanksgivingday!? Not at all! Hahaha,中秋節快樂！
-NPC_000904,I will give you a seedling if you bring me leaves.,帶葉子給我，我就會給你幼苗。
-NPC_000905,I will give you a Fir Seedling if you bring me 100 leaves.,收集 100 個楓葉，就可以得到神奇棕樹幼苗。
+NPC_000903,Happy Thanksgivingday!? Not at all! Hahaha,感恩節快樂！？一點也不！哈哈哈
+NPC_000904,I will give you a seedling if you bring me leaves.,帶楓葉給我，我就會給你幼苗。
+NPC_000905,I will give you a Fir Seedling if you bring me 100 leaves.,收集 100 個楓葉，就可以得到神奇杉樹幼苗。
 NPC_000906,My name is Firdryad.,我的名字是格爾洛史都華。
-NPC_000907,I hope everything goes well with you!,祝你幸福喔！
-NPC_000908,I will give you a seedling if you bring me leaves.,帶葉子給我，我就會給你幼苗。
+NPC_000907,I hope everything goes well with you!,希望你一切順利！
+NPC_000908,I will give you a seedling if you bring me leaves.,帶楓葉給我，我就會給你幼苗。
 NPC_000909,I will give you a Persimmon Seedling if you bring me 300 leaves.,收集 300 個楓葉，就可以得到神奇柿子樹幼苗。
 NPC_000910,My name is Persdryad.,我的名字是梅芬妮亞。
-NPC_000911,I hope everything goes well with you!,祝你幸福喔！
-NPC_000912,I will give you a seedling if you bring me leaves.,帶葉子給我，我就會給你幼苗。
+NPC_000911,I hope everything goes well with you!,希望你一切順利！
+NPC_000912,I will give you a seedling if you bring me leaves.,帶楓葉給我，我就會給你幼苗。
 NPC_000913,I will give you a Pear Seedling if you bring me 600 leaves.,收集 600 個楓葉，就可以得到神奇梨樹幼苗。
 NPC_000914,My name is Peardryad.,我的名字是西康瑪汀。
-NPC_000915,I hope everything goes well with you!,祝你幸福喔！
-NPC_000916,I will give you a seedling if you bring me leaves.,帶葉子給我，我就會給你幼苗。
-NPC_000917,"I will give you a Pine Tree if you bring me 1,000 leaves.","帶 1,000 片葉子給我，我就會給你松樹。"
+NPC_000915,I hope everything goes well with you!,希望你一切順利！
+NPC_000916,I will give you a seedling if you bring me leaves.,帶楓葉給我，我就會給你幼苗。
+NPC_000917,"I will give you a Pine Tree if you bring me 1,000 leaves.","帶 1,000 個楓葉給我，我就會給你神奇松樹幼苗。"
 NPC_000918,My name is Pinedryad.,我的名字是菲蜜凡內斯。
-NPC_000919,I hope everything goes well with you!,祝你幸福喔！
+NPC_000919,I hope everything goes well with you!,希望你一切順利！
 NPC_000974,Raising your own pet takes patience and dedication. Are you ready?,養寵物需要耐心和用心。你準備好了嗎？
-NPC_000975,"ROOOARRR!! \nSorry... I was just practicing my tiger call. \nDo you have a pet? I love pets, it's what I live for!",嘻嘻！\n抱歉，我只是在練習召喚我的老虎。\n你有寵物嗎？我愛寵物，我就是為此而活的！
-NPC_000976,I come from a long line of Pet Tamers. My family has been taming pets for generations and I am the best Pet tamer among them. Feel free to visit me if you ever need help with your pet.,我來自歷史悠久的召喚獸訓練師家族，我的家人幾代人都在訓練寵物，我是其中最好的召喚獸訓練師。如果你在寵物方面需要幫助，請隨時來找我。
+NPC_000975,"ROOOARRR!! \nSorry... I was just practicing my tiger call. \nDo you have a pet? I love pets, it's what I live for!",吼吼吼！！\n抱歉……我只是在練習老虎的叫聲。\n你有寵物嗎？我愛寵物，我就是為此而活的！
+NPC_000976,I come from a long line of Pet Tamers. My family has been taming pets for generations and I am the best Pet tamer among them. Feel free to visit me if you ever need help with your pet.,我來自歷史悠久的召喚獸訓練師家族。我們家世世代代都在訓練寵物，而我是其中最優秀的召喚獸訓練師。如果你在寵物方面需要幫助，歡迎隨時來找我。
 NPC_000977,Don't forget to feed your pet!,別忘了餵你的寵物！
-NPC_001016,"Step right up, champions! Welcome to the Chip Emporium!",請上前來，冠軍！歡迎來到紅籌碼商場！
+NPC_001016,"Step right up, champions! Welcome to the Chip Emporium!",各位冠軍，快來看看！歡迎來到紅籌碼商場！
 NPC_001017,"Heya stranger! If your guild wins the Guild Siege, you will be awarded Chips for your victory. The armor sets I sell here in my shop are absolutely the best you can find! So, how many Red Chips do you have, hmmm?",嘿，陌生人！如果你的公會贏得公會戰，你將獲得紅籌碼作為你的勝利獎勵。我在我店裡賣的盔甲套裝絕對是你能找到的最好的！那麼，你有多少紅籌碼呢？
-NPC_001018,"I am Waforu, the Battle Merchant. I've had my share of victories in the sieges, but I'm getting to old for that sort of thing. I still love the competition, however, so I decided to stay in the business and offer my services as a Red Chip Vendor.",我是戰鬥商人瓦普勒，我曾在圍城戰中取得過勝利，但我已經老了已無法戰鬥了，然而，我仍然熱愛這裡，所以我決定留下來，並以紅籌碼供應商的身份來提供我的服務。
+NPC_001018,"I am Waforu, the Battle Merchant. I've had my share of victories in the sieges, but I'm getting to old for that sort of thing. I still love the competition, however, so I decided to stay in the business and offer my services as a Red Chip Vendor.",我是戰鬥商人瓦普勒。我在公會戰中也曾獲勝過，但我年紀大了，不適合再做那種事。不過我仍然熱愛競賽，所以決定留在這一行，以紅籌碼商人的身分提供服務。
 NPC_001019,"So long, contender. May Rhisis be with you.",再會了，挑戰者。願黎席斯與你同在。
 NPC_001024,You don't want me in that arena. I'll bury you!,你不會想在競技場遇到我的。我會把你埋了！
 NPC_001025,"You know, most people simply don't understand that settling differences occasionally requires more than just petty talk. Sometimes, it requires a knuckle sandwich!",很多人不明白，要解決分歧，有時光靠嘴巴講是不夠的。有時候，需要的是拳頭！
-NPC_001026,"My name is Harold and I run this arena, so don't cross me or it's your head! If you wish to leave the arena, just speak with me again.",我是負責管理競技場的海洛德，負責競技場退場事宜，如果想回到瑪德利賈的話來找我就行了。
+NPC_001026,"My name is Harold and I run this arena, so don't cross me or it's your head! If you wish to leave the arena, just speak with me again.",我是海洛德，負責管理這座競技場，所以別惹我，否則小心你的腦袋！如果想離開競技場，再來找我說話就行了。
 NPC_001027,"Oh, burn! He took that one right to the face! It's a slobber-knocker!",喔，真狠！那一下直接打在臉上！真是一場激戰！
-NPC_001028,Anyone need any supplies? I got what YOU need!,戰鬥開始之前不先準備一下？
+NPC_001028,Anyone need any supplies? I got what YOU need!,有人需要補給品嗎？你需要的我都有！
 NPC_001029,"Once you step foot into the arena circle, you can be attacked by anyone at anytime, so watch your back! ",一旦踏入競技場圈子內，隨時就可能被任何人攻擊，所以請小心你的後面！
 NPC_001030,"Nice to meet you, friend. My name is Deek and I sell various foods, Posters, MP recovery items, and Arrows. Let me know if you need anything.",很高興認識你，朋友。我的名字是迪克，我出售各種食物、魔法符咒、魔力恢復物品和箭矢。如果你需要幫助，請告訴我。
 NPC_001031,Feel free to visit me again if you need some more supplies for the arena!,如果還需要競技場的補給品，隨時歡迎再來找我！
@@ -862,28 +862,28 @@ NPC_001034,"I am a Buff Pang. There are several of us throughout Madrigal and we
 NPC_001035,Enjoy your stay in Madrigal!,祝你在瑪德利賈玩得愉快！
 NPC_001046,"Hey, you two! Stop that bickering, it's pointless! Take it to the arena!",喂，你們兩個！別吵了，沒意義！去競技場解決！
 NPC_001047,"In the PvP arena, you can fight other adventurers such as yourself. If you meet unfortunate circumstances, and are slain on the arena floor, you will not incur any death penalties.",在 PvP 競技場，你可以和其他冒險者戰鬥。就算不幸在場上倒下，也不會受到任何死亡懲罰。
-NPC_001048,My name is Lay and I am in charge of the PvP arena. I'll only let you in if you've chosen your first job.,我叫雷，負責管理 PvP 競技場。只有完成第一次轉職的人才能進去。
+NPC_001048,My name is Lay and I am in charge of the PvP arena. I'll only let you in if you've chosen your first job.,我叫雷伊，負責管理 PvP 競技場。只有完成第一次轉職的人才能進去。
 NPC_001049,Another one bites the dust!,又倒下一個！
 NPC_001050,Why don't you sign up for a Madrigal tournament right away? Prove you are the best.,為什麼不立即報名參加瑪德利賈錦標賽呢？證明你是最棒的。
 NPC_001051,"Madrigal Tournament is about to begin. Hurry, to the arena!",瑪德利賈錦標賽即將開始。快到競技場吧！
 NPC_001052,Would you like to take a bet on who will win this tournament?,你想打賭誰會贏得這場比賽嗎？
-NPC_001053,The odds have been released. Check the payout for the team you bet on.,賠率已經公佈。檢查你所投注的隊伍的賠付。
-NPC_001078,Only the strongest of guilds can achieve victory in the Secret Room!,只有最強的公會可以在秘密房間取得勝利！
-NPC_001079,"If your guild is top ranked in the Secret Room, you will receive weekly rewards!",如果你的公會在密室中排名第一，你將獲得每週獎勵！
+NPC_001053,The odds have been released. Check the payout for the team you bet on.,賠率已經公布了。來看看你下注的隊伍可以拿到多少彩金吧。
+NPC_001078,Only the strongest of guilds can achieve victory in the Secret Room!,只有最強的公會可以在密室取得勝利！
+NPC_001079,"If your guild is top ranked in the Secret Room, you will receive weekly rewards!",如果你的公會在密室中名列前茅，每週都會獲得獎勵！
 NPC_001080,"Hello, adventurer! I'm in charge of the Secret Room and the Forsaken Tower. If you have any questions about this heroic challenge, please don't hesitate to ask. ",你好，冒險家！我負責密室和深淵之塔。如果你對這個英勇的挑戰有任何疑問，請隨時提問。
 NPC_001081,"May Rhisis guide you, and be with you, young one.",願黎席斯指引你，並與你同在，年輕人。
 NPC_001086,"If you need any piercing cards converted, I'm your gal!",需要轉換穿洞卡嗎？找我就對了！
-NPC_001087,"Welcome, adventurer! If you have 10 piercing cards, I will attempt to convert the 10 that you give me into 1 card of the next level. I can't offer any guarantees, however, as sometimes you may only lose your cards.",歡迎，冒險者！如果你有 10 張穿洞卡，我會將你給的 10 張轉換成下個等級的 1 張卡。但是，我不能提供任何保證成功，因為有可能會轉換失敗而失去你的卡片。
+NPC_001087,"Welcome, adventurer! If you have 10 piercing cards, I will attempt to convert the 10 that you give me into 1 card of the next level. I can't offer any guarantees, however, as sometimes you may only lose your cards.",歡迎，冒險者！如果你有 10 張穿洞卡，我會試著把你給我的 10 張轉換成 1 張下個等級的卡。不過我無法保證成功，因為有時你可能只會失去卡片。
 NPC_001088,"I'm the Card Master. After hearing about all the wonderful cards being thrown away, I decided to offer my services to the city of Flarine. ",我是卡片大師。聽說所有奇妙的卡片都被扔掉後，我就決定為布拉里斯鎮提供服務。
 NPC_001089,"Stop by anytime, my friend.",隨時都可以過來，我的朋友。
 NPC_001090,Would anyone like a jewel crafted or perhaps a jewelry setting created?,有人想製作寶石或鑲嵌首飾嗎？
 NPC_001091,"Hi there! I offer jewelry services to the citizens of Flarine and create and set jewels for those wishing to modify their Rare Weapons. I also remove blessings and level reductions from items, among other things!",你好！我為布拉里斯鎮的市民提供首飾服務，也能製作並鑲嵌寶石來改造稀有武器。另外，我還能移除物品的祝福和等級降低效果！
-NPC_001092,My name is Peach! I'm here to assist Boboku and help supplement his upgrading business. Stop by anytime!,我叫波奇！我來這裡是為了協助波哥 並幫助補充他的升級業務。隨時歡迎你來！
+NPC_001092,My name is Peach! I'm here to assist Boboku and help supplement his upgrading business. Stop by anytime!,我叫波奇！我來這裡協助波哥，幫忙他的精煉生意。隨時歡迎你來！
 NPC_001093,"Take care. Remember, for anything to do with jewels, I'm your girl!",保重！記住，只要和寶石有關，找我就對了！
 NPC_001130,We're running out of time! The newly appointed lord will be here soon!,時間不多了！新任領主很快就會到任！
 NPC_001219,Attention everyone! We are looking for new Mentors. I will get you started on your way to becoming a Mentor!,大家注意！我們正在尋找新的導師。我將幫助你開始成為導師！
 NPC_001220,Come see me if you want to become a Mentor. ,如果你想成為導師，請來找我。
-NPC_001221,"It is not easy to find worthy people to walk the path of a Mentor, it isn't for everyone.",找到合適的人，走導師的道路並不容易，它並不適合所有人。
+NPC_001221,"It is not easy to find worthy people to walk the path of a Mentor, it isn't for everyone.",要找到夠資格走上導師之路的人並不容易，這條路並不適合所有人。
 NPC_001222,"Good afternoon. My name is Inisis. I am the current Mentor Teacher in Madrigal, well, not for much longer.",午安，我叫伊希尼斯，是瑪德利賈現任的導師教師……不過很快就不是了。
 NPC_001223,Come back and see me if you are interested in becoming a Mentor.,如果你有興趣成為導師，請回來找我。
 NPC_001250,What kind of hair style do you want? I can make all hair styles according to your taste.,你想要什麼樣的髮型？我可以打造所有你想要的髮型。
@@ -891,46 +891,46 @@ NPC_001263,,
 NPC_001264,,
 NPC_001265,,
 NPC_001266,,
-NPC_001430,"I'm Demian. I am the Rock, Paper, Scissors Champion!",我是猜拳天才丹丹！
+NPC_001430,"I'm Demian. I am the Rock, Paper, Scissors Champion!",我是丹丹。我是剪刀石頭布冠軍！
 NPC_001431,There always is a challenger.,總有一個挑戰者。
 NPC_001432,I will gain my revenge!,總有一天我會報仇的！
 NPC_001433,Rock!! Paper!! Scissors!!,剪刀！石頭！布！！
 NPC_001616,"Hey, would you like to be Madrigal's Savior?",嘿，你想成為瑪德利賈的救世主嗎？
 NPC_001617,Iblis' power is reviving!,伊普里司的力量正在甦醒！
-NPC_001619,"Who am I? You will see. By the way, would you like to be a hero?",我是誰？你會看見。算了，你想成為英雄嗎？
+NPC_001619,"Who am I? You will see. By the way, would you like to be a hero?",我是誰？你很快就會知道。對了，你想成為英雄嗎？
 NPC_001620,Saviors of Madrigal!!! Come With Me!,瑪德利賈的救世主！！！跟我來！
 NPC_001621,HEY! YOU!! COME ON!!!,嘿！！你！對就是你！！給我過來！！！
-NPC_001622,Ghosts are nothing to be scared of!!!! I'm a super duper hero just like Kooro!,鬼沒什麼好怕的！！！！我是個超級英雄！尤如庫羅！
-NPC_001624,I'm Nerco. I will be the Hero of Saint City just like Kooro!!! You better be good to me!!,我是尼羅可。我要和庫羅一樣成為聖音特的勇者！！！你最好對我好點！！
+NPC_001622,Ghosts are nothing to be scared of!!!! I'm a super duper hero just like Kooro!,鬼沒什麼好怕的！！！！我是個超級無敵大英雄，就像庫羅一樣！
+NPC_001624,I'm Nerco. I will be the Hero of Saint City just like Kooro!!! You better be good to me!!,我是尼羅可。我要和庫羅一樣成為聖音特的英雄！！！你最好對我好一點！！
 NPC_001625,Good bye! You must come back and see me.,再見！你一定要回來見我。
 NPC_001626,I can't remember anything...,我什麼都不記得了……
 NPC_001627,What? You want to say something?,什麼？你想說點什麼？
-NPC_001629,"I'm Hael. Suddenly, there are lots of monsters.. Something really bad is gonna happen, I can feel it.",我是哈爾。突然，有很多怪物……真的很糟糕……我能感覺到會發生什麼事。
+NPC_001629,"I'm Hael. Suddenly, there are lots of monsters.. Something really bad is gonna happen, I can feel it.",我是哈爾。突然出現了好多怪物……一定有很糟糕的事要發生了，我感覺得到。
 NPC_001630,What is going on???!!!!,到底是怎麼回事？？？！！！！
 NPC_001631,Phew.. I can't even rest cause of my son... you'll regret this!!!,呼……都是我兒子，害我連休息都沒辦法……你會後悔的！！！
 NPC_001632,Do you really know my mother's mind adventurer?,冒險家，你真的懂媽媽的心思？
 NPC_001634,"Hello, I'm Luzina! Don't you know? I'm mother of the year!",大家好，我是盧齊娜！你不知道嗎？我是年度媽媽！
-NPC_001635,Nerco is gone! That kid is such a troublemaker!,尼羅可走了！這小子真是個麻煩事！
+NPC_001635,Nerco is gone! That kid is such a troublemaker!,尼羅可不見了！那孩子真是個麻煩精！
 NPC_001636,My hair scrunchie is gone. It's because of you!,我的髮圈不見了。都是因為你！
-NPC_001637,I lost my favorite hair scrunchie. What should I do?,我失去了我最喜歡的髮圈。我該怎麼辦？
+NPC_001637,I lost my favorite hair scrunchie. What should I do?,我把最喜歡的髮圈弄丟了。我該怎麼辦？
 NPC_001639,"I'm Nersha. I'm Nerco's sister, but I'm different, I swear! I'm not the trouble maker he is!",我是內爾莎，尼羅可的妹妹，但我發誓我和他不一樣！我才不像他那樣到處惹麻煩！
-NPC_001640,Please do me a favor! I lost my favorite hair scrunchie!,幫我個忙！我失去了我最喜歡的髮圈！
+NPC_001640,Please do me a favor! I lost my favorite hair scrunchie!,幫我個忙！我把最喜歡的髮圈弄丟了！
 NPC_001641,IBLIS! He cursed me! Whyyyyyy?!?,伊普里司！他詛咒我！為什麼啊啊啊啊？！？
 NPC_001642,"I was a famous hero! Don't judge me by my looks, I was quite the dashing lad back in my day! What? You don't believe me?! I'm serious, my name was Samuel!",我是著名的英雄！不要以現在的長相來批判我，我當時是個很瀟灑的小伙子！什麼？你不相信我？！我是認真的，我的名字是塞繆爾！
 NPC_001644,My name is Reodos. You cannot even imagine how great I was. I look like this because of Iblis' curse!,我叫列奧德斯。你甚至無法想像我有多偉大。因為伊普里司的詛咒，我變成了這個樣子！
 NPC_001645,I wish to lift this curse.,我希望能解除這個詛咒。
-NPC_001646,How could Iblis' monsters be strong like this? They're getting stronger too!,伊普里司的怪物怎麼會這麼強？他們還在變強！
-NPC_001647,I'm searching for information as to what is going on in the Garden of Rhisis.,我正在尋找有關黎席斯庭院所發生的消息。
+NPC_001646,How could Iblis' monsters be strong like this? They're getting stronger too!,伊普里司的怪物怎麼會這麼強？牠們還在變強！
+NPC_001647,I'm searching for information as to what is going on in the Garden of Rhisis.,我正在打聽黎席斯庭院發生了什麼事。
 NPC_001649,I'm Handel. I'd like to know why Iblis' monster are around even though Iblis is gone.,我是賀丹爾，我想知道為什麼伊普里司的怪物還在附近，即使伊普里司已經走了。
 NPC_001650,There are lots of monsters in the Garden of Rhisis.,黎席斯庭院裡有很多怪物。
-NPC_001651,Phew. Hero..what a busy job.,呸。英雄？……多麼忙碌的工作。
+NPC_001651,Phew. Hero..what a busy job.,呼。英雄……真是個忙碌的工作。
 NPC_001652,Too busy! It's hard to help everyone!!! Hey! What are you looking at?!,真的太忙了！很難幫到所有人！！！嘿！你在看什麼？！
 NPC_001654,"I'm Zoro! When someone needs help, I'll be there... I think.",我是索羅！有人需要幫助時，我就會出現……大概吧。
 NPC_001655,You need to find something that is worthwhile.,你需要找到一些有價值的東西。
 NPC_001656,Bad boys! They are destroying the forest. Mother nature does not deserve that kind of treatment!,壞男孩！他們正在破壞森林。大自然母親不應該受到這種待遇！
-NPC_001657,"Oh, Darkon is already a desolated place. Darkon will become a desolated desert if they continue to do so.",唉，得肯已經夠荒涼了。如果他們再繼續這樣做，得肯將成為一片荒廢之地。
+NPC_001657,"Oh, Darkon is already a desolated place. Darkon will become a desolated desert if they continue to do so.",唉，得肯已經夠荒涼了。如果他們再繼續這樣做，得肯將會變成荒蕪的沙漠。
 NPC_001659,"I'm Elaine, I'm the leader of the Darkon Clear Blue!",我是耶拉伊，我是得肯清藍的首領！
-NPC_001660,"A healthy Mother nature is the most important for us all. But alas, it seems no one understands.",對我們所有人來說，健康的大地之母是最重要的。但是，唉，似乎沒有人明白。
+NPC_001660,"A healthy Mother nature is the most important for us all. But alas, it seems no one understands.",對我們所有人來說，健康的大自然母親是最重要的。但是，唉，似乎沒有人明白。
 NPC_001661,Nobody can follow me up here. They know what beauty is! Hahahah!,沒有人可以追到我這裡。他們肯定知道什麼是美！哈哈哈！
 NPC_001662,I'm exploring the Dekane Dungeon to do important research. Geez you really are annoying!,我正在探索迪坎礦坑，進行重要的研究。哎呀，你真的很煩人！
 NPC_001664,"I'm Ainher, revival of Psykeeper hero~Hoho~ I know I'm perfect!!",我是愛內爾，念力師英雄的復活～呵呵～我知道我很完美！！
@@ -946,7 +946,7 @@ NPC_001675,"Go back to where you from, you human!!",快回到原來的地方，�
 NPC_100000,Hello my name is Yao-Rin.,大家好，我叫姚琳。
 NPC_100001,Oh! you are not the group of prophetic elected officials we have been waiting for. Leave. ,喔！你們不是我們一直在等待的預言中人。離開吧。
 NPC_100002,I am the fortune teller of the MewMew people.,我是喵喵人的算命師。
-NPC_100003,Good luck adventurer!,祝你好運　冒險家！
+NPC_100003,Good luck adventurer!,祝你好運，冒險者！
 NPC_100004,Hello my name is Zaoma.,大家好，我叫奏瑪。
 NPC_100005,Oh really! you're not who I thought you were.,喔，真的嗎！你不是我以為的那個人。
 NPC_100006,I'm an old man.,我是個老人。
@@ -963,25 +963,25 @@ NPC_100016,Ah! Life in a tent is harder than you think.,啊！帳篷裡的生活
 NPC_100017,I am Nemra.,我是涅姆菈。
 NPC_100018,Goodbye. See you next time.,再見，下次見。
 NPC_100019,You're coming with me to my tent?,你要和我一起去我的帳篷嗎？
-NPC_100020,"I am the only makeup artist of Madrigal! I am also one of the guides in Flarine City. If you need any help or information, just ask me!",我是瑪德利賈唯一經營的化妝師，我也是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，儘管問我！
+NPC_100020,"I am the only makeup artist of Madrigal! I am also one of the guides in Flarine City. If you need any help or information, just ask me!",我是瑪德利賈唯一的化妝師！我也是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，儘管問我！
 NPC_100021,Who wants some makeup? I am a pro!,誰想要化妝？我超強！
 NPC_100022,"You seem to me very tired, look at that messy hair! How about a little cut?",你看起來很累，頭髮也亂糟糟的！要不要稍微剪一下？
-NPC_100023,I am the only hairdresser of Madrigal! I am open all the day.,我是瑪德利賈唯一的理髮師！我整天都開著。全年無休。
+NPC_100023,I am the only hairdresser of Madrigal! I am open all the day.,我是瑪德利賈唯一的理髮師！我整天都營業。
 NPC_100024,Come back anytime you want!,你隨時都可以過來！
 NPC_100025,"Durandil swords are really great, too bad you can't mine with them...",杜蘭迪爾劍真的很棒，可惜你不能用它們來挖掘……
 NPC_100026,"I am Dekane, the creator of this mine.",我是迪坎，是這個礦坑的創造者。
 NPC_100027,I like brave people like you! Here is the key that seals the door to the secret room. Good luck!,我喜歡像你這樣勇敢的人！這是封印密室大門的鑰匙。祝你好運！
-NPC_100028,It's true that defeating a dragon is not an easy task for an adventurer. Come and try your luck again when you have completed the quest #bThe bottom of the mine#nb.,確實，對冒險者來說，擊敗龍並非易事。完成任務 #b礦井底部#nb 後，再來試試你的運氣吧。
+NPC_100028,It's true that defeating a dragon is not an easy task for an adventurer. Come and try your luck again when you have completed the quest #bThe bottom of the mine#nb.,確實，對冒險者來說，擊敗龍並非易事。完成任務 #b礦坑底部#nb 後，再來試試你的運氣吧。
 NPC_100029,See you bye bye!,再見，掰掰！
 NPC_100030,"Hello, what are you doing here?\n1.[Fight Meteonyker][IDS_NPC_Meteo]. \n2.[Who are you?][IDS_NPC_Dekane].",你好，你在這裡做什麼？\n1.[挑戰地炎飛龍][IDS_NPC_Meteo]\n2.[你是誰？][IDS_NPC_Dekane]
-NPC_100031,"I am Dekane, the creator of this mine. Now that you've proven yourself, I'll be able to tell you the real problem at the bottom of the mine.",我是迪坎，這個礦坑的創造者。既然你已經證明了自己，我就可以告訴你礦井底部的真正問題。
-NPC_100032,"In a secret room sleep dragons from ancient times created by Shade ages ago. To defeat them, you'll need a well armed team. Ah, but there's one detail I forgot to mention, you need 1,000,000 Penya, you've already collected 50 Blood Trillipys and killed 50 Mutant Keakoon Workers to open the gate. Are you and your team ready to accept this challenge?\n[Yes][IDS_NPC_Yes] / [No][IDS_NPC_No]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc","這個秘密房間裡，沉睡了很久以前由闇影創造的遠古時代的龍。想要打敗他們，你就需要一支裝備精良的隊伍。啊，但是有一個細節我忘了說，你需要 1,000,000 個金幣，而你已經收集了 50 個噬血蜈蚣的背甲，也擊殺了 50 隻模範奇昆勞動者，可以打開大門了。你和你的團隊準備好接受這個挑戰了嗎？\n[是][IDS_NPC_Yes] / [否][IDS_NPC_No]\n\n#cffff0000所有參與的公會成員必須靠近你才能夠進入。#nc"
+NPC_100031,"I am Dekane, the creator of this mine. Now that you've proven yourself, I'll be able to tell you the real problem at the bottom of the mine.",我是迪坎，這個礦坑的創造者。既然你已經證明了自己，我就可以告訴你礦坑底部真正的問題。
+NPC_100032,"In a secret room sleep dragons from ancient times created by Shade ages ago. To defeat them, you'll need a well armed team. Ah, but there's one detail I forgot to mention, you need 1,000,000 Penya, you've already collected 50 Blood Trillipys and killed 50 Mutant Keakoon Workers to open the gate. Are you and your team ready to accept this challenge?\n[Yes][IDS_NPC_Yes] / [No][IDS_NPC_No]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc","秘密房間裡沉睡著遠古時代的龍，牠們是闇影在很久以前創造的。想要打敗牠們，你就需要一支裝備精良的隊伍。啊，但是有一個細節我忘了說，你需要 1,000,000 個金幣，而你已經收集了 50 個噬血蜈蚣的背甲，也擊殺了 50 隻模範奇昆勞動者，可以打開大門了。你和你的團隊準備好接受這個挑戰了嗎？\n[是][IDS_NPC_Yes] / [否][IDS_NPC_No]\n\n#cffff0000所有參與的公會成員必須靠近你才能夠進入。#nc"
 NPC_100033,Would you like to take up the challenge again?\n[Yes][IDS_NPC_Yes] / [No][IDS_NPC_No]\n\n#cffff0000All the guild members participating must be close to you to enter.#nc,你想再次接受挑戰嗎？\n[是][IDS_NPC_Yes] / [否][IDS_NPC_No]\n\n#cffff0000所有參與的公會成員必須靠近你才能夠進入。#nc
 NPC_100034,Sorry but you are not rich enough.,抱歉，你還不夠有錢。
-NPC_100035,"It's alright, young successor. Only the bravest of souls can hope to stand against the strong Meteonyker. We'll keep him imprisoned here until the right person is ready to face him.",沒關係，年輕接班人。只有最勇敢的靈魂才有希望對抗強大的地炎飛龍。我們會把他囚禁在這裡，直到合適的人準備好面對他。
+NPC_100035,"It's alright, young successor. Only the bravest of souls can hope to stand against the strong Meteonyker. We'll keep him imprisoned here until the right person is ready to face him.",沒關係，年輕的繼承者。只有最勇敢的靈魂才有希望對抗強大的地炎飛龍。我們會把牠囚禁在這裡，直到合適的人準備好面對牠。
 NPC_100036,There are other brave souls locked in fierce combat with Meteonyker at the moment. Their deaths will be swift. You must wait.,目前有其他勇敢的靈魂正和地炎飛龍激戰。他們很快就會倒下，請稍候。
-NPC_100037,"You defeated Meteonyker? Excellent work, successor!",你打敗了地炎飛龍？幹得好，接班人！
-NPC_100038,"Welcome! Don't forget to complete quests, they give many #bexperience and rewards#nb! Hope you will enjoy the game!",歡迎！不要忘記完成任務，他們會提供很多#b經驗值和獎勵#nb！希望你會喜歡這個遊戲！
+NPC_100037,"You defeated Meteonyker? Excellent work, successor!",你打敗了地炎飛龍？幹得好，繼承者！
+NPC_100038,"Welcome! Don't forget to complete quests, they give many #bexperience and rewards#nb! Hope you will enjoy the game!",歡迎！別忘了完成任務，它們會提供很多#b經驗值和獎勵#nb！希望你會喜歡這個遊戲！
 NPC_100039,Who goes there?,是誰在那裡？
 NPC_100040,I am Gigaka! Protector of these lands.,我是機嘎卡，這些土地的保護者。
 NPC_100041,Watch yourself.,你自己小心。
@@ -996,7 +996,7 @@ NPC_100049,Volkane is an ancient and once forgotten cavern in the depths of Magm
 NPC_100050,A traveler? In this place? Oh my.,旅行者？在這個地方？天啊。
 NPC_100051,Hm.,嗯。
 NPC_100052,This is no place for travelers. You must leave if you value your life.,這裡不適合旅行者，你必須離開，如果你珍惜生命的話。
-NPC_100053,The name's Buur! I love crystals more than anything. I can't get enough crystals. There is no such thing as too many crystals.,名字叫布爾！我愛水晶勝過一切，我無法獲得足夠的水晶，水晶永遠都不嫌多。
+NPC_100053,The name's Buur! I love crystals more than anything. I can't get enough crystals. There is no such thing as too many crystals.,我叫布爾！我愛水晶勝過一切，再多都不夠。水晶永遠不嫌多。
 NPC_100054,I love crystals but they are so hard to come by. You can only get crystals by defeating a masquerpet here.,我喜歡水晶，但水晶很難取得。只有擊敗這裡的魔物才能獲得。
 NPC_100055,You like crystals right? No way! Me too! I honestly can't believe it. We both like crystals!,你喜歡水晶對嗎？不會吧！我也是！老實說，我不敢相信。我們都喜歡水晶！
 NPC_100056,,
@@ -1004,16 +1004,16 @@ NPC_100057,,
 NPC_100058,,
 NPC_100059,,
 NPC_100060,,
-NPC_100061,You are ready to challenge the Red Meteonyker. Are you sure you would like to enter?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the party members participating must be close to you to enter.#nc,你已準備好挑戰炙焰飛龍。你確定要進入嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000 所有參與的成員必須靠近你才能進入。#nc
+NPC_100061,You are ready to challenge the Red Meteonyker. Are you sure you would like to enter?\n[Yes][IDS_NPC_Yes_Enter] / [No][IDS_NPC_No_Enter]\n\n#cffff0000All the party members participating must be close to you to enter.#nc,你已準備好挑戰炙焰飛龍。你確定要進入嗎？\n[是][IDS_NPC_Yes_Enter] / [否][IDS_NPC_No_Enter]\n\n#cffff0000所有參與的劇團成員必須靠近你才能進入。#nc
 NPC_100062,You must go and speak with Kumah to forge the Volkane Key.,你必須去找庫瑪談談，才能鍛造熔岩祕境鑰匙。
 NPC_100063,"Hello I am Azria Pang, the oldest of the Pang brothers. We manage the Lodelights.",大家好，我是阿茲里亞胖胖，胖胖兄弟中年紀最大的，我們管理生命光柱。
-NPC_100064,#b#cff8a004fThe #cfff60000Level 80 Guild Siege Application Center #cff8a004fis open!#nc#nb,#b#cff8a004f#cfff6000080 級公會戰申請中心#cff8a004f開放中！#nc#nb
+NPC_100064,#b#cff8a004fThe #cfff60000Level 80 Guild Siege Application Center #cff8a004fis open!#nc#nb,#b#cff8a004f#cfff60000Lv.80 公會戰申請中心#cff8a004f開放中！#nc#nb
 NPC_100065,Good Luck!,祝你好運！
-NPC_100066,#b#cff8a004fEnjoy the #cfff60000Level 60 Guild Siege #cff8a004fbefore your second class!#nc#nb,#b#cff8a004f在第二次轉職前好好享受#cfff60000 60 等級公會戰#cff8a004f！#nc#nb
+NPC_100066,#b#cff8a004fEnjoy the #cfff60000Level 60 Guild Siege #cff8a004fbefore your second class!#nc#nb,#b#cff8a004f在第二次轉職前好好享受#cfff60000Lv.60 公會戰#cff8a004f！#nc#nb
 NPC_100067,"With global warming, I’m gonna end up living in a freezer..",隨著全球暖化，我最終會住在冰箱裡。
-NPC_100068,See you soon! At least if I still exist when you come back...,再見！至少如果你回來的時候我還存在的話……
+NPC_100068,See you soon! At least if I still exist when you come back...,很快再見！前提是你回來的時候我還存在……
 NPC_100069,It is way too early for you... Come back when you reach the appropriate level!,對你來說太早了……等你達到合適的等級再回來吧！
-NPC_100070,Creatures are appearing from the Leren Chasm. We must stop them!,怪物正從勒倫峽谷出現，我們必須阻止他們！
+NPC_100070,Creatures are appearing from the Leren Chasm. We must stop them!,怪物正從勒倫峽谷出現，我們必須阻止牠們！
 NPC_100071,Great strength will be required to survive within the Leren Chasm.,要想在勒倫峽谷中生存，需要強大的力量。
 NPC_100072,This place is far too dangerous.. leave now or you may get hurt.,這個地方太危險了……現在就離開，否則你可能會受傷。
 NPC_100073,"I am a Flarine guard, assigned my post here to protect passersby from entering the Leren Chasm.",我是布拉里斯守衛，被指派到這裡保護路人不進入勒倫峽谷。
@@ -1021,27 +1021,27 @@ NPC_100074,Farewell.. may you be safe from the dangers of Leren Chasm!,再見…
 NPC_100075,Will this storm ever end?..,這場風暴會有停歇的一天嗎？……
 NPC_100076,You must have an iron will to survive the Rhisis Catacombs.,你必須有鋼鐵般的意志才能在黎席斯墓窟中倖存下來。
 NPC_100077,"These grounds are electrified.. return from where you can, less you be shocked.",這一帶都帶電……快回頭吧，免得觸電。
-NPC_100078,"I hail from the noble ranks of Saint City's guardians, entrusted with the duty of safeguarding the Rhisis Catacombs from curious adventurers.",我是來自聖音特城的守衛，被派來守護黎席斯墓窟，防止魯莽的冒險者闖入。
+NPC_100078,"I hail from the noble ranks of Saint City's guardians, entrusted with the duty of safeguarding the Rhisis Catacombs from curious adventurers.",我來自聖音特城高貴的守衛隊，奉命看守黎席斯墓窟，不讓好奇的冒險者闖入。
 NPC_100079,Goodbye for now.. be safe from the storms!,先再見了……小心暴風雨！
 NPC_100080,How long as this palace been hidden within the Cave of Envy?,這座宮殿究竟在嫉妒洞窟中隱藏了多久？
-NPC_100081,Beware the masquerpets touched by waters of the Envy Depths.,當心被嫉妒深淵的水域觸及的魔物。
+NPC_100081,Beware the masquerpets touched by waters of the Envy Depths.,當心被嫉妒深淵之水沾染過的魔物。
 NPC_100082,Turn around while you still have some life left in you.. these waters are cursed.,趁你還有一口氣，快回頭吧……這片水域受到了詛咒。
 NPC_100083,I am a guard hired by the Mayor of Darken City to ensure the safety of adventurers who wander too close to the Envy Depths.,我是得肯市長雇來的一名守衛，負責確保那些在嫉妒深淵附近徘徊的冒險者的安全。
-NPC_100084,Tell those who are weak to avoid the Envy Depths at all costs!,告訴那些弱者不惜一切代價避免嫉妒深淵！
+NPC_100084,Tell those who are weak to avoid the Envy Depths at all costs!,告訴那些弱者，無論如何都要遠離嫉妒深淵！
 NPC_100085,The heart of the Guardiane Sanctuary has been torn asunder!,守護者聖域的心臟被撕裂了！
 NPC_100086,Death and decay are all that remain within the Guardiane Sanctuary..,守護者聖域只剩下死亡和腐爛。
 NPC_100087,Escape this place before you are turned into the living dead like those poor souls.,在你像那些可憐的靈魂一樣變成活死人之前逃離這個地方。
 NPC_100088,I was sent here to guard the entrance of the Guardiane Sanctuary.. hopefully the Purple Magician does not come back.,我被派到這裡看守守護者聖域的入口……希望紫色魔法使不要回來。
-NPC_100089,May the heart of Guardiane be one day restored!,願守護者聖域的心有一天得到恢復！
+NPC_100089,May the heart of Guardiane be one day restored!,願守護者聖域的心臟有一天能恢復原狀！
 NPC_100090,Something strange is in the mountain air of Storm Peak..,風暴峰山間的空氣有些奇怪。
 NPC_100091,Within the Storm Peak mountain a great evil is said to lurk.,據說在風暴峰山中潛伏著一個巨大的惡魔。
 NPC_100092,Go back home before you get frostbite!,在凍傷之前快回家吧！
 NPC_100093,"I've watched over the Storm Peak mountain trails for many years, ensuring the safety of all who venture forth.",多年來我一直守望著風暴峰的山道，確保所有踏上旅途的人都能平安通行。
 NPC_100094,"One day you will see, that the Frostiae peak ahead holds a dark secret.",總有一天你會看到，前方的霜峰隱藏著一個黑暗的秘密。
-NPC_100095,Azria Mine,阿茲里亞礦
-NPC_100096,"I shouldn't say anything, but there are other mines abandoned around Madrigal that contain power even stronger than that within Dekane. One of those mines is hidden in the mountains of Azria.",我不應該說什麼，但在瑪德利賈周圍還有其他被遺棄的礦井，裡面包含的力量甚至比迪坎更強大。其中一個礦井就隱藏在阿茲里亞的山區。
+NPC_100095,Azria Mine,阿茲里亞礦坑
+NPC_100096,"I shouldn't say anything, but there are other mines abandoned around Madrigal that contain power even stronger than that within Dekane. One of those mines is hidden in the mountains of Azria.",我不應該說什麼，但在瑪德利賈周圍還有其他被遺棄的礦坑，裡面包含的力量甚至比迪坎更強大。其中一個礦坑就隱藏在阿茲里亞的山區。
 NPC_100097,"My name is Rankashu, and my ancestors have lived in the mountains of Darkon long before you creatures ever showed up. And no.. I am not one of those stuck up High-Dwarpets.",我的名字是小草兒，在你們這些生物出現之前很久，我的祖先就住在得肯山區。不……我可不是那些自命不凡的高階杜爾沛。
-NPC_100098,My people are all gone.. I am alone here.,我的人都走了……我一個人在這裡。
+NPC_100098,My people are all gone.. I am alone here.,我的族人都不在了……只剩我一個人在這裡。
 NPC_100099,I have lived here for what feels like an eternity collecting materials that may one day save Madrigal.,我在這裡住了彷彿永恆之久，一直收集或許有一天能拯救瑪德利賈的材料。
 NPC_100100,No one should be here.. leave before you are killed.,沒有人應該在這裡……在你被殺之前離開。
 NPC_100101,"My name is Rankashin.. I have lived here for many years now. Long ago I helped build a powerful weapon, but in the end it was turned against us..",我的名字是森林守衛者……我在這裡住了很多年了。很久以前，我幫助打造了一件強大的武器，但最後反而被用來對付我們。
@@ -1096,7 +1096,7 @@ NPC_100148,"Welcome to our charming Coral Island village! I've dedicated myself 
 NPC_100149,"Oh, what a delight to have new and hungry souls to satiate! There's no greater joy for a chef like me than the smiles and satisfaction of full bellies.",啊，能有新的飢腸轆轆旅人上門，真是太令人開心了！對像我這樣的廚師而言，沒有什麼比看見大家吃得滿足、露出笑容更快樂的事了。
 NPC_100150,"If you ever find yourself yearning for the extraordinary flavors that Coral Island has to offer, look no further. Come to me, and I'll whip up a tantalizing feast that'll leave your taste buds dancing! Rare food ingredients, you say? Consider it a delicious deal!",若你渴望品嚐珊瑚島獨有的非凡滋味，那你來對地方了。來找我吧，我會替你準備一桌令人垂涎的盛宴，讓你的味蕾歡欣起舞！你說稀有料理食材？這可真是一筆美味的交易！
 NPC_100151,"I'm Pau Pau, the culinary maestro of Coral Island. I've harnessed my love for cooking to nourish and cherish my friends here. May your time on this island be a banquet of delights, and may your travels be seasoned with happiness!",我是包包，珊瑚島的烹飪大師。我利用對烹飪的熱愛來滋養和珍惜這裡的朋友。願你在這座島上的時光是一場歡樂的盛宴，願你的旅行充滿幸福！
-NPC_100152,"Keep those eyes wide open as you explore the island; you'll stumble upon a treasure trove of marvelous cooking ingredients. They're scattered like edible gems all around Coral Island, waiting for the discerning palates of adventurous souls like yours!",探索這座島時可要睜大眼睛；你會發現一整座寶庫般的夢幻料理食材。牠們就像可食用的寶石般散落在珊瑚島各處，正等待像你這樣有眼光的冒險者前來發掘！
+NPC_100152,"Keep those eyes wide open as you explore the island; you'll stumble upon a treasure trove of marvelous cooking ingredients. They're scattered like edible gems all around Coral Island, waiting for the discerning palates of adventurous souls like yours!",探索這座島時可要睜大眼睛；你會發現數不盡的夢幻料理食材。它們就像可食用的寶石般散落在珊瑚島各處，正等待像你這樣有眼光的冒險者前來發掘！
 NPC_100153,"It's a real treat to have you grace our cozy little village. Our mail system hasn't been very active the past few years, but I have a hunch that things are about to change now that the island's mysterious mist has lifted!",真高興你願意來到我們這座溫馨的小村莊。過去幾年我們的郵務系統幾乎沒什麼動靜，但我有種預感——隨著島上的神秘迷霧散去，一切就要改變了！
 NPC_100154,"You, my friend, are as sharp as a tack! It's no wonder the folks in this village put their faith in you. Your trustworthiness shines like a beacon.",你這位朋友可真機靈！難怪村裡的人都這麼信任你。你的可靠就像燈塔一樣閃耀。
 NPC_100155,"Coral Island is a haven, but peril lurks in the shadows. That's why we welcome outsiders like you with open arms. A helping hand from adventurers like you is always a ray of sunshine.",珊瑚島是一處避風港，但危險仍潛伏在陰影之中。正因如此，我們才張開雙臂歡迎像你這樣的外來者。來自你這類冒險者的援手，總像陽光一樣珍貴。
@@ -1128,7 +1128,7 @@ NPC_100180,"Have you heard of the rumor? The rumor that a blacksmith made a coup
 NPC_100181,Do you want to exit the dungeon?,你想離開副本嗎？
 NPC_100182,"Did you know that the more you polish seashells in the sea, the more beautiful they become? I once saw seashells that were very highly polished. It was so beautiful.\nI know where I can get the materials I need to polish clams. Can you get the material there and polish the shells? It's dangerous, but it might be a great vacation for you",你知道嗎？海裡的貝殼越是細心打磨，就會變得越漂亮。我曾經看過被拋磨得非常精緻的貝殼，真的美極了。\n我知道能取得拋磨蛤蜊材料的地方。你願意幫我去拿那些材料，來打磨這些貝殼嗎？雖然有點危險，但說不定也會成為你一場很棒的度假旅程
 NPC_100183,"It's the 20th anniversary of Flyff! How are you celebrating this lovely occasion? I'm going to be reminiscing, reading up on all kinds of history...",飛飛已經 20 週年了！你準備怎麼慶祝這個美好的時刻呢？我打算好好回味，讀遍各式各樣的歷史故事……
-NPC_100184,"In order for me to give you a quest, all partners of your couple must be online!",若要讓我給你任務，你的情侶對象必須全部線上才行！
+NPC_100184,"In order for me to give you a quest, all partners of your couple must be online!",若要讓我給你任務，你們情侶雙方都必須在線上！
 NPC_100185,"I am Cupid, the messenger of love sent from the heavens. I've been dispatched to fill Madrigal with love. If you have someone you love, don't hesitate, confess your feelings using a ring!",我是丘比特，來自天界的愛之使者。我被派來讓瑪德利賈充滿愛意。如果你心中有愛的人，別再猶豫了，拿起戒指向對方表白吧！
 NPC_100186,"Hello there. Enjoying your life in Madrigal? If you wish to expand your horizons, come see me.",你好啊。在瑪德利賈的生活還愉快嗎？若你想拓展自己的視野，就來找我吧。
 NPC_100187,"Speaking of me, I'm a master of thousand crafts. Herbs, trees, ores, fish, anything you don't know about this world, ask me. I'll tell you all about it.",至於我嘛，我可是通曉千藝的大師。藥草、樹木、礦石、魚類——凡是你對這個世界不明白的事，都可以來問我。我會把一切都告訴你。
@@ -1144,11 +1144,11 @@ NPC_100196,"Sailing the high seas is more than just a test of strengt it’s an 
 NPC_100197,"Uncover the secrets within the Revolutionary Journal, and great rewards await you",揭開革命日誌中的秘密，豐厚獎勵正等著你
 NPC_150001,"I mean… what could really happen in a place this quiet? A short break won’t hurt, right?",我是說……在這麼安靜的地方，能出什麼事呢？稍微休息一下也無妨吧？
 NPC_150002,"My name’s Doran. I’m an airport guard… though it’s honestly duller than I expected. You’re from across the sea, right? Seen anything interesting?",我叫多蘭，是機場守衛……不過老實說，這份工作比我想像中還無聊。你是從海那一頭來的吧？有看到什麼有趣的事嗎？
-NPC_150003,"I don’t recognize any of you. Who are you? You’re not one of those wolves, are you?",我不認得你們。你們是誰？該不會是那些狼的同夥吧？
+NPC_150003,"I don’t recognize any of you. Who are you? You’re not one of those wolves, are you?",我不認得你們。你們是誰？你們該不會是那些狼吧？
 NPC_150004,"I'm Chiron, a soldier stationed here. We can forgive an old man for failing a mission, but not for neglecting his watch.",我是凱隆，駐守在這裡的士兵。老人任務失敗還能被原諒，但若是怠忽職守，那就不行。
 NPC_150005,"Hey, look at those clouds. Doesn’t that one look like a cat’s face?",嘿，看那片雲。那朵看起來是不是很像一張貓臉？
 NPC_150006,"Hey there, I’m Bran! Sometimes listening is more important than guarding… don’t you think?",嘿，我是布蘭！有時候傾聽比守衛更重要……你不覺得嗎？
-NPC_150007,"This airport feels safe, doesn’t it? But have you ever seen fire fall from the sky where you thought you were safe?",這座機場感覺很安全，對吧？但你可曾見過火焰從你以為安全的天空墜落？
+NPC_150007,"This airport feels safe, doesn’t it? But have you ever seen fire fall from the sky where you thought you were safe?",這座機場感覺很安全，對吧？但你可曾在自以為安全的地方，見過火焰從天而降？
 NPC_150008,"I'm Karr. If you drop your guard during wartime, that moment might be your last.",我是卡爾。戰時只要稍微鬆懈，那一瞬間就可能成為你的最後一刻。
 NPC_150009,…Do you need something?,……你有事嗎？
 NPC_150010,My name’s Zerke. Keep your questions short. I’ll help if I can.,我叫澤克。問題儘量簡短點，能幫的話我會幫。
@@ -1176,21 +1176,21 @@ NPC_150031,"It’s wonderful seeing everyone living in peace, isn’t it?",看�
 NPC_150032,I’m Raon! No one loves this village more than me.,我是羅恩！沒有人比我更愛這個村莊。
 NPC_150033,You can’t pass.,你不能通過。
 NPC_150034,"Stay calm. If the soldiers panic, who will the villagers rely on?",冷靜點。要是連士兵都慌了，村民還能依靠誰？
-NPC_150035,"I am Dreon, Captain Baron’s loyal left hand. Everything I do is for this village.",我是德瑞恩，巴倫隊長最忠誠的左膀右臂。我所做的一切，都是為了這個村莊。
+NPC_150035,"I am Dreon, Captain Baron’s loyal left hand. Everything I do is for this village.",我是德瑞恩，巴倫隊長忠誠的左手。我所做的一切，都是為了這個村莊。
 NPC_150036,The guy next to me? He’s connected. Says he’s friends with someone named Waldo.\nDo you know who that is?,我旁邊那傢伙？他人脈很廣。說自己認識一個叫沃爾多的人。\n你知道那是誰嗎？
 NPC_150037,"You’ve made it this far… but from here on, things might get dangerous.",你能走到這裡，已經很不容易了……但從這裡開始，事情可能會變得危險。
-NPC_150038,"I’m Merk, head of scouting. Seen any Lycan activity?",我是默克，偵察隊的頭。你最近有看到狼人的動靜嗎？
+NPC_150038,"I’m Merk, head of scouting. Seen any Lycan activity?",我是默克，偵察隊的隊長。你最近有看到狼人的動靜嗎？
 NPC_150039,Quiet. Scouting only works if we stay hidden.,安靜。偵察只有在我們保持隱蔽時才有意義。
 NPC_150040,"Protecting the village is an honor, but never easy—especially when those beasts outside keep baring their fangs.",守護村莊是種榮耀，但從來都不容易——尤其外頭那些野獸天天張牙舞爪的時候。
 NPC_150041,"I am Baron, captain of Eillun’s guards. As the shield and sword of this place, I won’t allow any threat near our people. Under my command, no one slacks off.",我是巴倫，艾爾倫衛隊的隊長。作為這裡的盾與劍，我絕不容許任何威脅接近我們的人民。在我的指揮下，沒有人可以懈怠。
 NPC_150042,The Lycans are growing bolder. Keep your weapon ready.,狼人越來越大膽了。把你的武器準備好。
 NPC_150043,This village has a long history… a very long one. But you don’t need to know everything. Sometimes knowledge becomes a burden.,這個村莊有很長很長的歷史……但你不需要知道全部。有時候，知識本身就是一種負擔。
-NPC_150044,"I am Gaurang, the Jarl. I’ve protected this village for decades. My bones ache with age, yet the afterlife still refuses to take me. Strange, isn’t it?",我是高朗，也就是這裡的族長雅爾。我守護這個村莊已經數十年。年歲讓我渾身骨頭都在作痛，但死後世界似乎還不打算收走我。很奇怪，對吧？
+NPC_150044,"I am Gaurang, the Jarl. I’ve protected this village for decades. My bones ache with age, yet the afterlife still refuses to take me. Strange, isn’t it?",我是高朗，也就是這裡的族長。我守護這個村莊已經數十年。年歲讓我渾身骨頭都在作痛，但死後世界似乎還不打算收走我。很奇怪，對吧？
 NPC_150045,Welcome to Eillun Village. I hope you enjoy your stay.,歡迎來到艾爾倫村。希望你在這裡過得愉快。
 NPC_150046,A new visitor… Let’s hope that’s a good sign.,新的訪客……希望這是個好兆頭。
 NPC_150047,"I am Ayr, one of the elders. I’ve helped uphold this village for a long time. It’s been harder lately, though. Maybe you’ll bring change.",我是艾爾，長老之一。多年來我一直協助維繫這個村莊。只是最近一切變得越來越艱難了。或許你會帶來改變。
-NPC_150048,sigh The jarl threw his work at me again today…\nI’m too old for this. Can’t even retire quietly.,唉，雅爾族長今天又把工作丟給我了……\n我這把年紀可吃不消，連想安靜退休都不行。
-NPC_150049,Do you always trust what you see? Think it through.,你總是只相信眼前看到的東西嗎？多想一想吧。
+NPC_150048,sigh The jarl threw his work at me again today…\nI’m too old for this. Can’t even retire quietly.,唉，族長今天又把工作丟給我了……\n我這把年紀可吃不消，連想安靜退休都不行。
+NPC_150049,Do you always trust what you see? Think it through.,你總是相信自己看到的東西嗎？多想一想吧。
 NPC_150050,"I’m Elder Traitus, in charge of supplies. Now then… how am I supposed to find enough for today?",我是負責補給的長老特萊圖斯。現在嘛……我今天到底該上哪裡弄到足夠的物資？
 NPC_150051,We’re not like the Khajiit… not like them at all.,我們和卡吉特人不一樣……一點也不一樣。
 NPC_150052,"Sometimes protecting the village requires sacrifice. It’s harsh, but true.",有時候，要守住村莊就得付出犧牲。很殘酷，但這就是事實。
@@ -1247,7 +1247,7 @@ NPC_150102,Let me show you… a world of dreams and imagination.,讓我帶你看
 NPC_150103,The stars hold the stories of our ancestors. Their wisdom still guides us.,星辰承載著祖先們的故事。他們的智慧至今仍在指引我們。
 NPC_150104,"I’m Ivelyn. I study the constellations. If I learn enough, I might even predict when those dogs will attack.",我是伊芙琳。我研究星座。若我學得夠多，說不定甚至能預測那些狗何時會發動攻擊。
 NPC_150105,May the ancestors watch over you.,願祖先守護著你。
-NPC_150106,A scent can hold a memory. One drop of my perfume might bring back something long forgotten.,氣味可以承載記憶。也許只要我的香水一滴，就能喚回某段被遺忘許久的往事。
+NPC_150106,A scent can hold a memory. One drop of my perfume might bring back something long forgotten.,氣味可以承載記憶。也許只要一滴我的香水，就能喚回某段被遺忘許久的往事。
 NPC_150107,"I’m Selin, a maker of perfumes. I wonder which scent suits you best.",我是塞琳，一名調香師。我很好奇，哪一種香氣最適合你。
 NPC_150108,The same fragrance smells different on everyone. That’s the magic of it.,同樣的香氣，在每個人身上聞起來都不一樣。這就是它的魔法。
 NPC_150109,Hey! Don’t tell the adults you saw me here. Seriously—don’t.,喂！別跟大人說你在這裡看到我。真的，千萬別說。
@@ -1257,7 +1257,7 @@ NPC_150112,Every event carries a lesson. A good story makes it easier to hear.,�
 NPC_150113,I’m Livia. I collect and share our people’s stories. Want to share yours?,我是麗薇雅。我蒐集並傳述我們族人的故事。想不想也分享你的？
 NPC_150114,Old legends always hide clues—ways to survive today.,古老傳說裡總藏著線索——那些能讓我們在今日生存下去的方法。
 NPC_150115,"One day… I’ll earn their respect, no matter what it takes.",總有一天……不論付出什麼代價，我都會贏得他們的尊重。
-NPC_150116,"I’m Taila. It’s a secret, but I’m actually the jarl’s—…no, I shouldn’t say more.",我是泰拉。這是個祕密，但其實我是雅爾族長的——……不，我不該再說下去了。
+NPC_150116,"I’m Taila. It’s a secret, but I’m actually the jarl’s—…no, I shouldn’t say more.",我是泰拉。這是個祕密，但其實我是族長的——……不，我不該再說下去了。
 NPC_150117,"If I say it out loud, I feel like everything might fall apart. So it stays a secret.",只要一說出口，我就覺得一切都會崩塌。所以它只能繼續是個祕密。
 NPC_150118,What are you doing here? Most people don’t even know this place exists.,你怎麼會在這裡？大多數人甚至不知道這地方的存在。
 NPC_150119,You’re not ready to know the truth. But if you grow stronger… maybe that’ll change.,你還沒準備好知道真相。但如果你變得更強……也許那就會改變。
@@ -1291,7 +1291,7 @@ NPC_150143,There's something dangerous out there. I need someone to investigate.
 NPC_150144,Bored of guard duty yet? I've got something more interesting if you're interested.,守衛工作做膩了嗎？如果你有興趣，我這裡有件更有意思的事。
 NPC_150145,We've spotted suspicious activity. I need someone to check it out.,我們發現了可疑的動靜。我需要有人去查清楚。
 NPC_150146,A visitor like you might be able to help with something the locals can't.,像你這樣的外來訪客，也許能幫上本地人做不到的事。
-NPC_150147,I overheard something important. Want to help me follow up on it?,我偷聽到一些重要消息。想幫我追查下去嗎？
+NPC_150147,I overheard something important. Want to help me follow up on it?,我無意間聽到一些重要消息。想幫我追查下去嗎？
 NPC_150148,"I'm stuck here, but maybe you could help me with something back home?",我被困在這裡了，但也許你能幫我處理一件家鄉那邊的事？
 NPC_150149,Our supplies are running low. Could you help me gather what we need?,我們的補給快見底了。你能幫我收集所需物資嗎？
 NPC_150150,That shield you're carrying looks weak. I've got a job that might earn you a better one.,你拿的那面盾看起來太脆弱了。我這裡有個差事，也許能讓你換到更好的。
@@ -1303,12 +1303,12 @@ NPC_150155,I've been working on some new colors. Want to help me test them out?,
 NPC_150156,I've been hearing strange things in people's dreams lately. Can you help me investigate?,最近我一直聽見人們夢裡出現奇怪的東西。你能幫我調查嗎？
 NPC_150157,More wounded keep coming in. I could really use some help gathering medical supplies.,越來越多傷患被送進來了。我真的很需要有人幫我收集醫療物資。
 NPC_150158,"I love this village, but there's something I need help protecting.",我愛這個村莊，但有樣東西需要你的幫助來守護。
-NPC_150159,The trees have been whispering. They want me to find something. Will you help?,樹木一直在低語。牠們想要我去找到某樣東西。你願意幫忙嗎？
+NPC_150159,The trees have been whispering. They want me to find something. Will you help?,樹木一直在低語。它們想要我去找到某樣東西。你願意幫忙嗎？
 NPC_150160,"I've got some powerful magic tools, but I need help testing them safely.",我這裡有幾件強力的魔法工具，但需要有人幫我安全地測試它們。
 NPC_150161,You shouldn't be here. But since you are… maybe you can help me with something.,你本來不該出現在這裡。不過既然你來了……也許你能幫我一件事。
 NPC_150162,I've spotted some unusual Lycan movements. Want to help me scout the area?,我發現了一些異常的狼人動向。想幫我一起偵察這一帶嗎？
 NPC_150163,I've been fighting for so long. Maybe you can help me finish this once and for all.,我已經戰鬥太久了。也許你能幫我把這一切徹底做個了斷。
-NPC_150164,I've been having strange dreams about you. Want to help me understand what they mean?,我最近一直做和你有關的奇怪夢。願意幫我弄清楚那代表什麼嗎？
+NPC_150164,I've been having strange dreams about you. Want to help me understand what they mean?,我最近一直做和你有關的怪夢。願意幫我弄清楚那代表什麼嗎？
 NPC_150165,"I collect stories, and I think yours might be worth hearing. But first, help me with something?",我蒐集故事，而我覺得你的故事值得一聽。不過在那之前，能先幫我一件事嗎？
 NPC_150166,"Those dogs won't come near us, but something else might. Want to help me keep watch?",那些狗不敢靠近我們，但別的東西可不一定。願意幫我一起守望嗎？
 NPC_150167,"I'm on patrol, but I spotted something that needs investigating. Care to join me?",我正在巡邏，卻發現了一些值得調查的東西。想跟我一起去看看嗎？
@@ -1332,10 +1332,10 @@ NPC_150184,Hunting's been tough lately. I could use help tracking down some prey
 NPC_150185,Security is getting worse every day. I need someone to help me investigate a threat.,這裡的安全狀況一天比一天差。我需要有人幫我調查某個威脅。
 NPC_150186,Welcome to the #b#cffff0000Eillun Quest Office#nc#nb! Looking for work? I may have a job for you...,歡迎來到 #b#cffff0000艾爾倫任務委託中心#nc#nb！在找工作嗎？我這裡也許有份差事適合你……
 NPC_150187,Welcome to the Quest Office! The local citizens have issued the following quests. Please select the quest you wish to take from the list below.,歡迎來到任務委託中心！以下是當地居民提出的委託，請從清單中選擇想接受的任務。
-NPC_150188,"My apologies, there are no quests available for an adventurer of your talent and skill at this time. ",沒有多餘的任務可以提供給你了……下次再來吧。
+NPC_150188,"My apologies, there are no quests available for an adventurer of your talent and skill at this time. ",很抱歉，目前沒有適合你這種才能與本領的冒險者的任務。
 NPC_150189,"My name is Miorang and I am the manager of the Eillun Quest Office. When our citizens post a hunting order or another task, it is my job to find the right candidate for the job. Check back in from time to time to see if I have anything available!",我叫米奧朗，是艾爾倫任務委託中心的管理員。當居民張貼狩獵委託或其他工作時，我的職責就是替那份工作找出合適的人選。記得偶爾回來看看，也許我這裡會有新的委託！
 NPC_150190,Farewell!,祝你好運！
-NPC_150191,Welcome to the #b#cffff0000Office.#nc#nb of Eillun. How can I be of service?,歡迎來到艾爾倫的 #b#cffff0000辦公室#nc#nb。請問有什麼能為你效勞的？
+NPC_150191,Welcome to the #b#cffff0000Office.#nc#nb of Eillun. How can I be of service?,歡迎來到艾爾倫的 #b#cffff0000城鎮服務處#nc#nb。請問有什麼能為你效勞的？
 NPC_150192,"So what can you do for me, huh?",那麼，你能幫我做什麼？
 NPC_150193,Ugh... maybe next time.,呃……也許下次吧。
 NPC_150194,My name is Cheirang and I manage the Office of Eillun. How can I help you today?,我叫琪朗，負責管理艾爾倫的城鎮服務處。今天有什麼能幫你的？
@@ -1350,13 +1350,13 @@ NPC_150301,Are you busy? I've got something urgent I could use a hand with.,你�
 NPC_100198,Let luck do its thing.,就讓運氣決定吧。
 NPC_100199,I deal in pieces and fortune.\nCare to try your luck?,我做的是碎片與運氣的買賣。\n要試試你的手氣嗎？
 NPC_100200,Wanna test your luck?,想試試你的運氣嗎？
-NPC_150202,#b#cff8a004fThe #cfff60000Level 165 Guild Siege Application Center #cff8a004fis open! Enjoy it before your third class!#nc#nb,#b#cff8a004f#cfff60000165 級公會戰申請中心#cff8a004f開放中！在完成第三次轉職前盡情參加吧！#nc#nb
+NPC_150202,#b#cff8a004fThe #cfff60000Level 165 Guild Siege Application Center #cff8a004fis open! Enjoy it before your third class!#nc#nb,#b#cff8a004f#cfff60000Lv.165 公會戰申請中心#cff8a004f開放中！在完成第三次轉職前盡情參加吧！#nc#nb
 NPC_150203,Good Luck!,祝你好運！
 NPC_155001,The fields are still in trouble. Stay sharp—whatever's in there isn't done yet.,田地仍未脫離危機。保持警戒——裡面的東西還沒善罷甘休。
 NPC_155002,"O-oh! You're from the guard, r-right? I-I swear, it's not just bad farming! The mushrooms just… changed. S-something's not right, I'm telling you…",你、你是衛隊的人，對、對吧？我、我發誓，不只是耕作出了問題！那些蘑菇就這樣……變了。真、真的不對勁，我沒有騙你……
 NPC_155003,"So the guard finally noticed, huh. Took you long enough. If you want answers, you'd better be ready to hear them.",衛隊總算注意到了，是吧。你們也拖太久了。想知道答案，就先做好聽真話的準備。
 NPC_155004,"Fascinating, isn't it? The crops here aren't simply rotting—they're changing. Now that you're here, we should report this immediately.",很有意思，不是嗎？這裡的作物並非只是在腐爛——而是在變異。既然你來了，我們應該立刻回報此事。
-NPC_155010,"P-Please help! The plants here... they're moving, they're alive!",拜、拜託救救我！這裡的植物……會動，牠們是活的！
+NPC_155010,"P-Please help! The plants here... they're moving, they're alive!",拜、拜託救救我！這裡的植物……會動，它們是活的！
 NPC_155011,"I'm Sprout. I used to work on this farm... well, I guess it WAS a farm...",我叫斯普勞特。我以前在這座農場工作……呃，這裡以前的確是座農場……
 NPC_155012,Please save me... I just want to get out of here...,拜託救救我……我只想離開這裡……
 NPC_155013,"Tch, those damn Lycan... If I get out of here alive, they'll pay...!",嘖，那些該死的狼人……要是我能活著出去，絕對要牠們付出代價……！
