@@ -809,8 +809,8 @@ ACHIEVEMENT_USE_MILK_TITLE,Legendairy,乳香逸聞
 ACHIEVEMENT_USE_HOTDOG_NAME,Hot Dog,熱狗
 ACHIEVEMENT_USE_HOTDOG_DESC,"Eat 200,000 Hot Dogs.","吃下 200,000 個熱狗。"
 ACHIEVEMENT_USE_HOTDOG_TITLE,Top Dog,獨占鰲頭
-ACHIEVEMENT_USE_PIZZA_NAME,Pizza,可樂餅
-ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個可樂餅。"
+ACHIEVEMENT_USE_PIZZA_NAME,Pizza,披薩
+ACHIEVEMENT_USE_PIZZA_DESC,"Eat 200,000 Pizzas.","吃下 200,000 個披薩。"
 ACHIEVEMENT_USE_PIZZA_TITLE,Cheesy,濃酪入魂
 ACHIEVEMENT_USE_KIMBAP_NAME,Kimbap,壽司捲
 ACHIEVEMENT_USE_KIMBAP_DESC,"Eat 200,000 Kimbaps.","吃下 200,000 個壽司捲。"
@@ -873,7 +873,7 @@ ACHIEVEMENT_USE_FRUITPARFAIT_NAME,Fruit Parfait,水果聖代
 ACHIEVEMENT_USE_FRUITPARFAIT_DESC,"Eat 200,000 Fruit Parfaits.","吃下 200,000 個水果聖代。"
 ACHIEVEMENT_USE_FRUITPARFAIT_TITLE,Pure,澄澈無瑕
 ACHIEVEMENT_USE_FRUITSHERBET_NAME,Fruit Sherbet,水果雪酪
-ACHIEVEMENT_USE_FRUITSHERBET_DESC,"Eat 200,000 Fruit Sherbets.","吃下 200,000 個布丁。"
+ACHIEVEMENT_USE_FRUITSHERBET_DESC,"Eat 200,000 Fruit Sherbets.","吃下 200,000 個水果雪酪。"
 ACHIEVEMENT_USE_FRUITSHERBET_TITLE,Icy,冰心一片
 ACHIEVEMENT_USE_ICECREAMCAKE_NAME,Icecream Cake,冰淇淋蛋糕
 ACHIEVEMENT_USE_ICECREAMCAKE_DESC,"Eat 200,000 Icecream Cakes.","吃下 200,000 個冰淇淋蛋糕。"
@@ -1015,9 +1015,9 @@ ACHIEVEMENT_RAINBOWRACE_WINS_NAME,Rainbow Race Champion,彩虹競賽冠軍
 ACHIEVEMENT_RAINBOWRACE_WINS_DESC,Unique rewards based on the number of Rainbow Race wins!,根據彩虹競賽的獲勝次數獲得獨特的獎勵！
 ACHIEVEMENT_RAINBOWRACE_WINS_TITLE,Rainbow God,彩虹之神
 ACHIEVEMENT_MASTER110_TITLE,Master,登峰造極
-ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用 fCoin 賺取額外的出席獎勵。
+ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用額外遊玩時間券 (可使用 fCoins 購買)，即可在達到每個每日遊玩時間里程碑時解鎖額外獎勵。
 ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_NAME,Bonus Login Rewards,額外登入獎勵
-ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_DESC,"Use a Bonus Login Coupon (purchasable with fCoins) to unlock bonus rewards for each day you log in. After completion, you can use another coupon to start over.",使用登入優惠券 (可使用 fCoins 購買) 即可解鎖每日登入獎勵。獎勵完成後，你可以使用另一張優惠券重新開始。
+ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_DESC,"Use a Bonus Login Coupon (purchasable with fCoins) to unlock bonus rewards for each day you log in. After completion, you can use another coupon to start over.",使用額外登入券 (可使用 fCoins 購買)，即可在每天登入時解鎖額外獎勵。獎勵完成後，你可以使用另一張額外登入券重新開始。
 ACHIEVEMENT_FWC_2024_BEGINNER_NAME,2024 FWC Beginner,2024 年 FWC 初賽者
 ACHIEVEMENT_FWC_2024_COMBATANT_NAME,2024 FWC Combatant,2024 年 FWC 戰鬥者
 ACHIEVEMENT_FWC_2024_COMBATANT_DESC,Reach level 60 in the 2024 Flyff World Championship.,在 2024 年 Flyff 世界錦標賽中達到 60 級。
@@ -1061,13 +1061,13 @@ ACHIEVEMENT_COUPLE_MOTION_DESC,Use couple emotes.,使用情侶動作。
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_NAME,Great Success!,大獲成功！
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE01,Bonus Obtained,福至心靈
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE02,Bonus-full,滿載而歸
-ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,為生活技能取得巨大成功。
+ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,使用生活技能時達成大成功。
 ACHIEVEMENT_LIFE_MASTERY_POINTS_NAME,Earn mastery points.,爭取獲得精通點數。
 ACHIEVEMENT_LIFE_MASTERY_TITLE01,Lifestyle Beginner,初涉生活
 ACHIEVEMENT_LIFE_MASTERY_TITLE02,Lifestyle Newbie,生活小成
 ACHIEVEMENT_LIFE_MASTERY_TITLE03,Lifestyle Expert,生活名家
 ACHIEVEMENT_LIFE_MASTERY_TITLE04,Lifestyle Guru,生活宗師
-ACHIEVEMENT_LIFE_MASTERY_POINTS_DESC,Raise your Lifestyle mastery.,提升你的生活風格掌控力。
+ACHIEVEMENT_LIFE_MASTERY_POINTS_DESC,Raise your Lifestyle mastery.,提升你的生活技能熟練度。
 ACHIEVEMENT_HERB_GATHERING_POINTS_NAME,Master of Herb Gathering,採藥大師
 ACHIEVEMENT_HERB_GATHERING_TITLE01,Newbie Gatherer,採芳新手
 ACHIEVEMENT_HERB_GATHERING_TITLE02,Gatherer,採芳人
@@ -1268,16 +1268,16 @@ ACHIEVEMENT_FWC_2025_THEUNLUCKY_NAME,2025 FWC The Unlucky,2025 FWC 倒楣透頂
 ACHIEVEMENT_FWC_2025_THEUNLUCKY_DESC,Awarded to the player who spent many FWC Coins but earned the fewest Champion Coins within their own server.,頒發給在所在伺服器中花費許多 FWC 紀念幣卻獲得最少冠軍硬幣的玩家。
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_NAME,2025 FWC Partner Streamer,2025 FWC 合作實況主
 ACHIEVEMENT_FWC_2025_PARTNERSTREAMER_ESC,Awarded to partner streamers during the 2025 Flyff World Championship.,頒發給 2025 Flyff 世界錦標賽期間的合作實況主。
-ACHIEVEMENT_UPGRADE_1,Upgrade +1,強化 +1
-ACHIEVEMENT_UPGRADE_2,Upgrade +2,強化 +2
-ACHIEVEMENT_UPGRADE_3,Upgrade +3,強化 +3
-ACHIEVEMENT_UPGRADE_4,Upgrade +4,強化 +4
-ACHIEVEMENT_UPGRADE_5,Upgrade +5,強化 +5
-ACHIEVEMENT_UPGRADE_6,Upgrade +6,強化 +6
-ACHIEVEMENT_UPGRADE_7,Upgrade +7,強化 +7
-ACHIEVEMENT_UPGRADE_8,Upgrade +8,強化 +8
-ACHIEVEMENT_UPGRADE_9,Upgrade +9,強化 +9
-ACHIEVEMENT_UPGRADE_10,Upgrade +10,強化 +10
+ACHIEVEMENT_UPGRADE_1,Upgrade +1,精煉 +1
+ACHIEVEMENT_UPGRADE_2,Upgrade +2,精煉 +2
+ACHIEVEMENT_UPGRADE_3,Upgrade +3,精煉 +3
+ACHIEVEMENT_UPGRADE_4,Upgrade +4,精煉 +4
+ACHIEVEMENT_UPGRADE_5,Upgrade +5,精煉 +5
+ACHIEVEMENT_UPGRADE_6,Upgrade +6,精煉 +6
+ACHIEVEMENT_UPGRADE_7,Upgrade +7,精煉 +7
+ACHIEVEMENT_UPGRADE_8,Upgrade +8,精煉 +8
+ACHIEVEMENT_UPGRADE_9,Upgrade +9,精煉 +9
+ACHIEVEMENT_UPGRADE_10,Upgrade +10,精煉 +10
 ACHIEVEMENT_MASTER160_NAME,Hero 160 - 180,英雄 160 - 180
 ACHIEVEMENT_MASTER160_DESC,Complete the fourth Hero Quest.,完成第四個英雄任務。
 ACHIEVEMENT_15UPDATE_ATTENDANCE_NAME,1.5 Update Playtime Event,1.5 更新遊玩活動

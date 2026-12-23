@@ -2,7 +2,7 @@
 CLIENT_HELP_INC_000000,Basic Operations,基本操作
 CLIENT_HELP_INC_000001,This section will continue were the Info-Pang left off. You can expect a more in-depth explanation of the game mechanics and some unique features.,本章節接續情報胖胖的介紹，提供更深入的遊戲機制與特色功能說明。
 CLIENT_HELP_INC_000002,If you read through this section and you still have questions you should visit the Official Website and Forums. These can be found at $WEBSITE$,若你閱讀本章節後仍有疑問，請造訪官方網站與論壇：$WEBSITE$
-CLIENT_HELP_INC_000003,Mouse,游標
+CLIENT_HELP_INC_000003,Mouse,滑鼠
 CLIENT_HELP_INC_000004,"Your mouse will be used constantly throughout game play. Left Clicking your mouse will be used most commonly for movement, targeting, and selecting menu options. The Right Click will be used predominately for controlling the camera and accessing the NPC Menu when a NPC is targeted. All of these features will be covered in the Help Menu.",遊戲中經常需要使用滑鼠。左鍵主要用於移動、選取目標及選擇選單項目；右鍵主要用於控制視角，以及在選取 NPC 後開啟 NPC 選單。這些功能都會在說明選單中詳細介紹。
 CLIENT_HELP_INC_000005,Movement,移動
 CLIENT_HELP_INC_000006,"To move using the keyboard, press the “W” Key to go forward, the “A” Key to go left, the “S” Key to go backwards, and the “D” Key to go right. You can also use the Left Click of the Mouse to move.",若要使用鍵盤移動，請按「W」鍵前進，按「A」鍵向左移動，按「S」鍵向後移動，按「D」鍵向右移動。你也可以使用滑鼠左鍵點選來移動。
@@ -31,9 +31,9 @@ CLIENT_HELP_INC_000028,Combat,戰鬥
 CLIENT_HELP_INC_000029,"You will encounter hundreds of hostile masquerpets in the land of Madrigal. Depending on what type of character you build, you will have multiple options on how to attack these villainous monsters. These methods will be explained in more detail here.",在瑪德利賈的土地上，你會遇到數百個充滿敵意的魔物。根據你構建的角色類型，你將有多種選擇來攻擊這些邪惡怪物。這裡將更詳細地解釋這些方法。
 CLIENT_HELP_INC_000030,"Along with these masquerpets, you can engage in intense PVP Combat if you have chosen to play on Demian. To attack players on Demian, you must hold down the Ctrl Key and then initiate your attack.",除了與魔物戰鬥，如果你選擇在 Demian 伺服器遊玩，也能參與激烈的 PvP 戰鬥。在 Demian 伺服器攻擊其他玩家時，必須按住 Ctrl 鍵再發動攻擊。
 CLIENT_HELP_INC_000031,,
-CLIENT_HELP_INC_000032,Melee Attack,近距離連續攻擊
+CLIENT_HELP_INC_000032,Melee Attack,近戰攻擊
 CLIENT_HELP_INC_000033,"Melee attacks are done with all variations of close combat weapons, this includes swords, axes, staffs, and even knuckle weapons. To engage a enemy in a Melee attack simply equip your weapon, target your enemy, and then click on them.",近戰攻擊是用各種近戰武器完成，包括劍、斧頭、法杖，拳套。要在近戰攻擊中與敵人交戰，只需裝備你的武器，找到你的目標，然後點選他們。
-CLIENT_HELP_INC_000034,Ranged Attack,遠距離連續攻擊
+CLIENT_HELP_INC_000034,Ranged Attack,遠程攻擊
 CLIENT_HELP_INC_000035,"Ranged attacks are done with Yo-yos, and bows. To engage an enemy with a ranged attack, equip the appropriate weapon, target the enemy, and then Right Click on the target. Note that Bow require arrows to be used.",遠程攻擊是用溜刃和弓來完成的。若要對敵人進行遠程攻擊，請裝備適當的武器，瞄準敵人，然後右鍵點選目標。請注意，弓需要使用箭。
 CLIENT_HELP_INC_000036,Magic Attack,魔法攻擊
 CLIENT_HELP_INC_000037,Wands have the unique ability to shoot a charged magic attack. Do this by holding down the Right Mouse button after you have selected your target. Release the button to launch your attack.,魔杖具有發射蓄力魔法攻擊的特殊能力。選取目標後，按住滑鼠右鍵蓄力，放開按鍵即可發動攻擊。
@@ -46,7 +46,7 @@ CLIENT_HELP_INC_000043,,
 CLIENT_HELP_INC_000044,Chatting,聊天
 CLIENT_HELP_INC_000045,"Pressing enter will toggle the Chat Menu display on if you have closed it for any reason. Once the Chat Menu is open simply press Enter one time to toggle the chat function. Once you have typed your message simply press Enter again to send your message out. You will also see buttons for Whisper, Shout, Party, and Guild. These buttons will filter your message directly to those respective groups. There are also options for filtering your incoming chats, and viewing System Messages.",若你因任何原因關閉了聊天視窗，只要按下 Enter 鍵即可再次顯示。聊天視窗開啟後，再按一次 Enter 鍵即可開始輸入訊息；輸入完成後，再按一次 Enter 鍵即可送出。你也會看到密語、大喊、劇團與公會等按鈕，這些按鈕可將訊息直接發送到對應的聊天頻道。此外，你也可以設定接收訊息的過濾方式，並查看系統訊息。
 CLIENT_HELP_INC_000046,NPC Trading,與 NPC 交易
-CLIENT_HELP_INC_000047,"To trade with an NPC, left click the NPC and choose Trade.",若要向 NPC 購買物品，可直接用滑鼠點 NPC 後，選擇交易。
+CLIENT_HELP_INC_000047,"To trade with an NPC, left click the NPC and choose Trade.",若要與 NPC 交易，請用滑鼠左鍵點選 NPC，再選擇交易。
 CLIENT_HELP_INC_000048,You can purchase an item you want by dragging it into your inventory. The price of the item will show and if you accept the price a confirmation window will pop-up. Accept the confirmation window to finish the transaction.,將想購買的物品拖曳到背包，即可查看價格。接受價格後會出現確認視窗，確認即可完成交易。
 CLIENT_HELP_INC_000049,"If you are trying to sell items, just drag the item you want to sell from your inventory, into the NPC trade window.",想販賣物品時，只要將想販賣的物品從背包拖曳到 NPC 的交易視窗即可。
 CLIENT_HELP_INC_000050,Player Trading,玩家交易
@@ -67,12 +67,12 @@ CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays imp
 CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",當你升等時將獲得能力點，可以在這選單上使用。升級時會獲得能力點數，並且可以增加基礎能力。
 CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻擊力代表你可以對敵人造成多少傷害；防禦力是代表可以從敵人的攻擊中吸收多少傷害；暴擊代表著你有多少機會造成暴擊傷害；攻擊速度代表你的角色攻擊時的速度。
 CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影響所有近戰武器的攻擊力。體力影響防禦力、最大生命值、最大活力值，以及生命與活力的恢復量。敏捷影響攻擊速度、閃避、格擋、暴擊率與弓的攻擊力。智力影響最大魔力值、魔力恢復量、魔法傷害與魔法防禦力。
-CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,名稱/大師標籤將顯示你所有獲得的稱號，選擇其一，讓大家知道你完成了什麼！
+CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,名聲/大師標籤將顯示你所有獲得的稱號，選擇其一，讓大家知道你完成了什麼！
 CLIENT_HELP_INC_000069,Chat Menu,聊天視窗
-CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",聊天視窗位於熱鍵欄的上方。若想要聊天，可直接按一次 Enter 鍵，即可輸入文字進行聊天。可以使用一般聊天、密語、大喊、劇團聊天、公會聊天等。點選 SYSTEM 項目後，就會開啟 SYSTEM 視窗，可以確定各種系統裡輸出的訊息。
-CLIENT_HELP_INC_000071,"If you want to copy a message and paste it with the Shortcut key then type the message into the chat window, don’t press enter, then drag the balloon mark located on the left side of the chat window to your quick slot.",若想要將同樣的對話內容製作成熱鍵時，首先在輸入完對話內容的狀態下，將輸入文字欄位前面的文字框框圖示拖曳到熱鍵欄中即可。
+CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",按下 Enter 鍵即可啟用聊天視窗並輸入文字。你可以使用一般聊天、密語、大喊、劇團聊天與公會聊天。點選系統按鈕，即可查看顯示過的系統訊息。
+CLIENT_HELP_INC_000071,"If you want to copy a message and paste it with the Shortcut key then type the message into the chat window, don’t press enter, then drag the balloon mark located on the left side of the chat window to your quick slot.",若想複製訊息並用快捷鍵貼上，請先在聊天視窗輸入訊息，不要按 Enter 鍵，再將聊天視窗左側的對話框圖示拖曳到快捷欄。
 CLIENT_HELP_INC_000072,Navigator,導航系統
-CLIENT_HELP_INC_000073,Press the N Button to toggle this Menu. The Navigator is the mini-map located at the upper-right of your screen.,按下 N 鍵，透過導航系統 (小地圖)，你可以了解角色周圍的地理狀況與其他角色的位置。
+CLIENT_HELP_INC_000073,Press the N Button to toggle this Menu. The Navigator is the mini-map located at the upper-right of your screen.,按下 N 鍵即可開啟或關閉此視窗。導航系統是位於畫面右上方的小地圖。
 CLIENT_HELP_INC_000074,"NPC's will appear as purple dots, while other players will appear as white dots. NPC Shops will be displayed with an icon that indicates what shop they are. If you are turning in a quest look for a yellow and black dot. Yellow and orange dots indicate enemy mobs. If you use your mouse to roll over a dot, it will tell you the name of that specific target.",NPC 將顯示為紫色圓點，而其他玩家將顯示為白色圓點。NPC 商店將顯示為圖示，用來標示商店類型。如果你需要提交任務，請尋找黃色和黑色的圓點。黃色和橙色圓點表示敵方生物。若將滑鼠移到想查看的點上，會顯示該特定目標的名稱。
 CLIENT_HELP_INC_000075,There are a few buttons on the Mini-Map to help you as well. You can zoom the mini-map in and out using the + and - icons. The drop down will allow you to filter what appears on your Mini-Map.,小地圖上也有一些按鈕可以幫助你。你可以使用 + 和 - 圖標放大和縮小小地圖，下拉選單可以讓你選擇你想看到的內容。
 CLIENT_HELP_INC_000076,Skill Menu,技能視窗
@@ -93,7 +93,7 @@ CLIENT_HELP_INC_000090,Party Menu,劇團視窗
 CLIENT_HELP_INC_000091,"This window manages your party. There are basic parties and advanced parties. Basic parties are groups that you share exp and items with, while an advanced party uses various party skills. When a basic party reaches level 10 you can change it to an advanced party and use party skills.",此視窗用於管理劇團。劇團分為臨時劇團與巡迴劇團：臨時劇團可讓成員分享經驗值與物品，巡迴劇團則可使用各種劇團技能。臨時劇團達到 10 級後，即可轉為巡迴劇團並使用劇團技能。
 CLIENT_HELP_INC_000092,Guild Menu,公會視窗
 CLIENT_HELP_INC_000093,"A Guild is a bigger community than a party and anyone level 40 or higher can create one. You have to complete the quest from NPC Helena to make a guild. The Info tab shows general information and notices, the member tab allows you to manage guild members, the title tab shows titles and allows you to pay members, and the duel tab shows info on your guild duels.",公會是比劇團更大型的社群，任何等級 40 以上的玩家都可以建立公會。你必須完成 NPC 海蓮娜提供的任務後，才能創立公會。資訊分頁會顯示一般資訊與公告；成員分頁可用來管理公會成員；稱號分頁會顯示稱號並可設定成員薪資；對戰分頁則會顯示公會決鬥的相關資訊。
-CLIENT_HELP_INC_000094,Options Tab,影像&音效
+CLIENT_HELP_INC_000094,Options Tab,選項分頁
 CLIENT_HELP_INC_000095,This window configures the basic details and options for the Game and can be found in the Start Tab. There are many settings here and they have been separated into two Tabs: Video and Game / Audio.,此視窗可設定遊戲的基本選項，從開始選單即可開啟。各項設定分為影像與遊戲／音效兩個分頁。
 CLIENT_HELP_INC_000096,Video,影像
 CLIENT_HELP_INC_000097,This window is for video settings. If you set the options to their highest settings you may encounter some additional lag. You will also see other settings for various visual elements.,這是影像設定視窗。將選項調到最高可能會造成額外延遲；你也可以在此調整各種視覺效果。
@@ -102,7 +102,7 @@ CLIENT_HELP_INC_000099,"From this tab you can allow or block Trades, Whispers, F
 CLIENT_HELP_INC_000100,Helper Tab,幫助事項
 CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open various help texts. You can find all forms of helpful things in this area.,在開始選單選擇幫助事項，在這區域你可以找到所有有幫助的東西。
 CLIENT_HELP_INC_000102,Help,幫助
-CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,這是讓你能夠更了解遊戲內基本事項的解說視窗。如果你有不了解的地方，可以先打開來參考。
+CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,此選項包含你目前正在瀏覽的說明樹。這裡有許多主題的詳細說明，可幫助你更了解這款遊戲。
 CLIENT_HELP_INC_000104,Tips,提示
 CLIENT_HELP_INC_000105,This selection contains tips that help with game play and other things that are easily overlooked.,這裡面紀錄著許多進行遊戲時所需和其他容易被忽視的事情的要訣。
 CLIENT_HELP_INC_000106,FAQ,常見問題
@@ -110,25 +110,25 @@ CLIENT_HELP_INC_000107,This is the FAQ window. When you have questions you shoul
 CLIENT_HELP_INC_000108,Information Tab,資訊選項
 CLIENT_HELP_INC_000109,This tab will give you access to the In-Game notice. Various information and major news will be listed here from time to time. This notice is also displayed by default when the game launches.,此選項可讓你知道遊戲內通知，此處將不時列出各種消息和重大新聞，遊戲啟動時將會自動開啟顯示。
 CLIENT_HELP_INC_000110,Revive Menu,復活視窗
-CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",角色的生命力變成 0 時，就會自動開啟此視窗。你可選擇回到附近城鎮的「生命光塔」或使用持有的付費道具復活卷軸，在原地復活。這裡會出現能夠使用付費商店的付費商店選項。
+CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",生命值降至 0 時會開啟此視窗。視窗中有三個選項：選擇「生命光塔」可在最近的城鎮復活；若持有「復活卷軸」，選擇「原地」可在死亡地點復活；你也可以從這個選單前往 Flyff 商店。
 CLIENT_HELP_INC_000112,Trade Menu,交易視窗
 CLIENT_HELP_INC_000113,"If you either initiate a Trade or Accept another players Trade Request, you will be presented with this menu. From here you can trade Penya and other various items. The trade will have to be confirmed before it is completed.",這是玩家之間進行物品或金錢交易時，所使用的視窗。必須獲到雙方角色的同意，才能夠完成交易。
 CLIENT_HELP_INC_000114,Bank Menu,銀行選單
-CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya without taking up space in your inventory. You can access your bank from the [Public Office] NPC in each major city.,將物品交給各城鎮的城鎮服務員 NPC 保管或領取保管的物品時，所使用的視窗。想存入金幣時，請在背包內點選金幣的圖示後，拖曳到視窗裡放入即可。
+CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya without taking up space in your inventory. You can access your bank from the [Public Office] NPC in each major city.,此選單可讓你存放各種物品與金幣，不會占用背包空間。你可以透過各大城市的 [城鎮服務處] NPC 使用銀行。
 CLIENT_HELP_INC_000116,Task Bar,熱鍵欄
-CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",在 Flyff 中所使用的各種功能、物品與技能，都可以放在熱鍵欄中使用。熱鍵欄位於畫面的最下方。
+CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",此章節說明畫面最下方的列。這裡包含開始選單、系統欄位與快捷欄。
 CLIENT_HELP_INC_000118,Start Menu,開始目錄
-CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,所有遊戲內的必要情報與目錄，全部都可在此目錄中尋找。此目錄位於熱鍵欄前方，上面寫著開始的按鈕，打開後會看到一列的選項。
+CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,此選單可讓玩家使用所有遊戲選項與各種遊戲功能。許多有熱鍵的選單也可以從開始選單開啟。
 CLIENT_HELP_INC_000120,System Slots,系統熱鍵
 CLIENT_HELP_INC_000121,"This refers to the slots to the right of the Start Menu. These slots are used so that users can quickly access skills, save text strings, or other various tasks they want to repeat.",這些欄位位於開始選單的右側，可用來快速施放技能、儲存文字訊息，或執行其他經常重複的操作。
 CLIENT_HELP_INC_000122,Hot Keys,綜合熱鍵
 CLIENT_HELP_INC_000123,This refers to the nine slots in the middle of the bottom bar labeled F1-F9. These slots are linked to the corresponding Function keys and can be triggered accordingly. Reserve these for your most important funtions!,指的是底部熱鍵欄中央標示為 F1-F9 的九個欄位。這些欄位對應功能鍵，可用來快速觸發。請保留給最重要的功能使用！
 CLIENT_HELP_INC_000124,Action Slot,連續技能欄
-CLIENT_HELP_INC_000125,The Action Slot is located in the lower right corner of the screen.,位於右方熱鍵欄，可放置需要組合使用或連續使用的技能。
+CLIENT_HELP_INC_000125,The Action Slot is located in the lower right corner of the screen.,連續技能欄位於畫面右下角。
 CLIENT_HELP_INC_000126,What is the Action Slot,什麼是連續技能欄
 CLIENT_HELP_INC_000127,The Action Slot allows you to trigger a pre-determined set of skills. You can place skills in the Action Slot from the Skills Menu.,連續技能欄可觸發一組預先確定的技能，你可以從技能選單中將技能放置在連續技能欄中。
 CLIENT_HELP_INC_000128,Using the Action Slot,使用連續技能欄
-CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.",先選定要攻擊的目標，然後按下「C」鍵，即可施展出連續技能欄中的技能。
+CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.",若要使用連續技能欄，請先選取目標，再按下「C」鍵。此操作可以重複進行。
 CLIENT_HELP_INC_000130,Order of the Action Slot,連續技能欄的順序
 CLIENT_HELP_INC_000131,Skills can be used in a succession as long as you follow the order of the different types of skills. The order is; Step > Circle > Finish. You can only use the action icons if the skills are in order.,只要依照不同類型技能的順序排列，就能連續施放技能。順序為：前段 > 中段 > 後段。技能排列正確時，才能使用這些動作圖示。
 CLIENT_HELP_INC_000132,Action Slot Cooldown,連續技能欄冷卻
@@ -146,15 +146,15 @@ CLIENT_HELP_INC_000143,Select ACCEPT when you are invited to join a party.,當�
 CLIENT_HELP_INC_000144,Leave a Party,退出劇團
 CLIENT_HELP_INC_000145,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的退出鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
 CLIENT_HELP_INC_000146,Removing a Party member,逐出劇團團員
-CLIENT_HELP_INC_000147,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按踢出鍵，該團員就會被逐出。
+CLIENT_HELP_INC_000147,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",只有劇團團長可以逐出團員。請開啟劇團視窗，選取要逐出的團員，再按下踢出鍵。
 CLIENT_HELP_INC_000148,Changing Party Leader,變更劇團團長
 CLIENT_HELP_INC_000149,"To transfer leadership in a Basic Party the Leader must choose a Party member and click the Transfer button. In case the Leader leaves the party, then the Party member placed next to Leader becomes the Party Leader.",劇團的團長在選擇團員後，按下交接，就能夠讓該成員接任團長職位。要是劇團團長直接退出劇團時，在劇團界面上團長下方的成員會接任團長職位。
 CLIENT_HELP_INC_000150,Become an Advanced Party,成立巡迴劇團
-CLIENT_HELP_INC_000151,When a basic Party’s level reaches 10 it is able to change to an Advanced Party. Simply select the Change button on the Party Menu. Once your Party changes to an Advanced Party you will be able to name your Party. Once you have an Advanced Party you can begin to take advantage of the Skills Tab inside the Party Menu.,巡迴劇團是臨時劇團等級 10 級時，團長可將臨時劇團轉換成巡迴劇團。轉換時，可依巡迴劇團團長的選擇替巡迴劇團取個名稱，也可以使用劇團技能。
+CLIENT_HELP_INC_000151,When a basic Party’s level reaches 10 it is able to change to an Advanced Party. Simply select the Change button on the Party Menu. Once your Party changes to an Advanced Party you will be able to name your Party. Once you have an Advanced Party you can begin to take advantage of the Skills Tab inside the Party Menu.,臨時劇團達到 10 級時，即可轉換為巡迴劇團，只要在劇團視窗按下變更按鈕即可。轉換為巡迴劇團後，你可以為劇團命名，也能開始使用劇團視窗中的技能分頁。
 CLIENT_HELP_INC_000152,Advanced Party System,巡迴劇團
 CLIENT_HELP_INC_000153,Advanced Parties evolve from Basic Parties. They are very beneficial for groups attempting to conquer the most difficult tasks!,巡迴劇團由臨時劇團升級而成，能為挑戰高難度任務的隊伍提供許多幫助！
 CLIENT_HELP_INC_000154,Become an Advanced Party,成立巡迴劇團
-CLIENT_HELP_INC_000155,When a basic Party’s level reaches 10 it is able to change to an Advanced Party. Simply select the Change button on the Party Menu. Once your Party changes to an Advanced Party you will be able to name your Party. Once you have an Advanced Party you can begin to take advantage of the Skills Tab inside the Party Menu.,巡迴劇團是臨時劇團等級 10 級時，團長可將臨時劇團轉換成巡迴劇團。轉換時，可依巡迴劇團團長的選擇替巡迴劇團取個名稱，也可以使用劇團技能。
+CLIENT_HELP_INC_000155,When a basic Party’s level reaches 10 it is able to change to an Advanced Party. Simply select the Change button on the Party Menu. Once your Party changes to an Advanced Party you will be able to name your Party. Once you have an Advanced Party you can begin to take advantage of the Skills Tab inside the Party Menu.,臨時劇團達到 10 級時，即可轉換為巡迴劇團，只要在劇團視窗按下變更按鈕即可。轉換為巡迴劇團後，你可以為劇團命名，也能開始使用劇團視窗中的技能分頁。
 CLIENT_HELP_INC_000156,Inviting members to a Party,邀請劇團團員
 CLIENT_HELP_INC_000157,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇「邀請加入劇團」。
 CLIENT_HELP_INC_000158,Joining an advanced party.,加入巡迴劇團。
@@ -164,7 +164,7 @@ CLIENT_HELP_INC_000161,The Advanced Party will get stronger as your Party earns 
 CLIENT_HELP_INC_000162,Leave a Party,退出劇團
 CLIENT_HELP_INC_000163,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的退出鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
 CLIENT_HELP_INC_000164,Removing a Party member,逐出劇團團員
-CLIENT_HELP_INC_000165,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按踢出鍵，該團員就會被逐出。
+CLIENT_HELP_INC_000165,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",只有劇團團長可以逐出團員。請開啟劇團視窗，選取要逐出的團員，再按下踢出鍵。
 CLIENT_HELP_INC_000166,Changing Party Leader,變更劇團團長
 CLIENT_HELP_INC_000167,"To transfer leadership in an Advanced Party the Leader must choose a Party member and click the Transfer button. In case the Leader leaves the party, then the Party member placed next to Leader becomes the Party Leader.",巡迴劇團的團長在選擇團員後，按下交接，就能夠讓該成員接任團長職位。要是劇團團長直接退出劇團時，在劇團界面上團長下方的成員會接任團長職位。
 CLIENT_HELP_INC_000168,,
@@ -195,18 +195,18 @@ CLIENT_HELP_INC_000193,These Skill Points can then be assigned to various skills
 CLIENT_HELP_INC_000194,PH1,見習生
 CLIENT_HELP_INC_000195,Vagrants are the basic class everyone in Flyff starts with before they decide on their First Job Change. They use physical attacks and use melee weapons like swords and axes.,見習生是剛開始遊戲時的基本職業。此職業會使用物理攻擊並使用近戰武器，如劍和斧頭。
 CLIENT_HELP_INC_000196,Clean Hit,裂鋼重擊
-CLIENT_HELP_INC_000197,"A powerful, downward strike. This skill is available at Level 3 and can be used with any Melee Weapon.",見習生等級 3 級時，可使用的前段技能。將力量集中後，瞬間爆發出威力的單手武器技能。
+CLIENT_HELP_INC_000197,"A powerful, downward strike. This skill is available at Level 3 and can be used with any Melee Weapon.",強力的向下攻擊。該技能在 3 級時可用，並且可以與任何近戰武器一起使用。
 CLIENT_HELP_INC_000198,Flurry,疾刺連擊
-CLIENT_HELP_INC_000199,A rapid stabbing attack that follows a Clean Hit in the Action Slot. This skill is available at Level 5 to Players who have at least 3 Skill Points in Clean Hit and can be used with any Melee Weapon.,在連續技能欄中，可在接在重擊之後的技能。該技能在 5 級時，需要在重擊使用 3 點技能點數的玩家才可使用，並且可以與任何近戰武器一起使用。
+CLIENT_HELP_INC_000199,A rapid stabbing attack that follows a Clean Hit in the Action Slot. This skill is available at Level 5 to Players who have at least 3 Skill Points in Clean Hit and can be used with any Melee Weapon.,在連續技能欄中接在裂鋼重擊之後的快速刺擊。該技能在 5 級時適用於擁有至少 3 點裂鋼重擊技能點數的玩家，並且可以與任何近戰武器一起使用。
 CLIENT_HELP_INC_000200,Over Cutter,破空上斬
-CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,破空上斬在連續技能欄中需接在疾刺連擊之後才可使用。該技能在 10 級時，需要在疾刺連擊使用 3 點技能點數的玩家才可使用，並且可以與任何近戰武器一起使用。
+CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,凝聚見習生的所有力量，以強勁的向上攻擊作為終結。破空上斬在連續技能欄中接在疾刺連擊之後，完成整套連擊。該技能在 10 級時適用於擁有至少 3 點疾刺連擊技能點數的玩家，並且可以與任何近戰武器一起使用。
 CLIENT_HELP_INC_000202,Mercenary,勇者
-CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",勇者是擅長近戰的職業，主要特色是擁有強大的力量。此職業主要使用劍、斧類的武器來進行攻擊或使用技能。
+CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",勇者喜歡近距離戰鬥。這個職業的主要特色是強大的力量，以及能承受攻擊的強健身體。
 CLIENT_HELP_INC_000204,"Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight.",強大而意志堅定，勇者有內在的力量，也有身體的力量。勇者將轉職成為暗殺者或騎士。
 CLIENT_HELP_INC_000205,PH2,月牙斬
 CLIENT_HELP_INC_000206,"Strikes the enemy two times, in rapid succession. This skill is available at Level 15 and can be used with any Axe or Sword.",連續攻擊敵人兩次。該技能在 15 級時可使用，可以與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000207,PH3,旋風斬
-CLIENT_HELP_INC_000208,A continuous spinning attack. This skill is available at Level 18 to Players who have at least 4 Skill Points in Slash and can be used with any Axe or Sword.,急速旋轉身體並在空中施展迴旋斬來攻擊目標的單手劍技能，該技能在 18 級時需於在月牙斬使用 4 點技能點數的玩家，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000208,A continuous spinning attack. This skill is available at Level 18 to Players who have at least 4 Skill Points in Slash and can be used with any Axe or Sword.,持續旋轉的攻擊。該技能在 18 級時適用於擁有至少 4 點月牙斬技能點數的玩家，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000209,PH4,迴旋奇襲
 CLIENT_HELP_INC_000210,"A spinning, finishing move. This skill is available at Level 24 to Players who have at least 6 Skill Points in Keenwheel and can be used with any Axe or Sword.",一個旋轉收尾動作，該技能在 24 級時適用於在旋風斬中擁有至少 6 點技能點數的玩家，且可與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000211,Special Hit,環震重擊
@@ -222,7 +222,7 @@ CLIENT_HELP_INC_000220,Increases the defense of a Shield against melee attacks. 
 CLIENT_HELP_INC_000221,Pan Barrier,遠矢護盾
 CLIENT_HELP_INC_000222,Increases the defense of a Shield against ranged attacks. This skill is available at Level 18 to Players who have at least 3 Skill Points in Protection and requires a shield.,增加盾對遠程攻擊的防禦。該技能在 18 級時適用於具有至少 3 點盾魂庇護技能點數且需要盾牌的玩家。
 CLIENT_HELP_INC_000223,Sneaker,縛敵戰網
-CLIENT_HELP_INC_000224,Holds an enemy in place with a net. This skill is available at Level 20 to Players who have at least 10 Skill Points in Pan Barrier and can be used with any Axe or Sword.,用網子將敵人套在原地。該技能等級為 20 級，適用於至少有 10 點遠矢護盾技能點數的玩家，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000224,Holds an enemy in place with a net. This skill is available at Level 20 to Players who have at least 10 Skill Points in Pan Barrier and can be used with any Axe or Sword.,用網子將敵人套在原地。該技能在 20 級時適用於擁有至少 10 點遠矢護盾技能點數的玩家，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000225,Empower Weapon,元素賦武
 CLIENT_HELP_INC_000226,This Skill strengthens the elemental damage of a weapon. It is not applied if there is no elemental attack power on the weapon. This skill is available at Level 20 to Players who have at least 5 Skill Points in Protection and can be used with any Axe or Sword.,該技能強化武器的元素傷害。如果武器上沒有元素攻擊力，則不適用。該技能在 20 級時可供擁有至少 5 點盾魂庇護技能點數的玩家使用，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000227,Smite Axe,狂斧戰意
@@ -269,7 +269,7 @@ CLIENT_HELP_INC_000267,A carefully aimed shot that has a chance to deal double d
 CLIENT_HELP_INC_000268,Arrow Rain,箭雨
 CLIENT_HELP_INC_000269,A rain of arrows that will fall on all enemies in a wide circle around your target. This skill is available at Level 50 to Players who have at least 5 Skill Points in Aimed Shot and can be used with any Bow.,箭雨將落在目標周圍大範圍內的所有敵人身上。該技能在 50 級時適用於狙擊技能點數至少為 5 的玩家，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000270,Assist,神職者
-CLIENT_HELP_INC_000271,"The Assist is the priest or medic of Flyff. The two primary builds for this job are a Full Support healer or a Buff Warrior. Both have the same skills to chose from. Where the Healer will need a partner to level, the Warrior can self-buff and fight alone.",擁有保護其他角色能力的職業。神職者可細分為加持系與攻擊系。加持系也就是輔助型，主要使用的武器是法棒。而攻擊系的神職者必須使用拳套來進行近身攻擊。
+CLIENT_HELP_INC_000271,"The Assist is the priest or medic of Flyff. The two primary builds for this job are a Full Support healer or a Buff Warrior. Both have the same skills to chose from. Where the Healer will need a partner to level, the Warrior can self-buff and fight alone.",神職者是 Flyff 中的祭司或醫者。這個職業主要有兩種培養方向：全輔助補師或加持戰士，兩者可選擇的技能相同。補師需要夥伴一起升級，戰士則可以為自己加持並獨自戰鬥。
 CLIENT_HELP_INC_000272,The Assist may chose from Ringmaster or Billposter when the times comes to progress into a second Job.,當轉職進入第二個職業時，神職者可以從守護者或爆咒師中來選擇。
 CLIENT_HELP_INC_000273,Heal,治癒術
 CLIENT_HELP_INC_000274,"Primary healing spell, which recovers a portion of the target's HP. This skill is available at Level 15 and can be used with any Stick.",主要治療法術，可以恢復目標的一部分生命。該技能在 15 級時可用，並且可以與任何魔法棒一起使用。
@@ -309,7 +309,7 @@ CLIENT_HELP_INC_000307,Magician,魔法使
 CLIENT_HELP_INC_000308,Magicians control powerful elemental magic with the use of wands or staves. Magicians benefit from high intelligence.,魔法使能藉由魔杖或法杖操控強大的元素魔法。高智力屬性可讓魔法使獲得更大優勢。
 CLIENT_HELP_INC_000309,Magicians will be able to advance in their Jobs to become either an Elementor or a Psykeeper.,魔法使將能夠在他們的職業中取得進階，成為研術者或念力師。
 CLIENT_HELP_INC_000310,Mental Strike,念域衝擊
-CLIENT_HELP_INC_000311,Deals non elemental magic damage to the target. Damage dealt varies by the difference of INT between the caster and the target. This skill is available at Level 15 and can be used with any Wand or Staff.,對目標造成非魔法傷害，造成的傷害因施法者和目標之間的智力差異而異，該技能在 15 級時可用，可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000311,Deals non elemental magic damage to the target. Damage dealt varies by the difference of INT between the caster and the target. This skill is available at Level 15 and can be used with any Wand or Staff.,對目標造成無元素魔法傷害，造成的傷害因施法者和目標之間的智力差異而異，該技能在 15 級時可用，可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000312,Flame Ball,灼炎球
 CLIENT_HELP_INC_000313,Strikes at the enemy with a ball of flame. This skill is available at Level 18 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,用火球攻擊敵人，該技能在 18 級時適用於至少擁有 3 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000314,Flame Geyser,炎柱噴發
@@ -345,7 +345,7 @@ CLIENT_HELP_INC_000343,Teleports the user in a specified location within the lim
 CLIENT_HELP_INC_000344,Power Stomp,大地共鳴
 CLIENT_HELP_INC_000345,Hits the ground with the handle of the axe. The shock wave deals damage with a chance to stun to all nearby enemies. The damage and stun chance will increase with every Skill Level. This skill is available at Level 65 to Players who have at least 4 Skill Points in Pain Dealer and can be used with any two handed Axe.,以斧柄重擊地面，產生衝擊波，對周圍所有敵人造成傷害，並有機會使其暈眩。技能等級越高，傷害與暈眩機率也會提高。此技能於角色等級 65 開放，需先在破防痛擊投入至少 4 點技能點數，且可搭配任何雙手斧使用。
 CLIENT_HELP_INC_000346,Knight,騎士
-CLIENT_HELP_INC_000347,Mercenaries who chose to follow the teachings of the Hero Billaon become Knights. Knights are capable of incredible defense and possess the power to withstand the greatest assaults.,選擇遵循英雄畢雷恩教義的僱傭兵成為騎士。騎士主要使用雙手武器，並擁有強力的攻擊力、體力、與防禦力。雖然攻擊速度慢，但是在雙手武器的威力卻不可忽視。
+CLIENT_HELP_INC_000347,Mercenaries who chose to follow the teachings of the Hero Billaon become Knights. Knights are capable of incredible defense and possess the power to withstand the greatest assaults.,選擇遵循英雄畢雷恩教誨的勇者會成為騎士。騎士擁有驚人的防禦力，也有能力承受最猛烈的攻擊。
 CLIENT_HELP_INC_000348,Charge,破陣衝鋒
 CLIENT_HELP_INC_000349,A melee attack that deals maximum damage to a monster regardless of its level. This skill is available at Level 60 to Players who have at least 3 Skill Points in Sword Mastery and can be used with any two handed Sword.,對怪物造成最大傷害的近戰攻擊，無論其等級如何。該技能在 60 級時可供擁有至少 3 點劍之精通技能點數的玩家使用，並且可以與任何雙手劍一起使用。
 CLIENT_HELP_INC_000350,Earth Divider,大地爆碎劍
@@ -388,11 +388,11 @@ CLIENT_HELP_INC_000386,Plastering poison on the weapon to increase the normal da
 CLIENT_HELP_INC_000387,Enchant Bleed,出血
 CLIENT_HELP_INC_000388,Increase the normal damage with the bleeding attribute and available to make the enemy bleeding.,提高附帶流血屬性的普通攻擊傷害，並使攻擊有機會讓敵人進入流血狀態。
 CLIENT_HELP_INC_000389,Enchant Absorb,吸血溜刃
-CLIENT_HELP_INC_000390,You can drain the HP of enemy with striking. The drain will be occurred with certain probability.,在溜刃上追加吸血的效果，並且提升攻擊力，可追加吸收對方生命的效果。
+CLIENT_HELP_INC_000390,You can drain the HP of enemy with striking. The drain will be occurred with certain probability.,攻擊時有一定機率吸取敵人的生命值。
 CLIENT_HELP_INC_000391,Back Step,背後突襲
-CLIENT_HELP_INC_000392,"When attacking from behind, deals a critical strike to the enemy. Also has a chance to stun the enemy.",在敵人的背後使用此技能，施展後可機率性的使敵人短暫暈眩。
+CLIENT_HELP_INC_000392,"When attacking from behind, deals a critical strike to the enemy. Also has a chance to stun the enemy.",從背後攻擊時，對敵人造成暴擊，並有機會使敵人暈眩。
 CLIENT_HELP_INC_000393,Hit of Penya,砸錢攻擊
-CLIENT_HELP_INC_000394,Uses a Yo-yo and a small amount of Penya to deal massive damage.,無視防禦力的進行攻擊。打擊出多少傷害值，就必須付出相同數值的金幣。
+CLIENT_HELP_INC_000394,Uses a Yo-yo and a small amount of Penya to deal massive damage.,使用溜刃和少量金幣造成巨大傷害。
 CLIENT_HELP_INC_000395,Escape,逃脫
 CLIENT_HELP_INC_000396,Enables character to escape from any movement impairing effects.,解除鎖住自己行動的狀態。
 CLIENT_HELP_INC_000397,Vital Stab,匿影刺擊
@@ -403,13 +403,13 @@ CLIENT_HELP_INC_000401,placholder 32,佔位文字 32
 CLIENT_HELP_INC_000402,Critical Shot,會心射擊
 CLIENT_HELP_INC_000403,This skill increases Critical Hit for a limited time.,在限定時間內提高暴擊率。
 CLIENT_HELP_INC_000404,Ice Arrow,寒冰箭
-CLIENT_HELP_INC_000405,"This skill causes an explosion of frost, slowing all enemies in a certain area for a certain period of time.",讓周圍的所有怪物受到寒冷箭氣傷害，並附帶使敵人速度遲緩的效果。
+CLIENT_HELP_INC_000405,"This skill causes an explosion of frost, slowing all enemies in a certain area for a certain period of time.",引發冰霜爆炸，使一定範圍內的所有敵人在一段時間內減速。
 CLIENT_HELP_INC_000406,Flame Arrow,聖火之箭
 CLIENT_HELP_INC_000407,This skill gives the fire element to arrows and damages surrounding enemies.,該技能將火元素賦予箭矢並傷害周圍的敵人。
 CLIENT_HELP_INC_000408,Piercing Arrow,貫通箭
 CLIENT_HELP_INC_000409,"This skill pierces monsters who are a straight line, dealing damage to all of them.",貫通目標，並讓縱向的所有敵人都受到傷害。
 CLIENT_HELP_INC_000410,Poison Arrow,毒箭
-CLIENT_HELP_INC_000411,The strong damage and continuous poisonous damage will be occurred simutaneously.,讓對方感染毒，並且持續的受到傷害。
+CLIENT_HELP_INC_000411,The strong damage and continuous poisonous damage will be occurred simutaneously.,造成強力傷害，同時使目標持續受到毒素傷害。
 CLIENT_HELP_INC_000412,Silent Arrow,沉默之箭
 CLIENT_HELP_INC_000413,"Deals strong damage and silences the target. While silenced, the target cannot cast spells of any kind.",進行強力的攻擊，並且追加沉默的效果，中了沉默狀態就無法使用魔法。
 CLIENT_HELP_INC_000414,Nature,自然之道
@@ -417,9 +417,9 @@ CLIENT_HELP_INC_000415,This skill heightens the users senses with nature to incr
 CLIENT_HELP_INC_000416,Triple shot,三連矢
 CLIENT_HELP_INC_000417,Triple arrows will be shot to deal strong damage.,一次發射三支箭，使威力增強。
 CLIENT_HELP_INC_000418,Ringmaster,守護者
-CLIENT_HELP_INC_000419,"The first job class for Assists, uses a staff like an Assist. Focuses more on supporting party than damaging monsters.",可發揮最高輔助技能的職業。與一轉的神職者輔助技能不同在於二轉後的技能可針對多數人施展，是個在隊伍中不可或缺的輔助夥伴。
+CLIENT_HELP_INC_000419,"The first job class for Assists, uses a staff like an Assist. Focuses more on supporting party than damaging monsters.",神職者的二轉職業之一，與神職者相同使用法棒，比起對怪物造成傷害，更專精於輔助劇團。
 CLIENT_HELP_INC_000420,Protect,天神之盾
-CLIENT_HELP_INC_000421,This buff increases the physical defense of the target.,給自己或我軍施展防禦技能的話，可提升物理防禦力。
+CLIENT_HELP_INC_000421,This buff increases the physical defense of the target.,此加持可提升目標的物理防禦力。
 CLIENT_HELP_INC_000422,Holyguard,天神之護
 CLIENT_HELP_INC_000423,This buff protects the target from incoming critical hits for a limited amount of time.,該加成可在有限的時間內保護目標免受暴擊的傷害。
 CLIENT_HELP_INC_000424,Holycross,聖十字印
@@ -435,7 +435,7 @@ CLIENT_HELP_INC_000433,Recovers a large amount of HP for all party members.,生�
 CLIENT_HELP_INC_000434,Merkaba Hanzelrusha,神聖領域
 CLIENT_HELP_INC_000435,Deals damage over time to all enemies in a certain area.,設一個神聖的結界，讓進入結界的怪物持續受到傷害。
 CLIENT_HELP_INC_000436,Billposter,爆咒師
-CLIENT_HELP_INC_000437,"The second job class for Assists, they use a knuckle hammer like Assists. They specialize in Critical attacks but have a slower attack speed.",利用格鬥型武器展開快速攻擊的職業，並且可施展咒術來弱化敵人。
+CLIENT_HELP_INC_000437,"The second job class for Assists, they use a knuckle hammer like Assists. They specialize in Critical attacks but have a slower attack speed.",神職者的二轉職業，與神職者相同使用拳套。專精於暴擊，但攻擊速度較慢。
 CLIENT_HELP_INC_000438,Belial Smashing,貝利爾碎擊
 CLIENT_HELP_INC_000439,A skill that delivers one powerful dashing punch.,拳頭冒出火花，同時往前衝刺進行強力的攻擊。
 CLIENT_HELP_INC_000440,Blood Fist,血拳重擊
@@ -449,7 +449,7 @@ CLIENT_HELP_INC_000447,"When the skill works, it reduces the monsters defense an
 CLIENT_HELP_INC_000448,Grvub Tialbold,波動拳
 CLIENT_HELP_INC_000449,An energy wave deals damage to all monsters around the caster.,將自己周圍的怪物，利用氣的波動進行攻擊。
 CLIENT_HELP_INC_000450,Sonic Hand,音速百裂
-CLIENT_HELP_INC_000451,Uses a knuckle hammer to strike with deadly speed.,依照等級慢慢的增加打擊數，其威力也會跟著增加。
+CLIENT_HELP_INC_000451,Uses a knuckle hammer to strike with deadly speed.,使用拳套以致命的速度攻擊。
 CLIENT_HELP_INC_000452,Asalraalaikum,羅煞狂爆拳
 CLIENT_HELP_INC_000453,"Strikes the enemy with concentrated power, consumes all MP.",消耗所有的魔力來製造最大的傷害。
 CLIENT_HELP_INC_000454,Elementor,研術者
@@ -489,11 +489,11 @@ CLIENT_HELP_INC_000487,"Meteors strike all the enemies in a certain area, dealin
 CLIENT_HELP_INC_000488,Lightning Storm,雷獄風暴
 CLIENT_HELP_INC_000489,Lightning and wind damage is dealt to all enemies in the area of effect.,讓周圍所有的敵人受到風與雷的攻擊。
 CLIENT_HELP_INC_000490,Sandstorm,沙葬風暴
-CLIENT_HELP_INC_000491,"A sand storm strikes all the enemies in a certain area, dealing wind and earth damage.",引發沙暴，讓周圍所有的敵人受到風與雷的攻擊。
+CLIENT_HELP_INC_000491,"A sand storm strikes all the enemies in a certain area, dealing wind and earth damage.",引發沙暴，對範圍內的所有敵人造成風與地元素傷害。
 CLIENT_HELP_INC_000492,Blizzard,凜冬暴雪
 CLIENT_HELP_INC_000493,"A blizzard strikes all the enemies in a certain area, dealing earth and water damage as well as stunning them.",引發暴風雪，對一定範圍內的所有敵人造成水與地元素傷害，並使其暈眩。
 CLIENT_HELP_INC_000494,Psykeeper,念力師
-CLIENT_HELP_INC_000495,"The second job class for Magicians, they use a wand like a Magician. They specialize in magic attacks that assault the mind of the enemy.",此職業最大的特徵是使用魔法類的攻擊，使敵人精神受到很大的攻擊。
+CLIENT_HELP_INC_000495,"The second job class for Magicians, they use a wand like a Magician. They specialize in magic attacks that assault the mind of the enemy.",魔法使的二轉職業，與魔法使相同使用魔杖，專精於攻擊敵人精神的魔法。
 CLIENT_HELP_INC_000496,Demonology,心靈恐懼
 CLIENT_HELP_INC_000497,"Deals damage to the mind of the enemy, by creating illusions of devils.",召喚出惡魔的幻影，使敵人心發恐慌來減弱攻擊力。
 CLIENT_HELP_INC_000498,Satanology,釘影術
@@ -523,7 +523,7 @@ CLIENT_HELP_INC_000521,placholder 34,佔位文字 34
 CLIENT_HELP_INC_000522,placholder 35,佔位文字 35
 CLIENT_HELP_INC_000523,placholder 36,佔位文字 36
 CLIENT_HELP_INC_000524,Strength,力量
-CLIENT_HELP_INC_000525,Weapon attack rate increases except for wands and bows.,增加法杖和弓以外的武器攻擊力。
+CLIENT_HELP_INC_000525,Weapon attack rate increases except for wands and bows.,增加魔杖和弓以外的武器攻擊力。
 CLIENT_HELP_INC_000526,Stamina,體力
 CLIENT_HELP_INC_000527,"Affects HP, FP, Defense and HP/FP restoration rate.",影響生命、活力、防禦力及生命/活力恢復率。
 CLIENT_HELP_INC_000528,Dexterity,敏捷
@@ -549,13 +549,13 @@ CLIENT_HELP_INC_000547,This shows the Attack Capacity of a character. The charac
 CLIENT_HELP_INC_000548,Defense,防禦力
 CLIENT_HELP_INC_000549,This shows the Defense Capacity of a character. The character’s equipment and supportive skills cast on the character also influences this.,顯示角色的防禦能力，數值也會受到目前裝備與所獲得的輔助技能效果影響。
 CLIENT_HELP_INC_000550,Critical hit rate,暴擊率
-CLIENT_HELP_INC_000551,This means how much chance you have to make a critical hit.,進行戰鬥時，可發生暴擊攻擊的數值。
+CLIENT_HELP_INC_000551,This means how much chance you have to make a critical hit.,代表你造成暴擊的機率。
 CLIENT_HELP_INC_000552,Attack Speed,攻擊速度
 CLIENT_HELP_INC_000553,This shows the Attack Rate of a character when attacking.,戰鬥時，會以多少速度進行攻擊的數值。
 CLIENT_HELP_INC_000554,Resisting power,抵抗力
 CLIENT_HELP_INC_000555,This indicates how much “Reduced/Weakened magical damage” a character can receive.,可減少魔法傷害的數值。
 CLIENT_HELP_INC_000556,Properties,元素
-CLIENT_HELP_INC_000557,There are 5 elemental properties or attributes that exist in FLYFF. Each of these properties has a strength and weakness. A player can achieve the highest possible damage when he uses a weapon which is imbued with the property that is the weakness of his enemy’s property.,Flyff Online 中一共有五種元素，各種元素都有其對應強與弱元素。根據攻擊方與被攻擊方的元素，傷害可能會增加，也有可能會減少。
+CLIENT_HELP_INC_000557,There are 5 elemental properties or attributes that exist in FLYFF. Each of these properties has a strength and weakness. A player can achieve the highest possible damage when he uses a weapon which is imbued with the property that is the weakness of his enemy’s property.,Flyff 中共有 5 種元素，每種元素都有剋制與被剋制的元素。使用附有敵人弱點元素的武器，即可造成最高的傷害。
 CLIENT_HELP_INC_000558,Fire,火元素
 CLIENT_HELP_INC_000559,Fire A property that is strong against the Wind property but is weak against the Water property.,火元素剋風，但卻怕水。
 CLIENT_HELP_INC_000560,Water,水元素
@@ -567,7 +567,7 @@ CLIENT_HELP_INC_000565,earth A property that is strong against the Electricity P
 CLIENT_HELP_INC_000566,Wind,風元素
 CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but weak against the Fire property.,風元素剋地，但怕火。
 CLIENT_HELP_INC_000568,Enchant,精煉
-CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品通常可以精煉超過 10 個階段。進行精煉時必須擁有該階段所需的精煉物品。精煉失敗時，1 級到 3 級不會有懲罰；從 4 級到 10 級開始，物品可能會消失。
+CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品都可以進行 10 個階段以上的一般精煉，武器與防具上衣還可以進行 10 個階段以上的元素精煉。精煉失敗時，1 級到 3 級沒有懲罰，但 4 級到 10 級物品會消失。
 CLIENT_HELP_INC_000570,Attribute Enchant,屬性強化
 CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",物品可透過各種方式獲得屬性修飾詞 (會顯示在物品名稱中)，並提供額外的力量 (STR)、體力 (STA)、敏捷 (DEX) 及／或智力 (INT)。
 CLIENT_HELP_INC_000572,Fire Upgrade,火元素精煉
@@ -581,9 +581,9 @@ CLIENT_HELP_INC_000579,"When you refine an item with the Wind property, you’ll
 CLIENT_HELP_INC_000580,Earth Upgrade,地元素精煉
 CLIENT_HELP_INC_000581,"When you refine an item with the Earth property, you’ll need an Earth Property Card. When an item is imbued with the Earth Property the item becomes weak to Wind but stronger against Electricity.",為物品進行地元素精煉時，需要使用地元素卡。賦予地元素後，物品會被風元素剋制，但能剋制雷元素。
 CLIENT_HELP_INC_000582,General Upgrade,一般精煉
-CLIENT_HELP_INC_000583,"Normal upgrade means a non-element upgrade. Power Dice are required to upgrade, there are 5 types of Power Dice, 4, 6, 8, 10 and 12.",一般精煉指的是非元素升級。升級需要能量骰子，能量骰子共有 5 種類型，分別為 (D)、(C)、(B)、(A) 和 (S)。
+CLIENT_HELP_INC_000583,"Normal upgrade means a non-element upgrade. Power Dice are required to upgrade, there are 5 types of Power Dice, 4, 6, 8, 10 and 12.",一般精煉指的是非元素精煉。精煉需要能量骰子，能量骰子共有 5 種類型，分別為 (D)、(C)、(B)、(A) 和 (S)。
 CLIENT_HELP_INC_000584,Ultimate Weapon Upgrade,究極武器精煉
-CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",+10 精煉的傳說武器透過究極武器變換後，能夠製作出更強的究極武器。此究極武器與目前精煉一樣，最多可以精煉到 +10。可以使用精煉物品閃耀奧里哈鋼在武器上做精煉，如果失敗時，物品就會被破壞掉。精煉數值在 +6 以上時，會產生能夠合成各種能力寶石的插槽。最大可以在 5 個插槽上合成寶石物品。
+CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",你可以透過究極武器精煉，將 +10 精煉的傳說武器製作成究極武器。究極武器和其他物品一樣，最多可以精煉到 +10，但需要「閃耀奧里哈鋼」。究極精煉只適用於武器，失敗時物品會損毀。從 +6 開始，可以在武器上鑲嵌寶石。
 CLIENT_HELP_INC_000586,placholder 39,佔位文字 39
 CLIENT_HELP_INC_000587,placholder 40,佔位文字 40
 CLIENT_HELP_INC_000588,placholder 41,佔位文字 41
@@ -601,15 +601,15 @@ CLIENT_HELP_INC_000599,This is a structure that gathers spiritual life and resur
 CLIENT_HELP_INC_000600,Lodelight,生命光柱
 CLIENT_HELP_INC_000601,This is a structure that functions like a Lodestar but it resurrects a player in a place near the hunting grounds.,生命光柱的功能與生命光塔相似，可讓玩家在狩獵場附近復活。
 CLIENT_HELP_INC_000602,Weapon shop,武器店
-CLIENT_HELP_INC_000603,"This place sells weapons for the 1st job class such as vagrant, mercenary, and acrobat. It also sells weapons for the 2nd job class such as knight, blade, ringmaster, billposter, jester, and ranger.",販賣見習生；一轉職業：勇者、神職者、雜技師等及二轉職業：騎士、暗殺者、念力師、研術者、守護者、爆咒師、操偶師、浪人的武器。
+CLIENT_HELP_INC_000603,"This place sells weapons for the 1st job class such as vagrant, mercenary, and acrobat. It also sells weapons for the 2nd job class such as knight, blade, ringmaster, billposter, jester, and ranger.",販賣見習生、勇者、雜技師等一轉職業的武器，以及騎士、暗殺者、守護者、爆咒師、操偶師、浪人等二轉職業的武器。
 CLIENT_HELP_INC_000604,Armor shop,防具店
-CLIENT_HELP_INC_000605,"This place sells armor for Mercenaries, Assists, and Acrobats.",販賣見習生、勇者、神職者的防具裝備。
+CLIENT_HELP_INC_000605,"This place sells armor for Mercenaries, Assists, and Acrobats.",販賣勇者、神職者與雜技師的防具。
 CLIENT_HELP_INC_000606,Magic store,魔法店
 CLIENT_HELP_INC_000607,"This place sells weapons, armor, and magic items best suited for Magicians.",販賣魔法使的武器、防具和魔法物品。
 CLIENT_HELP_INC_000608,Food shop,餐飲店
 CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫助恢復生命力的各種食品
 CLIENT_HELP_INC_000610,General merchandise,雜貨店
-CLIENT_HELP_INC_000611,"This place sells Arrows, Posters, and those sorts of things.",販賣的物品種類很多，有箭矢、符咒、魔力和活力飲品。
+CLIENT_HELP_INC_000611,"This place sells Arrows, Posters, and those sorts of things.",販賣箭矢、符咒等各種物品。
 CLIENT_HELP_INC_000612,Public Office,城鎮服務處
 CLIENT_HELP_INC_000613,"This place is for selling Perin, using your personal bank, and guild bank.",這裡可以讓你使用個人銀行和公會銀行。
 CLIENT_HELP_INC_000614,Station,航空站
@@ -635,7 +635,7 @@ CLIENT_HELP_INC_000633,"There are some basic requirements to creating a Guild. Y
 CLIENT_HELP_INC_000634,Raising the Guild Level,公會成長
 CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公會成員可捐獻物品與金幣，協助提升公會等級。若要捐獻物品，請點選公會銀行中的支援按鈕。公會等級提升後，將開放更多功能，幫助公會成長並展現特色。
 CLIENT_HELP_INC_000636,Joining a Guild,加入公會
-CLIENT_HELP_INC_000637,Initially only a Guild Master has the authority to invite Guild members. But a Guild Master can give authority to any Guildie to recruit other members to his Guild.,要加入剛成立的公會，必須要得到公會長的同意。之後會長可分派權限給公會成員，並由其他成員邀請他人入會。招募成員與組隊的方式相同。
+CLIENT_HELP_INC_000637,Initially only a Guild Master has the authority to invite Guild members. But a Guild Master can give authority to any Guildie to recruit other members to his Guild.,一開始只有公會長有權邀請公會成員，但公會長可以授權任何成員招募其他人加入公會。
 CLIENT_HELP_INC_000638,Disbanding a Guild,公會解散
 CLIENT_HELP_INC_000639,"The Guild Master can disband the Guild by pressing the DISMISS button on the Guild Menu. Once the Guild is dismissed, it takes 2 days before Members can create or join a new Guild.",公會長可在公會選單按下解散按鈕解散公會。解散後，成員必須等待 2 天，才能建立或加入新公會。
 CLIENT_HELP_INC_000640,Managing Guild Members,成員管理
@@ -657,7 +657,7 @@ CLIENT_HELP_INC_000655,"The Info-Pang will be activated by default when you log 
 CLIENT_HELP_INC_000656,Duel among users,玩家之間的決鬥
 CLIENT_HELP_INC_000657,This is a duel between 2 players.,這是 2 名玩家之間的決鬥。
 CLIENT_HELP_INC_000658,PvP,PvP
-CLIENT_HELP_INC_000659,It means a fight between characters by mutual agreement. Affects PVP fame and PVP point.,雙方同意後進行的戰鬥。此戰鬥並不會像 PK 般受到懲罰，但是會影響 PvP 名譽及 PvP 點數。
+CLIENT_HELP_INC_000659,It means a fight between characters by mutual agreement. Affects PVP fame and PVP point.,雙方同意後進行的角色對戰，會影響 PvP 名聲及 PvP 點數。
 CLIENT_HELP_INC_000660,Asking for PvP,申請 PvP
 CLIENT_HELP_INC_000661,"If you right-click with ALT key on the player whom you want to have duel with, you can have a duel with the player in case of that the user accepts that.",選擇想要進行 PvP 的玩家，點了對方的名稱後，按著鍵盤的 ALT 鍵+滑鼠左鍵叫出選單，並選擇申請對戰，即可發出 PvP 的邀請。
 CLIENT_HELP_INC_000662,"In case of that you are the leader of your troupe and the clicked one is another leader of other troupe, you can have a group duel, if the other lead accept it.",如果你是自己劇團的團長，而被點選的人是其他劇團團長，如果對方接受的話，你可以進行劇團對戰。

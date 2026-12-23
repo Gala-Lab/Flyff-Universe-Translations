@@ -15,7 +15,7 @@ TEXTCLIENT_APP_OPTION,Options,選項
 TEXTCLIENT_APP_LOGOUT,Log Out,登出
 TEXTCLIENT_APP_QUIT,Quit,離開
 TEXTCLIENT_APP_SUPPORT,Support,支援
-TEXTCLIENT_APP_PRIVACY,Cookie Settings,隱私
+TEXTCLIENT_APP_PRIVACY,Cookie Settings,Cookie 設定
 TEXTCLIENT_APP_NAVIGATOR,Navigator,導航
 TEXTCLIENT_APP_DEBUG,Debug,除錯
 TEXTCLIENT_LOGGINGOUT,Logging out in %d sec(s).,在 %d 秒後登出。
@@ -29,7 +29,7 @@ TEXTCLIENT_CREATIONDISABLED,Character creation is disabled on this server.,無�
 TEXTCLIENT_MAPHIDDEN,There seems to be an evil force clouding your vision of the area.,似乎有一股邪惡力量蒙蔽了你對這區域的視線。
 TEXTCLIENT_ITEM_DESC,Description:,描述：
 TEXTCLIENT_INVALIDCHARACTERS,This name contains unauthorized characters.,此名稱包含未經許可的文字或符號。
-TEXTCLIENT_INVALIDNAME,This name contains unauthorized words.,此名稱包含未經許可的文字或符號。
+TEXTCLIENT_INVALIDNAME,This name contains unauthorized words.,此名稱包含未經許可的字詞。
 TEXTCLIENT_IPBANNED,Your public internet address has been banned. Contact the administrator for more informations.,你的公共網路 IP 位址已被封鎖，請聯絡管理員以了解更多資訊。
 TEXTCLIENT_IPRESTRAINTED,The game is currently not available in your country.,此遊戲目前在你所在的國家/地區無法使用。
 TEXTCLIENT_IPBLOCKED,An important activity has been detected on your public internet address. Please wait %s before trying again.,在你的公開網路 IP 位址上偵測到異常活動。請在 %s 後再試。
@@ -84,7 +84,7 @@ TEXTCLIENT_ITEMPRIORITY,The %s belongs to another player at the moment. Please w
 TEXTCLIENT_LACKSPACE,Inventory is full. Please make room and try again.,背包已滿，請騰出空間後再試。
 TEXTCLIENT_REAPITEM,You received %s.,你獲得了 %s。
 TEXTCLIENT_REAPITEM_UPGRADE,You received %s +%d.,你獲得了 %s +%d。
-TEXTCLIENT_TROUPEREAPITEM,%s has gained %s.,%s 撿起了 %s。
+TEXTCLIENT_TROUPEREAPITEM,%s has gained %s.,%s 獲得了 %s。
 TEXTCLIENT_APP_INVENTORY,Inventory,背包
 TEXTCLIENT_REAPMONEY,You received %s Penya (Total: %s Penya).,你獲得了 %s 金幣 (總共 %s 金幣)。
 TEXTCLIENT_ERROR_SEX,%s is not for your gender.,性別不符，無法使用 %s。
@@ -93,7 +93,7 @@ TEXTCLIENT_ERROR_LEVEL,You cannot equip this item because your level is too low.
 TEXTCLIENT_ERROR_UNDESTRUCTABLE,You can not discard this item.,你不能丟棄此物品。
 TEXTCLIENT_ERROR_USINGITEM,You are already using this item.,你已經使用此物品。
 TEXTCLIENT_SUCCESSREMOVEITEM,Number of %s deleted: %d.,已刪除 %s：%d 個。
-TEXTCLIENT_NOTARGET,"Cannot attack, no monster targeted.",對方不是怪物或未能鎖定到目標，所以無法使用。
+TEXTCLIENT_NOTARGET,"Cannot attack, no monster targeted.",無法攻擊，未鎖定怪物目標。
 TEXTCLIENT_NOTUSE,You cannot use this yet.,你目前還無法使用。
 TEXTCLIENT_ERROR_NOTLEVEL,Your level is too low.,你的等級太低。
 TEXTCLIENT_BLOCK_PM,%s is in the 'Refuse to Whisper/Messenger' setting.,%s 目前是關閉密語/訊息功能的狀態。
@@ -102,7 +102,7 @@ TEXTCLIENT_ITEMNOTUSE_TRADING,You cannot use items while trading.,交易中，�
 TEXTCLIENT_REDCHIP,Red Chip,紅籌碼
 TEXTCLIENT_ERROR_EQUIPTRADE,Please unequip the item before selling it.,無法販賣裝備中的物品，請先卸下裝備後販售。
 TEXTCLIENT_ERROR_NPCBUFFLEVEL,Only level %d~%d character can get buffs.,只有 %d~%d 級的角色才能獲得增益效果。
-TEXTCLIENT_ERROR_NPCBUFFFAIL,You cannot use %s right now.,該技能使用中，所以無法使用 %s。
+TEXTCLIENT_ERROR_NPCBUFFFAIL,You cannot use %s right now.,你現在無法使用 %s。
 TEXTCLIENT_LEVEL15JOB,Now it's time to choose your job.,已經到達可轉職的等級。
 TEXTCLIENT_CHANGEJOB,Congratulations! You have advanced to the %s job class.,恭喜！你已晉升為 %s。
 TEXTCLIENT_APP_SKILL,Skills,技能
@@ -157,7 +157,7 @@ TEXTCLIENT_PARTYDESTROY,Party has been disbanded.,劇團解散了。
 TEXTCLIENT_LODELIGHT,You have chosen the Lodelight as your re-spawn point.,你將此生命光柱設定為重生點。
 TEXTCLIENT_PARTY_ISNOTMASTER,Only the Party Leader is able to transfer the Leader Status to another member of the party.,只有劇團團長才能將團長身份轉移給劇團的另一名團員。
 TEXTCLIENT_PARTY_MASTERAWAY,You cannot pass party leadership to an offline player.,你無法把團長交接給離線的玩家。
-TEXTCLIENT_PARTY_ALREADYMASTER,You are already the Party Leader.,你已成為了劇團團長。
+TEXTCLIENT_PARTY_ALREADYMASTER,You are already the Party Leader.,你已經是劇團團長了。
 TEXTCLIENT_PARTY_LEADERNOCHANGEPK,Unable to change the party leader during a party duel.,在劇團決鬥時，無法更改團長。
 TEXTCLIENT_PARTY_TROUPEUP,Party level increased to 10.,劇團等級已經到達 10 級了。
 TEXTCLIENT_PARTY_LEVELUP,Party level increased.,劇團等級上升。
@@ -171,7 +171,7 @@ TEXTCLIENT_PARTYSKILL_REQLEVEL,Your party does not have the required level.,你�
 TEXTCLIENT_PARTYSKILL_POINTS,Cannot use skill. Insufficient party experience.,因為劇團點數不足，無法使用技能。
 TEXTCLIENT_PARTYSKILL_NOTTIME,You are still using the %s party skill. Try again later.,你正在使用劇團技能 %s，請稍後再試。
 TEXTCLIENT_PARTYSKILL_USE,The party skill %s has been used.,使用了劇團技能：%s。
-TEXTCLIENT_PARTYSKILL_STOP,The effect of %s has ended.,%s 持續時間已到，效果即將消失。
+TEXTCLIENT_PARTYSKILL_STOP,The effect of %s has ended.,%s 的效果已結束。
 TEXTCLIENT_ACR_FAME01,Rogue,死跑龍套
 TEXTCLIENT_ACR_FAME02,Outlaw,雜耍員
 TEXTCLIENT_ACR_FAME03,Vigilante,紅牌小丑
@@ -218,10 +218,10 @@ TEXTCLIENT_GUILDCOMBAT_CANNOT_FRIENDADD,You cannot add friends in the Guild Sieg
 TEXTCLIENT_BATTLE_NOTFRIEND,You cannot add someone to your friends list while dueling.,決鬥中無法新增好友。
 TEXTCLIENT_MSGDENYINVATE,Invitation has been refused.,對方拒絕將你加入好友名單中。
 TEXTCLIENT_MSGDENY,%s is in the 'Refuse Messenger' setting.,%s 目前不接受好友邀請。
-TEXTCLIENT_MSGMAXUSER,The maximum number of players that can be registered into the messenger is 200.,可登記的好友名單為 200 人。
+TEXTCLIENT_MSGMAXUSER,The maximum number of players that can be registered into the messenger is 200.,好友名單最多可登記 200 名玩家。
 TEXTCLIENT_MSGINVATECOM,%s has added you to their Messenger.,%s 已將你加入好友名單。
 TEXTCLIENT_NOTLOGIN,That player is offline.,該玩家已離線。
-TEXTCLIENT_MSGBLOCKCHR,"Failure to send message, %s is blocked.",訊息發送失敗，已被 %s 封鎖。
+TEXTCLIENT_MSGBLOCKCHR,"Failure to send message, %s is blocked.",訊息發送失敗，%s 已被封鎖。
 TEXTCLIENT_MESSNEWNOTE,You have %d new message(s).,你收到 %d 則新留言。
 TEXTCLIENT_MESSFULLNOTE,Your message cannot be sent. The receiving inbox may be full.,對方的留言箱已滿，無法再接收留言。
 TEXTCLIENT_MESSNOTE,You sent the memo.,你傳送了留言。
@@ -259,13 +259,13 @@ TEXTCLIENT_NEW_QUEST,New Quest,新任務
 TEXTCLIENT_CURRENT_QUEST,Quests in Progress,進行中的任務
 TEXTCLIENT_STARTQUEST,You've received the quest: %s. Open your Quest Window for details.,已接取任務：%s。請開啟任務視窗查看詳細內容。
 TEXTCLIENT_REMOVEQUEST,%s quest has been cancelled.,任務：%s 已取消。
-TEXTCLIENT_QUEST_FAILURE,Quest cancelled.,無法完成任務，任務已被取消。
+TEXTCLIENT_QUEST_FAILURE,Quest cancelled.,任務已取消。
 TEXTCLIENT_NOTPLAYSERVER,This channel is not available. Please select another.,該頻道無法進入，請進入其他頻道。
-TEXTCLIENT_PK_NO_FLIGHTAREA,Flying is forbidden inside.,無法使用飛行器進入。
+TEXTCLIENT_PK_NO_FLIGHTAREA,Flying is forbidden inside.,此區域內禁止飛行。
 TEXTCLIENT_ITEMBOX_MESSAGE1,You need %s item to open it.,你必須擁有 %s 才能開啟。
-TEXTCLIENT_ITEMBOX_MESSAGE2,"Wrong level, unable to open itembox.",等級不足，無法開啟。
+TEXTCLIENT_ITEMBOX_MESSAGE2,"Wrong level, unable to open itembox.",等級不符，無法開啟。
 TEXTCLIENT_ITEMBOX_MESSAGE3,"Wrong sex, unable to open itembox.",性別不符，無法開啟。
-TEXTCLIENT_ITEMBOX_MESSAGE4,You need to be on the %s quest to open it.,你必須完成任務：%s，才能開啟。
+TEXTCLIENT_ITEMBOX_MESSAGE4,You need to be on the %s quest to open it.,你必須正在進行任務：%s，才能開啟。
 TEXTCLIENT_ITEMBOX_MESSAGE5,"Wrong job, unable to open itembox.",職業不符，無法開啟。
 TEXTCLIENT_QUEST_NOINVENTORYSPACE,Unable to complete quest. Not enough room in your inventory.,因為背包的空間不足，所以無法完成任務。
 TEXTCLIENT_REAPEXP,You have gained Experience.,你獲得了經驗值。
@@ -303,7 +303,7 @@ TEXTCLIENT_GUILDNOTHINGNAME,Unable to make a contribution. Ask your Guild Leader
 TEXTCLIENT_GUILDMERITMAXLEVEL,Unable to make a contribution. The guild has reached its maximum level.,無法進行貢獻，公會已達到最高等級。
 TEXTCLIENT_GUILDLEVELUP,Guild level has increased.,公會等級上升。
 TEXTCLIENT_GUILDCLOAK,%s Guild Cloak,%s 公會披風
-TEXTCLIENT_NOTTRADE,You cannot trade a premium item.,商城物品無法放入個人商店或與 NPC 進行交易。
+TEXTCLIENT_NOTTRADE,You cannot trade a premium item.,你無法交易商城物品。
 TEXTCLIENT_GUILDBANKFULL,The guild warehouse is full.,公會銀行已滿。
 TEXTCLIENT_COUPLEBANKFULL,The couple storage is full.,情侶銀行已滿。
 TEXTCLIENT_SLOTFULL,Your inventory is full.,你的背包已滿。
@@ -324,7 +324,7 @@ TEXTCLIENT_PROFESSIONALJOBS,Professional Job: %s,專業職業：%s
 TEXTCLIENT_PROFESSIONALLEVEL,Professional Level: %d ~~~,專業等級：%d ~~~
 TEXTCLIENT_SPECIALISTJOBS,Specialist Job: %s,進階職業：%s
 TEXTCLIENT_SPECIALISTLEVEL,Specialist Level: %d ~~~,進階職業等級：%d ~~~
-TEXTCLIENT_SKILLPOINT_UP,New Skill Points are now available.,技能點數上升。
+TEXTCLIENT_SKILLPOINT_UP,New Skill Points are now available.,現在有新的技能點數可以使用。
 TEXTCLIENT_REAPSKILL,You've learned %s. You can now allocate skill points to this ability.,你已經學會了 %s，現在可將技能點數分配給此技能。
 TEXTCLIENT_FLYLVLUP,Flying level up!,飛行等級上升！
 TEXTCLIENT_NEEDSATTACKITEM,You must equip either Arrows or the appropriate Poster or Vial to use this skill.,你必須裝備箭矢或相應的符咒或藥瓶才能使用此技能。
@@ -332,11 +332,11 @@ TEXTCLIENT_BOSS_BIGMUSCLE_MSG1,How dare you come here!,你以為這裡是哪裡�
 TEXTCLIENT_BOSS_BIGMUSCLE_MSG2,You have no fear!,不怕死活的傢伙！
 TEXTCLIENT_BOSS_BIGMUSCLE_MSG3,I will be your executioner!,我要開始審判你們！
 TEXTCLIENT_BOSS_BIGMUSCLE_MSG4,Don't make me angry!,不要惹我！
-TEXTCLIENT_BOSS_BIGMUSCLE_MSG5,"%s, you fool! How dare you!",%s 你竟敢在這裡放肆！
+TEXTCLIENT_BOSS_BIGMUSCLE_MSG5,"%s, you fool! How dare you!",%s，你這個蠢貨！竟敢在這裡放肆！
 TEXTCLIENT_BOSS_MUSHMOOT_MSG1,I will crush your bones!,我要粉碎你們！
 TEXTCLIENT_BOSS_MUSHMOOT_MSG2,I will destroy you all!,我要消滅你們！
-TEXTCLIENT_BOSS_MUSHMOOT_MSG3,I will break you!,看看我的厲害吧！
-TEXTCLIENT_BOSS_KRRR_MSG1,Who woke me?,既然吵醒我睡覺！
+TEXTCLIENT_BOSS_MUSHMOOT_MSG3,I will break you!,我要擊垮你！
+TEXTCLIENT_BOSS_KRRR_MSG1,Who woke me?,是誰吵醒我的？
 TEXTCLIENT_BOSS_KRRR_MSG2,%s! My axe and I will destroy you!,%s！我和我的斧頭會毀了你！
 TEXTCLIENT_BOSS_KRRR_MSG3,Go to Hell!,我要讓你們下地獄！
 TEXTCLIENT_SKILLLEVELLIMIT,Set %s' skill level: 1 ~ %d.,%s 技能只能設定為 1~%d 級。
@@ -366,7 +366,7 @@ TEXTCLIENT_GETKARMA,Recovered 1 Karma.,恢復了 1 點惡名點數。
 TEXTCLIENT_NTROUPEO10,Either you are not a party member or the party level is higher than 10.,你不屬於任何劇團，或劇團的等級已經到達 10 級。
 TEXTCLIENT_EXP_NOTUSE,"You cannot stack this scroll anymore. At level %d ~ %d, this scroll can only be stacked %d times.",你無法再疊加此物品，在等級 %d~%d 時，最多只能疊加 %d 次。
 TEXTCLIENT_EXP_NOTUSELEVEL,You cannot use this scroll. This scroll is only available for level %d ~ %d.,你無法使用此物品，僅適用於等級 %d~%d 的角色。
-TEXTCLIENT_EXPITEM_TOOLTIP,*** Your Experience rate has been amplified by #cffff5a50%d%%#nc ***,*** 你的經驗值加成增加為#cffff5a50%d%%#nc ***
+TEXTCLIENT_EXPITEM_TOOLTIP,*** Your Experience rate has been amplified by #cffff5a50%d%%#nc ***,*** 你的經驗值加成增加了 #cffff5a50%d%%#nc ***
 TEXTCLIENT_EXP_COUTMSG0,The time left,剩餘時間：
 TEXTCLIENT_EXP_COUTMSG1,First:,第一：
 TEXTCLIENT_EXP_COUTMSG2,Second:,第二：
@@ -404,8 +404,8 @@ TEXTCLIENT_FAIL_TO_OPEN_SHOP,Private Shops are unavailable in this area.,你無�
 TEXTCLIENT_NPC_RADIUS,You cannot open a Private Shop near an NPC.,你無法在 NPC 附近開啟個人商店。
 TEXTCLIENT_PRIVATE_SHOP_EMPTY,All items of the private shop were sold.,這家個人商店的所有物品都賣光了。
 TEXTCLIENT_CHEER_MESSAGE1,Cheer Message Point(s): %d/3,鼓勵點數：%d/3
-TEXTCLIENT_CHEER_MESSAGE2,Time left until the next point,剩下時間
-TEXTCLIENT_CHEER_MESSAGE3,%s sent you a cheer message of friendship!,%s 給你鼓勵！
+TEXTCLIENT_CHEER_MESSAGE2,Time left until the next point,距離下一點的剩餘時間
+TEXTCLIENT_CHEER_MESSAGE3,%s sent you a cheer message of friendship!,%s 給你友情的鼓勵！
 TEXTCLIENT_CHEER_MESSAGE4,%s sent you a cheer message of love!,%s 給你愛的鼓勵！
 TEXTCLIENT_CHEER_MESSAGE5,Your cheer points have increased by 1.,你的鼓勵點數增加 1 點了。
 TEXTCLIENT_CHEER_NO1,Unable to send cheer message. Please try again after %s minutes.,目前沒有可用的鼓勵點數，請在 %s 分鐘後再試。
@@ -413,7 +413,7 @@ TEXTCLIENT_CHEER_NO2,Please select a player to cheer. You can only send cheer me
 TEXTCLIENT_COLLECT_EQUIP,You need to equip a collector.,你需要裝備一個收集器。
 TEXTCLIENT_COLLECT_TARGET,"Cannot collect, no dead catcher monster targeted.",無法收集，沒有鎖定死亡的礦獸怪物目標。
 TEXTCLIENT_COLLECT_EMPTY,Insufficient supplements.,此怪物資源已經被採集完畢了。
-TEXTCLIENT_COLLECT_ERROROTHER,Unable to collect resource from a monster killed by another player.,這是其他玩家獵殺的怪物，所以你無法馬上採集物品。
+TEXTCLIENT_COLLECT_ERROROTHER,Unable to collect resource from a monster killed by another player.,你無法從其他玩家擊殺的怪物身上採集資源。
 TEXTCLIENT_HARVEST_EQUIP,You need to equip harvesting gloves.,你需要裝備收成手套。
 TEXTCLIENT_HARVEST_RECEIVE,You have harvested %s x%d.,你已收成 %s x%d。
 TEXTCLIENT_HARVEST_CARRIER,A harvest carrier has been revealed! Kill it to gain its extra berries.,發現一隻蟲子！殺死它即可獲得額外的莓果。
@@ -427,7 +427,7 @@ TEXTCLIENT_CHANGE_HAIR_QUESTION,Do you want to change your hair?,你要更改髮
 TEXTCLIENT_TRADEREQUEST,You have offered to trade with %s.,你已對 %s 提出交易請求。
 TEXTCLIENT_ALREADY_TRADING,The player is already trading.,該玩家正在交易中。
 TEXTCLIENT_BATTLE_NOTTRADE,The player cannot trade while fighting.,無法在戰鬥中進行交易。
-TEXTCLIENT_TRADECANCEL,The trade has been cancelled.,交易已被拒絕或取消。
+TEXTCLIENT_TRADECANCEL,The trade has been cancelled.,交易已被取消。
 TEXTCLIENT_CANNOTTRADE_ITEM,This item cannot be traded.,無法交易的物品。
 TEXTCLIENT_CANNOTTRADE_EDIT,You cannot add into or remove items from the trading window anymore after the first confirmation.,已按下確認，你無法再新增或移除物品。
 TEXTCLIENT_TRADEACCEPT,%s has completed the trade.,%s 確認了交易內容。
@@ -450,16 +450,16 @@ TEXTCLIENT_REMOVE_PIERCING_ERROR,Only suits pierced with cards can be used.,只�
 TEXTCLIENT_PIERCING_REMOVE_SUCCESS,Your pierced card has been removed succesfully.,你的卡片已成功被移除。
 TEXTCLIENT_NOTEQUALITEM,This item cannot be used.,此物品無法使用。
 TEXTCLIENT_PREMIUM_NOTUPGRADE,Premium item cannot be refined.,商城物品無法被精煉。
-TEXTCLIENT_WRONGSUPITEM,Wrong supplement item.,錯誤的物品。
+TEXTCLIENT_WRONGSUPITEM,Wrong supplement item.,錯誤的精煉材料。
 TEXTCLIENT_USE_PIERCING_MENU,You can use this item with Piercing menu at Weapon Shop.,你可以在武器店的穿洞視窗中使用此物品。
-TEXTCLIENT_USE_ACCESSORY_MENU,You can use this item with Accessory Upgrade menu at Weapon Shop.,你可以在武器店的升級視窗中使用此物品。
-TEXTCLIENT_USE_UPGRADE_MENU,You can use this item with Upgrade menu at Armor Shop.,你可以在防具店的升級視窗中使用此物品。
+TEXTCLIENT_USE_ACCESSORY_MENU,You can use this item with Accessory Upgrade menu at Weapon Shop.,你可以在武器店的飾品精煉視窗中使用此物品。
+TEXTCLIENT_USE_UPGRADE_MENU,You can use this item with Upgrade menu at Armor Shop.,你可以在防具店的精煉視窗中使用此物品。
 TEXTCLIENT_USE_INVENTORY_WINDOW,Double click on this item in Inventory window to use it.,在背包中點選兩次使用它。
-TEXTCLIENT_NOTELEUPGRADE,Item cannot be upgraded using this element.,該物品無法使用元素精煉。
+TEXTCLIENT_NOTELEUPGRADE,Item cannot be upgraded using this element.,該物品無法使用此元素精煉。
 TEXTCLIENT_UPGRADE_ERROR_TWOELEMENT,You cannot put two different elements on one item.,你不能在同一個物品上使用兩個不同的元素。
 TEXTCLIENT_WRONGUPLEVEL,Using wrong item to upgrade.,使用錯誤的精煉材料。
-TEXTCLIENT_UPGRADE_MAXOVER,Can only upgrade up to Level 10.,最高只能升級到 10 級。
-TEXTCLIENT_ACCESSORY_MAXOVER,Jewelry can be upgraded to +20.,飾品可以升級到 +20。
+TEXTCLIENT_UPGRADE_MAXOVER,Can only upgrade up to Level 10.,最高只能精煉到 10 級。
+TEXTCLIENT_ACCESSORY_MAXOVER,Jewelry can be upgraded to +20.,飾品可以精煉到 +20。
 TEXTCLIENT_UPGRADE_ERROR_WRONGUPLEVEL,Using wrong item to upgrade.,使用錯誤的精煉材料。
 TEXTCLIENT_UPGRADE_ERROR_NOSUPSTONE,Not enough supplement item.,精煉的材料不足。
 TEXTCLIENT_UPGRADE_FAIL,The upgrade has failed.,嗚…精煉失敗了。
@@ -510,7 +510,7 @@ TEXTCLIENT_DUELCANCEL,The duel has been cancelled.,決鬥已被取消。
 TEXTCLIENT_PK_NO_IPARTYLEADER,You are not the Party leader.,你不是劇團團長。
 TEXTCLIENT_PK_NO_UPARTYLEADER,The other member is not the Party leader.,對方不是劇團團長。
 TEXTCLIENT_PK_NO_DUEL,You cannot duel with the other player currently.,你目前無法與其他玩家決鬥。
-TEXTCLIENT_PDSTART,Duel has started with %s party.,與 %s 劇團的決鬥即將開始。
+TEXTCLIENT_PDSTART,Duel has started with %s party.,與 %s 劇團的決鬥開始了。
 TEXTCLIENT_PVPLEAVE,"Party duel mode of %s was finished. If you join duel again, you will be penalized according to PK rules.",%s 的劇團決鬥已結束。若再次參與決鬥，將依 PK 規則受罰。
 TEXTCLIENT_PDCANCEL,Duel has been cancelled.,已取消劇團決鬥。
 TEXTCLIENT_PDVICTORY,You won the party duel.,你在劇團決鬥中勝利了。
@@ -548,8 +548,8 @@ TEXTCLIENT_SHOUTAGREE,Shout messages allowed,允許大喊
 TEXTCLIENT_SHOUTREFUSE,Shout messages refused,不允許大喊
 TEXTCLIENT_GUILDWARWIN_MASTER,A Guild Leader has been killed!,公會長已被擊殺！
 TEXTCLIENT_GUILDWARWIN_GIVEUP,Victory! Opponent guild has conceded.,勝利！對方公會認輸了。
-TEXTCLIENT_GUILDWARWIN_TIMEUP,Victory by default!,勝利！時間結束！
-TEXTCLIENT_GUILDWARWIN_KILLNUM,Victory due to number of opponents killed!,勝利！因擊殺敵方人數過多而獲勝！
+TEXTCLIENT_GUILDWARWIN_TIMEUP,Victory by default!,勝利！對方棄權，不戰而勝！
+TEXTCLIENT_GUILDWARWIN_KILLNUM,Victory due to number of opponents killed!,勝利！因擊殺敵方人數較多而獲勝！
 TEXTCLIENT_GUILDWARWIN,The guild duel between %s and %s has finished. The Guild %s has won. %s.,%s 公會與 %s 公會之間的公會決鬥已結束。%s 獲勝！%s。
 TEXTCLIENT_GUILDWARPEACE,%s and %s have agreed to a truce.,%s 公會與 %s 公會已同意休戰。
 TEXTCLIENT_GUILDWARDRAW,The guild duel between %s and %s resulted in a tie.,%s 公會與 %s 公會之間的決鬥打成平手。
@@ -587,7 +587,7 @@ TEXTCLIENT_SUMMON_FRIEND_MY_NOUSE,You can not use item to yourself.,你無法使
 TEXTCLIENT_SUMMONFRIEND_NOUSER,%s is offline.,%s 目前離線。
 TEXTCLIENT_SUMMONFRIEND_NOTFRIEND,This player is not your friend or is blocked.,該玩家不是你的好友或已被封鎖。
 TEXTCLIENT_STATE_NOTSUMMON,You cannot summon %s,你無法召喚 %s
-TEXTCLIENT_STATE_NOTSUMMONOK,You cannot accept %s,你無法確認 %s
+TEXTCLIENT_STATE_NOTSUMMONOK,You cannot accept %s,你無法接受 %s
 TEXTCLIENT_WORLD_NOTUSE,Because you are in different areas,因為你們在不同的區域
 TEXTCLIENT_DUNGEON_NOTUSE,Because you are in a dungeon,因為你在副本中
 TEXTCLIENT_SUMMONFRIEND_CONFIRM,You have asked to summon %s,你已請求召喚 %s
@@ -595,7 +595,7 @@ TEXTCLIENT_SUMMON_FRIEND_CANCEL,%s has cancelled the summon.,%s 已取消召喚�
 TEXTCLIENT_SUMMONFRIEND_NOITEM,You don't have %s. You cannot summon %s.,因為你沒有 %s，你無法召喚 %s。
 TEXTCLIENT_SUMMON_SUCCESS1,You are summoned to %s,你被 %s 召喚到身邊了
 TEXTCLIENT_SUMMON_SUCCESS,%s is summoned,%s 被召喚了
-TEXTCLIENT_SUMMONPARTY_NOTTIME,You can not go.,不是使用的團長或時間已到，所以無法傳送。
+TEXTCLIENT_SUMMONPARTY_NOTTIME,You can not go.,你無法前往。
 TEXTCLIENT_TROUPECREATE,Only the party leader can use this function.,只有劇團團長才能使用此功能。
 TEXTCLIENT_ITEM_TRANSY,This item is not available. Please input another item.,此物品無法變更，請選擇其他物品。
 TEXTCLIENT_ITEM_TRANSY_NOT_LEVEL,Only %d-%d level items are usable.,只有 %d-%d 等級的物品才可使用。
@@ -619,15 +619,15 @@ TEXTCLIENT_GUILDCOMBAT_REQUEST_LEVEL,Your guild must be at least level %d to app
 TEXTCLIENT_GUILDCOMBAT_REQUEST_BASEPENYA,It will cost you at least %d Penya to apply to the siege.,參加公會戰至少需要花費 %d 金幣。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_PENYA,It will cost you %d Penya to apply to the siege.,申請公會戰需要花費 %d 金幣。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_NOTPENYA,You can apply to the guild siege if you have the required Penya.,如果你擁有足夠的金幣，就可以申請參加公會戰。
-TEXTCLIENT_GUILDCOMBAT_APP_CONFIRM,Your previous bid was %d Penya. You have added %d Penya to increase your bid.,你之前的出價為 %d 金幣。你已申請追加至 %d 金幣。
+TEXTCLIENT_GUILDCOMBAT_APP_CONFIRM,Your previous bid was %d Penya. You have added %d Penya to increase your bid.,你之前的出價為 %d 金幣。你已追加 %d 金幣來提高出價。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_GUILDCOMBAT,You have successfully applied to the Guild Siege.,你已成功申請參加公會戰。
 TEXTCLIENT_GUILDCOMBAT_APP,Registration for Guild Siege has finished.,公會戰申請已提交。
 TEXTCLIENT_GUILDCOMBAT_NOT_USE,You cannot use it right now.,你目前無法使用。
 TEXTCLIENT_GUILDCOMBAT_NOTAPP,You did not apply for the Guild Siege.,你沒有申請參加公會戰。
-TEXTCLIENT_GUILDCOMBAT_EXPENSE_RETURN,The application fee has been refunded.,未能成功參加公會戰時，申請費將會退還。
+TEXTCLIENT_GUILDCOMBAT_EXPENSE_RETURN,The application fee has been refunded.,申請費已退還。
 TEXTCLIENT_GUILDCOMBAT_CANCEL,Your guild's application for the Guild Siege has been canceled.,你的公會戰申請已被取消。
-TEXTCLIENT_GC_CANCELREQUEST,Guild Siege Application Refund,因取消申請公會戰而退回的金額
-TEXTCLIENT_GC_CANCELREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application has been canceled, and the application fee has been refunded. Please note that a 20% commission has been deducted.\nHave a nice day!",你好，我是 [公會戰管理員] 多拿里斯。\n你的公會戰申請已被取消，申請費已退還。請注意，我們將扣除 20% 的手續費。\n祝你有愉快的一天！
+TEXTCLIENT_GC_CANCELREQUEST,Guild Siege Application Refund,公會戰申請費退款
+TEXTCLIENT_GC_CANCELREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application has been canceled, and the application fee has been refunded. Please note that a 20% commission has been deducted.\nHave a nice day!",你好，我是 [公會戰管理員] 多拿里斯。\n你的公會戰申請已被取消，申請費已退還。請注意，已扣除 20% 的手續費。\n祝你有愉快的一天！
 TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT,Today's Guild Siege will not be held due to lack of participants.,因為參與人數不足，今天的公會戰將取消。
 TEXTCLIENT_GUILDCOMBAT_ENJOY,Have a good day!,祝你有愉快的一天！
 TEXTCLIENT_GUILDCOMBAT_JOIN_OK,You have qualified to enter the Guild Siege. Please complete your lineup setup in Flarine.,你已獲得參加公會戰的資格了！請在布拉里斯中完成你的公會戰參加人員名單設定。
@@ -639,7 +639,7 @@ TEXTCLIENT_GUILDCOMBAT_PLAYER_MAKEUP_FINISH,Lineup Setup Ends In,公會戰的參
 TEXTCLIENT_GUILDCOMBAT_MAINTENANCE,Combat Starts In,公會戰即將開始，剩餘時間：
 TEXTCLIENT_GUILDCOMBAT_WAR_END,Combat Ends In,戰鬥結束於
 TEXTCLIENT_GUILDCOMBAT_EXIT_MSG,Teleporting to Flarine,傳送至布拉里斯
-TEXTCLIENT_GUILDCOMBAT_JOIN_NOW,You can now enter the Guild Siege.,公會戰開始囉，請入場。
+TEXTCLIENT_GUILDCOMBAT_JOIN_NOW,You can now enter the Guild Siege.,你現在可以進入公會戰了。
 TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP,You cannot edit the lineup at this time.,你現在無法編輯公會戰參加人員名單。
 TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP_FAIL,Your guild did not apply for the Guild Siege or was not accepted.,你的公會沒有申請參加公會戰，或沒有取得資格。
 TEXTCLIENT_GUILDCOMBAT_SELECTION_MAX,The number %d of people was exceeded.,人數超過了 %d。
@@ -658,13 +658,13 @@ TEXTCLIENT_GUILDCOMBAT_WELCOME,Welcome to the Guild Siege.,歡迎來到公會戰
 TEXTCLIENT_GUILDCOMBAT_ZOOM_USE,You can zoom the camera using the [Scroll Lock] key.,你可以使用 [Scroll Lock] 鍵縮放相機。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_MASTER,You are the Guild Master! Defeating the Defender grants 1 bonus point.,你是公會長！擊敗關鍵人物可獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_DEFENDER,"You are the Defender! If you are defeated, the enemy gains 1 bonus point.",你是關鍵人物！如果你被擊敗，敵方將獲得 1 點加分。
-TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_GENERAL,Defeat your opponents for the glory of your guild! Defeating the Defender grants 1 bonus point.,為了公會的榮耀，打敗你的對手吧！擊殺關鍵人物可獲得 1 點獎勵分數。
+TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_GENERAL,Defeat your opponents for the glory of your guild! Defeating the Defender grants 1 bonus point.,為了公會的榮耀，打敗你的對手吧！擊敗關鍵人物可獲得 1 點加分。
 TEXTCLIENT_GUILDCOMBAT_MASTER_MAP,You have entered the Guild Siege combat area!,你已進入公會戰場地區！
 TEXTCLIENT_GUILDCOMBAT_MAINTENANCE2,Combat will begin after the Preparation Phase. Prepare for battle!,戰鬥將在準備階段結束後開始。準備戰鬥！
 TEXTCLIENT_GUILDCOMBAT_WAR,Start Combat,戰鬥開始
 TEXTCLIENT_GUILDCOMBAT_POINT_MASTER,The Guild Master has gained %d points!,公會長獲得了 %d 點分數！
 TEXTCLIENT_GUILDCOMBAT_POINT_GENERAL,Your guild has gained %d points!,你的公會獲得了 %d 點分數！
-TEXTCLIENT_GUILDCOMBAT_POINT_DEFENDER,Your defender is dead! %s guild has gained an extra point!,關鍵人物陣亡了！%s 公會獲得額外分數！
+TEXTCLIENT_GUILDCOMBAT_POINT_DEFENDER,Your defender is dead! %s guild has gained an extra point!,你方的關鍵人物陣亡了！%s 公會獲得額外分數！
 TEXTCLIENT_GUILDCOMBAT_POINT_REVIVAL,You gained %d resurrection points!,你獲得了 %d 點復活分數！
 TEXTCLIENT_GUILDCOMBAT_WRONG_CHANNEL,You must be connected on Channel 1 to enter the Guild Siege.,你必須連接到第一頻道才能進入公會戰。
 TEXTCLIENT_GUILDCOMBAT_END,The Guild Siege has ended.,公會戰結束了。
@@ -681,11 +681,11 @@ TEXTCLIENT_GUILDCOMBAT_NOT_CHANGE_NAME,You cannot change your guild name during 
 TEXTCLIENT_GUILDCOMBAT_NOT_WAR,Unable to declare war during Guild Siege.,在公會戰中，無法宣戰。
 TEXTCLIENT_EVENT_STANDS_NOTUSEITEM,You cannot use items during the event.,你無法在活動中使用該物品。
 TEXTCLIENT_EVENT_STANDS_NOTUSESKILL,You cannot use skills during the event.,你無法在活動中使用該技能。
-TEXTCLIENT_EVENT_STANDS_NOTENCHANT,You cannot enchant during the event.,你無法在活動中使用該物品。
+TEXTCLIENT_EVENT_STANDS_NOTENCHANT,You cannot enchant during the event.,你無法在活動中進行附魔。
 TEXTCLIENT_EVENT_STANDS_NOTSHOUT,You cannot shout during the event.,你無法在活動中大喊。
 TEXTCLIENT_GUILDCOMBAT_NOT_GETITEM,That is unavailable during the Guild Siege.,在公會戰中，無法使用。
-TEXTCLIENT_GC_NOTREQUEST,Guild Siege Application Refund,申請公會戰未取得資格而退回的金額
-TEXTCLIENT_GC_NOTREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application was unsuccessful, and the application fee has been refunded. Please note that a 2% commission has been deducted.\nWe hope to see you at the Guild Siege again.\nHave a nice day!",你好，我是 [公會戰管理員] 多拿里斯。\n你的公會戰申請未取得資格，申請費已退還。請注意，我們將扣除 2% 的手續費。\n我們期待你下次參加公會戰。\n祝你有愉快的一天！
+TEXTCLIENT_GC_NOTREQUEST,Guild Siege Application Refund,公會戰申請費退款
+TEXTCLIENT_GC_NOTREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application was unsuccessful, and the application fee has been refunded. Please note that a 2% commission has been deducted.\nWe hope to see you at the Guild Siege again.\nHave a nice day!",你好，我是 [公會戰管理員] 多拿里斯。\n你的公會戰申請未取得資格，申請費已退還。請注意，已扣除 2% 的手續費。\n我們期待你下次參加公會戰。\n祝你有愉快的一天！
 TEXTCLIENT_GUILDCOMBAT_NOT_MVP,"You have already claimed the MVP reward, or you are not the MVP.",你已經領取 MVP 獎勵，或你不是公會戰的 MVP。
 TEXTCLIENT_GUILDCOMBAT_JACKPOT_LIMIT,The Penya reward could not be delivered because it would exceed your inventory limit. Please contact a GM through helpshift to receive your reward. We apologize for the inconvenience.,因為獎金超出你的背包限制，因此無法發放。請聯繫 Flyff 客戶支援領取你的獎勵。造成你的不便，我們深表歉意。
 TEXTCLIENT_GUILDCOMBAT_MVP_PENYA,You have received %d Penya as the MVP. Congratulations!,你領取了 MVP 獎金：%d 金幣。恭喜！
@@ -747,13 +747,13 @@ TEXTCLIENT_ACHIEVEMENT_COMPLETE,"You completed ""%s""","你已完成了 ""%s"""
 TEXTCLIENT_ACHIEVEMENT_TITLEUNLOCK,You unlocked title [%s],你解鎖了稱號 [%s]
 TEXTCLIENT_PARTYMESSAGEERROR3,Your party is already level 40. You cannot use this item.,你的劇團等級已到達 40 級，無法使用此物品。
 TEXTCLIENT_PARTYALREADYPERMANENT,The party is already permanent.,此劇團已經是永久劇團了。
-TEXTCLIENT_PARTYPERMANENT,The party is now permanent! Members are not automatically ejected when they are offline.,此劇團現在是永久性的！當全部成員離線時不會自動解散。
+TEXTCLIENT_PARTYPERMANENT,The party is now permanent! Members are not automatically ejected when they are offline.,此劇團現在是永久性的！成員離線時不會被自動踢出。
 TEXTCLIENT_MOBQUEST,You can only attack this monster during the quest %s.,你只能在任務：%s 中攻擊這個怪物。
 TEXTCLIENT_UPGRADESAFE_NOPROTECTSCROLL,Not enough Protection Scroll.,沒有足夠的保護卷軸。
-TEXTCLIENT_UPGRADESAFE_NOMATERIAL,Not enough Upgrade Material.,升級材料不足。
+TEXTCLIENT_UPGRADESAFE_NOMATERIAL,Not enough Upgrade Material.,精煉材料不足。
 TEXTCLIENT_UPGRADESAFE_NOGOLD,Not enough Penya.,金幣不足。
-TEXTCLIENT_UPGRADESAFE_WRONGMATERIAL,Wrong Upgrade Material.,錯誤的升級材料。
-TEXTCLIENT_UPGRADESAFE_NOMINERAL,You need at least #b%d#nb additional %s.,你至少需要 #b%d#nb 額外的 %s。
+TEXTCLIENT_UPGRADESAFE_WRONGMATERIAL,Wrong Upgrade Material.,錯誤的精煉材料。
+TEXTCLIENT_UPGRADESAFE_NOMINERAL,You need at least #b%d#nb additional %s.,你至少還需要 #b%d#nb 個 %s。
 TEXTCLIENT_PARTY_CHANGEEXP,Party Experience changed to %s.,劇團經驗值分配更改為 %s。
 TEXTCLIENT_PARTY_CHANGEITEM,Party Distribute Item changed to %s.,劇團物品分配更改為 %s。
 TEXTCLIENT_JOIN_GROUP_APPROVAL,Please wait for Leader Approval.,請等待團長批准。
@@ -762,7 +762,7 @@ TEXTCLIENT_PARTYFAILJOIN,%s refused that you join the party.,%s 拒絕你加入�
 TEXTCLIENT_GUILDFAILJOIN,%s refused that you join the guild.,%s 拒絕你加入公會。
 TEXTCLIENT_FLY_NOSKILL,Cannot use this skill while flying.,飛行中，無法使用此技能。
 TEXTCLIENT_BOSS_METEONYKER_MSG1,Fools! I will melt you all!,愚蠢的人們！我要把你們全部融化！
-TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,這就是地獄的滋味！燃燒吧！
+TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,你會被燒死！你們全都會被燒死！
 TEXTCLIENT_BOSS_METEONYKER_MSG3,%s! Come closer! Face me! Burn!,%s！靠近我！面對我！燃燒吧！
 TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,你的餘燼是我的了！為我燃燒吧！
 TEXTCLIENT_BOSS_CLONE,You thought I was alone?!,你以為只有我一個？！
@@ -771,9 +771,9 @@ TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,增益效果已經被移除。
 TEXTCLIENT_ERROR_SNATCH,No Penya to steal from this target.,該目標沒有金幣可偷取。
 TEXTCLIENT_ERROR_ITEM_ACCESSLEVEL,You don't have the required access to use this item.,你沒有使用此物品所需的權限。
 TEXTCLIENT_ERROR_CATCHERPRIORITY,You can only kill and collect one Catcher at a time.,你一次只能殺死和採集一隻礦獸。
-TEXTCLIENT_MAX_COLLECTOR_LEVEL,Collector can be upgraded up to +5.,採集器最多只能升級到 +5。
-TEXTCLIENT_MAX_HARVEST_LEVEL,Harvesting gloves can only be upgraded up to +5.,收成手套最多只能升級到 +5。
-TEXTCLIENT_CAN_JOIN_GUILD,You can already join a guild.,你已成功加入公會了。
+TEXTCLIENT_MAX_COLLECTOR_LEVEL,Collector can be upgraded up to +5.,採集器最多只能精煉到 +5。
+TEXTCLIENT_MAX_HARVEST_LEVEL,Harvesting gloves can only be upgraded up to +5.,收成手套最多只能精煉到 +5。
+TEXTCLIENT_CAN_JOIN_GUILD,You can already join a guild.,你已經可以加入公會了。
 TEXTCLIENT_CAN_REJOIN_GUILD,You can join a guild now.,你現在可以加入公會了。
 TEXTCLIENT_NEED_PET,You must summon a pet first.,你必須先召喚一隻寵物。
 TEXTCLIENT_CHANGENAME_PET,Pet name successfully changed.,寵物名稱已變更成功。
@@ -793,7 +793,7 @@ TEXTCLIENT_ERROR_ITEMLOCK,This item is marked as Favorite.,該物品被標記為
 TEXTCLIENT_EXTRABAG_INUSE,You are already using 2 Extra Bags.,你已經使用 2 個背包擴充了。
 TEXTCLIENT_EXTRABAG_USED,Inventory is now expanded.,背包現在已經擴大。
 TEXTCLIENT_APP_EXTRABAG,Inventory View,查看背包
-TEXTCLIENT_BOUNTYINPUT_NOMURDERER,Someone has to kill you in order to put a bounty.,你已經被通緝，其他玩家殺了你可以獲得賞金。
+TEXTCLIENT_BOUNTYINPUT_NOMURDERER,Someone has to kill you in order to put a bounty.,必須有人擊殺過你，你才能發布懸賞。
 TEXTCLIENT_BOUNTYINPUT_SUCCESS,Successfully registered bounty.,已成功登記賞金。
 TEXTCLIENT_BOUNTYINPUT_WAIT,You must wait before registering a bounty on this player.,你必須等待一段時間才能對該玩家進行懸賞。
 TEXTCLIENT_BOUNTYPOS_OFFLINE,%s is currently offline.,%s 目前離線。
@@ -812,7 +812,7 @@ TEXTCLIENT_UNBINDING,The item is now tradable.,這物品現在可以交易了。
 TEXTCLIENT_EXPSTOP_EMPTY,Reload the Experience Lock gauge first.,必須先重新加載經驗值鎖定計量表。
 TEXTCLIENT_EXPSTOP_STOP,You receive experience from monsters now!,你現在可以透過擊殺怪物獲得經驗值！
 TEXTCLIENT_EXPSTOP_START,Your experience is now locked.,你的經驗值現在已鎖定。
-TEXTCLIENT_EXPSTOP_ALMOST,Your Experience Lock gauge is almost empty.,你的經驗值鎖定計量表要結束了。
+TEXTCLIENT_EXPSTOP_ALMOST,Your Experience Lock gauge is almost empty.,你的經驗值鎖定計量表快要耗盡了。
 TEXTCLIENT_EXPSTOP_ACTIVE,You don't receive experience because Experience Lock is active.,由於經驗值鎖定功能已啟用，你無法獲得經驗值。
 TEXTCLIENT_EXPSTOP_RELOAD,Your Experience Lock gauge is now %d.,你的經驗值鎖定計量表目前還有 %d。
 TEXTCLIENT_ARENA_RANKING_LOADING,The arena ranking is currently loading. Please refresh in a few seconds.,競技場排名目前正在加載中，請再幾秒後刷新。
@@ -831,22 +831,22 @@ TEXTCLIENT_DROPITEM_TOOMUCH,There are too many items already on the ground.,地�
 TEXTCLIENT_GEM_SUCCESS,You have created %dx %s.,你已建立 %dx %s。
 TEXTCLIENT_GEM_FAILURE,Jewel creation failed.,寶石製造失敗。
 TEXTCLIENT_COMBATPOWER_RANKING_MAIL,Congratulations for your rank %d (%s) in the Combat Power ranking!,恭喜你在戰鬥力排名中位列 %d (%s)！
-TEXTCLIENT_PVPLIMIT,This PvP kill is not counted because you already fought together a little while ago.,這次的 PvP 擊殺不會計算，因為不久前你們已經決鬥過了。
+TEXTCLIENT_PVPLIMIT,This PvP kill is not counted because you already fought together a little while ago.,這次的 PvP 擊殺不會計算，因為不久前你們已經交戰過了。
 TEXTCLIENT_GEM_WRONG,Please use the correct Jewel for the weapon.,請為武器選擇正確的寶石。
 TEXTCLIENT_CONVERTUNIQUE_SUCCESS,Conversion to Unique weapon successful!,傳說之力已覺醒！武器轉化成功！
 TEXTCLIENT_CONVERTUNIQUE_FAIL,Conversion to Unique weapon failed.,傳說之力未能覺醒，武器轉化失敗。
 TEXTCLIENT_BOUNTY_OTHERCHANNEL,The player is currently in a different channel.,該玩家目前在其他頻道中。
 TEXTCLIENT_BOUNTY_SAFETY,The player is currently in a safety zone.,該玩家目前處於安全區。
 TEXTCLIENT_TELEPORT_NEAR,You are already very close to this place!,你已經在目的地附近了！
-TEXTCLIENT_GIANTHUNT_RANKING_MAIL,Congratulations for your rank %d in the Giant Hunt ranking!,恭喜你在巨人狩獵排名中獲得第 %d 名！
-TEXTCLIENT_GIANTHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Giant Hunt ranking!,恭喜你在巨人狩獵排名中獲得 %d 分！
-TEXTCLIENT_GIANTHUNT_RECEIVE,You received %d Giant Hunting Points (Total %d)!,你獲得了 %d 點巨人狩獵積分 (總計 %d)！
+TEXTCLIENT_GIANTHUNT_RANKING_MAIL,Congratulations for your rank %d in the Giant Hunt ranking!,恭喜你在巨型怪物狩獵排名中獲得第 %d 名！
+TEXTCLIENT_GIANTHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Giant Hunt ranking!,恭喜你在巨型怪物狩獵排名中獲得 %d 分！
+TEXTCLIENT_GIANTHUNT_RECEIVE,You received %d Giant Hunting Points (Total %d)!,你獲得了 %d 點巨型怪物狩獵積分 (總計 %d)！
 TEXTCLIENT_CASHSHOP_MAINTENANCE,You cannot purchase because the server will have a maintenance in a few seconds.,你無法購買，因為伺服器將在幾秒後進行維護。
 TEXTCLIENT_CTRLRECOVERY,You found a HP container!,你找到了一個生命容器！
 TEXTCLIENT_PURCHASE_CLAIMED,Rewards successfully claimed,獎勵已成功領取
 TEXTCLIENT_REAPCASH,You received %s Bonus fCoins.,你獲得了 %s fCoins 獎勵。
 TEXTCLIENT_UPGRADEEFFECT_NONE,The weapon does not have any upgrade effect.,該武器沒有任何精煉特效。
-TEXTCLIENT_UPGRADEEFFECT,Upgrade effects are changed for this weapon.,此武器的新版特效效果已更改。
+TEXTCLIENT_UPGRADEEFFECT,Upgrade effects are changed for this weapon.,此武器的精煉特效已變更。
 TEXTCLIENT_INVALIDOTP,Invalid Two Factor authentication code.,無效的二階段驗證驗證碼。
 TEXTCLIENT_CAPTCHAFAILED,Failed to complete the challenge. Try again please.,挑戰失敗，請重試。
 TEXTCLIENT_SERVERCLOSED,The game is in maintenance. Please wait.,遊戲正在維護中，請稍等。
@@ -877,7 +877,7 @@ TEXTCLIENT_PET_TRANSMUTE,Your pet has got a new appearance!,你的寵物獲得�
 TEXTCLIENT_GUILDCOMBAT_REDCHIPS,%d Red Chips have been sent to your inventory or mail box.,%d 個紅籌碼已發送至你的背包或信箱。
 TEXTCLIENT_PET_TRANSMUTE_CONF,Your pet will get a new appearance. Do you want to continue?,你的寵物將獲得新的外觀，你想繼續嗎？
 TEXTCLIENT_ITEM_TRANSMUTE_SUCCESS,You have transmuted your item!,你已經轉化了你的物品！
-TEXTCLIENT_ITEM_TRANSMUTE_INCOMPATIBLE,These items are not compatible for transmutation.,該物品不適合改變外觀。
+TEXTCLIENT_ITEM_TRANSMUTE_INCOMPATIBLE,These items are not compatible for transmutation.,這些物品無法進行外觀轉換。
 TEXTCLIENT_ITEM_TRANSMUTE_REMOVE,The transmutation has been removed.,外觀已被移除。
 TEXTCLIENT_ADDWARDROBE,The item has been added to your wardrobe.,該物品已添加到你的衣櫥。
 TEXTCLIENT_GUILDWARCHANNEL,Unable to declare war in this channel.,無法在此頻道宣戰。
@@ -949,7 +949,7 @@ TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL1,Congratulations for reaching %d points i
 TEXTCLIENT_THIEFSANTAHUNT_RECEIVE,You received %d Thief Santa Hunting Points (Total %d)!,你獲得了 %d 點獵殺聖誕小偷積分 (總計 %d)！
 TEXTCLIENT_APP_LOTTERY,Lottery,樂透
 TEXTCLIENT_LOTTERY_LOWLEVEL,"Your level is too low, you must be level %d minimum to start this lottery!",因為你的等級太低，你必須至少到達 %d 級才能參加抽獎！
-TEXTCLIENT_LOTTERY_HIGHLEVEL,"Your level is too high, you must be level %d maximum to start this lottery!",因為你的等級太高，你必須至少低於 %d 級才能參加抽獎！
+TEXTCLIENT_LOTTERY_HIGHLEVEL,"Your level is too high, you must be level %d maximum to start this lottery!",因為你的等級太高，你的等級不得高於 %d 級才能參加抽獎！
 TEXTCLIENT_LOTTERY_ITEMSMISSING,You must have %d %s to start this lottery!,你必須擁有 %d %s 才能開始抽獎！
 TEXTCLIENT_LOTTERY_ERRORSTARTED,You already started a lottery! Wait for it to finish!,你已經開始抽獎了！請耐心等待抽獎結束！
 TEXTCLIENT_LOTTERY_NOREWARD,Unlucky.. You got no reward this time!,真可惜…這次沒有獲得獎勵！
@@ -973,22 +973,22 @@ TEXTCLIENT_DUNGEON_MAXINSTANCE,You already have %d dungeon running. Please wait.
 TEXTCLIENT_DUNGEON_RATELIMIT,Too many players are starting dungeons. Please try again soon.,太多的玩家正在開啟副本，請稍後重試。
 TEXTCLIENT_DUNGEON_FAILMASTER,You cannot enter dungeons while on a Master quest.,你無法在進行大師任務時進入副本。
 TEXTCLIENT_ITEM_PK,This item is only usable on a PK Channel.,此物品只能在 PK 頻道上使用。
-TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你在 %d 中排名第 %s 名！
+TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你獲得第 %d 名 (%s)！
 TEXTCLIENT_DUNGEON_WINNER,This week's winner of the %s is %s Guild,本週 %s 的獲勝者是 %s 公會
 TEXTCLIENT_DUNGEON_NOWINNER,There is no winning Guild of the %s,%s 沒有獲勝公會
 TEXTCLIENT_CHANNELPK,You cannot teleport on a non-PK channel while using a PK ticket,使用 PK 票時，無法在非 PK 頻道傳送
 TEXTCLIENT_DUNGEON_CLEARED,Dungeon cleared in %s!,耗時 %s 通關副本！
-TEXTCLIENT_DUNGEONFORCEDSPAWN,Congratulations! You killed all the %s(s)! Boss will spawn with a bonus!,恭喜！你擊殺了 %s！首領出現時將擁有額外加成！
+TEXTCLIENT_DUNGEONFORCEDSPAWN,Congratulations! You killed all the %s(s)! Boss will spawn with a bonus!,恭喜！你擊殺了所有 %s！首領出現時將擁有額外加成！
 TEXTCLIENT_SOMEONEUSING,Another player is using this! Please wait..,其他玩家正在使用中！請稍候。
 TEXTCLIENT_NOTUSESKILL_ITEMUSE_CUMULABLE,The item %s is only cumulable if the buff is the exact same item. Current buff item %s.,只有當增益效果與物品：%s 完全相同時，才能疊加。目前增益物品：%s。
-TEXTCLIENT_COSTUMECOLLECTION_ISEVENTUSED,Costume is already used.,已完成時裝收集活動。
+TEXTCLIENT_COSTUMECOLLECTION_ISEVENTUSED,Costume is already used.,此時裝已使用過。
 TEXTCLIENT_COSTUMECOLLECTION_NOTHING,You have nothing to submit.,你目前沒有可提交的物品。
 TEXTCLIENT_APP_EVENTS,Events,活動
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_1,You have nothing to submit.,你目前沒有可提交的物品。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_2,Achievement collection error 02.,成就收集錯誤 02。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_3,Achievement collection error 03.,成就收集錯誤 03。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_4,Achievement collection error 04.,成就收集錯誤 04。
-TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_5,Costume is already used.,已完成時裝收集活動。
+TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_5,Costume is already used.,此時裝已使用過。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_6,Achievement collection error 06.,成就收集錯誤 06。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_7,Achievement collection error 07.,成就收集錯誤 07。
 TEXTCLIENT_ACHIEVEMENT_COLLECTIONSUCCESS,Costumes successfully submitted.,時裝提交成功。
@@ -1041,9 +1041,9 @@ TEXTCLIENT_PVPCONTEST_CAPTION_WAITINGOPPONENT,Waiting for opponent.. ,等待對�
 TEXTCLIENT_PVPCONTEST_CAPTION_PREPARE,Preparation phase. Match will start in: ,戰鬥將在準備階段結束後開始：
 TEXTCLIENT_PVPCONTEST_CAPTION_FIGHT,End combat  ,戰鬥結束
 TEXTCLIENT_PVPCONTEST_CAPTION_ENDING,Match has ended! You will be teleported on Madrigal in ,比賽結束！你將被傳送至瑪德利賈，剩餘：
-TEXTCLIENT_PVPCONTEST_SCHEDULES_LEADER,Only the leader can select match schedules!,只有劇團團長才能選擇比賽排程！
+TEXTCLIENT_PVPCONTEST_SCHEDULES_LEADER,Only the leader can select match schedules!,只有公會長才能選擇比賽排程！
 TEXTCLIENT_PVPCONTEST_ALREADYPLAYEDTODAY,You already played a match today! You can't select another schedule.,你今天已經參加過一場比賽了！你不能選擇其他比賽。
-TEXTCLIENT_PVPCONTEST_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,比賽已開始，你已無法在比賽中傳送。
+TEXTCLIENT_PVPCONTEST_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,比賽已開始，你已無法再傳送進入。
 TEXTCLIENT_PVPCONTEST_TELEPORTNOMATCH,Teleportation is not possible since there is no match waiting for you.,因為沒有等待中的比賽，無法進行傳送。
 TEXTCLIENT_PVPCONTEST_NOOPPONENT,"No opponent joined! Match will then end, giving you the victory!",沒有對手加入！比賽將直接結束，並判定你獲勝！
 TEXTCLIENT_PVPCONTEST_NOOPPONENTWIN,No opponent was found for your match! We then considered your match as won!,未找到你的比賽對手！系統將判定你本場獲勝！
@@ -1053,7 +1053,7 @@ TEXTCLIENT_PVPCONTEST_KILLNOTIFICATION_KILLINGSPREE,[%s] %s is on a killing spre
 TEXTCLIENT_PVPCONTEST_MATCHSOON,You can't change your participation now. Matches are starting soon!,你現在無法更改參賽資格。比賽即將開始！
 TEXTCLIENT_PVPCONTEST_PLAYERNOTJOINED_LIVES,A player has not joined or has left the match! Total guild remaining lives have been decreased by %d!,有玩家未加入或已離開比賽！公會剩餘總生命數已減少 %d！
 TEXTCLIENT_PVPCONTEST_PRELIMINARYMATCHESENDANNOUNCEMENT,The FWC PVP Contest Preliminary %d:%d UTC matches have ended! The next matches will start at %d:%d UTC!,FWC PvP 比賽預賽 %d:%d UTC 的比賽已經結束！下一場比賽將於 %d:%d UTC 開始！
-TEXTCLIENT_TRANSITEM_TRANSY,Your transmuted item does not have an equivalent item for the other gender. Please consider removing the transmutation or trying a different item.,你轉換的物品沒有對應性別的物品，請考慮移除轉換或嘗試其他物品。
+TEXTCLIENT_TRANSITEM_TRANSY,Your transmuted item does not have an equivalent item for the other gender. Please consider removing the transmutation or trying a different item.,你轉換的物品沒有另一性別的對應物品，請考慮移除轉換或嘗試其他物品。
 TEXTCLIENT_PVPCONTEST_WINNER_GUILD,The FWC PVP Contest has ended! The winner is: %s! Congratulations!,FWC PvP 比賽結束！獲勝者是：%s！恭喜！
 TEXTCLIENT_PVPCONTEST_WINNER_NOGUILD,The FWC PVP Contest has ended on a draw! Congratulations!,FWC PvP 比賽以平手結束！恭喜！
 TEXTCLIENT_PVPCONTEST_NOMATCHS,There is no match to spectate.,沒有比賽可供觀看。
@@ -1084,7 +1084,7 @@ TEXTCLIENT_DAILY_LOTTERY_COUNT,You've used all the roulette chances today.,你�
 TEXTCLIENT_TRANS_LOTTERY_TRANS,You can't use the roulette while being transformed.,你無法在變身時使用輪盤。
 TEXTCLIENT_TRANS_LOTTERY_WING,You can't use the roulette while using the wing effect.,你無法在使用翅膀效果時使用輪盤。
 TEXTCLIENT_TRANS_LOTTERY_FLY,You can't use the roulette while flying.,你無法在飛行中使用輪盤。
-TEXTCLIENT_TRANS_LOTTERY_DUNGEON,You can't use the roulette in this dungeon.,你無法在副本中使用輪盤。
+TEXTCLIENT_TRANS_LOTTERY_DUNGEON,You can't use the roulette in this dungeon.,你無法在此副本中使用輪盤。
 TEXTCLIENT_BANKEXTRABAG_INUSE,You are already using Bank Extra Bag.,你已使用銀行擴充包。
 TEXTCLIENT_BANKEXTRABAG_USED,Bank is now expanded.,銀行現已擴充。
 TEXTCLIENT_CANNOT_USE_COMBAT,You cannot use the item during combat.,你無法在戰鬥中使用該物品。
@@ -1093,7 +1093,7 @@ TEXTCLIENT_RAINBOWRACE_USEITEM,You used %s on %s!,你對 %s 使用了 %s！
 TEXTCLIENT_RAINBOWRACE_USEITEM_SELF,You used %s!,你使用了 %s！
 TEXTCLIENT_RAINBOWRACE_USEITEM_NOTARGET,No target found.,未找到目標。
 TEXTCLIENT_RAINBOWRACE_USEITEM_TARGETBARRIER,The target blocked with a Rainbow Barrier!,對目標的攻擊被彩虹護盾阻擋了！
-TEXTCLIENT_RAINBOWRACE_USEITEM_USERBARRIER,You've blocked an item with your Rainbow Barrier!,你用彩虹護盾阻擋了一個攻擊！
+TEXTCLIENT_RAINBOWRACE_USEITEM_USERBARRIER,You've blocked an item with your Rainbow Barrier!,你用彩虹護盾阻擋了一個道具！
 TEXTCLIENT_RAINBOWRACE_NOFLY,You cannot start flying during the preparatory period.,你無法在準備中開始飛行。
 TEXTCLIENT_RAINBOWRACE_NOSTAND,You cannot stop flying during the racing period.,比賽期間無法停止飛行。
 TEXTCLIENT_RAINBOWRACE_NOSTACK,Your target is already suffering from this item!,目標已經深受此物品之苦了！
@@ -1103,10 +1103,10 @@ TEXTCLIENT_RAINBOWRACE_FINISH,You've finished the race!,你完成比賽了！
 TEXTCLIENT_RAINBOWRACE_END,The Rainbow Race is over! The winner is %s!,彩虹競賽結束了！獲勝者是 %s！
 TEXTCLIENT_RAINBOWRACE_NOPENYA,You do not have enough Penya to apply for the Rainbow Race.,你沒有足夠的金幣來申請彩虹競賽。
 TEXTCLIENT_RAINBOWRACE_EXIST,You've already applied for the next race.,你已經報名參加下一場比賽了。
-TEXTCLIENT_RAINBOWRACE_NOPLAYERS,The Rainbow Race was not held due to lack of participants.,因為參與人數不足，今天的彩虹競賽將取消。
+TEXTCLIENT_RAINBOWRACE_NOPLAYERS,The Rainbow Race was not held due to lack of participants.,因為參與人數不足，彩虹競賽未能舉行。
 TEXTCLIENT_ULTIMATE_CONVERSION_SUCCESSFUL,Conversion Successful!,轉換成功！
 TEXTCLIENT_ULTIMATE_CONVERSION_NOMATERIAL,Not enough Material.,材料不足。
-TEXTCLIENT_UPGRADE_MAXLEVEL,This item has reached its maximum upgrade level.,此物品已達到最高升級等級。
+TEXTCLIENT_UPGRADE_MAXLEVEL,This item has reached its maximum upgrade level.,此物品已達到最高精煉等級。
 TEXTCLIENT_UPGRADE_GREAT_FAILURE,The upgrade has been a great failure.,嗚…精煉大失敗了。
 TEXTCLIENT_UPGRADE_GREAT_SUCCESS,Upgrade great success!,恭喜！精煉大成功！
 TEXTCLIENT_ITEM_TARGET_NOT_AVAILABLE,This item cannot be used for the target.,此物品無法對目標使用。
@@ -1177,14 +1177,14 @@ TEXTCLIENT_GUILDHOUSING_ARTIFACT_ATTACK_SAMEGUILD,You can't attack your own ship
 TEXTCLIENT_GUILDHOUSING_SHIPTELEPORT_CHANNEL,You need to be on channel 1 to teleport to the guild ship!,你必須切換到第一頻道才能傳送到公會飛船！
 TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_EDIT_SUCCESS,You successfully updated your artifact spawn position.,你已成功更新神器出生位置。
 TEXTCLIENT_HOUSINGPRESETS_DELETE_NOSELECT,You need to select a preset to delete.,你需要選擇要刪除的配置。
-TEXTCLIENT_HOUSINGPRESETS_TOOMANY,You have too many presets for that map.,你設定相同的配置太多次了。
+TEXTCLIENT_HOUSINGPRESETS_TOOMANY,You have too many presets for that map.,你在該地圖的配置太多了。
 TEXTCLIENT_HOUSINGPRESETS_NORIGHTS,You don't have rights to make a preset of that house.,你沒有權限設定小屋的配置。
 TEXTCLIENT_HOUSINGPRESETS_SUCCESS,"You successfully created housing preset ""%s""","你已成功建立小屋配置為 ""%s"""
 TEXTCLIENT_HOUSINGPRESETS_EXIST,You already have a preset with that name. Please use another name.,你已經擁有相同名稱的配置，請使用其他名稱。
-TEXTCLIENT_UPGRADE_UNSAFE,Your item will be destroyed if the process fails. It is recommended to use the upgrade menu at the Armor shop. Are you sure you want to continue?,如果升級失敗，你的物品將被銷毀。建議你前往防具店使用升級選單。你確定要繼續嗎？
+TEXTCLIENT_UPGRADE_UNSAFE,Your item will be destroyed if the process fails. It is recommended to use the upgrade menu at the Armor shop. Are you sure you want to continue?,如果精煉失敗，你的物品將被銷毀。建議你前往防具店使用精煉選單。你確定要繼續嗎？
 TEXTCLIENT_HOUSEFURNITURE_TOOMUCH,You can't have more than %d props of this type.,相同類型的物件不能超過 %d 個。
 TEXTCLIENT_CTRL_SHIPDRIVE,The wheel is stuck... The ship seems to be uncontrollable for now.,舵輪卡住了…這艘船現在似乎無法控制。
-TEXTCLIENT_HOUSINGPRESET_EXPIRED,Some things couldn't be placed because they are expired.,有些物品因為過期而無法設定。
+TEXTCLIENT_HOUSINGPRESET_EXPIRED,Some things couldn't be placed because they are expired.,有些物品因為過期而無法放置。
 TEXTCLIENT_REAPMONEY_RAINBOWRACE_REFUND,You received %s Penya as a refund from the Rainbow Race.,你收到了 %s 金幣作為彩虹競賽的退款。
 TEXTCLIENT_HOUSINGPRESETS_MAXREACHED,You already reached the maximum unlockable slots for housing presets!,你的小屋配置已到達解鎖槽位的上限！
 TEXTCLIENT_HOUSINGPRESETS_SUCCESS01,You can now have a maximum of %d housing presets!,現在你最多可以擁有 %d 個小屋配置！
@@ -1205,7 +1205,7 @@ TEXTCLIENT_STORAGE_ONE,You can only use one bag at a time.,你一次只能使用
 TEXTCLIENT_MOTIONNOPVP,You cannot use this emote in a PvP area.,你無法在 PvP 區域使用此表情。
 TEXTCLIENT_ITEMPACK_UPGRADE_SUCCESS,Upgrade was successful.,升級成功。
 TEXTCLIENT_HOUSING_NOTENOUGH_PROP,You need more of that prop in order to place it.,你需要更多的物品才能放置它。
-TEXTCLIENT_HOUSING_NOTENOUGH_NPC,You need more of that npc in order to place it.,你需要更多的 NPC 才能放置它。
+TEXTCLIENT_HOUSING_NOTENOUGH_NPC,You need more of that npc in order to place it.,你需要更多該 NPC 才能放置它。
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_ATTACK_NOTAPPLY,You did not apply for this Artifact Battle.,你沒有申請參加本次神器之戰。
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_REGISTER_NOGUILD,You need a guild to join the Artifact Battle!,你必須加入公會才能參加神器之戰！
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_REGISTER_NOPERMISSION,You need the guild housing privilege to register to the Artifact Battle.,你必須擁有公會小屋權限才能報名參加神器之戰。
@@ -1215,10 +1215,10 @@ TEXTCLIENT_GUILDHOUSING_ARTIFACT_REGISTER_SUCCESS,You have successfully register
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_CANCEL_SUCCESS,You successfully cancelled your application for the next Artifact Battle. The %d Penya fee has been deposited back into your guild bank.,你已成功取消參加下一場神器之戰的申請。%d 金幣費用已退還至你的公會銀行。
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_CANCEL_STARTED,"The Artifact Battle has already started, you can't cancel your application!",神器之戰已經開始，你無法取消申請！
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_REGISTER_NOBATTLE,There is no Artifact Battle this week. Please try again next week!,本週沒有神器之戰。請下週再試！
-TEXTCLIENT_HOUSING_NPC_GUILDHOUSE,You can only place a guild ship NPC here.,你只能在公會飛船內放置公會 NPC。
+TEXTCLIENT_HOUSING_NPC_GUILDHOUSE,You can only place a guild ship NPC here.,你在這裡只能放置公會飛船 NPC。
 TEXTCLIENT_EVENT_COLLECTION_WRONG_ITEM,This item cannot be used.,此物品無法使用。
 TEXTCLIENT_EVENT_COLLECTION_SUBMIT_SUCCESS,Successfully submitted.,提交成功。
-TEXTCLIENT_HOUSING_NPC_PLAYERHOUSE,You can only place a Personal House NPC here.,你只能在小屋內放置個人 NPC。
+TEXTCLIENT_HOUSING_NPC_PLAYERHOUSE,You can only place a Personal House NPC here.,你在這裡只能放置個人小屋 NPC。
 TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_TAKEN,This artifact spawn position is already taken by another guild.,這個神器出生點已經被另一個公會佔據了。
 TEXTCLIENT_HOUSEOBJECTS_TOOMUCH,You can't have more than %d props placed at the same time!,你無法同時放置超過 %d 個數量的物品！
 TEXTCLIENT_ITEM_CANNOT_ROOT_QUEST,The %s can only be obtained while the %s is in progress.,%s 只有在 %s 進行時才能獲得。
@@ -1237,15 +1237,15 @@ TEXTCLIENT_KALGASASSAULT_NOTUSEITEM,You cannot use items in the Kalgas Assault.,
 TEXTCLIENT_TRANS_LOTTERY_KALGASASSAULT,You can't use the roulette in the Kalgas Assault.,你無法在卡爾加斯突擊戰中使用輪盤。
 TEXTCLIENT_KALGASASSAULT_NO_OUTWAR,You cannot use Blinkwings to escape the Kalgas Assault.,你無法在卡爾加斯突擊戰中使用傳送翅膀。
 TEXTCLIENT_GAME_KALGASASSAULT_NOTUSE,In Kalgas Assault,卡爾加斯突擊戰
-TEXTCLIENT_KALGAS_REVIVAL_USED_SILVERCOIN,You already use Silver Coin this game.,你使用了卡爾加斯銀幣。
+TEXTCLIENT_KALGAS_REVIVAL_USED_SILVERCOIN,You already use Silver Coin this game.,你在本場比賽已使用過卡爾加斯銀幣。
 TEXTCLIENT_KALGAS_REVIVAL_REQUIRE_SILVERCOIN,You require a Silver Coin.,你需要一枚卡爾加斯銀幣。
-TEXTCLIENT_KALGAS_REVIVAL_REQUIRE_GOLDCOIN,You require Gold Coins.,你需要一枚卡爾加斯金幣。
+TEXTCLIENT_KALGAS_REVIVAL_REQUIRE_GOLDCOIN,You require Gold Coins.,你需要卡爾加斯金幣。
 TEXTCLIENT_KALGAS_REVIVAL_NOTENOUGH_GOLDCOIN,Not enough Gold Coins.,卡爾加斯金幣不足。
 TEXTCLIENT_KALGAS_PLAY_SOON,The Kalgas Assault match will start soon.,卡爾加斯突擊戰即將開始。
 TEXTCLIENT_KALGAS_FAIL_ENTER,Unable to enter the Kalgas Assault.,無法進入卡爾加斯突擊戰。
 TEXTCLIENT_KALGAS_REGISTRATION_NOTIFICATION,The Kalgas Assault is scheduled to take place. Register now!!,卡爾加斯突擊戰即將開始，立即報名！！
 TEXTCLIENT_KALGAS_ENTER_NOTRANS,You cannot enter an Kalgas Assault while you are using a Trans item.,你無法在變身的狀態下進入卡爾加斯突擊戰。
-TEXTCLIENT_PARTYSKILL_NOTUSE,You cannot use party skills in this area.,你無法使用劇團技能。
+TEXTCLIENT_PARTYSKILL_NOTUSE,You cannot use party skills in this area.,你無法在此區域使用劇團技能。
 TEXTCLIENT_HOUSINGGUESTBOOK_COOLDOWN,Please wait a little before posting another guest book message.,請稍後再寫下一則留言。
 TEXTCLIENT_HOUSINGTEMPLATE_PLAYERSIN,There are still some players in your house. You can't change the template until there's nobody left inside.,你的小屋裡還有其他玩家。只有當小屋裡沒有其他玩家時，你才能更改模板。
 TEXTCLIENT_RAINBOWRACE_NOPENYA_TEAM,%s does not have enough Penya to apply for the Rainbow Race.,%s 沒有足夠的金幣申請參加彩虹競賽。
@@ -1253,7 +1253,7 @@ TEXTCLIENT_RAINBOWRACE_OTHER_ACTIONS,%s is during other actions.,%s 正在忙。
 TEXTCLIENT_RAINBOWRACE_TEAM_DISTRIBUTION,Teams will be randomly matched after %d seconds,在 %d 秒後將隨機匹配隊伍
 TEXTCLIENT_RAINBOWRACE_TELEPORT_CLOSED,Teleportation is no longer available.,無法使用傳送功能。
 TEXTCLIENT_RAINBOWRACE_INVITATION_INPROGRESS,Team member invitations are in progress.,正在進行邀請成員中。
-TEXTCLIENT_RAINBOWRACE_REGISTERED_USER,%s has already registered for the race.,%s 已成功報名參加彩虹競賽。
+TEXTCLIENT_RAINBOWRACE_REGISTERED_USER,%s has already registered for the race.,%s 已經報名彩虹競賽了。
 TEXTCLIENT_RAINBOWRACE_INVITED_USER,%s has already received an invitation.,%s 已收到邀請。
 TEXTCLIENT_RAINBOWRACE_REGISTER_FAILED,Failed to register for the Rainbow Race.,未能成功報名參加彩虹競賽。
 TEXTCLIENT_RAINBOWRACE_CANNOT_APPLY,It's currently not possible to apply.,目前無法申請。
@@ -1279,13 +1279,13 @@ TEXTCLIENT_COLLECT_GUEST,Guest Characters cannot equip this item. Please link an
 TEXTCLIENT_ACCOUNT_DELETED,Your account has been successfully deleted.,你的帳號已成功刪除。
 TEXTCLIENT_ACCOUNT_DELETIONFAILED,Your password is invalid.,你的密碼無效。
 TEXTCLIENT_NOT_ENOUGH_ITEM,Not enough %s.,%s 不足。
-TEXTCLIENT_CRAFTANNOUNCE,%s crafted %s!,%s 成功打造出傳說中的 %s！
+TEXTCLIENT_CRAFTANNOUNCE,%s crafted %s!,%s 製作了 %s！
 TEXTCLIENT_TRADE_DISTANCE,You cannot trade due to distance.,因距離過遠，無法進行交易。
 TEXTCLIENT_COUPON_ITEM_SUCCESS,The coupon has been submitted successfully. Please check your Post Box.,優惠券已成功提交，請查收你的信箱。
 TEXTCLIENT_COUPON_CASH_SUCCESS,The coupon has been submitted successfully. Please check in the Flyff Shop.,優惠券已成功提交，請前往 Flyff 商店查看。
 TEXTCLIENT_COUPON_ALREADYUSED,Coupon has already been used.,優惠券已被使用。
 TEXTCLIENT_COUPON_LIMITREACHED,The coupon usage limit has been reached.,優惠券使用次數已達上限。
-TEXTCLIENT_COUPON_NOTFOUND,No coupon found with this code. Please try again.,未找到使用此代碼的優惠券，請稍後再試。
+TEXTCLIENT_COUPON_NOTFOUND,No coupon found with this code. Please try again.,未找到使用此代碼的優惠券，請重試。
 TEXTCLIENT_COUPON_INVALIDCODE,Invalid coupon code. Please try again.,優惠券號碼無效，請重試。
 TEXTCLIENT_COUPON_LEVELTOOLOW,You need a higher level to redeem this coupon.,你需要更高的等級才能兌換此優惠券。
 TEXTCLIENT_COUPONGIFT_MAIL_TITLE,Coupon Gift,優惠券禮物
@@ -1293,14 +1293,14 @@ TEXTCLIENT_COMBAT_NOTTRADE,You cannot trade during combat.,戰鬥中無法進行
 TEXTCLIENT_EVENT_PREFIX,[Event],[活動]
 TEXTCLIENT_ACCOUNTDISCONNECTED,Account %d disconnected.,帳號 %d 已中斷連線。
 TEXTCLIENT_ACCOUNTNOTEXIST,Account %d does not exist or is offline.,帳號 %d 不存在或已離線。
-TEXTCLIENT_ACCOUNTDISCONNECTSELF,You cannot disconnect yourself.,你無法主動斷開連線。
+TEXTCLIENT_ACCOUNTDISCONNECTSELF,You cannot disconnect yourself.,你無法中斷自己的連線。
 TEXTCLIENT_APP_SEARCHSHOP,Search Shop,搜尋商店
 TEXTCLIENT_PARTY_READY_ON,There is already a ready check in progress.,劇團準備檢查正在進行中。
 TEXTCLIENT_PIRATESHIP_APPEARS,There is a Pirate Ship above the Madrigal!!,瑪德利賈上方有一艘海盜船！！
 TEXTCLIENT_PARTY_READY_LEADER,"Only the leader may start a ready check, and there is not one currently in progress.",只有團長才能發起準備檢查，目前沒有正在進行的準備檢查。
 TEXTCLIENT_THROWITEM_ERROR_15,It can only be used when the target is within 15 meters.,只有當目標距離在 15 公尺內時才能使用。
 TEXTCLIENT_THROWITEM_ERROR_TARGET,There is no target to use it on.,沒有目標可以使用。
-TEXTCLIENT_THROWITEM_ERROR_AREA,You cannot use it there.,你無法在這裡使用。
+TEXTCLIENT_THROWITEM_ERROR_AREA,You cannot use it there.,你無法在那裡使用。
 TEXTCLIENT_SEARCHSHOP_TPSELF,You cannot teleport to yourself.,你無法傳送到自己身邊。
 TEXTCLIENT_SEARCHSHOP_CLOSED,The shop has been closed.,商店已關閉。
 TEXTCLIENT_PVPMATCH_TEAM,Team ,隊伍
@@ -1355,10 +1355,10 @@ TEXTCLIENT_MATOURNAMENT_MATCHEND_WINNER,Match has ended! Winner is %s!,比賽結
 TEXTCLIENT_MATOURNAMENT_KILLNOTIFICATION,[%s] %s killed [%s] %s!,[%s] %s 擊殺了 [%s] %s！
 TEXTCLIENT_MATOURNAMENT_KILLNOTIFICATION_KILLINGSPREE_STOP,[%s] %s killed [%s] %s and stopped his killing spree!,[%s] %s 擊殺了 [%s] %s，並終結了對方的連殺！
 TEXTCLIENT_MATOURNAMENT_KILLNOTIFICATION_KILLINGSPREE,[%s] %s is in a killing spree!,[%s] %s 正在大殺特殺！
-TEXTCLIENT_MATOURNAMENT_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,比賽已開始，你已無法在比賽中傳送。
+TEXTCLIENT_MATOURNAMENT_CANTTELEPORT,You can't teleport in the match anymore. Match has started.,比賽已開始，你已無法再傳送進入。
 TEXTCLIENT_MATOURNAMENT_BETTING_RECEIVE,You have received the betting dividends.,你已收到下注分紅。
 TEXTCLIENT_MATOURNAMENT_BETTING_RECEIVE_FAIL,Failed to send the dividends. Check your state.,分紅發送失敗。請檢查你的狀態。
-TEXTCLIENT_MATOURNAMENT_BETTING_BET,You bet %s Penya to %s.,你已對 %s 下注 %s 金幣。
+TEXTCLIENT_MATOURNAMENT_BETTING_BET,You bet %s Penya to %s.,你已下注 %s 金幣給 %s。
 TEXTCLIENT_MATOURNAMENT_BETTING_BET_OTHER,You already bet other team.,你已經下注在另一隊了。
 TEXTCLIENT_MATOURNAMENT_BETTING_NO_TIME,You can't bid at this time.,目前無法下注。
 TEXTCLIENT_MATOURNAMENT_BETTING_NO_GOLD,You have no Penya to collect.,你沒有可領取的金幣。
@@ -1387,7 +1387,7 @@ TEXTCLIENT_COUPLE_REFUSE,Your proposal was refused.,你的求婚已被拒絕。
 TEXTCLIENT_COUPLE_BREAKUP_REFUSE,Your request for break up was refused.,你的分手請求已被拒絕。
 TEXTCLIENT_COUPLE_FORM,"You are now a couple, congratulations!",你們現在是情侶了，恭喜！
 TEXTCLIENT_COUPLE_NOTSINGLE,Your target is already in a couple.,對方已經有情侶了。
-TEXTCLIENT_COUPLE_ANNOUNCE,%s and %s have become a couple!,%s 和 %s 在一起了 >///<
+TEXTCLIENT_COUPLE_ANNOUNCE,%s and %s have become a couple!,%s 和 %s 成為情侶了！
 TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,已使用情侶技能：%s。
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,你正在使用情侶技能：%s。
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,你的情侶點數不足。
@@ -1403,7 +1403,7 @@ TEXTCLIENT_COUPLE_MAX_POINTS,Your couple cannot exceed the maximum skill points.
 TEXTCLIENT_COUPLE_CHEER_SEND,You have cheered your partner.,你為情侶發出鼓勵。
 TEXTCLIENT_COUPLE_CHEER_REC,You have been cheered by your partner.,你獲得了來自情侶的鼓勵。
 TEXTCLIENT_COUPLE_MINLEVEL,You and your target must both be at least level %d.,你和對方必須至少到達 %d 級。
-TEXTCLIENT_COUPLE_COOLDOWN,You need to wait %s to form a couple with this player.,你需要等待 %s 才能與對方結婚。
+TEXTCLIENT_COUPLE_COOLDOWN,You need to wait %s to form a couple with this player.,你需要等待 %s 才能與對方成為情侶。
 TEXTCLIENT_COUPLE_PROPOSAL_SENT,You have sent a proposal!,你已求婚！
 TEXTCLIENT_COMPOSE_RAINBOWJEWEL_FAIL,Composing rainbow jewel failed.,彩虹寶石合成失敗。
 TEXTCLIENT_DISMANTLE_RAINBOWJEWEL_SUCCESS,Dismantle rainbow jewel succeed.,彩虹寶石拆解成功。
@@ -1417,9 +1417,9 @@ TEXTCLIENT_HOUSINGINVENTORY_WRONGITEM,You can only put pets or eggs in the house
 TEXTCLIENT_HOUSEOBJECTS_PETEXIST,This pet already exists in the house.,這隻寵物已經在你的小屋了。
 TEXTCLIENT_HOUSINGPET_SPAWNED,You need to remove that pet before taking it out of the pet inventory!,你需要先移除該寵物，才能從寵物倉庫中取出！
 TEXTCLIENT_PETTRAINING_MAXLEVEL,This pet has already reached its maximum experience!,這隻寵物已經到達經驗值上限了！
-TEXTCLIENT_PETTRAINING_WRONGPET,This trainer can't accept that pet.,這位訓練師無法使用這隻寵物。
+TEXTCLIENT_PETTRAINING_WRONGPET,This trainer can't accept that pet.,這位訓練師無法接受這隻寵物。
 TEXTCLIENT_HOUSINGINVENTORY_FULL,Pet inventory is full!,寵物倉庫已滿！
-TEXTCLIENT_PETTRAINING_PETINUSE,You need to remove that pet from the field before training it!,你在訓練寵物之前，必須先把它從欄位裡帶走！
+TEXTCLIENT_PETTRAINING_PETINUSE,You need to remove that pet from the field before training it!,你在訓練寵物之前，必須先把它從場地上移除！
 TEXTCLIENT_PETTRAINING_NAME,[Training],[訓練]
 TEXTCLIENT_PETTRAINING_COMPLETE,Trainer %s has completed your pet training!,訓練師 %s 已完成你的寵物訓練！
 TEXTCLIENT_HOUSEPETSLOTS_MAX,You have already unlocked the maximum pet inventory slots!,你已到達寵物倉庫欄位上限！
@@ -1480,7 +1480,7 @@ TEXTCLIENT_MATOURNAMENT_ENTRYSTART,The entrance time for the tournament match is
 TEXTCLIENT_SWITCHEQUIP_USEATTACK,You can't use an equipment preset while attacking.,你無法在攻擊時使用裝備配置。
 TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_1,There are currently no races available to enter.,目前沒有可參加的比賽。
 TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_2,You are not a registered player.,你不是已報名的玩家。
-TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_3,You cannot enter on the current channel.,你無法進入目前頻道。
+TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_3,You cannot enter on the current channel.,你無法在目前頻道進入。
 TEXTCLIENT_MAIL_ITEM_PRODUCT_OVER,Product %s cannot be stored in the inventory or the bank if it exceeds %d items.,若產品 %s 超過 %d 個，則無法存放於背包或銀行中。
 TEXTCLIENT_HARVEST_NOTREADY,You can't harvest this now.,你目前無法採收此物件。
 TEXTCLIENT_HARVEST_NORIGHTS,You can't harvest this here.,你無法在這裡採收。
@@ -1528,12 +1528,12 @@ TEXTCLIENT_ITEMPACK_UPGRADE_DESTROY,Item destroyed due to the failure.,物品因
 TEXTCLIENT_ITEMPACK_UPGRADE_LEVELDOWN,Item downgraded due to the failure.,物品因失敗而降低等級。
 TEXTCLIENT_ITEMPACK_UPGRADE_LIMIT,This item has exceeded its upgrade attempt limit,此物品已超過升級嘗試次數限制
 TEXTCLIENT_STATUE_MAXLEVEL,"A statue in the name of %s, the first maximum level, has been erected in Northern Flarine.",在布拉里斯北方，一座以最高等級玩家 %s 命名的雕像已經豎立起來。
-TEXTCLIENT_STATUE_MAXUPGRADE,"A statue in the name of %s, the first maximum upgrader, has been erected in Northern Flarine.",在布拉里斯北方，一座以最高強化等級玩家 %s 命名的雕像已經豎立起來。
+TEXTCLIENT_STATUE_MAXUPGRADE,"A statue in the name of %s, the first maximum upgrader, has been erected in Northern Flarine.",在布拉里斯北方，一座以最高精煉等級玩家 %s 命名的雕像已經豎立起來。
 TEXTCLIENT_ALERT_TIME,[%d hours have passed] Excessive gaming can interfere with normal daily life.,[已遊玩 %d 小時] 過度玩遊戲會影響正常的日常生活。
 TEXTCLIENT_SERVERNOTALLOWED,Your account is not allowed to access this server.,你的帳號無權存取此伺服器。
 TEXTCLIENT_STATUE_BASE01,A statue in the name of the first person to reach maximum level.,為紀念第一個到達最高等級的人而建的雕像。
-TEXTCLIENT_STATUE_BASE02,A statue in the name of the first person to reach maximum upgrade.,為紀念第一個到達最高強化等級的人而建的雕像。
-TEXTCLIENT_UPGRADE_WRONG_MATERIAL,Invalid material item for upgrade.,升級材料無效。
+TEXTCLIENT_STATUE_BASE02,A statue in the name of the first person to reach maximum upgrade.,為紀念第一個到達最高精煉等級的人而建的雕像。
+TEXTCLIENT_UPGRADE_WRONG_MATERIAL,Invalid material item for upgrade.,精煉材料無效。
 TEXTCLIENT_NOT_ENTER_TIME,You cannot participate right now.,你目前無法參與。
 TEXTCLIENT_NOT_ENTER_LEVEL,You can participate from level %d.,你可以從 %d 級開始參與。
 TEXTCLIENT_EXIT_BOSSRAID_DUNGEON,The boss monster has been defeated. You will exit the dungeon in %d seconds.,首領怪物已被擊殺，你將在 %d 秒後離開副本。
@@ -1544,15 +1544,15 @@ TEXTCLIENT_PVPMATCH_COLOR_4,Yellow Team,黃隊
 TEXTCLIENT_PVPMATCH_KILL,[%s] %s,[%s] %s
 TEXTCLIENT_TRADE_BLOCKED,Item or Penya has been removed. Please wait.,物品或金幣已被移除，請稍候。
 TEXTCLIENT_MAIL_LEVEL,You must reach level %d to send a mail.,你必須到達 %d 級才能發送郵件。
-TEXTCLIENT_MAILBOX_FAILED,Mail delivery failed due to recipient settings.,由於收件人的設定為不允許接受，發送失敗。
-TEXTCLIENT_MAILBOX_BLOCKED,Mail delivery failed due to messenger settings.,由於收件人的設定為不允許接收，發送失敗。
+TEXTCLIENT_MAILBOX_FAILED,Mail delivery failed due to recipient settings.,因收件人的設定，郵件發送失敗。
+TEXTCLIENT_MAILBOX_BLOCKED,Mail delivery failed due to messenger settings.,因好友設定，郵件發送失敗。
 TEXTCLIENT_ITEM_RECEIVED,You have received %s x%d.,你獲得了 %s x%d。
 TEXTCLIENT_ADD_ATTRIBUTE_SUCCESS,Item has been upgraded.,物品已升級。
 TEXTCLIENT_ADD_ATTRIBUTE_INVALID,This item is not upgradeable.,此物品不可升級。
 TEXTCLIENT_REQSKILLSTACKS,You do not have the required skill stacks to use this skill.,你沒有足夠的技能層數來使用此技能。
 TEXTCLIENT_MAX_TRAPS,You cannot place another one of these traps yet.,你目前無法再放置另一個相同的陷阱。
 TEXTCLIENT_TRAP_RANGE,You cannot place a trap here.,你無法在這裡放置陷阱。
-TEXTCLIENT_TRAP_TOOL,You do not have enough Trap Tool.,你的陷阱數量不足。
+TEXTCLIENT_TRAP_TOOL,You do not have enough Trap Tool.,你的陷阱工具數量不足。
 TEXTCLIENT_ENCHANT_SAME_JEWEL_FAILED,Equipping the same jewel failed.,嗚…裝備相同類型的寶石失敗了。
 TEXTCLIENT_JEWELSYNTHESIS_NO,You do not have enough jewel or Penya for synthesis.,你沒有足夠的寶石或金幣進行合成。
 TEXTCLIENT_JEWELSYNTHESIS_SUCCESS,Jewel synthesis succeeded!,恭喜！寶石合成成功！
