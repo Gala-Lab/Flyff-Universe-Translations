@@ -2408,9 +2408,9 @@ UI_TOOLTIP_REVIVEFP,FP Restored on Revive,復活時活力恢復
 UI_TOOLTIP_UPGRADENORMAL,Weapon/Armor Upgrade Chance,武器/防具精煉機率
 UI_TOOLTIP_UPGRADEACCESSORY,Accessory Upgrade Chance,飾品精煉機率
 UI_TOOLTIP_UPGRADEPIERCING,Piercing Chance,穿洞精煉機率
-UI_TOOLTIP_HOUSINGARTIFACT_HPRATE,Battle Artifact HP,神器之戰生命
-UI_TOOLTIP_HOUSINGARTIFACT_DEFRATE,Battle Artifact DEF,神器之戰防禦力
-UI_TOOLTIP_HOUSINGARTIFACT_RECOVERYRATE,Battle Artifact Recovery,神器之戰恢復
+UI_TOOLTIP_HOUSINGARTIFACT_HPRATE,Battle Artifact HP,戰鬥神器生命
+UI_TOOLTIP_HOUSINGARTIFACT_DEFRATE,Battle Artifact DEF,戰鬥神器防禦力
+UI_TOOLTIP_HOUSINGARTIFACT_RECOVERYRATE,Battle Artifact Recovery,戰鬥神器恢復
 UI_TOOLTIP_PVPBLOCK_PENETRATION,PvP Block Penetration,對玩家格擋穿透
 UI_TOOLTIP_VENDORSHOP_DAY,Added Vendor Shop Day(s),增加行動商店天數
 UI_TOOLTIP_PARTYEXP_RATE,Party EXP,劇團經驗
@@ -2743,16 +2743,16 @@ UI_LIFE_RECIPE_CATEGORY_0,Ingredients,材料
 UI_LIFE_RECIPE_CATEGORY_1,Drinks,飲品
 UI_LIFE_RECIPE_CATEGORY_2,Pills,藥丸
 UI_ALL,All,全部
-UI_LIFE_PRODUCTION_INFORMATION,"When you select the item and grade you want to craft, the required recipe will be displayed. Please add the necessary materials according to the recipe.",放入材料道具即可進行製作。若未選擇配方，將嘗試隱藏配方。隨機製作時僅會進行一次製作。
+UI_LIFE_PRODUCTION_INFORMATION,"When you select the item and grade you want to craft, the required recipe will be displayed. Please add the necessary materials according to the recipe.",選擇要製作的物品和等級後，會顯示所需的配方。請依照配方加入必要的材料。
 UI_LIFE_PRODUCTION_PROGRESS_INFORMATION,Production is currently in progress.,目前正在進行製作。
 UI_LIFE_PRODUCTION_PROGRESS_REMAINING,Remaining Time,剩餘時間
 UI_LIFE_PRODUCTION_DUTAION_REDUCTION,Duration is reduced.,持續時間已縮短。
-UI_LIFE_MASTERY_ORDINALY_HERB,A herb commonly found anywhere. You can obtain C-grade herbs.,常見於世界各地的普通草藥。可採得普通草藥。
-UI_LIFE_MASTERY_REGULAR_HERB,A herb with a distinctive scent. You can obtain B-grade herbs.,外觀一般的草藥。可採得普通～不常見草藥。
-UI_LIFE_MASTERY_ORDINALY_TREE,A tree commonly found anywhere. You can obtain C-grade wood.,常見於世界各地的樹木。可獲得普通木材。
-UI_LIFE_MASTERY_REGULAR_TREE,An unusually shaped tree. You can obtain B-grade wood.,外觀一般的樹木。可獲得普通～不常見木材。
-UI_LIFE_MASTERY_ORDINALY_ORE,An ore commonly found anywhere. You can obtain C-grade ores.,常見於世界各地的礦石。可採得普通礦石。
-UI_LIFE_MASTERY_REGULAR_ORE,An unusually shaped ore. You can obtain B-grade ores.,外觀一般的礦石。可採得普通～不常見礦石。
+UI_LIFE_MASTERY_ORDINALY_HERB,A herb commonly found anywhere. You can obtain C-grade herbs.,常見於世界各地的草藥。可採得 C 級草藥。
+UI_LIFE_MASTERY_REGULAR_HERB,A herb with a distinctive scent. You can obtain B-grade herbs.,有獨特香氣的草藥。可採得 B 級草藥。
+UI_LIFE_MASTERY_ORDINALY_TREE,A tree commonly found anywhere. You can obtain C-grade wood.,常見於世界各地的樹木。可獲得 C 級木材。
+UI_LIFE_MASTERY_REGULAR_TREE,An unusually shaped tree. You can obtain B-grade wood.,外觀獨特的樹木。可獲得 B 級木材。
+UI_LIFE_MASTERY_ORDINALY_ORE,An ore commonly found anywhere. You can obtain C-grade ores.,常見於世界各地的礦石。可採得 C 級礦石。
+UI_LIFE_MASTERY_REGULAR_ORE,An unusually shaped ore. You can obtain B-grade ores.,外觀獨特的礦石。可採得 B 級礦石。
 UI_PRODUCTION_INGREDIENT,Ingredients,材料
 UI_PRODUCTION_FOOD,Food,餐飲店
 UI_PRODUCTION_BUFF,Buffs,增益
@@ -2799,7 +2799,7 @@ UI_LIFE_PRODUCTION_STATUS_NUMBEROF_SUCCESSES,Number of Successes:,成功次數�
 UI_LIFE_PRODUCTION_STATUS_SUCCESS_RATE,Success Rate:,成功率：
 UI_LIFE_REPRODUCTION_TITLE,Product Upgrade,製作品升級
 UI_LIFE_REPRODUCTION_REGISTER_ITEM,Please insert the material items.,請放入材料道具。
-UI_LIFE_REPRODUCTION_INFO,Exchange lower-tier production items for a chance to obtain a higher-tier version of the item.\nExchange ratio: C:B = 15:1 • B:A = 20:1,可用低階製作品交換，有機會獲得更高階的同類道具。\n交換比例：D:C = 10:1 • C:B = 15:1 • B:A = 20:1
+UI_LIFE_REPRODUCTION_INFO,Exchange lower-tier production items for a chance to obtain a higher-tier version of the item.\nExchange ratio: C:B = 15:1 • B:A = 20:1,可用低階製作品交換，有機會獲得更高階的同類物品。\n交換比例：C:B = 15:1 • B:A = 20:1
 UI_LIFE_SHOP_REFRESH_TITLE,Shop Refresh,商店刷新
 UI_LIFE_WANDERING_SHOP_REFRESH_MSG,Use a Wandering Merchant Refresh Ticket to refresh the shop inventory?,要使用流浪商人刷新券來刷新商店內容嗎？
 UI_LIFE_SHOP_REFRESH_BUTTON_TOOLTIP,Use %s to refresh the shop inventory,使用 %s 刷新商店內容
@@ -2818,13 +2818,13 @@ UI_LIFE_MASTERY_RANKING_REWARD_REWARD,Rewards,獎勵
 UI_ACHIEVEMENTS_TITLE_TITLE,Achievement titles,成就稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_TITLE,Independent titles,獨立稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_REMAININGTIME,remaining time: \n%d day(s) %d:%d:%d,剩餘時間：\n%d 天 %d:%d:%d
-UI_LIFE_MASTERY_UNIQUE_HERB,A rare herb that is difficult to find. You can obtain A-grade herbs.,散發獨特香氣的草藥。可採得普通～稀有草藥。
+UI_LIFE_MASTERY_UNIQUE_HERB,A rare herb that is difficult to find. You can obtain A-grade herbs.,難以尋得的稀有草藥。可採得 A 級草藥。
 UI_LIFE_MASTERY_RARE_HERB,Rare herb that is difficult to find. Yields Common-Very Rare herbs.,難以尋得的稀有草藥。可採得普通～極稀有草藥。
 UI_LIFE_MASTERY_LEGENDARY_HERB,Legendary herb known to few. Yields Rare-Very Rare herbs.,鮮為人知的傳說草藥。可採得稀有～極稀有草藥。
-UI_LIFE_MASTERY_UNIQUE_TREE,A rare tree that is difficult to find. You can obtain A-grade wood.,外觀獨特的樹木。可獲得普通～稀有木材。
+UI_LIFE_MASTERY_UNIQUE_TREE,A rare tree that is difficult to find. You can obtain A-grade wood.,難以尋得的稀有樹木。可獲得 A 級木材。
 UI_LIFE_MASTERY_RARE_TREE,Rare tree that is difficult to find. Yields Common-Very Rare logs.,難以尋得的稀有樹木。可獲得普通～極稀有木材。
 UI_LIFE_MASTERY_LEGENDARY_TREE,Legendary tree known to few. Yields Rare-Very Rare logs.,鮮為人知的傳說樹木。可獲得稀有～極稀有木材。
-UI_LIFE_MASTERY_UNIQUE_ORE,A rare ore that is difficult to find. You can obtain A-grade ores.,外觀獨特的礦石。可採得普通～稀有礦石。
+UI_LIFE_MASTERY_UNIQUE_ORE,A rare ore that is difficult to find. You can obtain A-grade ores.,難以尋得的稀有礦石。可採得 A 級礦石。
 UI_LIFE_MASTERY_RARE_ORE,Rare rock that is difficult to find. Yields Common-Very Rare ores.,難以尋得的稀有礦石。可採得普通～極稀有礦石。
 UI_LIFE_MASTERY_LEGENDARY_ORE,Legendary rock known to few. Yields Rare-Very Rare ores.,鮮為人知的傳說礦石。可採得稀有～極稀有礦石。
 UI_LIFE_PRODUCTION_START,Production Start,開始製作

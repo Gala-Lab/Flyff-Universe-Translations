@@ -477,7 +477,7 @@ TEXTCLIENT_GUILDCOMBAT_NO_OUTWAR,You cannot use Blinkwings to escape the Guild S
 TEXTCLIENT_ARENA_BLINKPOOL,You cannot use Blinkpool in the Arena.,你無法在競技場中使用風之傳送。
 TEXTCLIENT_WARNINGCCLS,Your stats will reset after you change your job. Do you want to change your job?,轉職後，你的能力值將會重置。你確定要轉職嗎？
 TEXTCLIENT_CHANGECLASS,You successfully changed your Job to %s.,你已成功轉職為 %s。
-TEXTCLIENT_RETURN_USEITEM,The item loses its potency 4 hours after being equipped if not returned to the inventory . Do you want to use the item?,使用此物品後，若 4 小時內未放回原位，效果將會消失。你要使用嗎？
+TEXTCLIENT_RETURN_USEITEM,The item loses its potency 4 hours after being equipped if not returned to the inventory . Do you want to use the item?,裝備此物品後，若 4 小時內未放回背包，效果將會消失。你要使用嗎？
 TEXTCLIENT_LIMITZONE_USE,Unable to use item in the limit zone.,無法在限制區域內使用此物品。
 TEXTCLIENT_ON_EVENT,The '%s' event is underway! Visit %s for event details!,'%s' 活動正在進行中！請訪問 %s 了解更多活動詳情！
 TEXTCLIENT_ON_EVENT_DESC,The '%s' event is underway! %s,'%s' 活動正在進行中！%s
