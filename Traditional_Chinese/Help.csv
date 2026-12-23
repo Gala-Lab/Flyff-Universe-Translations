@@ -5,10 +5,10 @@ CLIENT_HELP_INC_000002,If you read through this section and you still have quest
 CLIENT_HELP_INC_000003,Mouse,游標
 CLIENT_HELP_INC_000004,"Your mouse will be used constantly throughout game play. Left Clicking your mouse will be used most commonly for movement, targeting, and selecting menu options. The Right Click will be used predominately for controlling the camera and accessing the NPC Menu when a NPC is targeted. All of these features will be covered in the Help Menu.",遊戲中經常需要使用滑鼠。左鍵主要用於移動、選取目標及選擇選單項目；右鍵主要用於控制視角，以及在選取 NPC 後開啟 NPC 選單。這些功能都會在說明選單中詳細介紹。
 CLIENT_HELP_INC_000005,Movement,移動
-CLIENT_HELP_INC_000006,"To move using the keyboard, press the “W” Key to go forward, the “A” Key to go left, the “S” Key to go backwards, and the “D” Key to go right. You can also use the Left Click of the Mouse to move.",若要使用鍵盤移動，請按“W”鍵前進，按“A”鍵向左移動，按“S”鍵向後移動，按“D”鍵向右移動。你也可以使用滑鼠左鍵點選來移動。
+CLIENT_HELP_INC_000006,"To move using the keyboard, press the “W” Key to go forward, the “A” Key to go left, the “S” Key to go backwards, and the “D” Key to go right. You can also use the Left Click of the Mouse to move.",若要使用鍵盤移動，請按「W」鍵前進，按「A」鍵向左移動，按「S」鍵向後移動，按「D」鍵向右移動。你也可以使用滑鼠左鍵點選來移動。
 CLIENT_HELP_INC_000007,"To jump, simply press the space bar. You can jump either from a standing position or while moving.",按下空白鍵即可跳躍，站立或移動時都能跳躍。
 CLIENT_HELP_INC_000008,Camera,視角
-CLIENT_HELP_INC_000009,"You can control the camera view in many different ways. You can even lock the camera into place. To do this access the Start Menu, select Option and then toggle Camera Fix. This will allow you to control the Camera with the A and D keys. This overrides movement controls. If this setup does not feel comfortable to you, you can simply hold down the Right Mouse Button and move the mouse.",你可以用多種方式控制視角，也可以固定視角位置。從開始選單進入「選項」，切換「固定視角」後，即可使用 A、D 鍵控制視角，此時這兩個按鍵會取代原本的移動操作。如果不習慣這種設定，也可以按住滑鼠右鍵並移動滑鼠來調整視角。
+CLIENT_HELP_INC_000009,"You can control the camera view in many different ways. You can even lock the camera into place. To do this access the Start Menu, select Option and then toggle Camera Fix. This will allow you to control the Camera with the A and D keys. This overrides movement controls. If this setup does not feel comfortable to you, you can simply hold down the Right Mouse Button and move the mouse.",你可以用多種方式控制視角，也可以固定視角位置。從開始選單進入選項，切換固定視角後，即可使用 A、D 鍵控制視角，此時這兩個按鍵會取代原本的移動操作。如果不習慣這種設定，也可以按住滑鼠右鍵並移動滑鼠來調整視角。
 CLIENT_HELP_INC_000010,"Regardless of how you choose to manipulate the camera, the zoom functions will always be the same. You can Zoom in and out with the mouse wheel or the Page Up and Page Down keys. In order to zoom in even further, press the Scroll Lock Button.",無論使用哪種視角控制方式，縮放操作都相同。你可以使用滑鼠滾輪或 Page Up、Page Down 鍵拉近或拉遠視角；若要進一步拉近，請按 Scroll Lock 鍵。
 CLIENT_HELP_INC_000011,Flying,飛行
 CLIENT_HELP_INC_000012,A character that has reached level 20 and has finished the flying quest can take advantage of flying with broom and boards.,角色達到 20 級並完成飛行任務後，即可使用掃帚或滑板飛行。
@@ -20,7 +20,7 @@ CLIENT_HELP_INC_000017,,
 CLIENT_HELP_INC_000018,,
 CLIENT_HELP_INC_000019,How do I fly?,飛行
 CLIENT_HELP_INC_000020,"To fly, simply equip a flying board or broom and then press the Space bar. You will automatically accelerate until your reach your maximum speed. To stop, press the Space bar again.",裝備飛行滑板或掃帚後，按下空白鍵即可開始飛行。飛行器會自動加速至最高速度，再按一次空白鍵即可停止。
-CLIENT_HELP_INC_000021,"You can steer while flying with your mouse or with the W,A,S,D keys.",你可以在飛行時使用滑鼠或 W、A、S、D 鍵進行轉向
+CLIENT_HELP_INC_000021,"You can steer while flying with your mouse or with the W,A,S,D keys.",你可以在飛行時使用滑鼠或 W、A、S、D 鍵進行轉向。
 CLIENT_HELP_INC_000022,You can buy fuel to increase the speed of your broom or board. Double-click the fuel and press the X key to activate or de-activate the fuel.,你可以購買燃料來提高掃帚或滑板的速度。雙擊燃料後，按 X 鍵即可啟用或停用燃料。
 CLIENT_HELP_INC_000023,,
 CLIENT_HELP_INC_000024,,
@@ -50,12 +50,12 @@ CLIENT_HELP_INC_000047,"To trade with an NPC, left click the NPC and choose Trad
 CLIENT_HELP_INC_000048,You can purchase an item you want by dragging it into your inventory. The price of the item will show and if you accept the price a confirmation window will pop-up. Accept the confirmation window to finish the transaction.,將想購買的物品拖曳到背包，即可查看價格。接受價格後會出現確認視窗，確認即可完成交易。
 CLIENT_HELP_INC_000049,"If you are trying to sell items, just drag the item you want to sell from your inventory, into the NPC trade window.",想販賣物品時，只要將想販賣的物品從背包拖曳到 NPC 的交易視窗即可。
 CLIENT_HELP_INC_000050,Player Trading,玩家交易
-CLIENT_HELP_INC_000051,"If you would like to trade with another player, you can hold down the ALT key and Left Click on the player, or simply Right Click on the player . A menu will appear, select trade, and wait for the other player to approve the trade.",若要與其他玩家交易，可以按住 Alt 鍵並以滑鼠左鍵點選對方，或直接以滑鼠右鍵點選對方。在出現的選單中選擇「交易」，再等待對方同意。
-CLIENT_HELP_INC_000052,"Once the trade window opens you can drag items or Penya into the window. Make very sure that everything is just how you want it before clicking OK and ACCEPT. Never let anyone BORROW any items as they may not return what you lend them. Make sure you are getting the right items and right amount of Penya before you go through with a trade. All trades are done at your own risk so please be very careful. If you lose something, get the wrong item, or the wrong Penya amount there is nothing that can be done to get the item back. So be careful. If at any time you feel uncomfortable with a trade click the CANCEL button to end the trade.",交易視窗開啟後，即可將物品或金幣拖入。在按下「確定」與「接受」前，務必確認所有交易內容都符合你的預期。不要隨意將物品借給他人，因為對方可能不會歸還。請先核對將收到的物品與金幣數量，再完成交易。所有交易風險須自行承擔；若遺失物品、收到錯誤物品或金幣數量不符，將無法追回，請務必小心。若對交易有任何疑慮，可隨時按下「取消」結束交易。
-CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下「確定」與「接受」後，交易即會完成，你換得的物品會放入背包。如果背包已滿，交易將會取消。
+CLIENT_HELP_INC_000051,"If you would like to trade with another player, you can hold down the ALT key and Left Click on the player, or simply Right Click on the player . A menu will appear, select trade, and wait for the other player to approve the trade.",若要與其他玩家交易，可以按住 Alt 鍵並以滑鼠左鍵點選對方，或直接以滑鼠右鍵點選對方。在出現的選單中選擇交易，再等待對方同意。
+CLIENT_HELP_INC_000052,"Once the trade window opens you can drag items or Penya into the window. Make very sure that everything is just how you want it before clicking OK and ACCEPT. Never let anyone BORROW any items as they may not return what you lend them. Make sure you are getting the right items and right amount of Penya before you go through with a trade. All trades are done at your own risk so please be very careful. If you lose something, get the wrong item, or the wrong Penya amount there is nothing that can be done to get the item back. So be careful. If at any time you feel uncomfortable with a trade click the CANCEL button to end the trade.",交易視窗開啟後，即可將物品或金幣拖入。在按下確定與接受前，務必確認所有交易內容都符合你的預期。不要隨意將物品借給他人，因為對方可能不會歸還。請先核對將收到的物品與金幣數量，再完成交易。所有交易風險須自行承擔；若遺失物品、收到錯誤物品或金幣數量不符，將無法追回，請務必小心。若對交易有任何疑慮，可隨時按下取消結束交易。
+CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下確定與接受後，交易即會完成，你換得的物品會放入背包。如果背包已滿，交易將會取消。
 CLIENT_HELP_INC_000054,Quests,任務
-CLIENT_HELP_INC_000055,"NPC's with a Yellow ""!"" above their heads have a Quest you can complete. Select the NPC and then select New Quest. This will show you all of the available quests and the level required to accept the quest.",頭頂有黃色「!」的 NPC 會提供可承接的任務。選取 NPC 後選擇「新任務」，即可查看所有可接任務及其所需等級。
-CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,盡可能多完成任務，他們會給你許多獎勵以及寶貴的經驗值獎勵
+CLIENT_HELP_INC_000055,"NPC's with a Yellow ""!"" above their heads have a Quest you can complete. Select the NPC and then select New Quest. This will show you all of the available quests and the level required to accept the quest.",頭頂有黃色「!」的 NPC 會提供可承接的任務。選取 NPC 後選擇新任務，即可查看所有可接任務及其所需等級。
+CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,盡可能多完成任務，他們會給你許多獎勵以及寶貴的經驗值獎勵！
 CLIENT_HELP_INC_000057,Interface,介面
 CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,現在為你說明 Flyff 中所使用的各種視窗與欄位。
 CLIENT_HELP_INC_000059,Status Menu,狀態視窗
@@ -63,13 +63,13 @@ CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your ch
 CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",你的生命會因你的體力增加，越多生命你會存活更久；魔力是魔法使施展魔法攻擊或神職者施展輔助技能時所需，如果提升能力值中的智力，就會使魔力最大量上升；活力是勇者和雜技使用攻擊技能時所需要的點數，如果提升能力值中的體力，就會使活力點數增加。
 CLIENT_HELP_INC_000062,EXP shows how much experience you need to level up. You gain EXP by defeating monsters and completing quests.,EXP 顯示升級所需的經驗值。擊敗怪物與完成任務都能獲得經驗值。
 CLIENT_HELP_INC_000063,Character Menu,角色選單
-CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。「基本」頁面包含角色名稱、職業與等級等基本資料；「詳細」頁面會依目前裝備與等級顯示角色狀態；「PvP/PK」頁面則會記錄你的 PvP 資訊。
-CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",當你升等時將獲得能力點，可以在這選單上使用。升級時會獲得能力點數，並且可以增加基礎能力
+CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。基本頁面包含角色名稱、職業與等級等基本資料；詳細頁面會依目前裝備與等級顯示角色狀態；PvP/PK 頁面則會記錄你的 PvP 資訊。
+CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",當你升等時將獲得能力點，可以在這選單上使用。升級時會獲得能力點數，並且可以增加基礎能力。
 CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻擊力代表你可以對敵人造成多少傷害；防禦力是代表可以從敵人的攻擊中吸收多少傷害；暴擊代表著你有多少機會造成暴擊傷害；攻擊速度代表你的角色攻擊時的速度。
 CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影響所有近戰武器的攻擊力。體力影響防禦力、最大生命值、最大活力值，以及生命與活力的恢復量。敏捷影響攻擊速度、閃避、格擋、暴擊率與弓的攻擊力。智力影響最大魔力值、魔力恢復量、魔法傷害與魔法防禦力。
-CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,名稱/大師標籤將顯示你所有獲得的稱號，選擇其一，讓大家知道你完成了什麼。
+CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,名稱/大師標籤將顯示你所有獲得的稱號，選擇其一，讓大家知道你完成了什麼！
 CLIENT_HELP_INC_000069,Chat Menu,聊天視窗
-CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",聊天視窗位於熱鍵欄的上方。若想要聊天，可直接按一次『Enter』鍵，即可輸入文字進行聊天。可以使用一般聊天、密語、大喊、劇團聊天、公會聊天等。點選 SYSTEM 項目後，就會開啟 SYSTEM 視窗，可以確定各種系統裡輸出的訊息。
+CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",聊天視窗位於熱鍵欄的上方。若想要聊天，可直接按一次 Enter 鍵，即可輸入文字進行聊天。可以使用一般聊天、密語、大喊、劇團聊天、公會聊天等。點選 SYSTEM 項目後，就會開啟 SYSTEM 視窗，可以確定各種系統裡輸出的訊息。
 CLIENT_HELP_INC_000071,"If you want to copy a message and paste it with the Shortcut key then type the message into the chat window, don’t press enter, then drag the balloon mark located on the left side of the chat window to your quick slot.",若想要將同樣的對話內容製作成熱鍵時，首先在輸入完對話內容的狀態下，將輸入文字欄位前面的文字框框圖示拖曳到熱鍵欄中即可。
 CLIENT_HELP_INC_000072,Navigator,導航系統
 CLIENT_HELP_INC_000073,Press the N Button to toggle this Menu. The Navigator is the mini-map located at the upper-right of your screen.,按下 N 鍵，透過導航系統 (小地圖)，你可以了解角色周圍的地理狀況與其他角色的位置。
@@ -78,7 +78,7 @@ CLIENT_HELP_INC_000075,There are a few buttons on the Mini-Map to help you as we
 CLIENT_HELP_INC_000076,Skill Menu,技能視窗
 CLIENT_HELP_INC_000077,Toggle this Menu with the K Button. This window displays the skills and skill tree of your character. You can upgrade skills if you have the necessary requirements.,按 K 鍵可開啟或關閉技能視窗，查看角色的技能與技能樹。滿足所需條件後，即可提升技能等級。
 CLIENT_HELP_INC_000078,"To use skills, drag the skill to the quick slots in the bottom center of the screen and use F1 - F9. Otherwise, drag the skill in the skill window to the Action Slot on the bottom right of the screen and press C.",若要使用技能，請將技能拖到畫面下方中央的快捷欄，再按 F1 至 F9。也可以把技能視窗中的技能拖到畫面右下方的連續技能欄，然後按下 C 鍵。
-CLIENT_HELP_INC_000079,"Skill points are necessary to level up your skill. Skill points are earned as you level up. Click the skill you want to increase and adjust the skill level with +,- button and click Finish.",提升技能等級需要技能點數，技能點數會隨角色升級獲得。點選想提升的技能，以 +、- 按鈕調整技能等級，再按下「完成」。
+CLIENT_HELP_INC_000079,"Skill points are necessary to level up your skill. Skill points are earned as you level up. Click the skill you want to increase and adjust the skill level with +,- button and click Finish.",提升技能等級需要技能點數，技能點數會隨角色升級獲得。點選想提升的技能，以 +、- 按鈕調整技能等級，再按下完成。
 CLIENT_HELP_INC_000080,Inventory,背包
 CLIENT_HELP_INC_000081,"Your inventory shows you everything you currently have equipped and everything you are carrying. You can store weapons, armor, items, Penya and anything that isn't nailed down inside your inventory. View your inventory by Pressing the I Button.",背包會顯示目前裝備與攜帶的所有物品，可存放武器、防具、物品與金幣等。按 I 鍵即可開啟背包。
 CLIENT_HELP_INC_000082,Messenger Menu,好友
@@ -87,14 +87,14 @@ CLIENT_HELP_INC_000084,Quest Menu,任務視窗
 CLIENT_HELP_INC_000085,"By pressing the Q Button, you can check the progress of your current quests and other valuable information about your quests. This Menu is divided into tabs to better help you organize your quests. If you select a quest from the list it will be added to your on screen display to help you better track your progress quickly.",按下 Q 鍵後，你可以查看目前任務的進度，以及其他與任務相關的重要資訊。此視窗分為多個分頁，方便你整理任務內容。若你從清單中選取某個任務，該任務會顯示在畫面上，讓你更快速地追蹤進度。
 CLIENT_HELP_INC_000086,Emotes Menu,動作欄
 CLIENT_HELP_INC_000087,This window displays emoticons and emotes that you can use to express yourself.,視窗中顯示動作和情緒圖示。
-CLIENT_HELP_INC_000088,You can open this Menu by pressing O. You can left click the icon to use it instantly or drag it the shortcut window and use it later.,按『O』鍵所開啟的視窗中，有許多的動作和臉譜。用滑鼠左鍵點選想使用的動作或情緒，另外也可以拖曳到熱鍵中使用。
+CLIENT_HELP_INC_000088,You can open this Menu by pressing O. You can left click the icon to use it instantly or drag it the shortcut window and use it later.,按 O 鍵所開啟的視窗中，有許多的動作和臉譜。用滑鼠左鍵點選想使用的動作或情緒，另外也可以拖曳到熱鍵中使用。
 CLIENT_HELP_INC_000089,,
 CLIENT_HELP_INC_000090,Party Menu,劇團視窗
 CLIENT_HELP_INC_000091,"This window manages your party. There are basic parties and advanced parties. Basic parties are groups that you share exp and items with, while an advanced party uses various party skills. When a basic party reaches level 10 you can change it to an advanced party and use party skills.",此視窗用於管理劇團。劇團分為臨時劇團與巡迴劇團：臨時劇團可讓成員分享經驗值與物品，巡迴劇團則可使用各種劇團技能。臨時劇團達到 10 級後，即可轉為巡迴劇團並使用劇團技能。
 CLIENT_HELP_INC_000092,Guild Menu,公會視窗
 CLIENT_HELP_INC_000093,"A Guild is a bigger community than a party and anyone level 40 or higher can create one. You have to complete the quest from NPC Helena to make a guild. The Info tab shows general information and notices, the member tab allows you to manage guild members, the title tab shows titles and allows you to pay members, and the duel tab shows info on your guild duels.",公會是比劇團更大型的社群，任何等級 40 以上的玩家都可以建立公會。你必須完成 NPC 海蓮娜提供的任務後，才能創立公會。資訊分頁會顯示一般資訊與公告；成員分頁可用來管理公會成員；稱號分頁會顯示稱號並可設定成員薪資；對戰分頁則會顯示公會決鬥的相關資訊。
 CLIENT_HELP_INC_000094,Options Tab,影像&音效
-CLIENT_HELP_INC_000095,This window configures the basic details and options for the Game and can be found in the Start Tab. There are many settings here and they have been separated into two Tabs: Video and Game / Audio.,此視窗可設定遊戲的基本選項，從開始選單即可開啟。各項設定分為「影像」與「遊戲／音效」兩個分頁。
+CLIENT_HELP_INC_000095,This window configures the basic details and options for the Game and can be found in the Start Tab. There are many settings here and they have been separated into two Tabs: Video and Game / Audio.,此視窗可設定遊戲的基本選項，從開始選單即可開啟。各項設定分為影像與遊戲／音效兩個分頁。
 CLIENT_HELP_INC_000096,Video,影像
 CLIENT_HELP_INC_000097,This window is for video settings. If you set the options to their highest settings you may encounter some additional lag. You will also see other settings for various visual elements.,這是影像設定視窗。將選項調到最高可能會造成額外延遲；你也可以在此調整各種視覺效果。
 CLIENT_HELP_INC_000098,Game / Audio,遊戲/音效
@@ -104,13 +104,13 @@ CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open vari
 CLIENT_HELP_INC_000102,Help,幫助
 CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,這是讓你能夠更了解遊戲內基本事項的解說視窗。如果你有不了解的地方，可以先打開來參考。
 CLIENT_HELP_INC_000104,Tips,提示
-CLIENT_HELP_INC_000105,This selection contains tips that help with game play and other things that are easily overlooked.,這裡面紀錄著許多進行遊戲時所需和其他容易被忽視的事情的要訣
+CLIENT_HELP_INC_000105,This selection contains tips that help with game play and other things that are easily overlooked.,這裡面紀錄著許多進行遊戲時所需和其他容易被忽視的事情的要訣。
 CLIENT_HELP_INC_000106,FAQ,常見問題
 CLIENT_HELP_INC_000107,This is the FAQ window. When you have questions you should start here as there are numerous answers to various questions.,這裡面紀錄著玩家在遊戲中常常碰到的問題與解答。若你想要發問時，請先看看這裡是否已經有答案了。
 CLIENT_HELP_INC_000108,Information Tab,資訊選項
 CLIENT_HELP_INC_000109,This tab will give you access to the In-Game notice. Various information and major news will be listed here from time to time. This notice is also displayed by default when the game launches.,此選項可讓你知道遊戲內通知，此處將不時列出各種消息和重大新聞，遊戲啟動時將會自動開啟顯示。
 CLIENT_HELP_INC_000110,Revive Menu,復活視窗
-CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",角色的生命力變成 0 時，就會自動開啟此視窗。你可選擇回到附近城鎮的『生命光塔』或使用持有的付費道具復活卷軸，在原地復活。這裡會出現能夠使用付費商店的付費商店選項。
+CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",角色的生命力變成 0 時，就會自動開啟此視窗。你可選擇回到附近城鎮的「生命光塔」或使用持有的付費道具復活卷軸，在原地復活。這裡會出現能夠使用付費商店的付費商店選項。
 CLIENT_HELP_INC_000112,Trade Menu,交易視窗
 CLIENT_HELP_INC_000113,"If you either initiate a Trade or Accept another players Trade Request, you will be presented with this menu. From here you can trade Penya and other various items. The trade will have to be confirmed before it is completed.",這是玩家之間進行物品或金錢交易時，所使用的視窗。必須獲到雙方角色的同意，才能夠完成交易。
 CLIENT_HELP_INC_000114,Bank Menu,銀行選單
@@ -118,7 +118,7 @@ CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya
 CLIENT_HELP_INC_000116,Task Bar,熱鍵欄
 CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",在 Flyff 中所使用的各種功能、物品與技能，都可以放在熱鍵欄中使用。熱鍵欄位於畫面的最下方。
 CLIENT_HELP_INC_000118,Start Menu,開始目錄
-CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,所有遊戲內的必要情報與目錄，全部都可在此目錄中尋找。此目錄位於熱鍵欄前方，上面寫著『開始』的按鈕，打開後會看到一列的選項。
+CLIENT_HELP_INC_000119,This Menu allows the user to access all of the game options and various game play functions. Many of the Hot Keyed Menus can be accessed through the Start Menu.,所有遊戲內的必要情報與目錄，全部都可在此目錄中尋找。此目錄位於熱鍵欄前方，上面寫著開始的按鈕，打開後會看到一列的選項。
 CLIENT_HELP_INC_000120,System Slots,系統熱鍵
 CLIENT_HELP_INC_000121,"This refers to the slots to the right of the Start Menu. These slots are used so that users can quickly access skills, save text strings, or other various tasks they want to repeat.",這些欄位位於開始選單的右側，可用來快速施放技能、儲存文字訊息，或執行其他經常重複的操作。
 CLIENT_HELP_INC_000122,Hot Keys,綜合熱鍵
@@ -128,7 +128,7 @@ CLIENT_HELP_INC_000125,The Action Slot is located in the lower right corner of t
 CLIENT_HELP_INC_000126,What is the Action Slot,什麼是連續技能欄
 CLIENT_HELP_INC_000127,The Action Slot allows you to trigger a pre-determined set of skills. You can place skills in the Action Slot from the Skills Menu.,連續技能欄可觸發一組預先確定的技能，你可以從技能選單中將技能放置在連續技能欄中。
 CLIENT_HELP_INC_000128,Using the Action Slot,使用連續技能欄
-CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.",先選定要攻擊的目標，然後按下『C』鍵，即可施展出連續技能欄中的技能。
+CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.",先選定要攻擊的目標，然後按下「C」鍵，即可施展出連續技能欄中的技能。
 CLIENT_HELP_INC_000130,Order of the Action Slot,連續技能欄的順序
 CLIENT_HELP_INC_000131,Skills can be used in a succession as long as you follow the order of the different types of skills. The order is; Step > Circle > Finish. You can only use the action icons if the skills are in order.,只要依照不同類型技能的順序排列，就能連續施放技能。順序為：前段 > 中段 > 後段。技能排列正確時，才能使用這些動作圖示。
 CLIENT_HELP_INC_000132,Action Slot Cooldown,連續技能欄冷卻
@@ -140,13 +140,13 @@ CLIENT_HELP_INC_000137,"Parties are used to help benefit users who band together
 CLIENT_HELP_INC_000138,Party Requirements,成立臨時劇團
 CLIENT_HELP_INC_000139,"To make a party, at least 2 people are needed. There are no job or level requirements to create normal party.",建立劇團時，至少需要 2 名玩家。建立一般劇團時，沒有職業或等級限制。
 CLIENT_HELP_INC_000140,Inviting members to a Party,邀請劇團團員
-CLIENT_HELP_INC_000141,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇“邀請加入劇團”
+CLIENT_HELP_INC_000141,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇「邀請加入劇團」。
 CLIENT_HELP_INC_000142,Joining a Party,加入劇團
 CLIENT_HELP_INC_000143,Select ACCEPT when you are invited to join a party.,當被邀請加入劇團時，選擇接受。
 CLIENT_HELP_INC_000144,Leave a Party,退出劇團
-CLIENT_HELP_INC_000145,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的『退出』鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
+CLIENT_HELP_INC_000145,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的退出鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
 CLIENT_HELP_INC_000146,Removing a Party member,逐出劇團團員
-CLIENT_HELP_INC_000147,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按『踢出』鍵，該團員就會被逐出。
+CLIENT_HELP_INC_000147,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按踢出鍵，該團員就會被逐出。
 CLIENT_HELP_INC_000148,Changing Party Leader,變更劇團團長
 CLIENT_HELP_INC_000149,"To transfer leadership in a Basic Party the Leader must choose a Party member and click the Transfer button. In case the Leader leaves the party, then the Party member placed next to Leader becomes the Party Leader.",劇團的團長在選擇團員後，按下交接，就能夠讓該成員接任團長職位。要是劇團團長直接退出劇團時，在劇團界面上團長下方的成員會接任團長職位。
 CLIENT_HELP_INC_000150,Become an Advanced Party,成立巡迴劇團
@@ -156,15 +156,15 @@ CLIENT_HELP_INC_000153,Advanced Parties evolve from Basic Parties. They are very
 CLIENT_HELP_INC_000154,Become an Advanced Party,成立巡迴劇團
 CLIENT_HELP_INC_000155,When a basic Party’s level reaches 10 it is able to change to an Advanced Party. Simply select the Change button on the Party Menu. Once your Party changes to an Advanced Party you will be able to name your Party. Once you have an Advanced Party you can begin to take advantage of the Skills Tab inside the Party Menu.,巡迴劇團是臨時劇團等級 10 級時，團長可將臨時劇團轉換成巡迴劇團。轉換時，可依巡迴劇團團長的選擇替巡迴劇團取個名稱，也可以使用劇團技能。
 CLIENT_HELP_INC_000156,Inviting members to a Party,邀請劇團團員
-CLIENT_HELP_INC_000157,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇“邀請加入劇團”
-CLIENT_HELP_INC_000158,Joining an advanced party.,加入巡迴劇團
+CLIENT_HELP_INC_000157,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇「邀請加入劇團」。
+CLIENT_HELP_INC_000158,Joining an advanced party.,加入巡迴劇團。
 CLIENT_HELP_INC_000159,Select ACCEPT when you are invited to join a party.,當被邀請加入劇團時，選擇接受。
 CLIENT_HELP_INC_000160,Party Exp and Skills,劇團經驗值和技能
 CLIENT_HELP_INC_000161,The Advanced Party will get stronger as your Party earns Exp which in turn gives the Party Points. These Party Points are then consumed to use Party Skills. The Party Skills and Points are different according to the level of the Party. Only the Party Leader can use the Party Skills.,巡迴劇團會依劇團獲得的經驗值成長。劇團點數會在成長時獲得。使用劇團技能時，點數會被消耗掉。巡迴劇團的技能和點數會隨著劇團等級的提升而增加，只有團長才能使用劇團技能。
 CLIENT_HELP_INC_000162,Leave a Party,退出劇團
-CLIENT_HELP_INC_000163,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的『退出』鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
+CLIENT_HELP_INC_000163,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的退出鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
 CLIENT_HELP_INC_000164,Removing a Party member,逐出劇團團員
-CLIENT_HELP_INC_000165,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按『踢出』鍵，該團員就會被逐出。
+CLIENT_HELP_INC_000165,"Only the Leader of the Party can remove a Party member. To do this you need to access the Party Menu, select the targeted Party member, and then finally press the Leave Button.",團長在巡迴劇團的介面上選擇團員後，按踢出鍵，該團員就會被逐出。
 CLIENT_HELP_INC_000166,Changing Party Leader,變更劇團團長
 CLIENT_HELP_INC_000167,"To transfer leadership in an Advanced Party the Leader must choose a Party member and click the Transfer button. In case the Leader leaves the party, then the Party member placed next to Leader becomes the Party Leader.",巡迴劇團的團長在選擇團員後，按下交接，就能夠讓該成員接任團長職位。要是劇團團長直接退出劇團時，在劇團界面上團長下方的成員會接任團長職位。
 CLIENT_HELP_INC_000168,,
@@ -292,7 +292,7 @@ CLIENT_HELP_INC_000290,Increases the DEX of a target Player. This skill is avail
 CLIENT_HELP_INC_000291,Mental Sign,心智符印
 CLIENT_HELP_INC_000292,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目標玩家的智力，此技能在 18 級時適用於至少有 3 點治癒術技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000293,Heap Up,體魄強化
-CLIENT_HELP_INC_000294,Increases the STA of a target Player. This skill is available at Level 20 to Players who have at least 4 Skill Points in Mental Sign and can be used with any Stick.,增加目標玩家的體力，該技能在 20 級時適用於擁有至少有 4 點心智符印技能點數的玩家，並且可以與任何魔法棒一起使用。。
+CLIENT_HELP_INC_000294,Increases the STA of a target Player. This skill is available at Level 20 to Players who have at least 4 Skill Points in Mental Sign and can be used with any Stick.,增加目標玩家的體力，該技能在 20 級時適用於擁有至少有 4 點心智符印技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000295,Beef Up,神力祝福
 CLIENT_HELP_INC_000296,Increases the STR of a target Player. This skill is available at Level 25 to Players who have at least 4 Skill Points in Heap Up and can be used with any Stick.,增加目標玩家的力量，該技能在 25 級時適用於擁有至少有 4 點體魄強化技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000297,Accuracy,第三眼
@@ -384,7 +384,7 @@ CLIENT_HELP_INC_000382,placholder 31,佔位文字 31
 CLIENT_HELP_INC_000383,Critical swing,會心輪舞
 CLIENT_HELP_INC_000384,Increase the probability of a critical strike.,使用溜刃增加暴擊率。
 CLIENT_HELP_INC_000385,Enchant Poison,淬毒溜刃
-CLIENT_HELP_INC_000386,Plastering poison on the weapon to increase the normal damage and available to infect the enemy with poision,在溜刃上追加毒屬性使攻擊力提升，有一定機率使敵人中毒。
+CLIENT_HELP_INC_000386,Plastering poison on the weapon to increase the normal damage and available to infect the enemy with poision,在溜刃上追加毒屬性使攻擊力提升，有一定機率使敵人中毒
 CLIENT_HELP_INC_000387,Enchant Bleed,出血
 CLIENT_HELP_INC_000388,Increase the normal damage with the bleeding attribute and available to make the enemy bleeding.,提高附帶流血屬性的普通攻擊傷害，並使攻擊有機會讓敵人進入流血狀態。
 CLIENT_HELP_INC_000389,Enchant Absorb,吸血溜刃
@@ -417,7 +417,7 @@ CLIENT_HELP_INC_000415,This skill heightens the users senses with nature to incr
 CLIENT_HELP_INC_000416,Triple shot,三連矢
 CLIENT_HELP_INC_000417,Triple arrows will be shot to deal strong damage.,一次發射三支箭，使威力增強。
 CLIENT_HELP_INC_000418,Ringmaster,守護者
-CLIENT_HELP_INC_000419,"The first job class for Assists, uses a staff like an Assist. Focuses more on supporting party than damaging monsters.",可發揮最高輔助技能的職業。與一轉的神職者輔助技能不同在於二轉後的技能可針對多數人施展，是個在隊伍中不可或缺的輔助夥伴！
+CLIENT_HELP_INC_000419,"The first job class for Assists, uses a staff like an Assist. Focuses more on supporting party than damaging monsters.",可發揮最高輔助技能的職業。與一轉的神職者輔助技能不同在於二轉後的技能可針對多數人施展，是個在隊伍中不可或缺的輔助夥伴。
 CLIENT_HELP_INC_000420,Protect,天神之盾
 CLIENT_HELP_INC_000421,This buff increases the physical defense of the target.,給自己或我軍施展防禦技能的話，可提升物理防禦力。
 CLIENT_HELP_INC_000422,Holyguard,天神之護
@@ -455,7 +455,7 @@ CLIENT_HELP_INC_000453,"Strikes the enemy with concentrated power, consumes all 
 CLIENT_HELP_INC_000454,Elementor,研術者
 CLIENT_HELP_INC_000455,"The first job class for Magicians, they use staves like Magicians. They specialize in magic effecting large numbers of enemies at once.",這是魔法使的二轉職業之一，與魔法使相同使用法杖，專精於一次對大量敵人施放魔法。
 CLIENT_HELP_INC_000456,Firebird,浴火鳳凰
-CLIENT_HELP_INC_000457,A fireball strikes the enemy.,召喚火鳥對敵人進行火元素攻擊
+CLIENT_HELP_INC_000457,A fireball strikes the enemy.,召喚火鳥對敵人進行火元素攻擊。
 CLIENT_HELP_INC_000458,Burning Field,灼熱領域
 CLIENT_HELP_INC_000459,Sheets of flame burn the enemy for a period of time.,限定時間內，讓周圍變成火海，使所有範圍內的敵人持續受到傷害。
 CLIENT_HELP_INC_000460,Fire Mastery,火元素精通
@@ -469,15 +469,15 @@ CLIENT_HELP_INC_000467,Increases damage done by earth skills.,提升地元素的
 CLIENT_HELP_INC_000468,Void,虛空滅擊
 CLIENT_HELP_INC_000469,Strong Wind damage is dealt to a single target.,把對方的周圍變成真空狀態後，進行風元素攻擊。
 CLIENT_HELP_INC_000470,Windfield,暴風領域
-CLIENT_HELP_INC_000471,A strong wind slows all enemies around the caster for a period of time.,有效時間內，將特定地區變成強風區域，使所有該區範圍內的敵人，移動速度變慢
+CLIENT_HELP_INC_000471,A strong wind slows all enemies around the caster for a period of time.,有效時間內，將特定地區變成強風區域，使所有該區範圍內的敵人，移動速度變慢。
 CLIENT_HELP_INC_000472,Wind Mastery,風元素精通
 CLIENT_HELP_INC_000473,Increases damage done by wind skills.,提升風元素的攻擊力。
 CLIENT_HELP_INC_000474,Thunder Strike,雷弧鏈襲
-CLIENT_HELP_INC_000475,Strong Lightning damage is dealt to a single target.,施展強力的雷震，讓怪物受到強大的傷害
+CLIENT_HELP_INC_000475,Strong Lightning damage is dealt to a single target.,施展強力的雷震，讓怪物受到強大的傷害。
 CLIENT_HELP_INC_000476,Electric Shock,雷鳴落震
 CLIENT_HELP_INC_000477,"Deals lightning damage to all enemies around the caster, also lowering their defense temporarily.",召喚出強烈的電磁場，使周圍所有的怪物受到攻擊，並引起麻痺使防禦力降低。
 CLIENT_HELP_INC_000478,Lightning Mastery,雷元素精通
-CLIENT_HELP_INC_000479,Increases damage done by lightning skills.,提升雷元素的攻擊力
+CLIENT_HELP_INC_000479,Increases damage done by lightning skills.,提升雷元素的攻擊力。
 CLIENT_HELP_INC_000480,Iceshark,冰鯊術
 CLIENT_HELP_INC_000481,A shark made of ice strikes the enemy.,將沙魚造型的冰塊，投向對方進行水攻擊。
 CLIENT_HELP_INC_000482,Poison Cloud,蝕毒雲幕
@@ -487,13 +487,13 @@ CLIENT_HELP_INC_000485,Increases damage done by water skills.,提升水元素的
 CLIENT_HELP_INC_000486,Meteo Shower,熾隕星雨
 CLIENT_HELP_INC_000487,"Meteors strike all the enemies in a certain area, dealing fire and earth damage.",召喚隕石來攻擊周圍所有的敵人，使敵人受到火與地元素的攻擊。
 CLIENT_HELP_INC_000488,Lightning Storm,雷獄風暴
-CLIENT_HELP_INC_000489,Lightning and wind damage is dealt to all enemies in the area of effect.,讓周圍所有的敵人受到風與雷的攻擊
+CLIENT_HELP_INC_000489,Lightning and wind damage is dealt to all enemies in the area of effect.,讓周圍所有的敵人受到風與雷的攻擊。
 CLIENT_HELP_INC_000490,Sandstorm,沙葬風暴
 CLIENT_HELP_INC_000491,"A sand storm strikes all the enemies in a certain area, dealing wind and earth damage.",引發沙暴，讓周圍所有的敵人受到風與雷的攻擊。
 CLIENT_HELP_INC_000492,Blizzard,凜冬暴雪
 CLIENT_HELP_INC_000493,"A blizzard strikes all the enemies in a certain area, dealing earth and water damage as well as stunning them.",引發暴風雪，對一定範圍內的所有敵人造成水與地元素傷害，並使其暈眩。
 CLIENT_HELP_INC_000494,Psykeeper,念力師
-CLIENT_HELP_INC_000495,"The second job class for Magicians, they use a wand like a Magician. They specialize in magic attacks that assault the mind of the enemy.",此職業最大的特徵是使用魔法類的攻擊，使敵人精神受到很大的攻擊
+CLIENT_HELP_INC_000495,"The second job class for Magicians, they use a wand like a Magician. They specialize in magic attacks that assault the mind of the enemy.",此職業最大的特徵是使用魔法類的攻擊，使敵人精神受到很大的攻擊。
 CLIENT_HELP_INC_000496,Demonology,心靈恐懼
 CLIENT_HELP_INC_000497,"Deals damage to the mind of the enemy, by creating illusions of devils.",召喚出惡魔的幻影，使敵人心發恐慌來減弱攻擊力。
 CLIENT_HELP_INC_000498,Satanology,釘影術
@@ -551,21 +551,21 @@ CLIENT_HELP_INC_000549,This shows the Defense Capacity of a character. The chara
 CLIENT_HELP_INC_000550,Critical hit rate,暴擊率
 CLIENT_HELP_INC_000551,This means how much chance you have to make a critical hit.,進行戰鬥時，可發生暴擊攻擊的數值。
 CLIENT_HELP_INC_000552,Attack Speed,攻擊速度
-CLIENT_HELP_INC_000553,This shows the Attack Rate of a character when attacking.,戰鬥時，會以多少速度進行攻擊的數值
+CLIENT_HELP_INC_000553,This shows the Attack Rate of a character when attacking.,戰鬥時，會以多少速度進行攻擊的數值。
 CLIENT_HELP_INC_000554,Resisting power,抵抗力
 CLIENT_HELP_INC_000555,This indicates how much “Reduced/Weakened magical damage” a character can receive.,可減少魔法傷害的數值。
 CLIENT_HELP_INC_000556,Properties,元素
 CLIENT_HELP_INC_000557,There are 5 elemental properties or attributes that exist in FLYFF. Each of these properties has a strength and weakness. A player can achieve the highest possible damage when he uses a weapon which is imbued with the property that is the weakness of his enemy’s property.,Flyff Online 中一共有五種元素，各種元素都有其對應強與弱元素。根據攻擊方與被攻擊方的元素，傷害可能會增加，也有可能會減少。
 CLIENT_HELP_INC_000558,Fire,火元素
-CLIENT_HELP_INC_000559,Fire A property that is strong against the Wind property but is weak against the Water property.,火元素剋風，但卻怕水！
+CLIENT_HELP_INC_000559,Fire A property that is strong against the Wind property but is weak against the Water property.,火元素剋風，但卻怕水。
 CLIENT_HELP_INC_000560,Water,水元素
-CLIENT_HELP_INC_000561,Water. A property that is as strong against the Fire Property but is weak against the Electricity property.,水元素剋火，但卻怕雷！
+CLIENT_HELP_INC_000561,Water. A property that is as strong against the Fire Property but is weak against the Electricity property.,水元素剋火，但卻怕雷。
 CLIENT_HELP_INC_000562,Electricity,雷元素
-CLIENT_HELP_INC_000563,A property that is strong against the Water Property but weak against the Earth Property.,雷元素剋水，但卻怕地！
+CLIENT_HELP_INC_000563,A property that is strong against the Water Property but weak against the Earth Property.,雷元素剋水，但卻怕地。
 CLIENT_HELP_INC_000564,Earth,地元素
-CLIENT_HELP_INC_000565,earth A property that is strong against the Electricity Property but weak against the Wind Property.,地元素剋雷，但卻怕風！
+CLIENT_HELP_INC_000565,earth A property that is strong against the Electricity Property but weak against the Wind Property.,地元素剋雷，但卻怕風。
 CLIENT_HELP_INC_000566,Wind,風元素
-CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but weak against the Fire property.,風元素剋地，但怕火！
+CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but weak against the Fire property.,風元素剋地，但怕火。
 CLIENT_HELP_INC_000568,Enchant,精煉
 CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品通常可以精煉超過 10 個階段。進行精煉時必須擁有該階段所需的精煉物品。精煉失敗時，1 級到 3 級不會有懲罰；從 4 級到 10 級開始，物品可能會消失。
 CLIENT_HELP_INC_000570,Attribute Enchant,屬性強化
@@ -607,7 +607,7 @@ CLIENT_HELP_INC_000605,"This place sells armor for Mercenaries, Assists, and Acr
 CLIENT_HELP_INC_000606,Magic store,魔法店
 CLIENT_HELP_INC_000607,"This place sells weapons, armor, and magic items best suited for Magicians.",販賣魔法使的武器、防具和魔法物品。
 CLIENT_HELP_INC_000608,Food shop,餐飲店
-CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫助恢復生命力的各種食品。
+CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫助恢復生命力的各種食品
 CLIENT_HELP_INC_000610,General merchandise,雜貨店
 CLIENT_HELP_INC_000611,"This place sells Arrows, Posters, and those sorts of things.",販賣的物品種類很多，有箭矢、符咒、魔力和活力飲品。
 CLIENT_HELP_INC_000612,Public Office,城鎮服務處
@@ -633,25 +633,25 @@ CLIENT_HELP_INC_000631,"Put a name in the Shop Name Window, and press OK. You ca
 CLIENT_HELP_INC_000632,Creating a Guild,創立公會
 CLIENT_HELP_INC_000633,"There are some basic requirements to creating a Guild. You will need a party of three players all at least level 40, then you have to complete a quest through the Public office NPC Helena in SM. Once finished you and your party members will become a guild.",建立公會前，必須先與另外兩名至少 40 級的玩家組成三人劇團，再向聖音特的城鎮服務處 NPC 海蓮娜接取並完成任務。完成後，你與劇團成員便會成立公會。
 CLIENT_HELP_INC_000634,Raising the Guild Level,公會成長
-CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公會成員可捐獻物品與金幣，協助提升公會等級。若要捐獻物品，請點選公會銀行中的「支援」按鈕。公會等級提升後，將開放更多功能，幫助公會成長並展現特色。
+CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公會成員可捐獻物品與金幣，協助提升公會等級。若要捐獻物品，請點選公會銀行中的支援按鈕。公會等級提升後，將開放更多功能，幫助公會成長並展現特色。
 CLIENT_HELP_INC_000636,Joining a Guild,加入公會
 CLIENT_HELP_INC_000637,Initially only a Guild Master has the authority to invite Guild members. But a Guild Master can give authority to any Guildie to recruit other members to his Guild.,要加入剛成立的公會，必須要得到公會長的同意。之後會長可分派權限給公會成員，並由其他成員邀請他人入會。招募成員與組隊的方式相同。
 CLIENT_HELP_INC_000638,Disbanding a Guild,公會解散
-CLIENT_HELP_INC_000639,"The Guild Master can disband the Guild by pressing the DISMISS button on the Guild Menu. Once the Guild is dismissed, it takes 2 days before Members can create or join a new Guild.",公會長可在公會選單按下「解散」按鈕解散公會。解散後，成員必須等待 2 天，才能建立或加入新公會。
+CLIENT_HELP_INC_000639,"The Guild Master can disband the Guild by pressing the DISMISS button on the Guild Menu. Once the Guild is dismissed, it takes 2 days before Members can create or join a new Guild.",公會長可在公會選單按下解散按鈕解散公會。解散後，成員必須等待 2 天，才能建立或加入新公會。
 CLIENT_HELP_INC_000640,Managing Guild Members,成員管理
 CLIENT_HELP_INC_000641,"The Guild Master can manage his Guild from the Guild Menu. He can set things such as promotions, demotions, nicknames, kicking from Guild, etc.",公會長可透過公會選單管理成員，包括升職、降職、設定暱稱及踢出公會等。
 CLIENT_HELP_INC_000642,Managing Guild Ranks,公會稱號管理
 CLIENT_HELP_INC_000643,"The Guild Master can manage Guild Ranks in the Guild Menu. He can set the authority of the title, degree, admission, access to items and monthly payment.",公會長可在公會選單管理各階級，設定其職權、階級、招募權限、物品存取權限與月薪。
 CLIENT_HELP_INC_000644,Announcement,公會公告
-CLIENT_HELP_INC_000645,Guild Masters can make an announcement by clicking the Notice button on the Information Tab in the Guild Menu. Either a new message can be made of the old one can simply be modified.,公會長可點選公會選單「資訊」分頁中的「公告」按鈕，新增公告或修改現有公告。
+CLIENT_HELP_INC_000645,Guild Masters can make an announcement by clicking the Notice button on the Information Tab in the Guild Menu. Either a new message can be made of the old one can simply be modified.,公會長可點選公會選單資訊分頁中的公告按鈕，新增公告或修改現有公告。
 CLIENT_HELP_INC_000646,Guild Logo,公會徽章
-CLIENT_HELP_INC_000647,"The Guild Logo is the symbol or emblem of the Guild. This can be chosen only once and only by the Guild Master. To use this function, select the Logo button in the Guild Menu.",公會標誌是代表公會的圖案或徽章，只有公會長能選擇，而且只能設定一次。若要使用此功能，請在公會選單中點選「標誌」按鈕。
+CLIENT_HELP_INC_000647,"The Guild Logo is the symbol or emblem of the Guild. This can be chosen only once and only by the Guild Master. To use this function, select the Logo button in the Guild Menu.",公會標誌是代表公會的圖案或徽章，只有公會長能選擇，而且只能設定一次。若要使用此功能，請在公會選單中點選標誌按鈕。
 CLIENT_HELP_INC_000648,Guild Storage,公會銀行
 CLIENT_HELP_INC_000649,You can use the Guild Storage only on the 1st Channel of each Server. Anyone can deposit items and Penya into the Guild Storage but only authorized Guild Members can withdraw items and Penya.,公會銀行只能在各伺服器的第一頻道使用。所有人都能存入物品與金幣，但只有獲得授權的公會成員才能提領。
 CLIENT_HELP_INC_000650,Info-Pang,情報胖胖
 CLIENT_HELP_INC_000651,You may have noticed when you first logged into the game that you were greeted by the Info-Pang in the lower right corner of your screen. This section briefly explains the Info-Pang and how to use him.,你可能已經注意到，當你第一次登入遊戲時，螢幕右下角的情報胖胖會向你打招呼，這裡簡要介紹 情報胖胖及其使用方法。
 CLIENT_HELP_INC_000652,What is it?,情報胖胖是甚麼？
-CLIENT_HELP_INC_000653,"The Info-Pang will guide you through all of the basics including controls, hotkeys, menus, and even some game functions. Once you have completed a section, you can always access it if you need to review it. Simply right click on the Info-Pang and select Check the List.",情報胖胖會引導你了解所有基礎內容，包括操作方式、熱鍵、選單，甚至部分遊戲功能。完成某個章節後，若你之後想再次查看，隨時都能重新開啟。只要對情報胖胖按滑鼠右鍵，並選擇「查看清單」即可。
+CLIENT_HELP_INC_000653,"The Info-Pang will guide you through all of the basics including controls, hotkeys, menus, and even some game functions. Once you have completed a section, you can always access it if you need to review it. Simply right click on the Info-Pang and select Check the List.",情報胖胖會引導你了解所有基礎內容，包括操作方式、熱鍵、選單，甚至部分遊戲功能。完成某個章節後，若你之後想再次查看，隨時都能重新開啟。只要對情報胖胖按滑鼠右鍵，並選擇查看清單即可。
 CLIENT_HELP_INC_000654,Access the Info-Pang,訪問情報胖胖
 CLIENT_HELP_INC_000655,"The Info-Pang will be activated by default when you log into the game. If you would like to turn the Info-Pang off, Right Click on the Info-Pang and select Hide. If later you would like to recall the Info-Pang you can do that by accessing the Start Menu, selecting Helper, and then selecting Info-Pang.",登入遊戲時會自動啟動情報胖胖，如果你想關閉情報胖胖，右鍵點選情報胖胖並選擇隱藏。如果你想使用情報胖胖，你可以透過開始選單，選擇幫助，然後選擇情報胖胖。
 CLIENT_HELP_INC_000656,Duel among users,玩家之間的決鬥
@@ -712,17 +712,17 @@ CLIENT_HELP_INC_100006,Create ultimate weapon,打造究極武器
 CLIENT_HELP_INC_100007,Kalgas Assault Revival,卡爾加斯突擊戰復活
 CLIENT_HELP_INC_100008,"In the Kalgas Assault, each respawn from death takes a certain amount of time and increases with the number of respawns (up to 1 minute).\nSpending Kalgas Coin will make you respawn with no waiting time, and the item can be purchased in Flyff Shop.\nKalgas Silver Coins can only be used once, while Kalgas Gold Coins can be used for unlimited revives.\n*Kalgas Gold Coins require an increased amount each time they are used (up to 20).",在卡爾加斯突擊戰中，每次死亡重生都需要一定的時間，並隨著重生次數的增加而增加 (最多 1 分鐘)。\n花費卡爾加斯幣可以讓你重生，無需等待，並且該物品可以在商城購買。\n卡爾加斯銀幣只能使用一次，而卡爾加斯金幣可以無限次復活。\n*卡爾加斯金幣每次使用時需要增加數量 (最多 20 個)。
 CLIENT_HELP_INC_100009,Couple Menu,情侶選單
-CLIENT_HELP_INC_100010,"This window manages your couple. Through this window, you can check information about your couple and utilize functions available with your couple. All functions can be used by any member of the couple. The daily usage limits for ‘Teleport' and 'Cheer' reset every day at 00:00. \n\nIf you click the 'Break up' button, you request a breakup from your partner. If the request is declined or no response is received, you can notify the breakup after a cooldown period. Please be cautious, as when you break up with your partner, the couple ring, anniversary gifts, and all items in the Storage will be deleted, and couple-related functions will be disabled.",此視窗用來管理你的情侶關係。你可以在此查看情侶資訊，並使用情侶相關功能。所有功能皆可由任一方使用。『傳送』與『加油』的每日使用次數會於每天 00:00 重置。\n\n若你點選『分手』按鈕，將會向對方提出分手申請。若對方拒絕或未回應，經過冷卻時間後你可再次通知分手。請務必留意，一旦與情侶分手，情侶戒指、紀念日禮物，以及保管箱內的所有物品都會被刪除，情侶相關功能也將停用。
+CLIENT_HELP_INC_100010,"This window manages your couple. Through this window, you can check information about your couple and utilize functions available with your couple. All functions can be used by any member of the couple. The daily usage limits for ‘Teleport' and 'Cheer' reset every day at 00:00. \n\nIf you click the 'Break up' button, you request a breakup from your partner. If the request is declined or no response is received, you can notify the breakup after a cooldown period. Please be cautious, as when you break up with your partner, the couple ring, anniversary gifts, and all items in the Storage will be deleted, and couple-related functions will be disabled.",此視窗用來管理你的情侶關係。你可以在此查看情侶資訊，並使用情侶相關功能。所有功能皆可由任一方使用。「傳送」與「加油」的每日使用次數會於每天 00:00 重置。\n\n若你點選「分手」按鈕，將會向對方提出分手申請。若對方拒絕或未回應，經過冷卻時間後你可再次通知分手。請務必留意，一旦與情侶分手，情侶戒指、紀念日禮物，以及保管箱內的所有物品都會被刪除，情侶相關功能也將停用。
 CLIENT_HELP_INC_100011,Life,生活
-CLIENT_HELP_INC_100012,"This window provides information about your Life Skill and allows you to use related features.\n\nClick the 'Set as an Expert' button at the bottom to specialize in a specific Life Skill for a designated period. A bonus effect will be applied when you set your area of expertise. \n\nNote that once your expertise is set, it cannot be changed for some time.",此視窗會顯示你的生活技能資訊，並可使用相關功能。\n\n點選下方的『設為專精』按鈕後，你可以在指定期間內專精於特定生活技能。設定專精領域後，將會套用額外加成效果。\n\n請注意，一旦設定專精後，將在一段時間內無法變更。
+CLIENT_HELP_INC_100012,"This window provides information about your Life Skill and allows you to use related features.\n\nClick the 'Set as an Expert' button at the bottom to specialize in a specific Life Skill for a designated period. A bonus effect will be applied when you set your area of expertise. \n\nNote that once your expertise is set, it cannot be changed for some time.",此視窗會顯示你的生活技能資訊，並可使用相關功能。\n\n點選下方的「設為專精」按鈕後，你可以在指定期間內專精於特定生活技能。設定專精領域後，將會套用額外加成效果。\n\n請注意，一旦設定專精後，將在一段時間內無法變更。
 CLIENT_HELP_INC_100013,Fishing Menu,釣魚選單
-CLIENT_HELP_INC_100014,"If you have a fishing rod and bait, you can fish in any waterside of Madrigal.\nBefore you start fishing, select the bait you want to use from your inventory and register it in the popup, then click the start button to begin fishing.\nOnce you've cast your line, you'll need to wait for a bite.\nWhen the bite comes, you'll play a minigame to catch the fish. Your chances of catching a fish in the mini-game increase as you guess the direction of the fish's progress.\nIf you don't play the minigame within the time limit, the minigame is considered unplayed.\nAt the end of the minigame, you can see if you have or have not caught a fish.\nWhile waiting for a bite, you can skip the minigame by checking Skip minigame, and see how much you've caught so far by tapping the Fishing Status button.",若你持有釣竿與魚餌，即可在瑪德利賈任意水邊進行釣魚。\n開始釣魚前，請先從背包中選擇要使用的魚餌，並在彈出視窗中放入後，再點選開始按鈕進行釣魚。\n拋竿後，你需要等待魚上鉤。\n當魚咬餌時，將會進入小遊戲來嘗試把魚釣起來。若你能判斷魚移動的方向，則在小遊戲中成功釣起魚的機率會提高。\n若你未在時限內進行小遊戲，將視為未操作。\n小遊戲結束後，你可以確認自己是否成功釣到魚。\n在等待魚上鉤時，你也可以勾選略過小遊戲，並點選『釣魚狀態』按鈕查看目前為止的釣魚成果。
+CLIENT_HELP_INC_100014,"If you have a fishing rod and bait, you can fish in any waterside of Madrigal.\nBefore you start fishing, select the bait you want to use from your inventory and register it in the popup, then click the start button to begin fishing.\nOnce you've cast your line, you'll need to wait for a bite.\nWhen the bite comes, you'll play a minigame to catch the fish. Your chances of catching a fish in the mini-game increase as you guess the direction of the fish's progress.\nIf you don't play the minigame within the time limit, the minigame is considered unplayed.\nAt the end of the minigame, you can see if you have or have not caught a fish.\nWhile waiting for a bite, you can skip the minigame by checking Skip minigame, and see how much you've caught so far by tapping the Fishing Status button.",若你持有釣竿與魚餌，即可在瑪德利賈任意水邊進行釣魚。\n開始釣魚前，請先從背包中選擇要使用的魚餌，並在彈出視窗中放入後，再點選開始按鈕進行釣魚。\n拋竿後，你需要等待魚上鉤。\n當魚咬餌時，將會進入小遊戲來嘗試把魚釣起來。若你能判斷魚移動的方向，則在小遊戲中成功釣起魚的機率會提高。\n若你未在時限內進行小遊戲，將視為未操作。\n小遊戲結束後，你可以確認自己是否成功釣到魚。\n在等待魚上鉤時，你也可以勾選略過小遊戲，並點選釣魚狀態按鈕查看目前為止的釣魚成果。
 CLIENT_HELP_INC_100015,Pet Training,寵物訓練
-CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc",你可以訓練目前位於背包或小屋倉庫中的召喚獸。每位照護員 NPC 的餵食時間表與間隔皆不相同。\n\n選擇你要委託照護員照顧的召喚獸後，#b可透過雙擊或拖放#nb方式選取，再按下『完成』按鈕即可開始照護員訓練。\n\n#cffff0000若你決定更換召喚獸，下一次餵食時間將會重置。#nc
+CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc",你可以訓練目前位於背包或小屋倉庫中的召喚獸。每位照護員 NPC 的餵食時間表與間隔皆不相同。\n\n選擇你要委託照護員照顧的召喚獸後，#b可透過雙擊或拖放#nb方式選取，再按下「完成」按鈕即可開始照護員訓練。\n\n#cffff0000若你決定更換召喚獸，下一次餵食時間將會重置。#nc
 CLIENT_HELP_INC_100017,Housing Objects,小屋物件
 CLIENT_HELP_INC_100018,Select which decoration model you want to use and click place. Then follow the instructions: \n\n- Left click to place\n- Mouse wheel to rotate\n- Press mouse wheel and mouse left/right to change size.,選擇你要使用的裝飾模型後點選放置，接著依照以下方式操作：\n\n- 按滑鼠左鍵放置\n- 滾動滑鼠滾輪旋轉\n- 按住滑鼠滾輪並左右移動滑鼠以調整大小。
 CLIENT_HELP_INC_100019,Production,製作
-CLIENT_HELP_INC_100020,"You can proceed with production through this window. If you select a recipe from the filters, you will see information about that recipe and can only produce items that match the recipe.\nIf you don't select a recipe, you can try to produce with your own material combinations to discover hidden recipes.\nYou can earn Master’s Chips for random production and for Great Success.\nYou'll get better quality items when you make a Great Success",你可以透過此視窗進行製作。若你從篩選器中選擇配方，將會顯示該配方的資訊，且只能製作符合該配方的物品。\n若你不選擇配方，也可以自行搭配材料來嘗試製作，藉此發現隱藏配方。\n進行隨機製作與大成功時，你可以獲得大師籌碼。\n當製作出大成功時，你將獲得品質更好的物品。
+CLIENT_HELP_INC_100020,"You can proceed with production through this window. If you select a recipe from the filters, you will see information about that recipe and can only produce items that match the recipe.\nIf you don't select a recipe, you can try to produce with your own material combinations to discover hidden recipes.\nYou can earn Master’s Chips for random production and for Great Success.\nYou'll get better quality items when you make a Great Success",你可以透過此視窗進行製作。若你從篩選器中選擇配方，將會顯示該配方的資訊，且只能製作符合該配方的物品。\n若你不選擇配方，也可以自行搭配材料來嘗試製作，藉此發現隱藏配方。\n進行隨機製作與大成功時，你可以獲得大師籌碼。\n當製作出大成功時，你將獲得品質更好的物品
 CLIENT_HELP_INC_100021,Exchange [OLD] Lifestyle Items,兌換 [舊] 生活技能物品
 CLIENT_HELP_INC_100022,Exchange retired [OLD] Lifestyle items here for Master's Chip 1. Use the Search filter to show only [OLD] items currently in your inventory.,可在此將已淘汰的 [舊] 生活技能物品兌換為大師籌碼 1。使用搜尋篩選，即可只顯示背包中現有的 [舊] 物品。
 CLIENT_HELP_INC_100023,Master's Chip 1 can then be spent in the Master's Chip 1 Material Shop at [Life Master] Livi.,取得的大師籌碼 1 可在 [生活大師] 莉薇的大師籌碼 1 材料商店使用。

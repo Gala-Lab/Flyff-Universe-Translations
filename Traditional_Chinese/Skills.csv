@@ -289,7 +289,7 @@ PROPSKILL_TXT_000292,Damage,傷害
 PROPSKILL_TXT_000294,Atk. Counter,逆襲攻擊
 PROPSKILL_TXT_000295,Attack just as an enemy attacks.,等待敵人的攻擊後，使用敵人的縫隙攻擊。
 PROPSKILL_TXT_000296,Knockback,擊退
-PROPSKILL_TXT_000297,Pushes the enemy back.,將敵人擊退
+PROPSKILL_TXT_000297,Pushes the enemy back.,將敵人擊退。
 PROPSKILL_TXT_000298,Burningfield,灼熱領域
 PROPSKILL_TXT_000299,"Ignites the ground, creating a burning field that deals damage over time to enemies standing on it.",在一定範圍內召喚出火燄，使敵人持續受到傷害。
 PROPSKILL_TXT_000300,Poison,中毒
@@ -322,7 +322,7 @@ PROPSKILL_TXT_000379,A powerful one-handed attack that recovers FP equal to 5% o
 PROPSKILL_TXT_000384,Heart of Fury,狂怒之心
 PROPSKILL_TXT_000385,Enhances combat ability at the cost of 1% of your maximum FP per strike. Damage is increased by 10% of your maximum FP. Requires a one-handed weapon.,以每次攻擊最大活力的 1% 為代價提高戰鬥能力，傷害會增加你最大活力的 10%，需要單手武器。
 PROPSKILL_TXT_100000,Moon Beam,月蝕光束
-PROPSKILL_TXT_100001,"Calls upon the moon to afflict the target, dealing damage over time and making them more susceptible to all incoming damage.",召喚月光讓敵人虛弱，當有此減益技能效果的狀態下，所受的所有傷害都會增加
+PROPSKILL_TXT_100001,"Calls upon the moon to afflict the target, dealing damage over time and making them more susceptible to all incoming damage.",召喚月光讓敵人虛弱，當有此減益技能效果的狀態下，所受的所有傷害都會增加。
 PROPSKILL_TXT_100002,Shade's Support,闇影庇護
 PROPSKILL_TXT_100003,Protects the monster from stun and rooting debuffs.,保護怪物免受暈眩和定身減益效果的影響。
 PROPSKILL_TXT_100004,Shade's Boost,闇影疾速
@@ -360,7 +360,7 @@ PROPSKILL_TXT_000441,"Summons a violent storm around you that pushes enemies bac
 PROPSKILL_TXT_000424,Sury's Tenacity,修利之意志
 PROPSKILL_TXT_000425,"Grants immunity to crowd control and increased incoming healing, but prevents skill usage.",傳承修利的意志進入免疫控制狀態，無法施放技能，並提高所受治療效果。
 PROPSKILL_TXT_000400,Jester's Blast,小丑詭雷
-PROPSKILL_TXT_000401,"Plants a time bomb on the target enemy that explodes after a short delay, damaging the target enemy and surrounding enemies. Recasting the skill on the same target triggers an early detonation with reduced damage and range.",在目標敵人身上安裝一枚定時炸彈，短暫延遲後爆炸，對目標與周圍敵人造成傷害。若對同一目標再次施放「小丑詭雷」，將提前引爆炸彈，但傷害與範圍會降低。
+PROPSKILL_TXT_000401,"Plants a time bomb on the target enemy that explodes after a short delay, damaging the target enemy and surrounding enemies. Recasting the skill on the same target triggers an early detonation with reduced damage and range.",在目標敵人身上安裝一枚定時炸彈，短暫延遲後爆炸，對目標與周圍敵人造成傷害。若對同一目標再次施放小丑詭雷，將提前引爆炸彈，但傷害與範圍會降低。
 PROPSKILL_TXT_000402,Boomburst,爆裂矢
 PROPSKILL_TXT_000403,"Fires a long-range projectile that detonates on impact, knocking down the target enemy and surrounding enemies.",發射遠程箭矢，並在命中目標周圍引發衝擊波，擊倒周圍敵人。
 PROPSKILL_TXT_000404,Raon's Fire,拉昂之焰
@@ -563,7 +563,7 @@ PROPSKILL_TXT_150061,Increased Element,元素提升
 PROPSKILL_TXT_150062,Decreased Element,元素削弱
 PROPSKILL_TXT_150063,Elemental Debuff,元素減益效果
 PROPSKILL_TXT_150064,Laughter of La Croix,聖十字護佑
-PROPSKILL_TXT_150065,You can ignore one instance of disable or weaken debuffs,你可以無視一次控制或虛弱類減益效果。
+PROPSKILL_TXT_150065,You can ignore one instance of disable or weaken debuffs,你可以無視一次控制或虛弱類減益效果
 PROPSKILL_TXT_150066,Successful Debuff,減益生效
 PROPSKILL_TXT_150067,Additional Shield,額外護盾
 PROPSKILL_TXT_150069,Chimera's Curse,奇美拉邪咒
