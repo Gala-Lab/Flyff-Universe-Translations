@@ -28,8 +28,8 @@ CLIENT_HELP_INC_000025,,
 CLIENT_HELP_INC_000026,,
 CLIENT_HELP_INC_000027,,
 CLIENT_HELP_INC_000028,Combat,戰鬥
-CLIENT_HELP_INC_000029,"You will encounter hundreds of hostile masquerpets in the land of Madrigal. Depending on what type of character you build, you will have multiple options on how to attack these villainous monsters. These methods will be explained in more detail here.",在瑪德利賈的土地上，你會遇到數百個充滿敵意的怪物。根據你構建的角色類型，你將有多種選擇來攻擊這些邪惡怪物。這裡將更詳細地解釋這些方法。
-CLIENT_HELP_INC_000030,"Along with these masquerpets, you can engage in intense PVP Combat if you have chosen to play on Demian. To attack players on Demian, you must hold down the Ctrl Key and then initiate your attack.",除了與怪物戰鬥，如果你選擇在 Demian 伺服器遊玩，也能參與激烈的 PvP 戰鬥。在 Demian 伺服器攻擊其他玩家時，必須按住 Ctrl 鍵再發動攻擊。
+CLIENT_HELP_INC_000029,"You will encounter hundreds of hostile masquerpets in the land of Madrigal. Depending on what type of character you build, you will have multiple options on how to attack these villainous monsters. These methods will be explained in more detail here.",在瑪德利賈的土地上，你會遇到數百個充滿敵意的魔物。根據你構建的角色類型，你將有多種選擇來攻擊這些邪惡怪物。這裡將更詳細地解釋這些方法。
+CLIENT_HELP_INC_000030,"Along with these masquerpets, you can engage in intense PVP Combat if you have chosen to play on Demian. To attack players on Demian, you must hold down the Ctrl Key and then initiate your attack.",除了與魔物戰鬥，如果你選擇在 Demian 伺服器遊玩，也能參與激烈的 PvP 戰鬥。在 Demian 伺服器攻擊其他玩家時，必須按住 Ctrl 鍵再發動攻擊。
 CLIENT_HELP_INC_000031,,
 CLIENT_HELP_INC_000032,Melee Attack,近距離連續攻擊
 CLIENT_HELP_INC_000033,"Melee attacks are done with all variations of close combat weapons, this includes swords, axes, staffs, and even knuckle weapons. To engage a enemy in a Melee attack simply equip your weapon, target your enemy, and then click on them.",近戰攻擊是用各種近戰武器完成，包括劍、斧頭、法杖，拳套。要在近戰攻擊中與敵人交戰，只需裝備你的武器，找到你的目標，然後點選他們。
@@ -38,24 +38,24 @@ CLIENT_HELP_INC_000035,"Ranged attacks are done with Yo-yos, and bows. To engage
 CLIENT_HELP_INC_000036,Magic Attack,魔法攻擊
 CLIENT_HELP_INC_000037,Wands have the unique ability to shoot a charged magic attack. Do this by holding down the Right Mouse button after you have selected your target. Release the button to launch your attack.,魔杖具有發射蓄力魔法攻擊的特殊能力。選取目標後，按住滑鼠右鍵蓄力，放開按鍵即可發動攻擊。
 CLIENT_HELP_INC_000038,Equipping items,裝備物品
-CLIENT_HELP_INC_000039,"To equip an item, open your inventory then double-click the item you want to equip. It will then automatically replace the item you currently have equipped in that slot. Double-click on equipped item to unequip it.",開啟物品欄後，雙擊想裝備的物品，即可自動替換同一欄位中目前裝備的物品。雙擊已裝備的物品即可卸下。
+CLIENT_HELP_INC_000039,"To equip an item, open your inventory then double-click the item you want to equip. It will then automatically replace the item you currently have equipped in that slot. Double-click on equipped item to unequip it.",開啟背包後，雙擊想裝備的物品，即可自動替換同一欄位中目前裝備的物品。雙擊已裝備的物品即可卸下。
 CLIENT_HELP_INC_000040,Using Items,使用物品
-CLIENT_HELP_INC_000041,You can use an item by double-clicking it. You can also place items in your Extra Bags by simply opening them and then dragging it over. The item drops to the ground if you place the item outside your inventory.,直接在物品上雙擊滑鼠左鍵，即可使用物品。你也可以將物品放入背包擴充，只需打開背包，然後將物品拖入即可。此時若將物品拖曳到物品欄的外面，就會將物品丟棄到地上。
+CLIENT_HELP_INC_000041,You can use an item by double-clicking it. You can also place items in your Extra Bags by simply opening them and then dragging it over. The item drops to the ground if you place the item outside your inventory.,直接在物品上雙擊滑鼠左鍵，即可使用物品。你也可以將物品放入背包擴充，只需打開背包，然後將物品拖入即可。若將物品拖曳到背包外面，物品就會掉落到地上。
 CLIENT_HELP_INC_000042,You can place an item in the quick task bar located at the bottom of your screen. It is possible to use it instantly with the corresponding Hot Key or by clicking with your Mouse. Right click an item to remove the item from the quick slot.,你可以將物品放入畫面下方的快捷欄，按下對應熱鍵或以滑鼠點選即可立即使用。在快捷欄的物品上按右鍵即可移除該快捷設定。
 CLIENT_HELP_INC_000043,,
 CLIENT_HELP_INC_000044,Chatting,聊天
-CLIENT_HELP_INC_000045,"Pressing enter will toggle the Chat Menu display on if you have closed it for any reason. Once the Chat Menu is open simply press Enter one time to toggle the chat function. Once you have typed your message simply press Enter again to send your message out. You will also see buttons for Whisper, Shout, Party, and Guild. These buttons will filter your message directly to those respective groups. There are also options for filtering your incoming chats, and viewing System Messages.",若你因任何原因關閉了聊天視窗，只要按下 Enter 鍵即可再次顯示。聊天視窗開啟後，再按一次 Enter 鍵即可開始輸入訊息；輸入完成後，再按一次 Enter 鍵即可送出。你也會看到悄悄話、大喊、劇團與公會等按鈕，這些按鈕可將訊息直接發送到對應的聊天頻道。此外，你也可以設定接收訊息的過濾方式，並查看系統訊息。
+CLIENT_HELP_INC_000045,"Pressing enter will toggle the Chat Menu display on if you have closed it for any reason. Once the Chat Menu is open simply press Enter one time to toggle the chat function. Once you have typed your message simply press Enter again to send your message out. You will also see buttons for Whisper, Shout, Party, and Guild. These buttons will filter your message directly to those respective groups. There are also options for filtering your incoming chats, and viewing System Messages.",若你因任何原因關閉了聊天視窗，只要按下 Enter 鍵即可再次顯示。聊天視窗開啟後，再按一次 Enter 鍵即可開始輸入訊息；輸入完成後，再按一次 Enter 鍵即可送出。你也會看到密語、大喊、劇團與公會等按鈕，這些按鈕可將訊息直接發送到對應的聊天頻道。此外，你也可以設定接收訊息的過濾方式，並查看系統訊息。
 CLIENT_HELP_INC_000046,NPC Trading,與 NPC 交易
 CLIENT_HELP_INC_000047,"To trade with an NPC, left click the NPC and choose Trade.",若要向 NPC 購買物品，可直接用滑鼠點 NPC 後，選擇交易。
-CLIENT_HELP_INC_000048,You can purchase an item you want by dragging it into your inventory. The price of the item will show and if you accept the price a confirmation window will pop-up. Accept the confirmation window to finish the transaction.,將想購買的物品拖曳到物品欄，即可查看價格。接受價格後會出現確認視窗，確認即可完成交易。
-CLIENT_HELP_INC_000049,"If you are trying to sell items, just drag the item you want to sell from your inventory, into the NPC trade window.",販賣物品與上述相反，必須將想要販賣的物品拖曳到 NPC 的物品欄中。此時下方會顯示出販賣所獲得的金幣。
+CLIENT_HELP_INC_000048,You can purchase an item you want by dragging it into your inventory. The price of the item will show and if you accept the price a confirmation window will pop-up. Accept the confirmation window to finish the transaction.,將想購買的物品拖曳到背包，即可查看價格。接受價格後會出現確認視窗，確認即可完成交易。
+CLIENT_HELP_INC_000049,"If you are trying to sell items, just drag the item you want to sell from your inventory, into the NPC trade window.",想販賣物品時，只要將想販賣的物品從背包拖曳到 NPC 的交易視窗即可。
 CLIENT_HELP_INC_000050,Player Trading,玩家交易
 CLIENT_HELP_INC_000051,"If you would like to trade with another player, you can hold down the ALT key and Left Click on the player, or simply Right Click on the player . A menu will appear, select trade, and wait for the other player to approve the trade.",若要與其他玩家交易，可以按住 Alt 鍵並以滑鼠左鍵點選對方，或直接以滑鼠右鍵點選對方。在出現的選單中選擇「交易」，再等待對方同意。
 CLIENT_HELP_INC_000052,"Once the trade window opens you can drag items or Penya into the window. Make very sure that everything is just how you want it before clicking OK and ACCEPT. Never let anyone BORROW any items as they may not return what you lend them. Make sure you are getting the right items and right amount of Penya before you go through with a trade. All trades are done at your own risk so please be very careful. If you lose something, get the wrong item, or the wrong Penya amount there is nothing that can be done to get the item back. So be careful. If at any time you feel uncomfortable with a trade click the CANCEL button to end the trade.",交易視窗開啟後，即可將物品或金幣拖入。在按下「確定」與「接受」前，務必確認所有交易內容都符合你的預期。不要隨意將物品借給他人，因為對方可能不會歸還。請先核對將收到的物品與金幣數量，再完成交易。所有交易風險須自行承擔；若遺失物品、收到錯誤物品或金幣數量不符，將無法追回，請務必小心。若對交易有任何疑慮，可隨時按下「取消」結束交易。
-CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下「確定」與「接受」後，交易即會完成。
+CLIENT_HELP_INC_000053,Once you put items in a trade window and select OK and ACCEPT the trade will go through and the items you traded for will be in your inventory. If your inventory box is full the trade will be canceled.,將物品放入交易視窗並按下「確定」與「接受」後，交易即會完成，你換得的物品會放入背包。如果背包已滿，交易將會取消。
 CLIENT_HELP_INC_000054,Quests,任務
 CLIENT_HELP_INC_000055,"NPC's with a Yellow ""!"" above their heads have a Quest you can complete. Select the NPC and then select New Quest. This will show you all of the available quests and the level required to accept the quest.",頭頂有黃色「!」的 NPC 會提供可承接的任務。選取 NPC 後選擇「新任務」，即可查看所有可接任務及其所需等級。
-CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,盡可能多完成任務，他們會給你許多獎勵以及寶貴的經驗獎勵
+CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,盡可能多完成任務，他們會給你許多獎勵以及寶貴的經驗值獎勵
 CLIENT_HELP_INC_000057,Interface,介面
 CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,現在為你說明 Flyff 中所使用的各種視窗與欄位。
 CLIENT_HELP_INC_000059,Status Menu,狀態視窗
@@ -63,7 +63,7 @@ CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your ch
 CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",你的生命會因你的體力增加，越多生命你會存活更久；魔力是魔法使施展魔法攻擊或神職者施展輔助技能時所需，如果提升能力值中的智力，就會使魔力最大量上升；活力是勇者和雜技使用攻擊技能時所需要的點數，如果提升能力值中的體力，就會使活力點數增加。
 CLIENT_HELP_INC_000062,EXP shows how much experience you need to level up. You gain EXP by defeating monsters and completing quests.,EXP 顯示升級所需的經驗值。擊敗怪物與完成任務都能獲得經驗值。
 CLIENT_HELP_INC_000063,Character Menu,角色選單
-CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。「基本」頁面包含角色名稱、職業與等級等基本資料；「詳細」頁面會依目前裝備與等級顯示角色狀態；「PVP/PK」頁面則會記錄你的 PVP 資訊。
+CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。「基本」頁面包含角色名稱、職業與等級等基本資料；「詳細」頁面會依目前裝備與等級顯示角色狀態；「PvP/PK」頁面則會記錄你的 PvP 資訊。
 CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",當你升等時將獲得能力點，可以在這選單上使用。升級時會獲得能力點數，並且可以增加基礎能力
 CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻擊力代表你可以對敵人造成多少傷害；防禦力是代表可以從敵人的攻擊中吸收多少傷害；暴擊代表著你有多少機會造成暴擊傷害；攻擊速度代表你的角色攻擊時的速度。
 CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影響所有近戰武器的攻擊力。體力影響防禦力、最大生命值、最大活力值，以及生命與活力的恢復量。敏捷影響攻擊速度、閃避、格擋、暴擊率與弓的攻擊力。智力影響最大魔力值、魔力恢復量、魔法傷害與魔法防禦力。
@@ -80,7 +80,7 @@ CLIENT_HELP_INC_000077,Toggle this Menu with the K Button. This window displays 
 CLIENT_HELP_INC_000078,"To use skills, drag the skill to the quick slots in the bottom center of the screen and use F1 - F9. Otherwise, drag the skill in the skill window to the Action Slot on the bottom right of the screen and press C.",若要使用技能，請將技能拖到畫面下方中央的快捷欄，再按 F1 至 F9。也可以把技能視窗中的技能拖到畫面右下方的連續技能欄，然後按下 C 鍵。
 CLIENT_HELP_INC_000079,"Skill points are necessary to level up your skill. Skill points are earned as you level up. Click the skill you want to increase and adjust the skill level with +,- button and click Finish.",提升技能等級需要技能點數，技能點數會隨角色升級獲得。點選想提升的技能，以 +、- 按鈕調整技能等級，再按下「完成」。
 CLIENT_HELP_INC_000080,Inventory,背包
-CLIENT_HELP_INC_000081,"Your inventory shows you everything you currently have equipped and everything you are carrying. You can store weapons, armor, items, Penya and anything that isn't nailed down inside your inventory. View your inventory by Pressing the I Button.",物品欄會顯示目前裝備與攜帶的所有物品，可存放武器、防具、道具與金幣等。按 I 鍵即可開啟物品欄。
+CLIENT_HELP_INC_000081,"Your inventory shows you everything you currently have equipped and everything you are carrying. You can store weapons, armor, items, Penya and anything that isn't nailed down inside your inventory. View your inventory by Pressing the I Button.",背包會顯示目前裝備與攜帶的所有物品，可存放武器、防具、物品與金幣等。按 I 鍵即可開啟背包。
 CLIENT_HELP_INC_000082,Messenger Menu,好友
 CLIENT_HELP_INC_000083,"You can talk to friends and guild mates as well as check their current connection status. It will be updated as you add friends and guild members. To add your friend, hold down ALT and left click the character, then select ‘add to my list’ or click the + icon located below the messenger window. Your Guild list will automatically update as players come and go. There is also a Tab to check you Mentor Pupil Status but that system is outlined later in the Help Guide.",你可以與好友及公會成員聊天，並查看他們的連線狀態。新增好友或公會成員時，名單也會隨之更新。若要新增好友，按住 Alt 鍵並以滑鼠左鍵點選對方，再選擇加入好友；也可以點選通訊視窗下方的 + 圖示。公會成員加入或離開時，公會名單會自動更新。視窗中另有查看師徒狀態的分頁，相關系統將於後續章節介紹。
 CLIENT_HELP_INC_000084,Quest Menu,任務視窗
@@ -114,7 +114,7 @@ CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are thre
 CLIENT_HELP_INC_000112,Trade Menu,交易視窗
 CLIENT_HELP_INC_000113,"If you either initiate a Trade or Accept another players Trade Request, you will be presented with this menu. From here you can trade Penya and other various items. The trade will have to be confirmed before it is completed.",這是玩家之間進行物品或金錢交易時，所使用的視窗。必須獲到雙方角色的同意，才能夠完成交易。
 CLIENT_HELP_INC_000114,Bank Menu,銀行選單
-CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya without taking up space in your inventory. You can access your bank from the [Public Office] NPC in each major city.,將物品交給各城鎮的城鎮服務員 NPC 保管或領取保管的物品時，所使用的視窗。想存入金幣時，請在物品欄內點選金幣的圖示後，拖曳到視窗裡放入即可。
+CLIENT_HELP_INC_000115,This Menu will allow you to store various items and Penya without taking up space in your inventory. You can access your bank from the [Public Office] NPC in each major city.,將物品交給各城鎮的城鎮服務員 NPC 保管或領取保管的物品時，所使用的視窗。想存入金幣時，請在背包內點選金幣的圖示後，拖曳到視窗裡放入即可。
 CLIENT_HELP_INC_000116,Task Bar,熱鍵欄
 CLIENT_HELP_INC_000117,"This section refers to the bar that runs along the bottom of your screen. It houses your Start Menu, System Slots, and Quick Action Slots.",在 Flyff 中所使用的各種功能、物品與技能，都可以放在熱鍵欄中使用。熱鍵欄位於畫面的最下方。
 CLIENT_HELP_INC_000118,Start Menu,開始目錄
@@ -159,7 +159,7 @@ CLIENT_HELP_INC_000156,Inviting members to a Party,邀請劇團團員
 CLIENT_HELP_INC_000157,"To invite a player, either hold the ALT key and left click on the player or simply right click on the user. After accessing the Player Menu, simply select ""Invite to join party"".",要邀請玩家，請按住 ALT 鍵並左鍵點選玩家或直接右鍵點選玩家，進入玩家選單後，選擇“邀請加入劇團”
 CLIENT_HELP_INC_000158,Joining an advanced party.,加入巡迴劇團
 CLIENT_HELP_INC_000159,Select ACCEPT when you are invited to join a party.,當被邀請加入劇團時，選擇接受。
-CLIENT_HELP_INC_000160,Party Exp and Skills,劇團經驗和技能
+CLIENT_HELP_INC_000160,Party Exp and Skills,劇團經驗值和技能
 CLIENT_HELP_INC_000161,The Advanced Party will get stronger as your Party earns Exp which in turn gives the Party Points. These Party Points are then consumed to use Party Skills. The Party Skills and Points are different according to the level of the Party. Only the Party Leader can use the Party Skills.,巡迴劇團會依劇團獲得的經驗值成長。劇團點數會在成長時獲得。使用劇團技能時，點數會被消耗掉。巡迴劇團的技能和點數會隨著劇團等級的提升而增加，只有團長才能使用劇團技能。
 CLIENT_HELP_INC_000162,Leave a Party,退出劇團
 CLIENT_HELP_INC_000163,"To leave a Party, open the Party Menu and click on the LEAVE button. A Party will be disbanded automatically if everyone leaves the Party.",按下劇團介面裡的『退出』鍵，即可退出劇團。如果每個人都離開劇團，劇團將自動解散。
@@ -183,56 +183,56 @@ CLIENT_HELP_INC_000181,"Use this ability to gain an almost guaranteed critical h
 CLIENT_HELP_INC_000182,Linked Attack,聲援團長
 CLIENT_HELP_INC_000183,"While the Party Leader is attacking a target, damage increase for all Party members attacking the same target. Available at party level 20, consumes 3 Party Points.",團長攻擊目標時，所有攻擊相同目標的團員都會獲得傷害加成。劇團等級 20 可使用，消耗 3 點劇團點數。
 CLIENT_HELP_INC_000184,Lucky Drop,幸運降臨
-CLIENT_HELP_INC_000185,"Increases the chance of Masquerpets dropping unique items. Available at party level 25, consumes 5 Party Points.",提高怪物掉落傳說物品的機率。劇團等級 25 可使用，消耗 5 點劇團點數。
+CLIENT_HELP_INC_000185,"Increases the chance of Masquerpets dropping unique items. Available at party level 25, consumes 5 Party Points.",提高魔物掉落傳說物品的機率。劇團等級 25 可使用，消耗 5 點劇團點數。
 CLIENT_HELP_INC_000186,Resting,寂靜的祝福
 CLIENT_HELP_INC_000187,"Party members recover 1.5 times faster. It the Party Leader is an Assist, Party members recover 1.8 times faster. Available at party level 30, consumes 2 Party Points.",團員的恢復速度提升為 1.5 倍。若團長是神職者，則提升為 1.8 倍。劇團等級 30 可使用，消耗 2 點劇團點數。
 CLIENT_HELP_INC_000188,Gift Box,愛的禮物
-CLIENT_HELP_INC_000189,"Increases the amount of items dropped by Masquerpets. Available at party level 40, consumes 8 Party Points.",巡迴劇團 40 級時就能使用。使用技能的有效時間內，讓怪物掉落的物品增加。使用時會消耗 8 點劇團點數。
+CLIENT_HELP_INC_000189,"Increases the amount of items dropped by Masquerpets. Available at party level 40, consumes 8 Party Points.",巡迴劇團 40 級時就能使用。使用技能的有效時間內，讓魔物掉落的物品增加。使用時會消耗 8 點劇團點數。
 CLIENT_HELP_INC_000190,Jobs and their Skills,各職業技能說明
 CLIENT_HELP_INC_000191,This section details the various Jobs in Flyff and all of their corresponding skills. The Skill Menu can be pulled up by pressing the K Key.,接下來為你解說各職業的特徵與技能，技能視窗可以按下 K 鍵開啟。
-CLIENT_HELP_INC_000192,Players will receive Skill Points as they Level up their characters.,玩家在角色升級時將獲得技能點。
-CLIENT_HELP_INC_000193,These Skill Points can then be assigned to various skills to increase the strength of that particular Skill.,可以將這些技能點分配給各種技能，以增加該技能的強度。
+CLIENT_HELP_INC_000192,Players will receive Skill Points as they Level up their characters.,玩家在角色升級時將獲得技能點數。
+CLIENT_HELP_INC_000193,These Skill Points can then be assigned to various skills to increase the strength of that particular Skill.,可以將這些技能點數分配給各種技能，以增加該技能的強度。
 CLIENT_HELP_INC_000194,PH1,見習生
 CLIENT_HELP_INC_000195,Vagrants are the basic class everyone in Flyff starts with before they decide on their First Job Change. They use physical attacks and use melee weapons like swords and axes.,見習生是剛開始遊戲時的基本職業。此職業會使用物理攻擊並使用近戰武器，如劍和斧頭。
 CLIENT_HELP_INC_000196,Clean Hit,裂鋼重擊
 CLIENT_HELP_INC_000197,"A powerful, downward strike. This skill is available at Level 3 and can be used with any Melee Weapon.",見習生等級 3 級時，可使用的前段技能。將力量集中後，瞬間爆發出威力的單手武器技能。
 CLIENT_HELP_INC_000198,Flurry,疾刺連擊
-CLIENT_HELP_INC_000199,A rapid stabbing attack that follows a Clean Hit in the Action Slot. This skill is available at Level 5 to Players who have at least 3 Skill Points in Clean Hit and can be used with any Melee Weapon.,在連續技能欄中，可在接在重擊之後的技能。該技能在 5 級時，需要在重擊使用 3 個技能點的玩家才可使用，並且可以與任何近戰武器一起使用。
+CLIENT_HELP_INC_000199,A rapid stabbing attack that follows a Clean Hit in the Action Slot. This skill is available at Level 5 to Players who have at least 3 Skill Points in Clean Hit and can be used with any Melee Weapon.,在連續技能欄中，可在接在重擊之後的技能。該技能在 5 級時，需要在重擊使用 3 點技能點數的玩家才可使用，並且可以與任何近戰武器一起使用。
 CLIENT_HELP_INC_000200,Over Cutter,破空上斬
-CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,破空上斬在連續技能欄中需接在疾刺連擊之後才可使用。該技能在 10 級時，需要在疾刺連擊使用 3 個技能點的玩家才可使用，並且可以與任何近戰武器一起使用。
+CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,破空上斬在連續技能欄中需接在疾刺連擊之後才可使用。該技能在 10 級時，需要在疾刺連擊使用 3 點技能點數的玩家才可使用，並且可以與任何近戰武器一起使用。
 CLIENT_HELP_INC_000202,Mercenary,勇者
 CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",勇者是擅長近戰的職業，主要特色是擁有強大的力量。此職業主要使用劍、斧類的武器來進行攻擊或使用技能。
 CLIENT_HELP_INC_000204,"Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight.",強大而意志堅定，勇者有內在的力量，也有身體的力量。勇者將轉職成為暗殺者或騎士。
 CLIENT_HELP_INC_000205,PH2,月牙斬
 CLIENT_HELP_INC_000206,"Strikes the enemy two times, in rapid succession. This skill is available at Level 15 and can be used with any Axe or Sword.",連續攻擊敵人兩次。該技能在 15 級時可使用，可以與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000207,PH3,旋風斬
-CLIENT_HELP_INC_000208,A continuous spinning attack. This skill is available at Level 18 to Players who have at least 4 Skill Points in Slash and can be used with any Axe or Sword.,急速旋轉身體並在空中施展迴旋斬來攻擊目標的單手劍技能，該技能在 18 級時需於在月牙斬使用 4 個技能點的玩家，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000208,A continuous spinning attack. This skill is available at Level 18 to Players who have at least 4 Skill Points in Slash and can be used with any Axe or Sword.,急速旋轉身體並在空中施展迴旋斬來攻擊目標的單手劍技能，該技能在 18 級時需於在月牙斬使用 4 點技能點數的玩家，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000209,PH4,迴旋奇襲
-CLIENT_HELP_INC_000210,"A spinning, finishing move. This skill is available at Level 24 to Players who have at least 6 Skill Points in Keenwheel and can be used with any Axe or Sword.",一個旋轉收尾動作，該技能在 24 級時適用於在旋風斬中擁有至少 6 個技能點的玩家，且可與任何斧頭或劍一起使用。
+CLIENT_HELP_INC_000210,"A spinning, finishing move. This skill is available at Level 24 to Players who have at least 6 Skill Points in Keenwheel and can be used with any Axe or Sword.",一個旋轉收尾動作，該技能在 24 級時適用於在旋風斬中擁有至少 6 點技能點數的玩家，且可與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000211,Special Hit,環震重擊
-CLIENT_HELP_INC_000212,A single powerful strike. This skill is available at Level 30 to Players who have at least 8 Skill Points in Blindside and can be used with any Axe or Sword.,一次強力一擊，該技能在 30 級時適用在迴旋奇襲中擁有至少 8 個技能點的玩家，且可與任何斧頭或劍一起使用。
+CLIENT_HELP_INC_000212,A single powerful strike. This skill is available at Level 30 to Players who have at least 8 Skill Points in Blindside and can be used with any Axe or Sword.,一次強力一擊，該技能在 30 級時適用在迴旋奇襲中擁有至少 8 點技能點數的玩家，且可與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000213,PH5,嗜血打擊
-CLIENT_HELP_INC_000214,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.,吸取敵人的生命，此技能在 20 級時適用於在月牙斬中具有至少 3 個技能點的玩家，並且可以與任何斧頭或劍一起使用。
+CLIENT_HELP_INC_000214,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.,吸取敵人的生命，此技能在 20 級時適用於在月牙斬中具有至少 3 點技能點數的玩家，並且可以與任何斧頭或劍一起使用。
 CLIENT_HELP_INC_000215,Reflex Hit,吸收反擊
 CLIENT_HELP_INC_000216,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.,此技能吸收一次攻擊並將其釋放回敵人，此技能適用於 25 級嗜血打擊技能點數至少為 8 點的玩家，可與任何斧或劍一起使用。
 CLIENT_HELP_INC_000217,Guillotine,斷魂劍氣
-CLIENT_HELP_INC_000218,This attack begins from a short distance and then launches the player at the enemy in a fiery burst. This skill is available at Level 30 to Players who have at least 10 Skill Points in Reflex Hit and can be used with any Axe or Sword.,此攻擊從短距離開始，然後以火爆的方式將玩家發射到敵人身上。此技能在 30 級時適用於吸收反擊技能點至少為 10 點的玩家，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000218,This attack begins from a short distance and then launches the player at the enemy in a fiery burst. This skill is available at Level 30 to Players who have at least 10 Skill Points in Reflex Hit and can be used with any Axe or Sword.,此攻擊從短距離開始，然後以火爆的方式將玩家發射到敵人身上。此技能在 30 級時適用於吸收反擊技能點數至少為 10 點的玩家，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000219,Protection,盾魂庇護
 CLIENT_HELP_INC_000220,Increases the defense of a Shield against melee attacks. This skill is available at Level 15 and requires a shield.,增加盾對近戰攻擊的防禦。此技能在 15 級可用，需要盾。
 CLIENT_HELP_INC_000221,Pan Barrier,遠矢護盾
-CLIENT_HELP_INC_000222,Increases the defense of a Shield against ranged attacks. This skill is available at Level 18 to Players who have at least 3 Skill Points in Protection and requires a shield.,增加盾對遠程攻擊的防禦。該技能在 18 級時適用於具有至少 3 個盾魂庇護技能點且需要盾牌的玩家。
+CLIENT_HELP_INC_000222,Increases the defense of a Shield against ranged attacks. This skill is available at Level 18 to Players who have at least 3 Skill Points in Protection and requires a shield.,增加盾對遠程攻擊的防禦。該技能在 18 級時適用於具有至少 3 點盾魂庇護技能點數且需要盾牌的玩家。
 CLIENT_HELP_INC_000223,Sneaker,縛敵戰網
-CLIENT_HELP_INC_000224,Holds an enemy in place with a net. This skill is available at Level 20 to Players who have at least 10 Skill Points in Pan Barrier and can be used with any Axe or Sword.,用網子將敵人套在原地。該技能等級為 20 級，技能點數至少為 10 技能點遠矢護盾的玩家可以使用該技能，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000224,Holds an enemy in place with a net. This skill is available at Level 20 to Players who have at least 10 Skill Points in Pan Barrier and can be used with any Axe or Sword.,用網子將敵人套在原地。該技能等級為 20 級，適用於至少有 10 點遠矢護盾技能點數的玩家，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000225,Empower Weapon,元素賦武
-CLIENT_HELP_INC_000226,This Skill strengthens the elemental damage of a weapon. It is not applied if there is no elemental attack power on the weapon. This skill is available at Level 20 to Players who have at least 5 Skill Points in Protection and can be used with any Axe or Sword.,該技能強化武器的元素傷害。如果武器上沒有元素攻擊力，則不適用。該技能在 20 級時可供擁有至少 5 個盾魂庇護技能點的玩家使用，並且可以與任何斧或劍一起使用。
+CLIENT_HELP_INC_000226,This Skill strengthens the elemental damage of a weapon. It is not applied if there is no elemental attack power on the weapon. This skill is available at Level 20 to Players who have at least 5 Skill Points in Protection and can be used with any Axe or Sword.,該技能強化武器的元素傷害。如果武器上沒有元素攻擊力，則不適用。該技能在 20 級時可供擁有至少 5 點盾魂庇護技能點數的玩家使用，並且可以與任何斧或劍一起使用。
 CLIENT_HELP_INC_000227,Smite Axe,狂斧戰意
-CLIENT_HELP_INC_000228,Increases the attack level of an Axe and gives additional defense. This skill is available at Level 25 to Players who have at least 4 Skill Points in Empower Weapon and can be used with any Axe.,增加斧頭的攻擊等級並提供額外的防禦 該技能在 25 級時適用於在元素賦武中至少有 4 個技能點的玩家，並且可以與任何斧頭一起使用。
+CLIENT_HELP_INC_000228,Increases the attack level of an Axe and gives additional defense. This skill is available at Level 25 to Players who have at least 4 Skill Points in Empower Weapon and can be used with any Axe.,增加斧頭的攻擊等級並提供額外的防禦 該技能在 25 級時適用於在元素賦武中至少有 4 點技能點數的玩家，並且可以與任何斧頭一起使用。
 CLIENT_HELP_INC_000229,Axe Mastery,斧魂精通
-CLIENT_HELP_INC_000230,Increases the attack level of an Axe. This skill is available at Level 30 to Players who have at least 9 Skill Points in Smite Axe and can be used with any Axe.,提升斧的攻擊等級。該技能在 30 級時適用於在狂斧戰意中擁有至少 9 點技能點的玩家，並且可以與任何斧頭一起使用。
+CLIENT_HELP_INC_000230,Increases the attack level of an Axe. This skill is available at Level 30 to Players who have at least 9 Skill Points in Smite Axe and can be used with any Axe.,提升斧的攻擊等級。該技能在 30 級時適用於在狂斧戰意中擁有至少 9 點技能點數的玩家，並且可以與任何斧頭一起使用。
 CLIENT_HELP_INC_000231,Blazing Sword,熾焰劍術
-CLIENT_HELP_INC_000232,Increases the attack level and accuracy of a Sword. This skill is available at Level 25 to Players who have at least 4 Skill Points in Empower Weapon and can be used with any Sword.,增加劍的攻擊等級和準度。該技能在 25 級時可供擁有至少 4 點元素賦武技能點的玩家使用，並且可以與任何劍一起使用。
+CLIENT_HELP_INC_000232,Increases the attack level and accuracy of a Sword. This skill is available at Level 25 to Players who have at least 4 Skill Points in Empower Weapon and can be used with any Sword.,增加劍的攻擊等級和準度。該技能在 25 級時可供擁有至少 4 點元素賦武技能點數的玩家使用，並且可以與任何劍一起使用。
 CLIENT_HELP_INC_000233,Sword Mastery,劍魂精通
-CLIENT_HELP_INC_000234,Increases the attack level of a Sword. This skill is available at Level 30 to Players who have at least 9 Skill Points in Blazing Sword and can be used with any Sword.,增加劍的攻擊等級。該技能在 30 級時適用於擁有至少 9 個熾焰劍術技能點的玩家，並且可以與任何劍一起使用。
+CLIENT_HELP_INC_000234,Increases the attack level of a Sword. This skill is available at Level 30 to Players who have at least 9 Skill Points in Blazing Sword and can be used with any Sword.,增加劍的攻擊等級。該技能在 30 級時適用於擁有至少 9 點熾焰劍術技能點數的玩家，並且可以與任何劍一起使用。
 CLIENT_HELP_INC_000235,Acrobat,雜技師
 CLIENT_HELP_INC_000236,"Acrobats mainly wield long distance weapons such as Bows or Yo-Yos. Using tactics based on speed and accuracy, they are usually able to break anyone willing enough to fight them. Sly and witty, the acrobat is a cunning trickster.",雜技師主要使用長距離武器，如弓箭或溜刃，使用基於速度和準度的戰術，它們通常能擊敗任何願意與他們戰鬥的人。狡猾而詼諧的雜技師是一個狡猾的騙子。
 CLIENT_HELP_INC_000237,"An Acrobat will use MP for Bow Skills and FP for Yo-Yo skills. For universal skills like Dark Illusion, Acrobats use FP. Acrobats will become either a Jester or a Ranger.",雜技師將魔力用於弓箭技能，活力用於溜刃技能。雜技師使用活力於通用技能像幻影術。雜技師之後將成為操偶師或浪人。
@@ -241,31 +241,31 @@ CLIENT_HELP_INC_000239,Pulls a target towards the player. This skill is availabl
 CLIENT_HELP_INC_000240,Fast Walker,疾風行
 CLIENT_HELP_INC_000241,Increases the walking speed of the user for a limited time. This skill is available at Level 18 to Players who have at least 3 Skill Points in Pulling and can be used with any Bow or Yo-Yo.,在有限的時間內增加玩家的步行速度。該技能在 18 級時適用於溜刃牽引技能點數至少為 3 的玩家，並且可以與任何弓或溜刃一起使用。
 CLIENT_HELP_INC_000242,Dark Illusion,幻影術
-CLIENT_HELP_INC_000243,Turn a character invisible for a short time. This skill is available at Level 30 to Players who have at least 6 Skill Points in Fast Walker and can be used with any Bow or Yo-Yo.,讓角色在短時間內隱形。該技能在 30 級時適用於擁有至少 6 個疾風行技能點的玩家，並且可以與任何弓或溜刃一起使用。
+CLIENT_HELP_INC_000243,Turn a character invisible for a short time. This skill is available at Level 30 to Players who have at least 6 Skill Points in Fast Walker and can be used with any Bow or Yo-Yo.,讓角色在短時間內隱形。該技能在 30 級時適用於擁有至少 6 點疾風行技能點數的玩家，並且可以與任何弓或溜刃一起使用。
 CLIENT_HELP_INC_000244,Perfect Block,絕對格擋
-CLIENT_HELP_INC_000245,Block rate will be increased. This skill is available at Level 45 to Players who have at least 8 Skill Points in Dark Illusion and can be used with any Bow or Yo-Yo.,格擋率將提高，該技能在 45 級適用於擁有至少 8 個幻影術技能點的玩家，並且可以與任何弓或溜刃一起使用。
+CLIENT_HELP_INC_000245,Block rate will be increased. This skill is available at Level 45 to Players who have at least 8 Skill Points in Dark Illusion and can be used with any Bow or Yo-Yo.,格擋率將提高，該技能在 45 級適用於擁有至少 8 點幻影術技能點數的玩家，並且可以與任何弓或溜刃一起使用。
 CLIENT_HELP_INC_000246,Slow Step,遲滯步伐
 CLIENT_HELP_INC_000247,You have a chance to decrease the moving speed of enemy. This skill is available at Level 15 and can be used with any Yo-Yo.,你有機會降低敵人的移動速度。該技能在 15 級時可用，並且可以與任何溜刃一起使用。
 CLIENT_HELP_INC_000248,Yo-Yo Mastery,溜刃精通
-CLIENT_HELP_INC_000249,Increases Yo-Yo damage. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slow Step and can be used with any Yo-Yo.,增加溜刃的傷害。該技能在 20 級時適用至少有 3 個遲滯步伐技能點的玩家，並且可以與任何溜刃一起使用。
+CLIENT_HELP_INC_000249,Increases Yo-Yo damage. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slow Step and can be used with any Yo-Yo.,增加溜刃的傷害。該技能在 20 級時適用至少有 3 點遲滯步伐技能點數的玩家，並且可以與任何溜刃一起使用。
 CLIENT_HELP_INC_000250,Snatch,影手劫奪
-CLIENT_HELP_INC_000251,Steals Penya from the target; can only be used while in Dark Illusion from behind target. This skill is available at Level 35 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo.,從目標搶奪金幣；只能在目標背後使用幻影術中搶奪。該技能在 35 級時適用於擁有至少 8 個溜刃精通技能點的玩家，並且可以與任何溜刃一起使用。
+CLIENT_HELP_INC_000251,Steals Penya from the target; can only be used while in Dark Illusion from behind target. This skill is available at Level 35 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo.,從目標搶奪金幣；只能在目標背後使用幻影術中搶奪。該技能在 35 級時適用於擁有至少 8 點溜刃精通技能點數的玩家，並且可以與任何溜刃一起使用。
 CLIENT_HELP_INC_000252,Deadly Swing,致命擺擊
-CLIENT_HELP_INC_000253,A critical attack that has a chance to cause the enemy to bleed. This skill is available at Level 50 to Players who have at least 10 Skill Points in Snatch and can be used with any Yo-Yo.,使出一次致命攻擊，並有機會讓敵人進入流血狀態。此技能於角色等級 50 開放，需先在影手劫奪投入至少 10 點技能點，且可搭配任何溜刃使用。
+CLIENT_HELP_INC_000253,A critical attack that has a chance to cause the enemy to bleed. This skill is available at Level 50 to Players who have at least 10 Skill Points in Snatch and can be used with any Yo-Yo.,使出一次致命攻擊，並有機會讓敵人進入流血狀態。此技能於角色等級 50 開放，需先在影手劫奪投入至少 10 點技能點數，且可搭配任何溜刃使用。
 CLIENT_HELP_INC_000254,Cross Line,十字爆氣
-CLIENT_HELP_INC_000255,Gather energy into your Yo-Yo in order to strike an enemy with a powerful attack that has the chance to stun your target. This skill is available at Level 30 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo. .,將能量集中在溜刃中，以強大的攻擊力攻擊敵人，並有機會擊暈目標。此技能 30 級時且玩家必須至少投入 8 個技能點在溜刃精通上，可以用在任何溜刃上。
+CLIENT_HELP_INC_000255,Gather energy into your Yo-Yo in order to strike an enemy with a powerful attack that has the chance to stun your target. This skill is available at Level 30 to Players who have at least 8 Skill Points in Yo-Yo Mastery and can be used with any Yo-Yo. .,將能量集中在溜刃中，以強大的攻擊力攻擊敵人，並有機會擊暈目標。此技能 30 級時且玩家必須至少投入 8 點技能點數在溜刃精通上，可以用在任何溜刃上。
 CLIENT_HELP_INC_000256,Counterattack,逆襲
-CLIENT_HELP_INC_000257,Evade the enemy's next attack and strike back with an attack of your own. This skill is available at Level 40 to Players who have at least 10 Skill Points in Cross Line and can be used with any Yo-Yo.,躲避敵人的下一次攻擊並用自己的攻擊進行反擊。該技能在 40 級時適用於擁有至少 10 個十字爆氣技能點的玩家，並且可以與任何溜刃一起使用。
+CLIENT_HELP_INC_000257,Evade the enemy's next attack and strike back with an attack of your own. This skill is available at Level 40 to Players who have at least 10 Skill Points in Cross Line and can be used with any Yo-Yo.,躲避敵人的下一次攻擊並用自己的攻擊進行反擊。該技能在 40 級時適用於擁有至少 10 點十字爆氣技能點數的玩家，並且可以與任何溜刃一起使用。
 CLIENT_HELP_INC_000258,Junk Arrow,亂箭射殺
 CLIENT_HELP_INC_000259,This skill shoots four arrows very quickly but with reduced accuracy. This skill is available at Level 15 and can be used with any Bow.,該技能射出速度非常快的四支箭，但準度會降低。該技能在 15 級時可用，可以與任何弓一起使用。
 CLIENT_HELP_INC_000260,Bow Mastery,弓術精通
-CLIENT_HELP_INC_000261,Increases Bow damage. This skill is available at Level 20 to Players who have at least 5 Skill Points in Junk Arrow and can be used with any Bow.,增加弓的傷害，該技能在 20 級時可供擁有至少 5 個亂箭射殺技能點的玩家使用，並且可以與任何弓一起使用。
+CLIENT_HELP_INC_000261,Increases Bow damage. This skill is available at Level 20 to Players who have at least 5 Skill Points in Junk Arrow and can be used with any Bow.,增加弓的傷害，該技能在 20 級時可供擁有至少 5 點亂箭射殺技能點數的玩家使用，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000262,Silent Shot,匿影射擊
-CLIENT_HELP_INC_000263,Delivers a powerful sneak attack to the target if you are in Dark Illusion. This skill is available at Level 30 to Players who have at least 4 Skill Points in Bow Mastery and can be used with any Bow.,如果你處於幻影術中，會對目標進行強大的偷襲。該技能在 30 級時可供擁有至少 4 個弓術精通技能點的玩家使用，並且可以與任何弓一起使用。
+CLIENT_HELP_INC_000263,Delivers a powerful sneak attack to the target if you are in Dark Illusion. This skill is available at Level 30 to Players who have at least 4 Skill Points in Bow Mastery and can be used with any Bow.,如果你處於幻影術中，會對目標進行強大的偷襲。該技能在 30 級時可供擁有至少 4 點弓術精通技能點數的玩家使用，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000264,Auto Shot,連發箭
-CLIENT_HELP_INC_000265,Attacks four times in succession without missing. Each hit is slightly less damaging than a hit from Junk Arrow. This skill is available at Level 45 to Players who have at least 9 Skill Points in Silent Shot and can be used with any Bow.,連續攻擊四次不失手。每次擊中的傷害都略低於亂箭射殺的擊中。該技能在 45 級時適用於在擁有至少有 9 點匿影射擊技能點的玩家，並且可以與任何弓一起使用。
+CLIENT_HELP_INC_000265,Attacks four times in succession without missing. Each hit is slightly less damaging than a hit from Junk Arrow. This skill is available at Level 45 to Players who have at least 9 Skill Points in Silent Shot and can be used with any Bow.,連續攻擊四次不失手。每次擊中的傷害都略低於亂箭射殺的擊中。該技能在 45 級時適用於在擁有至少有 9 點匿影射擊技能點數的玩家，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000266,Aimed Shot,狙擊
-CLIENT_HELP_INC_000267,A carefully aimed shot that has a chance to deal double damage to the target. This skill is available at Level 35 to Players who have at least 5 Skill Points in Bow Mastery and can be used with any Bow.,精心瞄準的射擊，有機會對目標造成雙倍傷害。該技能在 35 級時可供擁有至少 5 個弓術精通技能點的玩家使用，並且可以與任何弓一起使用。
+CLIENT_HELP_INC_000267,A carefully aimed shot that has a chance to deal double damage to the target. This skill is available at Level 35 to Players who have at least 5 Skill Points in Bow Mastery and can be used with any Bow.,精心瞄準的射擊，有機會對目標造成雙倍傷害。該技能在 35 級時可供擁有至少 5 點弓術精通技能點數的玩家使用，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000268,Arrow Rain,箭雨
 CLIENT_HELP_INC_000269,A rain of arrows that will fall on all enemies in a wide circle around your target. This skill is available at Level 50 to Players who have at least 5 Skill Points in Aimed Shot and can be used with any Bow.,箭雨將落在目標周圍大範圍內的所有敵人身上。該技能在 50 級時適用於狙擊技能點數至少為 5 的玩家，並且可以與任何弓一起使用。
 CLIENT_HELP_INC_000270,Assist,神職者
@@ -274,92 +274,92 @@ CLIENT_HELP_INC_000272,The Assist may chose from Ringmaster or Billposter when t
 CLIENT_HELP_INC_000273,Heal,治癒術
 CLIENT_HELP_INC_000274,"Primary healing spell, which recovers a portion of the target's HP. This skill is available at Level 15 and can be used with any Stick.",主要治療法術，可以恢復目標的一部分生命。該技能在 15 級時可用，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000275,Patience,生命祝福
-CLIENT_HELP_INC_000276,Increases the target’s maximum HP. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目標的最大生命。該技能在 18 級時適用於擁有至少 3 個治癒術技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000276,Increases the target’s maximum HP. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目標的最大生命。該技能在 18 級時適用於擁有至少 3 點治癒術技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000277,Resurrection,復活術
-CLIENT_HELP_INC_000278,"Revives a dead Player, but only grants a portion of their HP. This skill is available at Level 20 to Players who have at least 4 Skill Points in Patience and can be used with any Stick.",復活死去的玩家，但只給予他們的一部分生命。該技能在 20 級時適用於擁有至少 4 點生命的祝福技能點的玩家使用，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000278,"Revives a dead Player, but only grants a portion of their HP. This skill is available at Level 20 to Players who have at least 4 Skill Points in Patience and can be used with any Stick.",復活死去的玩家，但只給予他們的一部分生命。該技能在 20 級時適用於擁有至少 4 點生命的祝福技能點數的玩家使用，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000279,Circle Healing,聖環治癒
 CLIENT_HELP_INC_000280,Heals Party Members within a specified range of yourself. This skill is available at Level 25 to Players who have at least 4 Skill Points in Resurrection and can be used with any Stick.,治療自己指定範圍內的劇團成員。該技能在 25 級時適用於擁有至少為 4 復活術技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000281,Prevention,千鈞一髮
-CLIENT_HELP_INC_000282,This spell will automatically recover all of your HP if you drop below 10% HP. This skill is available at Level 30 to Players who have at least 4 Skill Points in Circle Healing and can be used with any Stick.,如果你的生命低於 10%，此法術將自動恢復你的所有生命。此技能在 30 級時適用於擁有至少 4 個聖環治癒技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000282,This spell will automatically recover all of your HP if you drop below 10% HP. This skill is available at Level 30 to Players who have at least 4 Skill Points in Circle Healing and can be used with any Stick.,如果你的生命低於 10%，此法術將自動恢復你的所有生命。此技能在 30 級時適用於擁有至少 4 點聖環治癒技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000283,Quick Step,風精之舞
-CLIENT_HELP_INC_000284,"Increases the target’s walking speed. The higher the level, the faster the target walks. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.",增加目標的行走速度，等級越高，向目標走得越快。該技能在 20 級時可供擁有至少 3 點治癒術技能點的玩家使用，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000284,"Increases the target’s walking speed. The higher the level, the faster the target walks. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.",增加目標的行走速度，等級越高，向目標走得越快。該技能在 20 級時可供擁有至少 3 點治癒術技能點數的玩家使用，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000285,Haste,風精祝福
-CLIENT_HELP_INC_000286,Increases the attack speed of a target Player. This skill is available at Level 25 to Players who have at least 3 Skill Points in Quick Step and can be used with any Stick.,增加目標玩家的攻擊速度。該技能在 25 級時適用於至少有 3 個風精之舞技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000286,Increases the attack speed of a target Player. This skill is available at Level 25 to Players who have at least 3 Skill Points in Quick Step and can be used with any Stick.,增加目標玩家的攻擊速度。該技能在 25 級時適用於至少有 3 點風精之舞技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000287,Cat's Reflex,靈敏術
-CLIENT_HELP_INC_000288,Increases the Evasion rate of a target Player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Haste and can be used with any Stick.,增加目標玩家的閃避率，該技能在 30 級時適用於至少有 4 個風精祝福技能點數的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000288,Increases the Evasion rate of a target Player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Haste and can be used with any Stick.,增加目標玩家的迴避率，該技能在 30 級時適用於至少有 4 點風精祝福技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000289,Cannon Ball,疾羽敏捷
-CLIENT_HELP_INC_000290,Increases the DEX of a target Player. This skill is available at Level 35 to Players who have at least 4 Skill Points in Cat's Reflex and can be used with any Stick.,增加目標玩家的敏捷。該技能在 35 級時適用於至少有 4 個靈敏術技能點數的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000290,Increases the DEX of a target Player. This skill is available at Level 35 to Players who have at least 4 Skill Points in Cat's Reflex and can be used with any Stick.,增加目標玩家的敏捷。該技能在 35 級時適用於至少有 4 點靈敏術技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000291,Mental Sign,心智符印
-CLIENT_HELP_INC_000292,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目標玩家的智力，此技能在 18 級時適用於至少有 3 點治癒術技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000292,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目標玩家的智力，此技能在 18 級時適用於至少有 3 點治癒術技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000293,Heap Up,體魄強化
-CLIENT_HELP_INC_000294,Increases the STA of a target Player. This skill is available at Level 20 to Players who have at least 4 Skill Points in Mental Sign and can be used with any Stick.,增加目標玩家的體力，該技能在 20 級時適用於擁有至少有 4 個心智符印技能點的玩家，並且可以與任何魔法棒一起使用。。
+CLIENT_HELP_INC_000294,Increases the STA of a target Player. This skill is available at Level 20 to Players who have at least 4 Skill Points in Mental Sign and can be used with any Stick.,增加目標玩家的體力，該技能在 20 級時適用於擁有至少有 4 點心智符印技能點數的玩家，並且可以與任何魔法棒一起使用。。
 CLIENT_HELP_INC_000295,Beef Up,神力祝福
-CLIENT_HELP_INC_000296,Increases the STR of a target Player. This skill is available at Level 25 to Players who have at least 4 Skill Points in Heap Up and can be used with any Stick.,增加目標玩家的力量，該技能在 25 級時適用於擁有至少有 4 個體魄強化技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000296,Increases the STR of a target Player. This skill is available at Level 25 to Players who have at least 4 Skill Points in Heap Up and can be used with any Stick.,增加目標玩家的力量，該技能在 25 級時適用於擁有至少有 4 點體魄強化技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000297,Accuracy,第三眼
-CLIENT_HELP_INC_000298,Increases the accuracy of a target player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Beef Up and can be used with any Stick.,提高目標玩家的命中率，該技能在 30 級時適用於擁有至少 4 個神力祝福技能點的玩家，並且可以與任何魔法棒一起使用。
+CLIENT_HELP_INC_000298,Increases the accuracy of a target player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Beef Up and can be used with any Stick.,提高目標玩家的命中率，該技能在 30 級時適用於擁有至少 4 點神力祝福技能點數的玩家，並且可以與任何魔法棒一起使用。
 CLIENT_HELP_INC_000299,Temping Hole,破空直拳
-CLIENT_HELP_INC_000300,"A powerful, straight punch that strikes the enemy with a concentrated attack. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Knuckle.",集中攻擊敵人強有力的直拳，該技能在 20 級時可供擁有至少 3 點治癒術技能點的玩家使用，並且可與任何拳套一起使用。
+CLIENT_HELP_INC_000300,"A powerful, straight punch that strikes the enemy with a concentrated attack. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Knuckle.",集中攻擊敵人強有力的直拳，該技能在 20 級時可供擁有至少 3 點治癒術技能點數的玩家使用，並且可與任何拳套一起使用。
 CLIENT_HELP_INC_000301,Stone Hand,石拳重擊
-CLIENT_HELP_INC_000302,Physical attacks gain the chance to stun the target. This skill is available at Level 25 to Players who have at least 4 Skill Points in Temping Hole and can be used with any Knuckle.,物理攻擊有機會擊暈目標，該技能在 25 級時適用於至少擁有 4 個破空直拳技能點的玩家，並且可以與任何拳套一起使用。
+CLIENT_HELP_INC_000302,Physical attacks gain the chance to stun the target. This skill is available at Level 25 to Players who have at least 4 Skill Points in Temping Hole and can be used with any Knuckle.,物理攻擊有機會擊暈目標，該技能在 25 級時適用於至少擁有 4 點破空直拳技能點數的玩家，並且可以與任何拳套一起使用。
 CLIENT_HELP_INC_000303,Burst Crack,爆震術
-CLIENT_HELP_INC_000304,Smashes the ground and inflicts damage to enemies within the surrounding area. This skill is available at Level 28 to Players who have at least 4 Skill Points in Stone Hand and can be used with any Knuckle.,猛擊地面，對周圍範圍內的敵人造成傷害。此技能於角色等級 28 開放，需先在石拳重擊投入至少 4 點技能點，且可搭配任何拳套使用。
+CLIENT_HELP_INC_000304,Smashes the ground and inflicts damage to enemies within the surrounding area. This skill is available at Level 28 to Players who have at least 4 Skill Points in Stone Hand and can be used with any Knuckle.,猛擊地面，對周圍範圍內的敵人造成傷害。此技能於角色等級 28 開放，需先在石拳重擊投入至少 4 點技能點數，且可搭配任何拳套使用。
 CLIENT_HELP_INC_000305,Power Fist,三重勁拳
-CLIENT_HELP_INC_000306,A concentrated powerful strike. This skill is available at Level 35 to Players who have at least 4 Skill Points in Burst Crack and can be used with any Knuckle.,集中的強力一擊，該技能在 35 級時適用於至少擁有 4 個爆震術技能點的玩家，並且可以與任何指拳套一起使用。
+CLIENT_HELP_INC_000306,A concentrated powerful strike. This skill is available at Level 35 to Players who have at least 4 Skill Points in Burst Crack and can be used with any Knuckle.,集中的強力一擊，該技能在 35 級時適用於至少擁有 4 點爆震術技能點數的玩家，並且可以與任何指拳套一起使用。
 CLIENT_HELP_INC_000307,Magician,魔法使
 CLIENT_HELP_INC_000308,Magicians control powerful elemental magic with the use of wands or staves. Magicians benefit from high intelligence.,魔法使能藉由魔杖或法杖操控強大的元素魔法。高智力屬性可讓魔法使獲得更大優勢。
 CLIENT_HELP_INC_000309,Magicians will be able to advance in their Jobs to become either an Elementor or a Psykeeper.,魔法使將能夠在他們的職業中取得進階，成為研術者或念力師。
 CLIENT_HELP_INC_000310,Mental Strike,念域衝擊
 CLIENT_HELP_INC_000311,Deals non elemental magic damage to the target. Damage dealt varies by the difference of INT between the caster and the target. This skill is available at Level 15 and can be used with any Wand or Staff.,對目標造成非魔法傷害，造成的傷害因施法者和目標之間的智力差異而異，該技能在 15 級時可用，可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000312,Flame Ball,灼炎球
-CLIENT_HELP_INC_000313,Strikes at the enemy with a ball of flame. This skill is available at Level 18 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,用火球攻擊敵人，該技能在 18 級時適用於至少擁有 3 個念域衝擊技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000313,Strikes at the enemy with a ball of flame. This skill is available at Level 18 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,用火球攻擊敵人，該技能在 18 級時適用於至少擁有 3 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000314,Flame Geyser,炎柱噴發
-CLIENT_HELP_INC_000315,Inflicts intermediate fire damage to the target with a lasting Damage Over Time effect. This skill is available at Level 25 to Players who have at least 5 Skill Points in Flame Ball and can be used with any Wand or Staff.,對目標造成中度火焰傷害，並具有持續的持續傷害效果，該技能在 25 級時適用於擁有至少 5 個灼炎球技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000315,Inflicts intermediate fire damage to the target with a lasting Damage Over Time effect. This skill is available at Level 25 to Players who have at least 5 Skill Points in Flame Ball and can be used with any Wand or Staff.,對目標造成中度火焰傷害，並具有持續的持續傷害效果，該技能在 25 級時適用於擁有至少 5 點灼炎球技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000316,Fire Strike,火神之怒
-CLIENT_HELP_INC_000317,Damages an enemy with a fire ball. The enemy loses health for a limited time afterwards. This skill is available at Level 30 to Players who have at least 7 Skill Points in Flame Geyser and can be used with any Wand or Staff.,用火球對敵人造成傷害，之後敵人會在有限的時間內失去生命值。該技能在 30 級時適用於擁有至少 7 個炎柱噴發技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000317,Damages an enemy with a fire ball. The enemy loses health for a limited time afterwards. This skill is available at Level 30 to Players who have at least 7 Skill Points in Flame Geyser and can be used with any Wand or Staff.,用火球對敵人造成傷害，之後敵人會在有限的時間內失去生命值。該技能在 30 級時適用於擁有至少 7 點炎柱噴發技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000318,Swordwind,疾風之刃
-CLIENT_HELP_INC_000319,A violent wind that attacks a target from a short distance. This skill is available at Level 20 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,一陣狂風，從短距離攻擊目標。該技能在 20 級時適用於擁有至少 5 個念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000319,A violent wind that attacks a target from a short distance. This skill is available at Level 20 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,一陣狂風，從短距離攻擊目標。該技能在 20 級時適用於擁有至少 5 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000320,Strongwind,烈風擊
-CLIENT_HELP_INC_000321,A tornado of wind that deals damage to the target as well as pushing them back. This skill is available at Level 25 to Players who have at least 5 Skill Points in Swordwind and can be used with any Wand or Staff.,龍捲風對目標造成傷害並將其推後，該技能在 25 級時適用擁有至少 5 個疾風之刃技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000321,A tornado of wind that deals damage to the target as well as pushing them back. This skill is available at Level 25 to Players who have at least 5 Skill Points in Swordwind and can be used with any Wand or Staff.,龍捲風對目標造成傷害並將其推後，該技能在 25 級時適用擁有至少 5 點疾風之刃技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000322,Wind Cutter,裂風刃
-CLIENT_HELP_INC_000323,A blade of wind that deals damage to the target. This skill is available at Level 30 to Players who have at least 7 Skill Points in Strongwind and can be used with any Wand or Staff.,對目標造成傷害的風之刃，該技能在 30 級時適用於擁有至少 7 個烈風擊技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000323,A blade of wind that deals damage to the target. This skill is available at Level 30 to Players who have at least 7 Skill Points in Strongwind and can be used with any Wand or Staff.,對目標造成傷害的風之刃，該技能在 30 級時適用於擁有至少 7 點烈風擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000324,Ice Missile,冰錐術
-CLIENT_HELP_INC_000325,Inflicts basic water damage with a chance of slowing down the target’s movement. This skill is available at Level 20 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,造成基本的水傷害，並有機會減慢目標的移動速度。該技能在 20 級時適用於擁有至少 3 個念域衝擊技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000325,Inflicts basic water damage with a chance of slowing down the target’s movement. This skill is available at Level 20 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,造成基本的水傷害，並有機會減慢目標的移動速度。該技能在 20 級時適用於擁有至少 3 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000326,Waterball,水靈彈
-CLIENT_HELP_INC_000327,Shoots damaging balls of water at the target. The number of balls fired increases as the skill level increases. This skill is available at Level 25 to Players who have at least 5 Skill Points in Ice Missile and can be used with any Wand or Staff.,向目標發射破壞性的水球，發射的球數隨著技能水平的提高而增加。該技能在 25 級時適用於擁有至少 5 點冰刃技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000327,Shoots damaging balls of water at the target. The number of balls fired increases as the skill level increases. This skill is available at Level 25 to Players who have at least 5 Skill Points in Ice Missile and can be used with any Wand or Staff.,向目標發射破壞性的水球，發射的球數隨著技能水平的提高而增加。該技能在 25 級時適用於擁有至少 5 點冰刃技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000328,Water Well,水龍之柱
-CLIENT_HELP_INC_000329,"A spell that throws columns of water at the target, dealing a large amount of damage. This skill is available at Level 30 to Players who have at least 7 Skill Points in Waterball and can be used with any Wand or Staff.",向目標投擲水柱，造成大量傷害的法術。該技能在 30 級時適用擁有至少 7 個水靈彈技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000329,"A spell that throws columns of water at the target, dealing a large amount of damage. This skill is available at Level 30 to Players who have at least 7 Skill Points in Waterball and can be used with any Wand or Staff.",向目標投擲水柱，造成大量傷害的法術。該技能在 30 級時適用擁有至少 7 點水靈彈技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000330,Lightning Ball,雷光彈
-CLIENT_HELP_INC_000331,A spell that gathers static electricity and forms it into a small ball that causes basic lightning damage. This skill is available at Level 18 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,一種將靜電聚集並形成小球的法術，可造成基本的閃電傷害。該技能在 18 級時適用擁有至少 5 個念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000331,A spell that gathers static electricity and forms it into a small ball that causes basic lightning damage. This skill is available at Level 18 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,一種將靜電聚集並形成小球的法術，可造成基本的閃電傷害。該技能在 18 級時適用擁有至少 5 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000332,Lightning Ram,雷霆衝擊
-CLIENT_HELP_INC_000333,Deals a medium amount of lightning damage to the target. This skill is available at Level 25 to Players who have at least 5 Skill Points in Lightning Ball and can be used with any Wand or Staff.,對目標造成中等數量的閃電傷害。該技能在 25 級時適用擁有至少 5 個雷光彈技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000333,Deals a medium amount of lightning damage to the target. This skill is available at Level 25 to Players who have at least 5 Skill Points in Lightning Ball and can be used with any Wand or Staff.,對目標造成中等數量的閃電傷害。該技能在 25 級時適用擁有至少 5 點雷光彈技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000334,Lightning Shock,雷霆震擊
-CLIENT_HELP_INC_000335,Damages the enemy with a small but fast lightning ball. This skill is available at Level 40 to Players who have at least 7 Skill Points in Lightning Ram and can be used with any Wand or Staff.,用小而快的閃電球對敵人造成傷害。該技能在 40 級時適用於擁有至少 7 個雷霆衝擊技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000335,Damages the enemy with a small but fast lightning ball. This skill is available at Level 40 to Players who have at least 7 Skill Points in Lightning Ram and can be used with any Wand or Staff.,用小而快的閃電球對敵人造成傷害。該技能在 40 級時適用於擁有至少 7 點雷霆衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000336,Stone Spike,岩刺術
-CLIENT_HELP_INC_000337,Inflicts earth elemental damage to the opponent as well as creating a chance to stun the target. This skill is available at Level 18 to Players who have at least 2 Skill Points in Mental Strike and can be used with any Wand or Staff.,對敵人造成地元素傷害，並有機會擊暈目標。該技能在 18 級時適用於擁有至少 2 點念域衝擊技能點的玩家，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000337,Inflicts earth elemental damage to the opponent as well as creating a chance to stun the target. This skill is available at Level 18 to Players who have at least 2 Skill Points in Mental Strike and can be used with any Wand or Staff.,對敵人造成地元素傷害，並有機會擊暈目標。該技能在 18 級時適用於擁有至少 2 點念域衝擊技能點數的玩家，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000338,Rock Crash,巨石崩擊
-CLIENT_HELP_INC_000339,Damages the enemy with a giant stone. This skill is available at Level 25 to Players who have at least 5 Skill Points in Stone Spike and can be used with any Wand or Staff.,用巨石對敵人造成傷害。該技能在 25 級時可供擁有至少 5 個岩刺術技能點的玩家使用，並且可以與任何魔杖或法杖一起使用。
+CLIENT_HELP_INC_000339,Damages the enemy with a giant stone. This skill is available at Level 25 to Players who have at least 5 Skill Points in Stone Spike and can be used with any Wand or Staff.,用巨石對敵人造成傷害。該技能在 25 級時可供擁有至少 5 點岩刺術技能點數的玩家使用，並且可以與任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000340,Rooting,根鬚束縛
 CLIENT_HELP_INC_000341,Harnesses the power of the ground to prevent a user from moving. This skill is available at Level 30 to Players who have at least 7 Skill Points in Rock Crash and can be used with any Wand or Staff.,運用大地之力使目標無法移動。角色達到 30 級，並在巨石崩擊投入至少 7 點技能點數後即可學習；使用任何魔杖或法杖皆可施放。
 CLIENT_HELP_INC_000342,Blinkpool,風之傳送
 CLIENT_HELP_INC_000343,Teleports the user in a specified location within the limited range. The range increases as the skill level goes up. This skill is available at Level 30 to Players who have at least 3 Skill Points in Mental Strike and can be used with any Wand or Staff.,將施術者傳送到有效範圍內的指定位置；技能等級越高，傳送範圍越遠。角色達到 30 級，並在念域衝擊投入至少 3 點技能點數後即可學習；使用任何魔杖或法杖皆可施放。
 CLIENT_HELP_INC_000344,Power Stomp,大地共鳴
-CLIENT_HELP_INC_000345,Hits the ground with the handle of the axe. The shock wave deals damage with a chance to stun to all nearby enemies. The damage and stun chance will increase with every Skill Level. This skill is available at Level 65 to Players who have at least 4 Skill Points in Pain Dealer and can be used with any two handed Axe.,以斧柄重擊地面，產生衝擊波，對周圍所有敵人造成傷害，並有機會使其暈眩。技能等級越高，傷害與暈眩機率也會提高。此技能於角色等級 65 開放，需先在破防痛擊投入至少 4 點技能點，且可搭配任何雙手斧使用。
+CLIENT_HELP_INC_000345,Hits the ground with the handle of the axe. The shock wave deals damage with a chance to stun to all nearby enemies. The damage and stun chance will increase with every Skill Level. This skill is available at Level 65 to Players who have at least 4 Skill Points in Pain Dealer and can be used with any two handed Axe.,以斧柄重擊地面，產生衝擊波，對周圍所有敵人造成傷害，並有機會使其暈眩。技能等級越高，傷害與暈眩機率也會提高。此技能於角色等級 65 開放，需先在破防痛擊投入至少 4 點技能點數，且可搭配任何雙手斧使用。
 CLIENT_HELP_INC_000346,Knight,騎士
 CLIENT_HELP_INC_000347,Mercenaries who chose to follow the teachings of the Hero Billaon become Knights. Knights are capable of incredible defense and possess the power to withstand the greatest assaults.,選擇遵循英雄畢雷恩教義的僱傭兵成為騎士。騎士主要使用雙手武器，並擁有強力的攻擊力、體力、與防禦力。雖然攻擊速度慢，但是在雙手武器的威力卻不可忽視。
 CLIENT_HELP_INC_000348,Charge,破陣衝鋒
-CLIENT_HELP_INC_000349,A melee attack that deals maximum damage to a monster regardless of its level. This skill is available at Level 60 to Players who have at least 3 Skill Points in Sword Mastery and can be used with any two handed Sword.,對怪物造成最大傷害的近戰攻擊，無論其等級如何。該技能在 60 級時可供擁有至少 3 個劍之精通技能點的玩家使用，並且可以與任何雙手劍一起使用。
+CLIENT_HELP_INC_000349,A melee attack that deals maximum damage to a monster regardless of its level. This skill is available at Level 60 to Players who have at least 3 Skill Points in Sword Mastery and can be used with any two handed Sword.,對怪物造成最大傷害的近戰攻擊，無論其等級如何。該技能在 60 級時可供擁有至少 3 點劍之精通技能點數的玩家使用，並且可以與任何雙手劍一起使用。
 CLIENT_HELP_INC_000350,Earth Divider,大地爆碎劍
-CLIENT_HELP_INC_000351,A skill which damages nearby enemies. Higher Skill Level will result in more damage. This skill is available at Level 65 to Players who have at least 4 Skill Points in Charge and can be used with any two handed Sword.,對附近敵人造成傷害的技能。技能等級越高，造成的傷害越高。此技能於角色等級 65 開放，需先在破陣衝鋒投入至少 4 點技能點，且可搭配任何雙手劍使用。
+CLIENT_HELP_INC_000351,A skill which damages nearby enemies. Higher Skill Level will result in more damage. This skill is available at Level 65 to Players who have at least 4 Skill Points in Charge and can be used with any two handed Sword.,對附近敵人造成傷害的技能。技能等級越高，造成的傷害越高。此技能於角色等級 65 開放，需先在破陣衝鋒投入至少 4 點技能點數，且可搭配任何雙手劍使用。
 CLIENT_HELP_INC_000352,Pain Dealer,破防痛擊
-CLIENT_HELP_INC_000353,A melee skill which damages the target as  lowering its defense. Higher Skill Level will result in more damage and a bigger decrease in defense. This skill is available at Level 60 to Players who have at least 3 Skill Points in Axe Mastery and can be used with any two handed Axe.,近戰技能，對目標造成傷害的同時降低其防禦力。技能等級越高，傷害越高，防禦力降低的幅度也越大。此技能於角色等級 60 開放，需先在斧之精通投入至少 3 點技能點，且可搭配任何雙手斧使用。
+CLIENT_HELP_INC_000353,A melee skill which damages the target as  lowering its defense. Higher Skill Level will result in more damage and a bigger decrease in defense. This skill is available at Level 60 to Players who have at least 3 Skill Points in Axe Mastery and can be used with any two handed Axe.,近戰技能，對目標造成傷害的同時降低其防禦力。技能等級越高，傷害越高，防禦力降低的幅度也越大。此技能於角色等級 60 開放，需先在斧之精通投入至少 3 點技能點數，且可搭配任何雙手斧使用。
 CLIENT_HELP_INC_000354,Guard,磐石守勢
 CLIENT_HELP_INC_000355,Increases the characters defense but reduces the characters attack power. This skill is available at Level 62 and can be used with either a two handed Axe or Sword.,增加角色防禦，但降低角色攻擊力。該技能在 62 級可用，可與雙手斧或劍一起使用。
 CLIENT_HELP_INC_000356,Rage,怒焰噬心
-CLIENT_HELP_INC_000357,"Increases the characters attack power and HP, but it also reduces the characters defense and accuracy. This skill is available at Level 65 to Players who have at least 5 Skill Points in Guard and can be used with either a two handed Axe or Sword.",增加角色的攻擊力和生命，但也會降低角色的防禦力和命中率。該技能在 65 級時可供擁有至少 5 點磐石守勢技能點的玩家使用，並且可以與雙手斧頭或劍一起使用。
+CLIENT_HELP_INC_000357,"Increases the characters attack power and HP, but it also reduces the characters defense and accuracy. This skill is available at Level 65 to Players who have at least 5 Skill Points in Guard and can be used with either a two handed Axe or Sword.",增加角色的攻擊力和生命，但也會降低角色的防禦力和命中率。該技能在 65 級時可供擁有至少 5 點磐石守勢技能點數的玩家使用，並且可以與雙手斧頭或劍一起使用。
 CLIENT_HELP_INC_000358,Pain Reflection,血債血償
-CLIENT_HELP_INC_000359,Reflects a portion of damage you receive back at the target. This skill is available at Level 70 to Players who have at least 4 Skill Points in Rage and can be used with either a two handed Axe or Sword.,將你受到的部分傷害反射回目標。該技能在 70 級時適用擁有至少 4 個怒焰噬心技能點數的玩家，並且可以與雙手斧或劍一起使用。
+CLIENT_HELP_INC_000359,Reflects a portion of damage you receive back at the target. This skill is available at Level 70 to Players who have at least 4 Skill Points in Rage and can be used with either a two handed Axe or Sword.,將你受到的部分傷害反射回目標。該技能在 70 級時適用擁有至少 4 點怒焰噬心技能點數的玩家，並且可以與雙手斧或劍一起使用。
 CLIENT_HELP_INC_000360,Power Swing,橫嵐斬
-CLIENT_HELP_INC_000361,"A huge horizontal swing that deals damage, and knocks enemies back. This skill is available at Level 75 to Players who have at least 7 Skill Points in Pain Reflection and can be used with either a two handed Axe or Sword.",一個巨大的水平擺動造成傷害，並將敵人擊退。該技能在 75 級時適用於擁有至少 7 個血債血償技能點的玩家，並且可以與雙手斧頭或劍一起使用。
+CLIENT_HELP_INC_000361,"A huge horizontal swing that deals damage, and knocks enemies back. This skill is available at Level 75 to Players who have at least 7 Skill Points in Pain Reflection and can be used with either a two handed Axe or Sword.",一個巨大的水平擺動造成傷害，並將敵人擊退。該技能在 75 級時適用於擁有至少 7 點血債血償技能點數的玩家，並且可以與雙手斧頭或劍一起使用。
 CLIENT_HELP_INC_000362,Blade,暗殺者
 CLIENT_HELP_INC_000363,Blades are a second class for mercenaries and are the best damage dealers in the game. As a blade you will be able to wield two weapons at the same time and thus drastically increase your damage output.,暗殺者是勇者的第二階職業，是遊戲中最強輸出傷害的角色。作為暗殺者你將能夠同時使用兩種武器，進而大大增加你的傷害輸出。
 CLIENT_HELP_INC_000364,Silent Strike,寂影突刺
@@ -369,15 +369,15 @@ CLIENT_HELP_INC_000367,Uses both swords to attack all of the enemies around the 
 CLIENT_HELP_INC_000368,Spring Attack,千光刃
 CLIENT_HELP_INC_000369,Strike at multiple enemies times. This skill is available at Level 60 to Players who have at least 3 Skill Points in Axe Mastery and can be used with two one handed axes.,連續攻擊多名敵人。此技能可於等級 60 使用，需要兩把單手斧，且斧魂精通至少有 3 點技能點數。
 CLIENT_HELP_INC_000370,Hawk Attack,鷹墜斬
-CLIENT_HELP_INC_000371,"Jumps, striking the enemy with both weapons. Deals massive damage and possibly blinds the enemy for a short period of time. This skill is available at Level 65 to Players who have at least 5 Skill Points in Silent Strike and can be used with two one handed axes.",跳躍，用雙武器攻擊敵人。造成巨大傷害，並可能使敵人在短時間內失明。該技能在 65 級時適用於在寂影突刺中擁有至少 5 個技能點的玩家，並且可以使用兩把單手斧頭。
+CLIENT_HELP_INC_000371,"Jumps, striking the enemy with both weapons. Deals massive damage and possibly blinds the enemy for a short period of time. This skill is available at Level 65 to Players who have at least 5 Skill Points in Silent Strike and can be used with two one handed axes.",跳躍，用雙武器攻擊敵人。造成巨大傷害，並可能使敵人在短時間內失明。該技能在 65 級時適用於在寂影突刺中擁有至少 5 點技能點數的玩家，並且可以使用兩把單手斧頭。
 CLIENT_HELP_INC_000372,Armor Penetrate,破甲刺擊
 CLIENT_HELP_INC_000373,A melee skill which ignores 50% of target's defense rating. This skill is available at Level 62 and can be used with a one handed Sword or Axe.,可無視目標 50% 防禦力的近戰技能。此技能可於等級 62 使用，並可搭配單手劍或斧使用。
 CLIENT_HELP_INC_000374,Berserk,狂暴化
-CLIENT_HELP_INC_000375,"Temporarily raises attack power and attack speed, but you can not use any skills for the duration of the spell. This skill is available at Level 65 to Players who have at least 4 Skill Points in Armor Penetrate and can be used with a one handed Sword or Axe.",在短時間內提升攻擊力與攻擊速度，但技能持續期間內無法使用任何其他技能。此技能於角色等級 65 開放，需先在破甲刺擊投入至少 4 點技能點，且可搭配單手劍或單手斧使用。
+CLIENT_HELP_INC_000375,"Temporarily raises attack power and attack speed, but you can not use any skills for the duration of the spell. This skill is available at Level 65 to Players who have at least 4 Skill Points in Armor Penetrate and can be used with a one handed Sword or Axe.",在短時間內提升攻擊力與攻擊速度，但技能持續期間內無法使用任何其他技能。此技能於角色等級 65 開放，需先在破甲刺擊投入至少 4 點技能點數，且可搭配單手劍或單手斧使用。
 CLIENT_HELP_INC_000376,Sonic Blade,音速環斬
 CLIENT_HELP_INC_000377,"Gathers a powerful aura and transfers it to your weapon, and then deals damage to the closest enemy. This skill is available at Level 70 to Players who have at least 7 Skill Points in Berserk and can be used with a one handed Sword or Axe.",凝聚強大氣息並注入武器，接著對最近的敵人造成傷害。此技能可於等級 70 使用，需要單手劍或斧，且狂暴至少有 7 點技能點數。
 CLIENT_HELP_INC_000378,Cross Strike,十字雙斬
-CLIENT_HELP_INC_000379,A strong attack is dealt to the enemy with both weapons at once. This skill is available at Level 75 to Players who have at least 7 Skill Points in Sonic Blade and can be used with a one handed Sword or Axe.,兩種武器都對敵人進行了強烈的攻擊。該技能在 75 級時適用於在音速環斬中擁有至少 7 個技能點並且可以用單手劍或斧頭使用的玩家。
+CLIENT_HELP_INC_000379,A strong attack is dealt to the enemy with both weapons at once. This skill is available at Level 75 to Players who have at least 7 Skill Points in Sonic Blade and can be used with a one handed Sword or Axe.,兩種武器都對敵人進行了強烈的攻擊。該技能在 75 級時適用於在音速環斬中擁有至少 7 點技能點數並且可以用單手劍或斧頭使用的玩家。
 CLIENT_HELP_INC_000380,Jester,操偶師
 CLIENT_HELP_INC_000381,"The first job class for Acrobats, they specialize in strong attacks made with a Yo-yo.",強化溜刃技能的職業，是雜技師的二轉職業之一。
 CLIENT_HELP_INC_000382,placholder 31,佔位文字 31
@@ -431,7 +431,7 @@ CLIENT_HELP_INC_000429,"Increases accuracy, attack speed and attack power for al
 CLIENT_HELP_INC_000430,Gvur Tialla,淨化祈禱
 CLIENT_HELP_INC_000431,Cleanses any abnormal conditions.,解除所有異常狀態。
 CLIENT_HELP_INC_000432,Heal Rain,聖雨洗禮
-CLIENT_HELP_INC_000433,Recovers a large amount of HP for all party members.,生命之水降臨在每個隊伍成員的身上，使所有的隊友回復大量的生命。
+CLIENT_HELP_INC_000433,Recovers a large amount of HP for all party members.,生命之水降臨在每個隊伍成員的身上，使所有的隊友恢復大量的生命。
 CLIENT_HELP_INC_000434,Merkaba Hanzelrusha,神聖領域
 CLIENT_HELP_INC_000435,Deals damage over time to all enemies in a certain area.,設一個神聖的結界，讓進入結界的怪物持續受到傷害。
 CLIENT_HELP_INC_000436,Billposter,爆咒師
@@ -529,17 +529,17 @@ CLIENT_HELP_INC_000527,"Affects HP, FP, Defense and HP/FP restoration rate.",影
 CLIENT_HELP_INC_000528,Dexterity,敏捷
 CLIENT_HELP_INC_000529,"Affects accuracy, attack speed, dodge rate, block rate, critical chance and bow attack power.",影響命中率、攻擊速度、閃避率、格擋率、暴擊率，以及弓的攻擊力。
 CLIENT_HELP_INC_000530,Intelligence,智力
-CLIENT_HELP_INC_000531,"Affects maximum MP, MP restoration amount, magic power and magic defense.",提升魔法攻擊力、魔法防禦力、魔力的最大量，魔力回復量。
+CLIENT_HELP_INC_000531,"Affects maximum MP, MP restoration amount, magic power and magic defense.",提升魔法攻擊力、魔法防禦力、魔力的最大量，魔力恢復量。
 CLIENT_HELP_INC_000532,HP (life),生命
 CLIENT_HELP_INC_000533,This is the vitality of the character and the character will die if it reaches 0. You can recover it with food and pill items.,這是角色的生命值，降至 0 時角色會死亡。你可以使用食物與藥丸類物品恢復生命值。
 CLIENT_HELP_INC_000534,MP (spirit),魔力
 CLIENT_HELP_INC_000535,"This is for using magic, you can revive it by drinking refresher.",使用魔法時必要的數值。可使用魔力多來恢復魔力。
 CLIENT_HELP_INC_000536,FP (endurance),活力
-CLIENT_HELP_INC_000537,This is needed to use physical skills. It can be replenished by resting/sitting down but it can be immediately recovered by using vitality drink items.,施放物理技能時需要消耗活力。休息或坐下可逐漸恢復活力，也可使用活力補充劑立即恢復。
+CLIENT_HELP_INC_000537,This is needed to use physical skills. It can be replenished by resting/sitting down but it can be immediately recovered by using vitality drink items.,施放物理技能時需要消耗活力。休息或坐下可逐漸恢復活力，也可使用活力多立即恢復。
 CLIENT_HELP_INC_000538,Exp (experience),EXP (經驗值)
 CLIENT_HELP_INC_000539,This is required to raise the level of a character. It can be earned by killing monsters or through quests.,角色要提升等級時，必須累積經驗值。你可透過戰鬥與解任務來獲得經驗值。
 CLIENT_HELP_INC_000540,Skills,技能
-CLIENT_HELP_INC_000541,Skills get stronger as you level and put more points into them.,技能會隨著你的分配技能點升級而變得更強。
+CLIENT_HELP_INC_000541,Skills get stronger as you level and put more points into them.,技能會隨著你升級並投入更多點數而變得更強。
 CLIENT_HELP_INC_000542,Stat points,能力點
 CLIENT_HELP_INC_000543,"This is the point you get when you level up. You can distribute the points to your STR,STA,DEX, and INT.",角色升級時獲得的能力點數，可分配至力量、體力、敏捷與智力。
 CLIENT_HELP_INC_000544,Extra ability,追加能力
@@ -567,7 +567,7 @@ CLIENT_HELP_INC_000565,earth A property that is strong against the Electricity P
 CLIENT_HELP_INC_000566,Wind,風元素
 CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but weak against the Fire property.,風元素剋地，但怕火！
 CLIENT_HELP_INC_000568,Enchant,精煉
-CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品通常可以精煉超過 10 個階段。進行精煉時必須擁有該階段所需的精煉道具。精煉失敗時，1 級到 3 級不會有懲罰；從 4 級到 10 級開始，物品可能會消失。
+CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品通常可以精煉超過 10 個階段。進行精煉時必須擁有該階段所需的精煉物品。精煉失敗時，1 級到 3 級不會有懲罰；從 4 級到 10 級開始，物品可能會消失。
 CLIENT_HELP_INC_000570,Attribute Enchant,屬性強化
 CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",物品可透過各種方式獲得屬性修飾詞 (會顯示在物品名稱中)，並提供額外的力量 (STR)、體力 (STA)、敏捷 (DEX) 及／或智力 (INT)。
 CLIENT_HELP_INC_000572,Fire Upgrade,火元素精煉
@@ -583,7 +583,7 @@ CLIENT_HELP_INC_000581,"When you refine an item with the Earth property, you’l
 CLIENT_HELP_INC_000582,General Upgrade,一般精煉
 CLIENT_HELP_INC_000583,"Normal upgrade means a non-element upgrade. Power Dice are required to upgrade, there are 5 types of Power Dice, 4, 6, 8, 10 and 12.",一般精煉指的是非元素升級。升級需要能量骰子，能量骰子共有 5 種類型，分別為 (D)、(C)、(B)、(A) 和 (S)。
 CLIENT_HELP_INC_000584,Ultimate Weapon Upgrade,究極武器精煉
-CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",+10 精煉的傳說武器透過究極武器變換後，能夠製作出更強的究極武器。此究極武器與目前精煉一樣，最多可以精煉到 +10。可以使用精煉道具閃耀奧里哈鋼在武器上做精煉，如果失敗時，道具就會被破壞掉。精煉數值在 +6 以上時，會產生能夠合成各種能力寶石的插槽。最大可以在 5 個插槽上合成寶石道具。
+CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",+10 精煉的傳說武器透過究極武器變換後，能夠製作出更強的究極武器。此究極武器與目前精煉一樣，最多可以精煉到 +10。可以使用精煉物品閃耀奧里哈鋼在武器上做精煉，如果失敗時，物品就會被破壞掉。精煉數值在 +6 以上時，會產生能夠合成各種能力寶石的插槽。最大可以在 5 個插槽上合成寶石物品。
 CLIENT_HELP_INC_000586,placholder 39,佔位文字 39
 CLIENT_HELP_INC_000587,placholder 40,佔位文字 40
 CLIENT_HELP_INC_000588,placholder 41,佔位文字 41
@@ -627,13 +627,13 @@ CLIENT_HELP_INC_000625,You can change your hair style and color. The price varie
 CLIENT_HELP_INC_000626,Private Shop,個人商店
 CLIENT_HELP_INC_000627,Items can be conveniently presented for sale to through this option. You can set the quantity and the price.,可以將自己擁有的物品，販賣給其他的玩家。你可以替自己想要販賣的物品定下適當的價格與數量後，放入個人商店中販售。
 CLIENT_HELP_INC_000628,"Open the Start menu, select Personal Shop, and the Personal Shop window will appear.",打開開始選單，選擇個人商店，將出現個人商店視窗。
-CLIENT_HELP_INC_000629,Drag the items you wish to sell from your inventory and drop them into the Personal Shop window.,從物品欄中選擇要販賣的物品後，拖曳至個人商店視窗中。
+CLIENT_HELP_INC_000629,Drag the items you wish to sell from your inventory and drop them into the Personal Shop window.,從背包中選擇要販賣的物品後，拖曳至個人商店視窗中。
 CLIENT_HELP_INC_000630,"After dragging the item into the window, you can set the price for the item, and the quantity you wish to sell.",拖曳後，會出現一個設定價格與數量的視窗。
 CLIENT_HELP_INC_000631,"Put a name in the Shop Name Window, and press OK. You can start selling items after that.",設定完販賣的商品後，輸入個人商店的名稱，並按下 OK 鍵即可完成。
 CLIENT_HELP_INC_000632,Creating a Guild,創立公會
 CLIENT_HELP_INC_000633,"There are some basic requirements to creating a Guild. You will need a party of three players all at least level 40, then you have to complete a quest through the Public office NPC Helena in SM. Once finished you and your party members will become a guild.",建立公會前，必須先與另外兩名至少 40 級的玩家組成三人劇團，再向聖音特的城鎮服務處 NPC 海蓮娜接取並完成任務。完成後，你與劇團成員便會成立公會。
 CLIENT_HELP_INC_000634,Raising the Guild Level,公會成長
-CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公會成員可捐獻物品與金幣，協助提升公會等級。若要捐獻物品，請點選公會倉庫中的「支援」按鈕。公會等級提升後，將開放更多功能，幫助公會成長並展現特色。
+CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公會成員可捐獻物品與金幣，協助提升公會等級。若要捐獻物品，請點選公會銀行中的「支援」按鈕。公會等級提升後，將開放更多功能，幫助公會成長並展現特色。
 CLIENT_HELP_INC_000636,Joining a Guild,加入公會
 CLIENT_HELP_INC_000637,Initially only a Guild Master has the authority to invite Guild members. But a Guild Master can give authority to any Guildie to recruit other members to his Guild.,要加入剛成立的公會，必須要得到公會長的同意。之後會長可分派權限給公會成員，並由其他成員邀請他人入會。招募成員與組隊的方式相同。
 CLIENT_HELP_INC_000638,Disbanding a Guild,公會解散
@@ -654,10 +654,10 @@ CLIENT_HELP_INC_000652,What is it?,情報胖胖是甚麼？
 CLIENT_HELP_INC_000653,"The Info-Pang will guide you through all of the basics including controls, hotkeys, menus, and even some game functions. Once you have completed a section, you can always access it if you need to review it. Simply right click on the Info-Pang and select Check the List.",情報胖胖會引導你了解所有基礎內容，包括操作方式、熱鍵、選單，甚至部分遊戲功能。完成某個章節後，若你之後想再次查看，隨時都能重新開啟。只要對情報胖胖按滑鼠右鍵，並選擇「查看清單」即可。
 CLIENT_HELP_INC_000654,Access the Info-Pang,訪問情報胖胖
 CLIENT_HELP_INC_000655,"The Info-Pang will be activated by default when you log into the game. If you would like to turn the Info-Pang off, Right Click on the Info-Pang and select Hide. If later you would like to recall the Info-Pang you can do that by accessing the Start Menu, selecting Helper, and then selecting Info-Pang.",登入遊戲時會自動啟動情報胖胖，如果你想關閉情報胖胖，右鍵點選情報胖胖並選擇隱藏。如果你想使用情報胖胖，你可以透過開始選單，選擇幫助，然後選擇情報胖胖。
-CLIENT_HELP_INC_000656,Duel among users,玩家之間的戰鬥
+CLIENT_HELP_INC_000656,Duel among users,玩家之間的決鬥
 CLIENT_HELP_INC_000657,This is a duel between 2 players.,這是 2 名玩家之間的決鬥。
 CLIENT_HELP_INC_000658,PvP,PvP
-CLIENT_HELP_INC_000659,It means a fight between characters by mutual agreement. Affects PVP fame and PVP point.,雙方同意後進行的戰鬥。此戰鬥並不會像 PK 般受到懲罰，但是會影響 PVP 名譽及 PVP 點數。
+CLIENT_HELP_INC_000659,It means a fight between characters by mutual agreement. Affects PVP fame and PVP point.,雙方同意後進行的戰鬥。此戰鬥並不會像 PK 般受到懲罰，但是會影響 PvP 名譽及 PvP 點數。
 CLIENT_HELP_INC_000660,Asking for PvP,申請 PvP
 CLIENT_HELP_INC_000661,"If you right-click with ALT key on the player whom you want to have duel with, you can have a duel with the player in case of that the user accepts that.",選擇想要進行 PvP 的玩家，點了對方的名稱後，按著鍵盤的 ALT 鍵+滑鼠左鍵叫出選單，並選擇申請對戰，即可發出 PvP 的邀請。
 CLIENT_HELP_INC_000662,"In case of that you are the leader of your troupe and the clicked one is another leader of other troupe, you can have a group duel, if the other lead accept it.",如果你是自己劇團的團長，而被點選的人是其他劇團團長，如果對方接受的話，你可以進行劇團對戰。
@@ -716,9 +716,9 @@ CLIENT_HELP_INC_100010,"This window manages your couple. Through this window, yo
 CLIENT_HELP_INC_100011,Life,生活
 CLIENT_HELP_INC_100012,"This window provides information about your Life Skill and allows you to use related features.\n\nClick the 'Set as an Expert' button at the bottom to specialize in a specific Life Skill for a designated period. A bonus effect will be applied when you set your area of expertise. \n\nNote that once your expertise is set, it cannot be changed for some time.",此視窗會顯示你的生活技能資訊，並可使用相關功能。\n\n點選下方的『設為專精』按鈕後，你可以在指定期間內專精於特定生活技能。設定專精領域後，將會套用額外加成效果。\n\n請注意，一旦設定專精後，將在一段時間內無法變更。
 CLIENT_HELP_INC_100013,Fishing Menu,釣魚選單
-CLIENT_HELP_INC_100014,"If you have a fishing rod and bait, you can fish in any waterside of Madrigal.\nBefore you start fishing, select the bait you want to use from your inventory and register it in the popup, then click the start button to begin fishing.\nOnce you've cast your line, you'll need to wait for a bite.\nWhen the bite comes, you'll play a minigame to catch the fish. Your chances of catching a fish in the mini-game increase as you guess the direction of the fish's progress.\nIf you don't play the minigame within the time limit, the minigame is considered unplayed.\nAt the end of the minigame, you can see if you have or have not caught a fish.\nWhile waiting for a bite, you can skip the minigame by checking Skip minigame, and see how much you've caught so far by tapping the Fishing Status button.",若你持有釣竿與魚餌，即可在瑪德利賈任意水邊進行釣魚。\n開始釣魚前，請先從物品欄中選擇要使用的魚餌，並在彈出視窗中放入後，再點選開始按鈕進行釣魚。\n拋竿後，你需要等待魚上鉤。\n當魚咬餌時，將會進入小遊戲來嘗試把魚釣起來。若你能判斷魚移動的方向，則在小遊戲中成功釣起魚的機率會提高。\n若你未在時限內進行小遊戲，將視為未操作。\n小遊戲結束後，你可以確認自己是否成功釣到魚。\n在等待魚上鉤時，你也可以勾選略過小遊戲，並點選『釣魚狀態』按鈕查看目前為止的釣魚成果。
+CLIENT_HELP_INC_100014,"If you have a fishing rod and bait, you can fish in any waterside of Madrigal.\nBefore you start fishing, select the bait you want to use from your inventory and register it in the popup, then click the start button to begin fishing.\nOnce you've cast your line, you'll need to wait for a bite.\nWhen the bite comes, you'll play a minigame to catch the fish. Your chances of catching a fish in the mini-game increase as you guess the direction of the fish's progress.\nIf you don't play the minigame within the time limit, the minigame is considered unplayed.\nAt the end of the minigame, you can see if you have or have not caught a fish.\nWhile waiting for a bite, you can skip the minigame by checking Skip minigame, and see how much you've caught so far by tapping the Fishing Status button.",若你持有釣竿與魚餌，即可在瑪德利賈任意水邊進行釣魚。\n開始釣魚前，請先從背包中選擇要使用的魚餌，並在彈出視窗中放入後，再點選開始按鈕進行釣魚。\n拋竿後，你需要等待魚上鉤。\n當魚咬餌時，將會進入小遊戲來嘗試把魚釣起來。若你能判斷魚移動的方向，則在小遊戲中成功釣起魚的機率會提高。\n若你未在時限內進行小遊戲，將視為未操作。\n小遊戲結束後，你可以確認自己是否成功釣到魚。\n在等待魚上鉤時，你也可以勾選略過小遊戲，並點選『釣魚狀態』按鈕查看目前為止的釣魚成果。
 CLIENT_HELP_INC_100015,Pet Training,寵物訓練
-CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc",你可以訓練目前位於物品欄或住宅倉庫中的召喚獸。每位照護員 NPC 的餵食時間表與間隔皆不相同。\n\n選擇你要委託照護員照顧的召喚獸後，#b可透過雙擊或拖放#nb方式選取，再按下『完成』按鈕即可開始照護員訓練。\n\n#cffff0000若你決定更換召喚獸，下一次餵食時間將會重置。#nc
+CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc",你可以訓練目前位於背包或小屋倉庫中的召喚獸。每位照護員 NPC 的餵食時間表與間隔皆不相同。\n\n選擇你要委託照護員照顧的召喚獸後，#b可透過雙擊或拖放#nb方式選取，再按下『完成』按鈕即可開始照護員訓練。\n\n#cffff0000若你決定更換召喚獸，下一次餵食時間將會重置。#nc
 CLIENT_HELP_INC_100017,Housing Objects,小屋物件
 CLIENT_HELP_INC_100018,Select which decoration model you want to use and click place. Then follow the instructions: \n\n- Left click to place\n- Mouse wheel to rotate\n- Press mouse wheel and mouse left/right to change size.,選擇你要使用的裝飾模型後點選放置，接著依照以下方式操作：\n\n- 按滑鼠左鍵放置\n- 滾動滑鼠滾輪旋轉\n- 按住滑鼠滾輪並左右移動滑鼠以調整大小。
 CLIENT_HELP_INC_100019,Production,製作
