@@ -86,11 +86,11 @@ UI_CHARINFO_STATPOINTS,Stat Points,能力點
 UI_CHARINFO_APPLY,Confirm,套用
 UI_CHARINFO_RESET,Revert,還原
 UI_CHARINFO_CHANGESTATE,Change State,更改狀態
-UI_CHARINFO_CURRENTPAGE,Current Stat Page: %d,目前數值頁：%d
-UI_CHARINFO_CHANGEPAGE_TITLE,Switch Stat Page,更改數值頁
+UI_CHARINFO_CURRENTPAGE,Current Stat Page: %d,目前數值頁面：%d
+UI_CHARINFO_CHANGEPAGE_TITLE,Switch Stat Page,切換數值頁面
 UI_CHARINFO_APPLY_TOOLTIP,Confirm stat allocation,套用新的能力點
 UI_CHARINFO_RESET_TOOLTIP,Revert allocation and return to previous stats,恢復到之前的能力點
-UI_CHARINFO_CHANGEPAGE_TOOLTIP,Switch to a different stat page,切換數值頁
+UI_CHARINFO_CHANGEPAGE_TOOLTIP,Switch to a different stat page,切換數值頁面
 UI_CHARINFO_PLUSMINUS_TOOLTIP,"After allocating your stat points, press Confirm.",在更改能力點後，按下套用。
 UI_CHARINFO_STR_TOOLTIP,Increases the weapon's Attack Power (#cffb40000except wands and bows#nc).,增加武器的攻擊力 (#cffb40000魔杖和弓除外#nc)。
 UI_CHARINFO_STA_TOOLTIP,"Increases Defense, Max HP, and Max FP.\nIncreases HP and FP recovery rate.",增加防禦力、最大生命、最大活力。\n增加生命、活力恢復率。
@@ -154,7 +154,7 @@ UI_DIALOG_TITLE,Conversation,對話
 UI_DIALOG_ABOUT,Ask about %s,詢問 %s
 UI_OPTION_TAB_GAME,Game,遊戲
 UI_OPTION_TAB_CONTROLS,Controls,控制
-UI_OPTION_TAB_VIDEO,Graphics,顯示
+UI_OPTION_TAB_VIDEO,Graphics,圖形
 UI_OPTION_TAB_GRAPHICS,Video,影像
 UI_OPTION_TAB_AUDIO,Audio,音效
 UI_OPTION_PM,Whispers and Messages,密語和訊息
@@ -276,7 +276,7 @@ UI_NOTICE_DISCORD,Join our Discord server,加入我們的 Discord 伺服器
 UI_TOOLTIP_COMBO,Use skills in the Action Slot,使用連續技能欄中的技能
 UI_OPTION_ANTIALIAS,Antialiasing,抗鋸齒
 UI_OPTION_LIGHTS,Lights,光源
-UI_TOOLTIP_HOTKEY,[Hotkey %s],[熱鍵 %s]
+UI_TOOLTIP_HOTKEY,[Hotkey %s],[快捷鍵 %s]
 UI_STATUS_HP,HP,生命
 UI_STATUS_FP,FP,活力
 UI_STATUS_MP,MP,魔力
@@ -549,7 +549,7 @@ UI_GUILDRANK_TAB_GUILD_UNITED,Best Guild of Unity,最佳聯合公會
 UI_GUILDRANK_TAB_GUILD_PENYA,Richest Guild,最富有公會
 UI_GUILDRANK_RANKING,Rank,排名
 UI_GUILDRANK_GUILDNAME,Guild Name,公會名稱
-UI_GUILDRANK_LEADERNAME,Guild Master,公會長名稱
+UI_GUILDRANK_LEADERNAME,Guild Master,公會長
 UI_GUILDRANK_WINLOSE,Win / Lose,贏 / 輸
 UI_GUILDRANK_AVGLEVEL,Average Level,平均等級
 UI_GUILD_WAR_DECLARE,Duel,決鬥
@@ -566,7 +566,7 @@ UI_HOME_PROLOGUE,Prologue,序章
 UI_SKILL_PLUS_TIP,Increase Skill Level,提升技能等級
 UI_SKILL_MAX_TIP,Maximize Skill Level,將技能等級提升至最高
 UI_SKILL_MINUS_TIP,Decrease Skill Level,降低技能等級
-UI_SKILL_RESET,Reset,重設
+UI_SKILL_RESET,Reset,重置
 UI_SKILL_RESET_TIP,Discard all unconfirmed changes,捨棄所有未確認的變更
 UI_SKILL_SAVE,Apply,套用
 UI_SKILL_SAVE_TIP,Apply new skill point allocations,套用新的技能點數分配
@@ -591,8 +591,8 @@ UI_DROP_FILTER_1,Armor,防具
 UI_DROP_FILTER_2,Accessories,飾品
 UI_DROP_FILTER_3,Power Dice,能量骰子
 UI_DROP_FILTER_4,Minerals,天然礦物
-UI_DROP_FILTER_5,Element Cards,元素卡片
-UI_DROP_FILTER_6,Socket Cards,穿洞卡片
+UI_DROP_FILTER_5,Element Cards,元素卡
+UI_DROP_FILTER_6,Socket Cards,穿洞卡
 UI_DROP_FILTER_7,Quest,任務
 UI_DROP_FILTER_8,Booty,戰利品
 UI_DROP_FILTER_CAT_MATERIAL,Materials,材料
@@ -640,7 +640,7 @@ UI_TUTORIAL_LIST_TITLE,Tutorial,教學
 UI_DROP_ITEM_CONFIRM,Drop this item?,確定要丟棄這個物品嗎？
 UI_PRIVATE_SHOP_NAME,Shop Name,商店名稱
 UI_PRIVATE_SHOP_LIST,Sale List,出售清單
-UI_PRIVATE_SHOP_RESET,Reset,重設
+UI_PRIVATE_SHOP_RESET,Reset,重置
 UI_PRIVATE_SHOP_CHAT,Chat,聊天
 UI_PRIVATE_SHOP_SELL_TITLE,List Item for Sale,上架要出售的物品
 UI_PRIVATE_SHOP_QUANTITY,Quantity,數量
@@ -666,7 +666,7 @@ UI_CONFIRM_SELL_PREMIUM_MSG,This is a premium item. Are you sure you want to sel
 UI_TOOLTIP_ITEM_BINDS,[Soul-Linked],[綁定]
 UI_TOOLTIP_ACCOUNT_BINDS,[Account-Linked],[帳號綁定]
 UI_BEAUTY_SHOP_TITLE,Hair Salon,美容院
-UI_BEAUTY_SHOP_RESET,Reset,重設
+UI_BEAUTY_SHOP_RESET,Reset,重置
 UI_BEAUTY_SHOP_HAIR_COLOR,Hair Color,髮色
 UI_BEAUTY_SHOP_HAIR_STYLE,Hair Style,髮型
 UI_BEAUTY_SHOP_PREVIEW,Preview,預覽
@@ -693,8 +693,8 @@ UI_PIERCING_MATERIAL,Power Dice,能量骰子
 UI_PIERCING_PROTECTSCROLL,GProtect,穿洞防爆卷軸
 UI_PIERCING_CONFIRMATION,Do you want to pierce this item?,你想要為這個物品穿洞嗎？
 UI_PIERCING_UNSAFE,"Without a Scroll of GProtect, the item will be destroyed if piercing fails.",如果沒有使用穿洞防爆卷軸，穿洞失敗時物品會被破壞。
-UI_PIERCING_REMOVE_TITLE,Remove Piercing Card,移除穿洞卡片
-UI_PIERCING_REMOVE_MSG,Remove the selected piercing card from this item? #b#cffff0000The removed card will be destroyed.#nc#nb,是否移除裝備上選擇的穿洞卡片？#b#cffff0000移除的卡片將會消失。#nc#nb
+UI_PIERCING_REMOVE_TITLE,Remove Piercing Card,移除穿洞卡
+UI_PIERCING_REMOVE_MSG,Remove the selected piercing card from this item? #b#cffff0000The removed card will be destroyed.#nc#nb,是否移除裝備上選擇的穿洞卡？#b#cffff0000移除的卡片將會消失。#nc#nb
 UI_PIERCING_REMOVE_OK,Remove,移除
 UI_UPGRADE_PROBTOOLTIP,The success rate increases with each failed attempt.,每次失敗後，成功率將會提高。
 UI_UPGRADE_ATTEMPTS,Upgrade attempts: %d,精煉次數：%d
@@ -795,7 +795,7 @@ UI_CREATEITEM_TYPE,Type,種類
 UI_CREATEITEM_SEX,Sex,性別
 UI_CREATEITEM_JOB,Job,職業
 UI_CREATEITEM_LEVEL,Level,等級
-UI_CREATEITEM_QTY,Qty,數量：
+UI_CREATEITEM_QTY,Qty,數量
 UI_CREATEITEM_ITEM,Item,物品
 UI_CREATEITEM_CREATE,Create,創造
 UI_GUILD_WAR_GIVEUP_TITLE,Surrender,投降
@@ -829,11 +829,11 @@ UI_CHANGE_SEX_FACE,Change Face,變更臉型
 UI_ITEM_TRANSY_TITLE,Item Transy,變更物品性別
 UI_ITEM_TRANSY_SEX,Change Item Sex,變更物品的使用性別
 UI_ITEM_TRANSY_PUT,Place the item you want to transform.,請放入要變更的物品。
-UI_ITEM_TRANSY_PUT1,Place an item in the left slot to preview the resulting item.,在左邊的欄位裡放入要變更的物品。
+UI_ITEM_TRANSY_PUT1,Place an item in the left slot to preview the resulting item.,在左邊的欄位放入物品，即可預覽變更後的物品。
 UI_CHANGE_NAME_TITLE,Change Name,變更名稱
 UI_CHANGE_NAME_INPUT,Enter your new name:,輸入你的新名字
 UI_CHANGE_NAME_PET_TITLE,Change Pet Name,變更寵物名稱
-UI_CHANGE_NAME_PET_INPUT,"Enter a new pet name, or leave it blank to reset to the default name.",請輸入新的寵物名稱，或留空以重設為預設名稱。
+UI_CHANGE_NAME_PET_INPUT,"Enter a new pet name, or leave it blank to reset to the default name.",請輸入新的寵物名稱，或留空以重置為預設名稱。
 UI_CHANGE_NAME_PET_LABEL,Pet Name:,寵物名稱：
 UI_NAVIGATOR_MARK,Mark:,標記：
 UI_MAP_MARK_ADD,Add Mark,加入標記
@@ -908,7 +908,7 @@ UI_GUILDCOMBAT_OFFER_TOTALAPPLICATION_TIP,Total bid amount from all guilds that 
 UI_GUILDCOMBAT_OFFER_CURRENTAPPLICATION,Your Current Bid,你的出價金額
 UI_GUILDCOMBAT_OFFER_CURRENTAPPLICATION_TIP,Enter your bid amount here,請在此輸入你的出價金額
 UI_GUILDCOMBAT_OFFER_PRIZEDETAIL,Reward Details,獎勵細節
-UI_GUILDCOMBAT_OFFER_PRESENT,1 Win: Dragon Cloak of the Initiate\n2 Consecutive Wins: Dragon Cloak of the Adept\n3 Consecutive Wins: Dragon Cloak of the Master\n4 Consecutive Wins: Dragon Cloak of the Hero,1 勝：創始者的龍披風\n2 連勝：行家的龍披風\n3 連勝：大師的龍披風\n4 連勝：英雄的龍披風
+UI_GUILDCOMBAT_OFFER_PRESENT,1 Win: Dragon Cloak of the Initiate\n2 Consecutive Wins: Dragon Cloak of the Adept\n3 Consecutive Wins: Dragon Cloak of the Master\n4 Consecutive Wins: Dragon Cloak of the Hero,1 勝：入門者的龍披風\n2 連勝：織法者的龍披風\n3 連勝：大師的龍披風\n4 連勝：英雄的龍披風
 UI_GUILDCOMBAT_OFFER_CONFIRM,Current bid: %d Penya. You are about to add %d Penya. Proceed?,目前出價 %d 金幣，你即將添加 %d 金幣，繼續嗎？
 UI_GUILDCOMBAT_OFFER_ACCEPT_TIP,Submit your Guild Siege application,提交你的公會戰申請
 UI_GUILDCOMBAT_OFFER_PRESENT_TIP,"For more information on Guild Siege rewards, please speak with [Guild Siege Manager] Donaris.",有關公會戰獎勵的更多資訊，請與 [公會戰管理員] 多拿里斯交談。
@@ -930,17 +930,17 @@ UI_GUILDCOMBAT_CANCEL_TITLE,Cancel Guild Siege Application,取消申請公會戰
 UI_GUILDCOMBAT_CANCEL_MSG,Withdraw your application for the Guild Siege?,撤回你公會戰的申請？
 UI_GUILDCOMBAT_SELECT_TITLE,Guild Siege Lineup,公會戰名單
 UI_GUILDCOMBAT_SELECT_CONNECTED,Online Guild Members,線上的公會成員
-UI_GUILDCOMBAT_SELECT_ENTRANT,Lineup,參加人員名單
+UI_GUILDCOMBAT_SELECT_ENTRANT,Lineup,名單
 UI_GUILDCOMBAT_SELECT_RIGHT_TIP,Add the selected member to the lineup,將選中的成員加入名單中
 UI_GUILDCOMBAT_SELECT_LEFT_TIP,Remove the selected member from the lineup,從名單中移除選中的成員
 UI_GUILDCOMBAT_SELECT_UP_TIP,Move the selected member up in the lineup,將選中的成員在名單中向前移動
 UI_GUILDCOMBAT_SELECT_DOWN_TIP,Move the selected member down in the lineup,將選中的成員在名單中向後移動
 UI_GUILDCOMBAT_SELECT_COMPLETE,Confirm,確認
-UI_GUILDCOMBAT_SELECT_COMPLETE_TIP,Save and confirm the lineup,儲存並確認參加人員名單
+UI_GUILDCOMBAT_SELECT_COMPLETE_TIP,Save and confirm the lineup,儲存並確認名單
 UI_GUILDCOMBAT_SELECT_DEFENDER,Defender,關鍵人物
 UI_GUILDCOMBAT_SELECT_DEFENDER_TIP,Designate the selected member as Defender,將選中的成員指定為關鍵人物
-UI_GUILDCOMBAT_SELECT_REMAKE,Reset,重設
-UI_GUILDCOMBAT_SELECT_REMAKE_TIP,Reset the lineup,重新製作參加人員名單
+UI_GUILDCOMBAT_SELECT_REMAKE,Reset,重置
+UI_GUILDCOMBAT_SELECT_REMAKE_TIP,Reset the lineup,重置名單
 UI_GUILDCOMBAT_SELECT_DEFENDER_TIP2,Opponents gain 1 bonus point when your guild's Defender is killed.,當公會的關鍵人物被擊殺時，對手將獲得 1 點獎勵分數。
 UI_GUILDCOMBAT_SELECT_INFO,Register your team. Starting team: %d members (Max participants: %d),為你的隊伍報名，開始有 %d 人 (最多參與 %d 人)
 UI_GUILDCOMBAT_SELECT_ENTRANT_TIP,Set your lineup here. The first 6 members in the lineup will enter the Guild Siege combat area first.,請在此處設定你的名單。名單中的前 6 名成員將率先進入公會戰區域。
@@ -975,7 +975,7 @@ UI_GUILDCOMBAT_LOG_DEFENDER,Defender,關鍵人物
 UI_GUILDCOMBAT_RESULT_TITLE,Guild Siege Results,公會戰結果
 UI_GUILDCOMBAT_RESULT_GUILD,Guild Rankings,公會排名
 UI_GUILDCOMBAT_RESULT_MEMBER,Player Rankings,玩家排名
-UI_GUILDCOMBAT_RESULT_RANK,Rankings,總排名
+UI_GUILDCOMBAT_RESULT_RANK,Rankings,排名
 UI_GUILDCOMBAT_RESULT_LOG,Battle Log,戰鬥紀錄
 UI_GUILDCOMBAT_RESULT_STATS,Statistics,統計
 UI_STATS_TITLE,Statistics,統計
@@ -1120,12 +1120,12 @@ UI_KEYBIND_CAMERA_DOWN,Rotate Down,往下旋轉
 UI_KEYBIND_ZOOM_IN,Zoom In,放大
 UI_KEYBIND_ZOOM_OUT,Zoom Out,縮小
 UI_KEYBIND_ZOOM_LEVEL,Toggle Zoom,切換縮放
-UI_KEYBIND_TASKBAR,Taskbar Functions,工作列功能
-UI_KEYBIND_TASKBAR_N,Taskbar %d,工作列 %d
-UI_KEYBIND_TASKBAR_SLOT,Taskbar Slot %d,工作列欄位 %d
-UI_KEYBIND_TASKBAR2_SLOT,2nd Bar Slot %d,第二工作列欄位 %d
-UI_KEYBIND_TASKBAR3_SLOT,3rd Bar Slot %d,第三工作列欄位 %d
-UI_KEYBIND_TASKBAR2,Additional Taskbars,額外工作列
+UI_KEYBIND_TASKBAR,Taskbar Functions,快捷欄功能
+UI_KEYBIND_TASKBAR_N,Taskbar %d,快捷欄 %d
+UI_KEYBIND_TASKBAR_SLOT,Taskbar Slot %d,快捷欄格位 %d
+UI_KEYBIND_TASKBAR2_SLOT,2nd Bar Slot %d,第二快捷欄格位 %d
+UI_KEYBIND_TASKBAR3_SLOT,3rd Bar Slot %d,第三快捷欄格位 %d
+UI_KEYBIND_TASKBAR2,Additional Taskbars,額外快捷欄
 UI_KEYBIND_FULLSCREEN,Toggle Fullscreen,切換全螢幕
 UI_KEYBIND_MAIN_MENU,Main Menu,主選單
 UI_KEYBIND_TOGGLE_UI,Hide/Show UI,隱藏/顯示 UI
@@ -1134,13 +1134,13 @@ UI_KEYBIND_GAME,Game Functions,遊戲功能
 UI_KEYBIND_NONE,Not Bound,未設定
 UI_KEYBIND_UNBIND,Unbind key,清除按鍵設定
 UI_KEYBIND_TITLE,Keys,快捷鍵
-UI_KEYBIND_RESET,Reset,重設
-UI_UPGRADECARD_TITLE,Upgrade Suit Socket Cards,衣服穿洞卡片升級
-UI_UPGRADECARD_REGISTER,Insert suit cards.,放入衣服穿洞卡片。
-UI_UPGRADECARD_INFO,Fuse 10 suit cards for a chance to get 1 higher-grade card.,融合 10 張衣服穿洞卡片，有機會獲得 1 張更高級的穿洞卡片。
-UI_RESHUFFLECARD_TITLE,Weapon Socket Card Reroll,武器穿洞卡片重置
-UI_RESHUFFLECARD_REGISTER,Insert weapon cards to use as materials.,放入武器穿洞卡片。
-UI_RESHUFFLECARD_INFO,Fuse 3 weapon cards to receive 1 card of the same grade.,融合 3 張武器穿洞卡片，以獲得 1 張相同等級的穿洞卡片。
+UI_KEYBIND_RESET,Reset,重置
+UI_UPGRADECARD_TITLE,Upgrade Suit Socket Cards,衣服穿洞卡升級
+UI_UPGRADECARD_REGISTER,Insert suit cards.,放入衣服穿洞卡。
+UI_UPGRADECARD_INFO,Fuse 10 suit cards for a chance to get 1 higher-grade card.,融合 10 張衣服穿洞卡，有機會獲得 1 張更高級的穿洞卡。
+UI_RESHUFFLECARD_TITLE,Weapon Socket Card Reroll,武器穿洞卡重置
+UI_RESHUFFLECARD_REGISTER,Insert weapon cards to use as materials.,放入武器穿洞卡。
+UI_RESHUFFLECARD_INFO,Fuse 3 weapon cards to receive 1 card of the same grade.,融合 3 張武器穿洞卡，以獲得 1 張相同等級的穿洞卡。
 UI_RESHUFFLECARD_CONFIRM,Rerolling will consume the material cards. Proceed?,重置將消耗作為材料的卡片。要繼續嗎？
 UI_CONVERTSOULLINK_TITLE,Convert to Soul-Linked,轉換為綁定
 UI_CONVERTSOULLINK_INFO,"The item will become soul-linked and can no longer be sold to NPCs. You can use this process to stack identical items that otherwise cannot be stacked due to differing properties. Note: Soul-linked items cannot be traded, and this action cannot be undone.",該物品將變為綁定物品，無法再出售給 NPC。你可以使用此方法堆疊綁定狀態不同的相同物品 (原本無法堆疊的物品)。請注意：綁定物品無法交易，且此操作無法撤銷。
@@ -1195,7 +1195,7 @@ UI_ACHIEVEMENTS_PVPTITLE_DESCRIPTION,Display your current PvP title.,顯示你�
 UI_ACHIEVEMENTS_TITLES_SELECT,Apply,套用
 UI_ACHIEVEMENTS_TITLES_FROM,Unlocked By,解鎖方式
 UI_ACHIEVEMENTS_CLAIMBTN,Claim,領取
-UI_ACHIEVEMENTS_CLAIMTIP,Claim your rewards,獲得你的獎勵
+UI_ACHIEVEMENTS_CLAIMTIP,Claim your rewards,領取你的獎勵
 UI_ACHIEVEMENTS_CLAIMTIP_RAND,Try your luck and see what you get today!,試試手氣，看看你今天能獲得什麼！
 UI_ACHIEVEMENTS_AVAILABLE,Available,可領取
 UI_ACHIEVEMENTS_COMPLETED,This achievement has been completed!,這項成就已完成！
@@ -1223,7 +1223,7 @@ UI_NAVIGATOR_LOCALTIME,Local Time,當地時間
 UI_NAVIGATOR_SERVERTIME,Server Time,伺服器時間
 UI_NAVIGATOR_MADRIGALTIME,Madrigal Time,瑪德利賈時間
 UI_UPGRADESAFE_STOP,Stop,停止
-UI_UPGRADESAFE_RESET,Reset,重設
+UI_UPGRADESAFE_RESET,Reset,重置
 UI_UPGRADESAFE_MATERIAL_NORMAL,Power Dice,能量骰子
 UI_UPGRADESAFE_MATERIAL_ULTIMATE,Sunstone,太陽石
 UI_UPGRADESAFE_MATERIAL_ELEMENT,Card,卡片
@@ -1365,7 +1365,7 @@ UI_OPTION_DOF,Depth of Field,景深
 UI_OPTION_SSAO,SSAO,SSAO
 UI_OPTION_VLIGHT,Volumetric Light,體積光源
 UI_OPTION_WATERQUALITY,Water Quality,水質
-UI_OPTION_WATERQUALITY_TIP,Adjusts water reflection quality and resolution.,改變反射品質和解析度。
+UI_OPTION_WATERQUALITY_TIP,Adjusts water reflection quality and resolution.,調整水面反射的品質和解析度。
 UI_OPTION_BLOOMQUALITY,Bloom Quality,光暈品質
 UI_OPTION_BLOOMQUALITY_TIP,Adjusts bloom blur size and intensity.,更改光暈的模糊大小和強度。
 UI_OPTION_COLORBLIND,Colorblind Mode,色盲模式
@@ -1403,7 +1403,7 @@ UI_APP_GACHA_TIP,Open the Gacha window.,顯示轉蛋選單。
 UI_GACHA_TITLE,Gacha,轉蛋
 UI_GACHA_OPEN,Open,開啟
 UI_GACHA_QUANTITY_MAX,Max,最大
-UI_GACHA_RESET,Reset,重設
+UI_GACHA_RESET,Reset,重置
 UI_GACHA_DESC_EMPTY,"Drag and drop an item pack, gift box, gacha box or housing pack into the item slot to view its contents.",將物品包、禮物盒、轉蛋箱或家具包拖放到物品欄位中，即可檢視其內容。
 UI_GACHA_DESC_ITEMPACK,"When opening the package, you will receive #ball#nb items from the list below. You can open multiple packages in a row.",當開啟盒子時，你將會獲得下列#b所有#nb清單中的物品，你可以一次開啟多個盒子。
 UI_GACHA_DESC_GIFTBOX,"When opening the box, you will receive #bone#nb of the items listed below according to the probabilities. You can open several boxes in a row.",當開啟盒子時，你將會根據機率獲得下列清單中的#b一個#nb物品，你可以一次開啟多個盒子。
@@ -1415,7 +1415,7 @@ UI_GACHA_DESC_INFO,For more information please check our General Sales Condition
 UI_GACHA_LASTITEM,Last item,最後一個物品
 UI_GACHA_PREVIEW,PREVIEW,預覽
 UI_GACHA_SOLDOUT,Sold out,已售完
-UI_WELCOME_MSG,Welcome to the world of		\nFlyff Online!,歡迎來到		\n飛飛線上版！
+UI_WELCOME_MSG,Welcome to the world of		\nFlyff Online!,歡迎來到		\nFlyff Online 的世界！
 UI_WELCOME_BTN,Let's go!,出發！
 UI_TUTORIAL_MSG,Do you want the tutorial?,你想要教學嗎？
 UI_TOOLTIP_DST_INCOMINGDMG,Incoming Damage,承受傷害
@@ -1518,14 +1518,14 @@ UI_TRANSMUTE_HEADER,You have #b%d#nb items in your wardrobe.,你有 #b%d#nb 件�
 UI_TRANSMUTE_INFO,Add items to your wardrobe by using \na #bScroll of Transmutation#nb on an item.,對物品使用#b蛻變卷軸#nb，\n即可將物品加入你的衣櫥。
 UI_TRANSMUTE_OUTPUT,Result,結果
 UI_TRANSMUTE_PRIMARY_TIP,Insert an item to transmute.,放置要外觀轉換的物品。
-UI_TRANSMUTE_SACRIFICE_TIP,Place an item to sacrifice for the appearance.,放置要作為外觀犧牲的物品。
+UI_TRANSMUTE_SACRIFICE_TIP,Place an item to sacrifice for the appearance.,放入要消耗的物品以取得其外觀。
 UI_TELEPORT_BTN,Let's go!,出發！
 UI_TELEPORT_WHERE,Where do you want to go?,你想要到哪去呢？
 UI_CASHSHOP_BONUS,Bonus,獎勵
 UI_CASHSHOP_TOTAL,Total,總額
 UI_CASHSHOP_FRAME_TITLE,Top-Up,儲值
 UI_CASHSHOP_MINIMIZE,Minimize,最小化
-UI_GACHA_DESC_SELECT,Please select which item you want to receive and then press Open. You can only receive #bone item#nb.,請選擇你想要獲得的物品然後按下開啟，你只能獲得#b一個物品#nb。
+UI_GACHA_DESC_SELECT,Please select which item you want to receive and then press Open. You can only receive #bone item#nb.,請選擇你想獲得的物品然後按下開啟，你只能獲得#b一個物品#nb。
 UI_CASHSHOP_CASHBACK_DESC,#b[Server Group Purchase Event]#nb\nYou will get back a % of the fCoins spent on this product depending on how many products have been purchased on this server during the event period! Check our website for more information.,#b[伺服器團購活動]#nb\n根據活動期間該伺服器上購買此商品的數量，你將依此商品花費的 fCoins 百分比獲得返還！請查看我們的網站以了解更多資訊。
 UI_CASHSHOP_CASHBACK_CURRENT,Server Purchases: %d = #b%d%% fCoins Back#nb,伺服器購買數：%d = #b%d%% fCoins 回饋#nb
 UI_CASHSHOP_CASHBACK_STEP,%d purchases: %d%% fCoins Back,%d 購買量：%d%% fCoins 回饋
@@ -1561,7 +1561,7 @@ UI_SELECTSERVER_EU,Europe,歐洲
 UI_SELECTSERVER_ASIA,Asia,亞洲
 UI_SELECTSERVER_LABEL,Select your Server and Channel:,選擇你的伺服器和頻道：
 UI_GUILDBANK_BAGS,Bags,背包
-UI_GUILDBANK_BAGS_TIP,Use Guild Extra Bags to expand the Guild Bank.,使用公會銀行背包擴充來擴大公會銀行。
+UI_GUILDBANK_BAGS_TIP,Use Guild Extra Bags to expand the Guild Bank.,使用公會銀行空間擴充來擴大公會銀行。
 UI_UPGRADECARD_UNSAFE,"Without a Scroll of EProtect, the material cards will be destroyed if fusion fails.",如果沒有使用卡片防爆卷軸，合成失敗時材料卡片會被破壞。
 UI_WORLD_LOCK,Locked,鎖住
 UI_WORLD_UNLOCK,Unlocked,解鎖
@@ -1757,7 +1757,7 @@ UI_APP_LOTTERY_START,Spin!,轉！
 UI_APP_LOTTERY,Lottery,樂透
 UI_APP_LOTTERY_TIP,View the lottery menu.,顯示樂透選單。
 UI_APP_LOTTERY_NEEDEDCOUNT,You need %dx %s to spin the wheel.,你需要 %dx %s 來轉動轉盤。
-UI_APP_LOTTERY_FREESPINTIMER,Next free spin in: %s,下一次免費轉：%s
+UI_APP_LOTTERY_FREESPINTIMER,Next free spin in: %s,下一次免費轉動：%s
 UI_APP_LOTTERY_FREESPINTIMER_READY,Your free spin is ready!,你的免費轉動已就緒！
 UI_APP_PREMIUMGACHA,Fortune Pang's Roulette,招財胖胖輪盤
 UI_APP_PREMIUMGACHA_TIP,Open the Fortune Pang's Roulette.,開啟招財胖胖輪盤。
@@ -1767,8 +1767,8 @@ UI_APP_PREMIUMGACHA_COUNT,x%d,x%d
 UI_APP_PREMIUMGACHA_RULES_TITLE,Event Rules and Important Notices,活動規則與重要事項
 UI_APP_PREMIUMGACHA_RULES,"Only 4th and 5th Prizes can be obtained on the 1st draw. The 1st Prize becomes available starting from the 5th draw. Rewards already obtained are removed from the pool, and probabilities are adjusted accordingly. Please use the Probability Info feature to check the updated probabilities.",第 1 次抽獎僅能獲得四獎與五獎。頭獎自第 5 次抽獎起才會開放。已獲得的獎勵會從獎池中移除，機率也會隨之調整。請使用機率資訊功能查看更新後的機率。
 UI_APP_PREMIUMGACHA_PROBABILITY,Probability Info,機率資訊
-UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,剩餘重設次數\n%d / %d
-UI_APP_PREMIUMGACHA_RESET,Reset,重設
+UI_APP_PREMIUMGACHA_RESETS,Remaining Reset Attempts\n%d / %d,剩餘重置次數\n%d / %d
+UI_APP_PREMIUMGACHA_RESET,Reset,重置
 UI_APP_PREMIUMGACHA_SKIP,Skip,略過
 UI_APP_PREMIUMGACHA_DRAW,Current draw: %d / %d,目前抽獎次數：%d / %d
 UI_APP_PREMIUMGACHA_START,Start!,開始！
@@ -1777,25 +1777,25 @@ UI_APP_PREMIUMGACHA_RESULT,You obtained %s x%d.,你獲得了 %s x%d。
 UI_APP_PREMIUMGACHA_PICK_TITLE,1st Prize,頭獎
 UI_APP_PREMIUMGACHA_PICK,1st Prize! Choose your reward:,頭獎！請選擇你的獎勵：
 UI_APP_PREMIUMGACHA_CONFIRM,Confirm,確認
-UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,輪盤重設
-UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,你已獲得本輪的所有獎勵。\n使用重設按鈕重設輪盤，即可開始新的一輪。
-UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",你已獲得頭獎。\n現在可以使用重設按鈕重設輪盤，或繼續抽取剩餘獎勵。
-UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.",重設輪盤將重設你的抽獎進度與獎勵獲得狀態，讓你從第 1 次抽獎重新開始。
+UI_APP_PREMIUMGACHA_RESET_TITLE,Roulette Reset,輪盤重置
+UI_APP_PREMIUMGACHA_CYCLE_COMPLETE,You have obtained every reward of this cycle.\nReset the roulette with the Reset button to start a new cycle.,你已獲得本輪的所有獎勵。\n使用重置按鈕重置輪盤，即可開始新的一輪。
+UI_APP_PREMIUMGACHA_RESET_INFO,"You have obtained the 1st Prize.\nYou can now reset the roulette with the Reset button, or keep drawing for the remaining rewards.",你已獲得頭獎。\n現在可以使用重置按鈕重置輪盤，或繼續抽取剩餘獎勵。
+UI_APP_PREMIUMGACHA_RESET_CONFIRM,"Resetting the roulette will reset your draw progress and reward acquisition status, allowing you to start again from the 1st draw.",重置輪盤將重置你的抽獎進度與獎勵獲得狀態，讓你從第 1 次抽獎重新開始。
 UI_APP_PREMIUMGACHA_ERR_TICKETS,You do not have enough Fortune Pang's Roulette Tickets.,你的招財胖胖輪盤券不足。
 UI_APP_PREMIUMGACHA_ERR_NOPRODUCT,Fortune Pang's Roulette tickets were not found in the Premium Shop.,在商城中找不到招財胖胖輪盤券。
 UI_APP_PREMIUMGACHA_ERR_PENYA,You do not have enough Penya.,你的金幣不足。
 UI_APP_PREMIUMGACHA_ERR_INACTIVE,The Fortune Pang's Roulette event is not running.,招財胖胖輪盤活動目前未舉行。
 UI_APP_PREMIUMGACHA_ERR_PICK,Claim your reward first.,請先領取你的獎勵。
-UI_APP_PREMIUMGACHA_ERR_RESET,The roulette cannot be reset right now.,目前無法重設輪盤。
+UI_APP_PREMIUMGACHA_ERR_RESET,The roulette cannot be reset right now.,目前無法重置輪盤。
 UI_APP_PREMIUMGACHA_ERR_COMPLETED,You have obtained every reward of this event.,你已獲得本次活動的所有獎勵。
-UI_APP_PREMIUMGACHA_ERR_RESET_REQUIRED,You have obtained every reward of this cycle.\nReset the roulette to start a new cycle.,你已獲得本輪的所有獎勵。\n重設輪盤即可開始新的一輪。
+UI_APP_PREMIUMGACHA_ERR_RESET_REQUIRED,You have obtained every reward of this cycle.\nReset the roulette to start a new cycle.,你已獲得本輪的所有獎勵。\n重置輪盤即可開始新的一輪。
 UI_APP_PREMIUMGACHA_ERR_REFUSED,You cannot use the Fortune Pang's Roulette right now.,你目前無法使用招財胖胖輪盤。
 UI_APP_PREMIUMGACHA_PROB_DRAW,Draw %d / %d,抽獎 %d / %d
 UI_APP_PREMIUMGACHA_PROB_ALL,All remaining prizes can be drawn.,可抽取所有剩餘獎項。
 UI_APP_PREMIUMGACHA_PROB_MAIN_LOCKED,The 1st Prize cannot be drawn on this draw.,本次抽獎無法抽中頭獎。
 UI_APP_PREMIUMGACHA_PROB_LOCKED,1st Prize to %s cannot be drawn on this draw.,本次抽獎無法抽中頭獎至%s。
 UI_APP_PREMIUMGACHA_PROB_GUARANTEED,The 1st Prize is guaranteed on this draw.,本次抽獎保證獲得頭獎。
-UI_APP_PREMIUMGACHA_PROB_COMPLETE,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.,本輪的所有獎勵皆已獲得。重設輪盤即可開始新的一輪。
+UI_APP_PREMIUMGACHA_PROB_COMPLETE,All rewards of this cycle have been obtained. Reset the roulette to start a new cycle.,本輪的所有獎勵皆已獲得。重置輪盤即可開始新的一輪。
 UI_APP_PREMIUMGACHA_PROB_TIER,Tier,獎項
 UI_APP_PREMIUMGACHA_PROB_ITEM,Item,物品
 UI_APP_PREMIUMGACHA_PROB_CHANCE,Chance,機率
@@ -1861,8 +1861,8 @@ UI_CASHSHOP_MAXPURCHASE_DAILY,Maximum daily purchases per character: %d,每位�
 UI_BATTLEPASS_MISSION_CLEARDUNGEON2,Clear Dungeon %s,通關副本 %s
 UI_BATTLEPASS_MISSION_PK,Kill Players on the PK Channel,在 PK 頻道上擊殺玩家
 UI_BATTLEPASS_MISSION_PREMIUMAREA,Use a Ticket Item,使用入場券物品
-UI_BATTLEPASS_MISSION_PIERCINGCARD,Insert a Piercing Card,插入穿洞卡片
-UI_BATTLEPASS_MISSION_PIERCINGCARD2,Insert a Piercing Card into %s,插入穿洞卡片到 %s
+UI_BATTLEPASS_MISSION_PIERCINGCARD,Insert a Piercing Card,插入穿洞卡
+UI_BATTLEPASS_MISSION_PIERCINGCARD2,Insert a Piercing Card into %s,插入穿洞卡到 %s
 UI_EVENTS_TITLE,Events,活動
 UI_EVENTS_BANNER_TAB,Events,活動
 UI_TOOLTOP_EVENTUSED,Used in a Costume Collection event,已用於時裝收藏活動
@@ -1879,13 +1879,13 @@ UI_COSTUMECOLLECTION_GRP1_SET1,Alien Octopus\nCostume Set,外星章魚\n時裝�
 UI_COSTUMECOLLECTION_GRP1_SET2,Rider\nCostume Set,騎士\n時裝套裝
 UI_COSTUMECOLLECTION_GRP1_SET3,Baby Shark\nCostume Set,鯊鯊寶寶\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2,Existing Costumes,現有時裝
-UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13 動力盔甲\n時裝套裝
+UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13 鋼鐵\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2_SET2,Space Samurai\nCostume Set,太空武士\n時裝套裝
 UI_COSTUMECOLLECTION_GRP2_SET3,Casual Hanbok\nCostume Set,休閒韓服\n時裝套裝
 UI_COSTUMECOLLECTION_GRP3,Event Costumes,活動時裝
 UI_COSTUMECOLLECTION_GRP3_SET1,Spy\nCostume Set\n(7Days),情報員\n時裝套裝\n(7 天)
 UI_COSTUMECOLLECTION_GRP3_SET2,Giraffe\nCostume Set\n(7Days),長頸鹿\n時裝套裝\n(7 天)
-UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),蒸汽龐克\n時裝套裝\n(7 天)
+UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),蒸氣龐克\n時裝套裝\n(7 天)
 UI_COSTUMECOLLECTION_PART1,Hat,帽子
 UI_COSTUMECOLLECTION_PART2,Suit,衣服
 UI_COSTUMECOLLECTION_PART3,Gloves,手套
@@ -1902,7 +1902,7 @@ UI_EXCHANGE_4,4 Exchanges,4 次交換
 UI_EXCHANGE_5,5 Exchanges,5 次交換
 UI_QUEST_TRIGGERCTRL,Open %s #cffc32f07#b%d/%d#nb#nc,開啟 %s #cffc32f07#b%d/%d#nb#nc
 UI_QUEST_RESCUE_CHILDRENS,Rescue Children #cffc32f07#b%d/%d#nb#nc,拯救兒童 #cffc32f07#b%d/%d#nb#nc
-UI_GACHA_RESET_CONFIRM,Reset the gacha? This action cannot be undone.,要重設轉蛋嗎？此操作無法復原。
+UI_GACHA_RESET_CONFIRM,Reset the gacha? This action cannot be undone.,要重置轉蛋嗎？此操作無法復原。
 UI_FITTINGROOM_REMOVE_FASHION,Remove Fashion,移除時裝
 UI_FITTINGROOM_TIP,Preview how items look on your character.,預覽外觀在角色身上的效果。
 UI_FITTINGROOM_NEXT_TIP,Next animation,下一個動畫
@@ -1915,9 +1915,9 @@ UI_PVPCONTEST_MINGUILDLEVEL,Min. Guild Level:,最低公會等級：
 UI_PVPCONTEST_MAXPARTICIPATINGPLAYERS,Max. Participating Players:,最多參與玩家人數：
 UI_PVPCONTEST_REGISTEREDGUILDS,Registered Guilds (Count: %d),已報名公會 (數量：%d)
 UI_PVPCONTEST_REGISTER,Register,報名
-UI_PVPCONTEST_LINEUP,Lineup,參加人員名單
-UI_PVPCONTEST_REMAKE_MAKEUP,Organize the lineup for FWC PvP Contest again?,再次安排 FWC PvP 比賽的參加人員名單？
-UI_PVPCONTEST_CONFIRM_LINEUP,Confirm the line up for FWC PvP Contest? You cannot change it after.,確認 FWC PvP 比賽的參賽人員名單？確認後無法更改。
+UI_PVPCONTEST_LINEUP,Lineup,名單
+UI_PVPCONTEST_REMAKE_MAKEUP,Organize the lineup for FWC PvP Contest again?,再次安排 FWC PvP 比賽的名單？
+UI_PVPCONTEST_CONFIRM_LINEUP,Confirm the line up for FWC PvP Contest? You cannot change it after.,確認 FWC PvP 比賽的名單？確認後無法更改。
 UI_PVPCONTEST_SELECT_TITLE,Set Entry List for FWC PvP Contest,設定 FWC PvP 比賽的參賽人員名單
 UI_PVPCONTEST_SELECT_CONNECTED,Connected Guild Members,線上的公會成員
 UI_PVPCONTEST_SELECT_ENTRANT,Entrant List,參賽人員名單
@@ -1988,8 +1988,8 @@ UI_BATTLEPASS_MISSION_USECOMBOSKILL,Perform %s or More Combos Using the Action S
 UI_BATTLEPASS_MISSION_ACTIVEEQUIPSET,Wear a Set With a Set Effect,穿上裝備，獲得套裝效果
 UI_BATTLEPASS_MISSION_KALGAS_ASSAULT,Finish a Kalgas Assault Match,結束卡爾加斯突擊戰
 UI_BATTLEPASS_INFO2,%s ends at: #b%s#nb (Server Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s 結束於：#b%s#nb (伺服器時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni
-UI_BATTLEPASS_INFO3,%s ends at: #b%s#nb (Server Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束於：#b%s#nb (伺服器時間)\n#i達到 %d 級後，部分獎勵將會提升。#ni
-UI_BATTLEPASS_INFO4,%s ends at: #b%s#nb (Server Time),%s 結束於：#b%s#nb (伺服器時間)
+UI_BATTLEPASS_INFO3,%s ends at: #b%s#nb (Server Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束時間：#b%s#nb (伺服器時間)\n#i達到 %d 級後，部分獎勵將會提升。#ni
+UI_BATTLEPASS_INFO4,%s ends at: #b%s#nb (Server Time),%s 結束時間：#b%s#nb (伺服器時間)
 UI_BATTLEPASS_INFO5,The Starter Pass does not expire and is available to all players who purchase it.,新手通行證沒有有效期限，所有購買的玩家均可使用。
 UI_QUEST_STARTABLE,Startable,可開始
 UI_SUMMERPASS2023,Summer Pass,夏季通行證
@@ -2003,7 +2003,7 @@ UI_APP_SWITCHEQUIP_SWITCHLIST,Presets,裝備配置
 UI_APP_SWITCHEQUIP_ERROR_NAME,You must enter a preset name!,你必須輸入裝備配置名稱！
 UI_APP_SWITCHEQUIP_ERROR_NAMEFORMAT,The preset name you entered is invalid!,你輸入的裝備配置名稱無效！
 UI_APP_SWITCHEQUIP_NEWSWITCH,Create new,建立
-UI_APP_SWITCHEQUIP_SHORTCUT,Taskbar shortcut (drag and drop),工作列捷徑 (拖放)
+UI_APP_SWITCHEQUIP_SHORTCUT,Taskbar shortcut (drag and drop),快捷欄捷徑 (拖放)
 UI_APP_SWITCHEQUIP_PRESETNAME,Preset Name,裝備配置名稱
 UI_APP_SWITCHEQUIP_DELETE_TEXT,Are you sure you want to delete the %s preset?,你確定要刪除 %s 裝備配置嗎？
 UI_APP_SWITCHEQUIP_DELETE_SELECT,You need to select a preset.,你需要選擇一個裝備配置。
@@ -2093,14 +2093,14 @@ UI_BATTLEPASS_NOV,November %d Pass,%d 十一月通行證
 UI_BATTLEPASS_DEC,December %d Pass,%d 十二月通行證
 UI_BATTLEPASS_MISSION_CONSECUTIVE_LOGIN,Log In for %s Consecutive Days,連續登入 %s 天
 UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束於：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni\n#i達到 %d 級後，部分獎勵將會提升。#ni
-UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s 結束於：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni
-UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束於：#b%s#nb (UTC 時間)\n#i達到 %d 級後，部分獎勵將會提升。#ni
-UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s 結束於：#b%s#nb (UTC 時間)
+UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s 結束時間：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni
+UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束時間：#b%s#nb (UTC 時間)\n#i達到 %d 級後，部分獎勵將會提升。#ni
+UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s 結束時間：#b%s#nb (UTC 時間)
 UI_REMOTE_SHOP_TITLE,Remote Shop,遠端商店
 UI_HALLOWEENPASS,Halloween Pass,萬聖節通行證
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,購買背包擴充
-UI_SEARCH_BANK_EXTRA_BAG,Bank Extra Bag,銀行背包擴充
-UI_EXTRA_BAG_FMT,Bank Extra Bag Time Remaining: %s,銀行背包擴充剩餘時間：%s
+UI_SEARCH_BANK_EXTRA_BAG,Bank Extra Bag,銀行空間擴充
+UI_EXTRA_BAG_FMT,Bank Extra Bag Time Remaining: %s,銀行空間擴充剩餘時間：%s
 UI_RAINBOWRACE_ITEMS,Rainbow Items,彩虹競賽物品
 UI_RAINBOWRACE_ITEMS_INFO,Fly through items throughout the race to use them against others!,在比賽過程中收集各種物品，並用它們來對抗其他玩家！
 UI_RAINBOWRACE_POINTS,Rank %d / %d (%d points),排名 %d / %d (%d 分)
@@ -2144,7 +2144,7 @@ UI_TOOLTIP_DST_SLOW_RATE,Dmg Slow Rate,緩速觸發率
 UI_TOOLTIP_DST_ARCANE,Arcane Insight Chance,奧術洞悉觸發率
 UI_MSGBOX_DISMANTLE,Dismantle,分解
 UI_PLAYERHOUSINGBUY_TITLE,Select House Template,選擇小屋模板
-UI_PLAYERHOUSINGBUY_INFO,Select a template for your house.\n\n#b#cffff0000Changing your house template will remove all currently placed decorations and NPCs! Save them to a preset to restore them later.#nc#nb,選擇小屋模板。\n\n#b#cffff0000更換小屋模板會移除目前放置的所有裝飾品與 NPC！請先將配置儲存為預設，以便日後還原。#nc#nb
+UI_PLAYERHOUSINGBUY_INFO,Select a template for your house.\n\n#b#cffff0000Changing your house template will remove all currently placed decorations and NPCs! Save them to a preset to restore them later.#nc#nb,選擇小屋模板。\n\n#b#cffff0000更換小屋模板會移除目前放置的所有裝飾品與 NPC！請先將它們儲存為配置，以便日後還原。#nc#nb
 UI_PLAYERHOUSINGBUY_CONFIRM,Select Template,選擇模板
 UI_PLAYERHOUSINGBUY_MSGBOX_INFO,"Select this template?\n#bNote:#nb If you already own a house, this action will remove all currently placed decorations and NPCs.",要選擇此模板嗎？\n#b注意：#nb若已擁有小屋，此操作會移除目前放置的所有裝飾品與 NPC。
 UI_PLAYERHOUSINGVISIT_TITLE,Visit a Friend's House,拜訪好友小屋
@@ -2183,16 +2183,16 @@ UI_GUILD_POWER_GUILDHOUSE,Guild Ship Management,公會飛船管理
 UI_MAP_GHARTIFACT_TOOLTIP,A Guild Ship Artifact is somewhere here...,公會飛船神器在某處…
 UI_GUILD_TAB_HOUSING_NOOWNED,Your guild does not own a Guild Ship.,你的公會不擁有公會飛船。
 UI_GUILD_TAB_HOUSING_INFO,"If your guild owns a Guild Ship, every other Saturday you must place an Artifact at one of the designated locations. Placing an Artifact costs #b#u%s Penya#nu#nb.\n\nIf your guild does not own a Guild Ship, you can register for the next Artifact Battle for #b#u%s Penya#nu#nb for a chance to obtain one.\nYou can only apply or cancel up to 1 hour before the battle begins.\n\n\nOnce the Artifact is placed, your guild must defend it on the PK channel against other players. If you fail to defend it, you will lose ownership of the Guild Ship.\n\nIf you successfully defend it, #ba portion of the registration fee will be refunded.#nb",若公會擁有公會飛船，必須每隔一週的星期六在指定地點放置神器。放置神器需支付 #b#u%s 金幣#nu#nb。\n\n若公會沒有公會飛船，可支付 #b#u%s 金幣#nu#nb報名參加下一場神器之戰，爭取取得飛船。\n申請或取消的期限為戰鬥開始前 1 小時。\n\n\n放置神器後，公會必須在 PK 頻道抵禦其他玩家並守住神器。若防守失敗，將失去公會飛船的所有權。\n\n若防守成功，#b將退還部分報名費。#nb
-UI_HOUSINGSETUP_PRESETS,Presets,預設
+UI_HOUSINGSETUP_PRESETS,Presets,配置
 UI_HOUSINGSETUP_MANAGE,Management,管理
-UI_HOUSINGPRESET_INFO,You can manage housing presets for this house template in this window. Click a preset to preview object and NPC placements.\n\n#b#uNote:#nb#nu Applying a preset will remove all currently placed decorations and NPCs. Only the NPCs you have placed will be saved to the preset list. Decorations or NPCs that have expired will not be placed when applying a preset.,你可以在此視窗中管理這個小屋模板的預設配置。點選預設即可預覽物件與 NPC 的位置。\n\n#b#u注意：#nb#nu套用預設會移除目前放置的所有裝飾品與 NPC。只有你放置的 NPC 會儲存至預設清單；套用預設時，不會放置已過期的裝飾品或 NPC。
-UI_HOUSINGPRESET_HDR,Preset List,預設列表
+UI_HOUSINGPRESET_INFO,You can manage housing presets for this house template in this window. Click a preset to preview object and NPC placements.\n\n#b#uNote:#nb#nu Applying a preset will remove all currently placed decorations and NPCs. Only the NPCs you have placed will be saved to the preset list. Decorations or NPCs that have expired will not be placed when applying a preset.,你可以在此視窗中管理這個小屋模板的配置。點選配置即可預覽物件與 NPC 的位置。\n\n#b#u注意：#nb#nu套用配置會移除目前放置的所有裝飾品與 NPC。只有你放置的 NPC 會儲存至配置列表；套用配置時，不會放置已過期的裝飾品或 NPC。
+UI_HOUSINGPRESET_HDR,Preset List,配置列表
 UI_HOUSINGPRESET_NEW,New,新的
 UI_HOUSINGPRESET_DELETE,Delete,刪除
 UI_HOUSINGPRESET_APPLY,Apply,套用
-UI_HOUSINGPRESETS_MSGBOX_INFO,Preset Name,預設名稱
+UI_HOUSINGPRESETS_MSGBOX_INFO,Preset Name,配置名稱
 UI_HOUSINGPRESETS_ERROR_NAME,You have to set a name.,你必須設定名稱。
-UI_HOUSINGPRESETS_ERROR_NAME_INVALID,The name you set for the preset is incorrect!,你為預設設定的名稱不正確！
+UI_HOUSINGPRESETS_ERROR_NAME_INVALID,The name you set for the preset is incorrect!,你為配置設定的名稱不正確！
 UI_UPGRADE_GENERALTAB,General Upgrade,一般精煉
 UI_UPGRADE_ELEMENTTAB,Element Upgrade,元素精煉
 UI_UPGRADE_PIERCINGTAB,Piercing,穿洞精煉
@@ -2210,8 +2210,8 @@ UI_HOUSINGSETUP_FILTER_BATH,Bath,浴缸
 UI_PLAYERHOUSINGBUY_SIZE_SMALL,S,小
 UI_PLAYERHOUSINGBUY_SIZE_MEDIUM,M,中
 UI_PLAYERHOUSINGBUY_SIZE_LARGE,L,大
-UI_ACHIEVEMENTS_STAT_PAGE,Additional Stat Page,額外的數值頁
-UI_STAT_PAGE_SELECT,Select your stat page:,選擇你的數值頁：
+UI_ACHIEVEMENTS_STAT_PAGE,Additional Stat Page,額外的數值頁面
+UI_STAT_PAGE_SELECT,Select your stat page:,選擇你的數值頁面：
 UI_HOUSINGSETUP_FILTER_FENCE,Fence,圍欄
 UI_HOUSINGSETUP_FILTER_GRASS,Grass,草
 UI_HOUSINGSETUP_FILTER_ROCK,Rock,石頭
@@ -2258,7 +2258,7 @@ UI_QUEST_KILL_MONSTER_COUNT,Defeat Monsters #cffc32f07#b%d/%d#nb#nc,擊殺怪物
 UI_STORAGE_EXPIRED,(Expired),(已到期)
 UI_STORAGE_GETALL,Retrieve All,取回全部
 UI_STORAGE_GETALL_TIP,Retrieve all items to your inventory,取回全部物品到你的背包中
-UI_STORAGE_LIST,Contains %d items:,包含 %d 個物品：
+UI_STORAGE_LIST,Contains %d items:,內含 %d 個物品：
 UI_STORAGE_MORE,And %d more,還有 %d 個
 UI_STORAGE_VIEW,Shift+Left-click or Right-click to view the contents.,按住 Shift 鍵並按滑鼠左鍵或按滑鼠右鍵檢視內容。
 UI_STORAGE_VIEW_INV,Shift+Left-click to view the contents.,按住 Shift 鍵並點選滑鼠左鍵檢視內容。
@@ -2303,7 +2303,7 @@ UI_CHARINFO_HOUSING_EXPIRATION,Expires in,剩餘時間
 UI_CHARINFO_HOUSING_BONUSES,Current bonuses,目前加成
 UI_CHARINFO_HOUSING_NOHOUSE,No house yet.,尚未擁有小屋。
 UI_CHARINFO_HOUSING_EXPIRED,Expired.,已到期。
-UI_HOUSINGPRESETSAPPLY_MSGBOX_INFO,This preset contains non-permanent decorations or NPCs. Apply this preset anyway?\n#b#cff78e12fNote: Decorations and NPCs with the shortest remaining duration are prioritized.#nb#nc,此預設包含非永久性裝飾品或 NPC。仍然應用此預設嗎？\n#b#cff78e12f注意：優先考慮剩餘持續時間最短的裝飾品和 NPC。#nb#nc
+UI_HOUSINGPRESETSAPPLY_MSGBOX_INFO,This preset contains non-permanent decorations or NPCs. Apply this preset anyway?\n#b#cff78e12fNote: Decorations and NPCs with the shortest remaining duration are prioritized.#nb#nc,此配置包含非永久性裝飾品或 NPC。仍然應用此配置嗎？\n#b#cff78e12f注意：優先考慮剩餘持續時間最短的裝飾品和 NPC。#nb#nc
 UI_GUILDHOUSING_ARTIFACTBATTLE_TIMELEFT,Artifact Battle Ends In,神器之戰將結束於
 UI_GUILD_LOG_BTN,Log,紀錄
 UI_GUILDLOG_TITLE,Guild Log,公會紀錄
@@ -2431,7 +2431,7 @@ UI_BATTLEPASS_MISSION_HOUSING_BOOK_WRITE,Write in a Friend's House Guestbook,在
 UI_PURCHASE_INAPP_SUCCESS,Purchase was successful!,購買成功！
 UI_PURCHASE_INAPP_CANCELED,Purchase has been cancelled.,購買已取消。
 UI_PURCHASE_INAPP_ERROR,An error occurred. The purchase could not be completed.,發生錯誤。無法完成購買。
-UI_TOOLTIP_MAGIC_CLOCK,Number of uses today: %d,今日已使用數量：%d
+UI_TOOLTIP_MAGIC_CLOCK,Number of uses today: %d,今日使用次數：%d
 UI_BATTLEPASS_MISSION_UPGRADE_GEAR_OR_ACC,Upgrade a Piece of Gear or an Accessory to +%s or Higher,將裝備或飾品精煉到 +%s 或更高
 UI_ACHIEVEMENTS_TITLE_TARGETMONSTERS,Monster(s) to kill,擊殺怪物
 UI_REVIVAL_INSTANT_CONFIRM,Use the Scroll of Resurrection to resurrect yourself?,使用復活卷軸復活自己嗎？
@@ -2674,8 +2674,8 @@ UI_HOUSINGWARDROBE_UNEQUIP,Unequip,卸下
 UI_HOUSINGWARDROBE_MSGBOX_TITLE,Unequip Item?,卸下物品？
 UI_HOUSINGWARDROBE_MSGBOX_CONFIRM,Unequip this item from the NPC?,要從該 NPC 身上卸下這件物品嗎？
 UI_HOUSINGSETUP_PETS,Pets,寵物
-UI_HOUSING_PETTRAINING_INFO,"You can train Raised Pets in your housing inventory by entrusting them to a Caretaker. Each Caretaker NPC has different feeding schedules and intervals and is intended for a specific pet tier.\n\nSelect the Raised Pet you wish to train by #bdouble-clicking or dragging it into the slot#nb, then press the ""Done"" button to begin training.\n\n#cffff0000If you change the Raised Pet, the feeding schedule will reset. If the Caretaker's duration expires, training will end.#nc",你可以將小屋倉庫中的召喚獸委託給照護員進行訓練。每位照護員 NPC 的餵食時間表與間隔皆不同，並對應特定寵物階級。\n\n請以#b雙擊或拖曳到欄位#nb的方式選擇要訓練的召喚獸，然後按下「完成」按鈕開始訓練。\n\n#cffff0000若更換召喚獸，餵食進度將會重置。若照護員的期限結束，訓練也會終止。#nc
-UI_PETTRAINING_PET,Pet to Train,訓練寵物
+UI_HOUSING_PETTRAINING_INFO,"You can train Raised Pets in your housing inventory by entrusting them to a Caretaker. Each Caretaker NPC has different feeding schedules and intervals and is intended for a specific pet tier.\n\nSelect the Raised Pet you wish to train by #bdouble-clicking or dragging it into the slot#nb, then press the ""Done"" button to begin training.\n\n#cffff0000If you change the Raised Pet, the feeding schedule will reset. If the Caretaker's duration expires, training will end.#nc",你可以將小屋倉庫中的召喚獸委託給照護員進行訓練。每位照護員 NPC 的餵食時間表與間隔皆不同，並對應特定召喚獸階級。\n\n請以#b雙擊或拖曳到欄位#nb的方式選擇要訓練的召喚獸，然後按下「完成」按鈕開始訓練。\n\n#cffff0000若更換召喚獸，餵食進度將會重置。若照護員的期限結束，訓練也會終止。#nc
+UI_PETTRAINING_PET,Pet to Train,要訓練的召喚獸
 UI_PETTRAINING_CANDY,Pet Candy,寵物糖果
 UI_PETTRAINING_INTERVALS,Feeding Interval,餵食間隔
 UI_PETTRAINING_CONFIRM,"#bThe selected pet cannot be used while in training. #cffff0000If you stop the training, the pet will be returned.#nb#nc Proceed?",#b選定的寵物在訓練期間無法使用。#cffff0000若停止訓練，寵物將會返還。#nb#nc是否繼續？
@@ -2684,7 +2684,7 @@ UI_PETTRAINING_CLAIM,Claim,領取
 UI_PETTRAINING_NEXTCANDY,Next Candy In,距離下次糖果
 UI_PETTRAINING_CANCELTRAINING_HOUSING,You are about to cancel pet training. The pet will be returned to your housing inventory with its current progress. Proceed?,即將取消寵物訓練。寵物將以目前進度返還至小屋倉庫。是否繼續？
 UI_PETTRAINING_CANCELTRAINING,You are about to cancel pet training. The pet will be returned to your inventory with its current progress. Proceed?,即將取消寵物訓練。寵物將以目前進度返還至背包。是否繼續？
-UI_PETTRAINING_INFO,"You can train Raised Pets in your inventory by entrusting them to a Caretaker. Each Caretaker NPC has different feeding schedules and intervals and is intended for a specific pet tier.\n\nSelect the Raised Pet you wish to train by #bdouble-clicking or dragging it into the slot#nb, then press the ""Done"" button to begin training.\n\n#cffff0000If you change the Raised Pet, the feeding schedule will reset. If the Caretaker's duration expires, training will end.#nc",你可以將背包中的召喚獸委託給照護員進行訓練。每位照護員 NPC 的餵食時間表與間隔皆不同，並對應特定寵物階級。\n\n請以#b雙擊或拖曳到欄位#nb的方式選擇要訓練的召喚獸，然後按下「完成」按鈕開始訓練。\n\n#cffff0000若更換召喚獸，餵食進度將會重置。若照護員的期限結束，訓練也會終止。#nc
+UI_PETTRAINING_INFO,"You can train Raised Pets in your inventory by entrusting them to a Caretaker. Each Caretaker NPC has different feeding schedules and intervals and is intended for a specific pet tier.\n\nSelect the Raised Pet you wish to train by #bdouble-clicking or dragging it into the slot#nb, then press the ""Done"" button to begin training.\n\n#cffff0000If you change the Raised Pet, the feeding schedule will reset. If the Caretaker's duration expires, training will end.#nc",你可以將背包中的召喚獸委託給照護員進行訓練。每位照護員 NPC 的餵食時間表與間隔皆不同，並對應特定召喚獸階級。\n\n請以#b雙擊或拖曳到欄位#nb的方式選擇要訓練的召喚獸，然後按下「完成」按鈕開始訓練。\n\n#cffff0000若更換召喚獸，餵食進度將會重置。若照護員的期限結束，訓練也會終止。#nc
 UI_COUPLE_RING_TP,Teleports: %d,傳送次數：%d
 UI_COUPLE_RING_CHEER,Cheers: %d,鼓勵次數：%d
 UI_COUPLE_RING_SLOTS,Storage Slots: %d,銀行空間：%d
@@ -2804,13 +2804,13 @@ UI_LIFE_SHOP_REFRESH_TITLE,Shop Refresh,商店刷新
 UI_LIFE_WANDERING_SHOP_REFRESH_MSG,Use a Wandering Merchant Refresh Ticket to refresh the shop inventory?,要使用流浪商人刷新券來刷新商店庫存嗎？
 UI_LIFE_SHOP_REFRESH_BUTTON_TOOLTIP,Use %s to refresh the shop inventory,使用 %s 刷新商店庫存
 UI_LIFE_WANDERING_SHOP_TOGGLE_PRICE,Buy with %s,使用 %s 購買
-UI_LIFE_MASTERY_RANKING_TITLE,Mastery Rankings,精通排行榜
+UI_LIFE_MASTERY_RANKING_TITLE,Mastery Rankings,精通排名
 UI_LIFE_MASTERY_RANKING_RANK,Rank,排名
 UI_LIFE_MASTERY_RANKING_CHARNAME,Character Name,角色名稱
 UI_LIFE_MASTERY_RANKING_JOB,Job,職業
 UI_LIFE_MASTERY_RANKING_POINT,Mastery Points,精通點數
 UI_LIFE_MASTERY_RANKING_CLOSE,Close,關閉
-UI_LIFE_MASTERY_RANKING_REWARD_TITLE,Mastery Ranking Rewards,精通排行獎勵
+UI_LIFE_MASTERY_RANKING_REWARD_TITLE,Mastery Ranking Rewards,精通排名獎勵
 UI_LIFE_MASTERY_RANKING_REWARD_CLAIM_REWARD,Claim Rewards,領取獎勵
 UI_LIFE_MASTERY_RANKING_REWARD_DESC_ITEM_COUNT,%s x %d,%s x %d
 UI_LIFE_MASTERY_RANKING_REWARD_DESC_TITLE_ITEM_COUNT,"[%s]Title, %s x %d",[%s] 稱號，%s x %d
@@ -2831,7 +2831,7 @@ UI_LIFE_PRODUCTION_START,Production Start,開始製作
 UI_LIFE_CRAFT_START,Start,開始
 UI_LIFE_CRAFT_STOP,Stop,停止
 UI_LIFE_CRAFT_SEC_REDUCTION,%d sec\n(%d%% reduction applied),%d 秒\n(已套用 %d%% 縮減)
-UI_LIFE_CRAFT_RESET,Reset,重設
+UI_LIFE_CRAFT_RESET,Reset,重置
 UI_LIFE_CRAFT_COUNT,Crafts: %d,製作次數：%d
 UI_LIFE_PRODUCTION_MSGBOX_TEXT,Start production? It can be stopped at any time to get back the ingredients of unfinished crafts.\n\n#cffffc000Production time: %s#nc,要開始製作嗎？製作可隨時停止，並取回未完成部分的材料。\n\n#cffffc000製作時間：%s#nc
 UI_LIFE_PRODUCTION_MSGBOX_TEXT_UNKNOWN,Start production? It can be stopped at any time to get back the ingredients of unfinished crafts.\n\n#cffffc000Production time: %s~%s#nc,要開始製作嗎？製作可隨時停止，並取回未完成部分的材料。\n\n#cffffc000製作時間：%s~%s#nc
@@ -3180,7 +3180,7 @@ UI_DEBUG_SCENE_DEPTH_DEBUG,Scene depth debug,場景深度除錯
 UI_DEBUG_SCENE_REFLECT_DEBUG,Scene reflection debug,場景反射除錯
 UI_DEBUG_POST_COLOR_DEBUG,Post color debug,後處理色彩除錯
 UI_TITLE_GAME,Game,遊戲
-UI_TITLE_GRAPHICS,Graphics,圖形選項
+UI_TITLE_GRAPHICS,Graphics,圖形
 UI_TITLE_DEBUG,Debug,除錯
 UI_FIXED_HOUR,Fixed hour: ,固定時間：
 UI_TITLE_SHD_DEBUGGING,Shader Debugging,著色器除錯
@@ -3333,7 +3333,7 @@ UI_TOOLTIP_CLOSE_DMG,Damage Within 3M,3 公尺範圍內的傷害
 UI_TOOLTIP_FAR_DMG,Damage Further Than 5M,5 公尺範圍以外的傷害
 UI_DUNGEON_MODLEVEL,Lv.%d,Lv.%d
 UI_DUNGEON_MODIFIERS_DESC,\n\nCurrent bonuses:,\n\n目前加成：
-UI_TOOLTIP_AUTO_STACKS,Auto Attack Stack Chance,普攻堆疊層數機率
+UI_TOOLTIP_AUTO_STACKS,Auto Attack Stack Chance,普攻疊加層數機率
 UI_TOOLTIP_YOYORANGE,Yo-Yo Range,溜刃範圍
 UI_TOOLTIP_REQ_HP_RATE,HP: %d (%d%%),生命：%d (%d%%)
 UI_TOOLTIP_DST_HP_DEC_RATE,HP Consumption Decrease,減少生命消耗
@@ -3389,7 +3389,7 @@ UI_DUNGEONTIMERECAP_HELP_3,You reach Bronze Tier if you arrive at the boss room 
 UI_TOOLTIP_VS_POISON_DEF,Damage from Poisoned Enemies,來自中毒敵人的傷害
 UI_TOOLTIP_VS_POISON_ATK,Damage against Poisoned Enemies,對中毒敵人的傷害
 UI_TOOLTIP_STEALTH_CLEANSE,Chance to Cleanse Toxins on Stealth,隱身時淨化毒素機率
-UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息堆疊機率
+UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息疊加機率
 UI_TOOLTIP_VS_BURN_DEF,Damage from Burned Enemies,來自燃燒敵人的傷害
 UI_TOOLTIP_VS_WATER_DEF,Damage from Watered Enemies,來自潮濕敵人的傷害
 UI_TOOLTIP_VS_SUFFOCATE_DEF,Damage from Suffocated Enemies,來自窒息敵人的傷害
@@ -3558,7 +3558,7 @@ UI_WAVEDEFENSE_JOIN_MSG,%s invites you to join wave defense match. Accept the in
 UI_WAVEDEFENSE_JOINMATCH_TITLE,Join Wave Defense Match,加入波次防守戰
 UI_WAVEDEFENSE_JOINMATCH_MSG,You are about to join match %s. Confirm?,即將加入比賽 %s。是否確認？
 UI_WAVEDEFENSE_JOINMATCH_PWD,Password,密碼
-UI_WAVEDEFENSE_RANKING,Ranking,排行榜
+UI_WAVEDEFENSE_RANKING,Ranking,排名
 UI_WAVEDEFENSE_MILESTONE_HEADER,Milestones,里程碑
 UI_WAVEDEFENSE_MILESTONE_DESC,Clear waves with your team and claim exclusive rewards!,與隊友一同擊退各波敵人，領取專屬獎勵！
 UI_WAVEDEFENSE_MILESTONE,Clear %d total waves,累計通過 %d 波
@@ -3614,7 +3614,7 @@ UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorre
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,今日剩餘次數：%d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,我的今日最高分：%d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,最低等級：%d
-UI_LEFTORRIGHT_RANKING,Ranking,排行榜
+UI_LEFTORRIGHT_RANKING,Ranking,排名
 UI_LEFTORRIGHT_SCORE,Score: %d,分數：%d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
 UI_LEFTORRIGHT_COMBO,Combo: %d,連擊：%d
@@ -3628,7 +3628,7 @@ UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),我的排名：%d (前 %d%%
 UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,我的排名：-
 UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,我的最高分：%d
 UI_LEFTORRIGHT_CLOSE,Close,關閉
-UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,左或右排行榜
+UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,左或右排名
 UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最後更新：%s
 UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,今天尚無參加者。
 UI_LEFTORRIGHT_TIME_TITLE,Time:,時間：
@@ -3655,7 +3655,7 @@ UI_VENDORSALESLOG_REFRESH,Refresh,更新
 UI_OPTION_FARM_TRACKER,Farm Tracker,狩獵統計
 UI_FARMTRACKER_FILTER,Add Item to Farm Tracker,將物品加入狩獵統計
 UI_FARMTRACKER_TIME,Time : %s,時間：%s
-UI_FARMTRACKER_RESET,Reset Farm Tracker,重設狩獵統計
+UI_FARMTRACKER_RESET,Reset Farm Tracker,重置狩獵統計
 UI_FARMTRACKER_KILLS_LABEL,Kills,擊殺數
 UI_FARMTRACKER_PENYA_LABEL,Penyas,金幣
 UI_FARMTRACKER_FILTER_TITLE,Farm Tracker,狩獵統計
@@ -3685,12 +3685,12 @@ UI_TEAMFINDER_DETAILS_TITLE,Team Finder Details,隊伍搜尋詳情
 UI_TEAMFINDER_YOURROLE,Your Role,你的定位
 UI_TEAMFINDER_MESSAGELEADER,Message Leader,傳送訊息給團長
 UI_TEAMFINDER_EXPIRY,Remaining time:,剩餘時間：
-UI_TEAMFINDER_PRESETS,Presets,預設
+UI_TEAMFINDER_PRESETS,Presets,配置
 UI_TEAMFINDER_PRESET_SAVE,Save,儲存
 UI_TEAMFINDER_PRESET_APPLY,Apply,套用
 UI_TEAMFINDER_PRESET_REMOVE,Remove,移除
 UI_TEAMFINDER_PRESET_NAME,Name,名稱
-UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,儲存預設
-UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,請輸入預設的名稱。若使用現有名稱，將會覆寫該預設。
+UI_TEAMFINDER_PRESET_MSGBOX_TITLE,Save Preset,儲存配置
+UI_TEAMFINDER_PRESET_MSGBOX_TEXT,Enter a name for the preset. Setting an existing name overwrites it.,請輸入配置的名稱。若使用現有名稱，將會覆寫該配置。
 UI_TEAMFINDER_DELETE,Delete,刪除
 UI_APP_CONTENT_GUIDE_TIP,Open the guide about in game content.,開啟遊戲內容的指南。
