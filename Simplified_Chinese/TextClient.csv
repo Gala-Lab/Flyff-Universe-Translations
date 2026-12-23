@@ -134,7 +134,7 @@ TEXTCLIENT_APP_FAQ,FAQ,常见问题
 TEXTCLIENT_APP_FITTINGROOM,Fitting Room,试衣间
 TEXTCLIENT_APP_HELP_WIKI,Wiki Help,维基百科
 TEXTCLIENT_APP_INFO_PANG,Info-Pang,胖胖
-TEXTCLIENT_GUILDCOMBAT_CANNOT_PARTY,You cannot make a party in the Guild Siege arena.,您不能在公会战场中发起剧团邀请。
+TEXTCLIENT_GUILDCOMBAT_CANNOT_PARTY,You cannot make a party in the Guild Siege arena.,您不能在战场内发起剧团邀请。
 TEXTCLIENT_PPVP_ADD_PARTY,You cannot invite another character to join the party during party PvP.,进行剧团对战时，无法招募剧团成员。
 TEXTCLIENT_DUEL_ADD_PARTY,You cannot join the party during duel.,战斗期间不允许加入剧团。
 TEXTCLIENT_DUEL_ADD_GUILD,You cannot join the guild during duel.,战斗中无法加入公会。
@@ -214,7 +214,7 @@ TEXTCLIENT_ASS_FAME09,Prophet,预言主教
 TEXTCLIENT_ASS_FAME10,Oracle,神谕使者
 TEXTCLIENT_ALREADYFRIEND,That player is already in your friends list.,此玩家已登入在好友名单中
 TEXTCLIENT_MSGINVATE,You have asked for permission to add %s to your messenger.,您正在询问%s是否愿意加入好友名单中
-TEXTCLIENT_GUILDCOMBAT_CANNOT_FRIENDADD,You cannot add friends in the Guild Siege arena.,您不能在公会战场内添加好友。
+TEXTCLIENT_GUILDCOMBAT_CANNOT_FRIENDADD,You cannot add friends in the Guild Siege arena.,您不能在战场内添加好友。
 TEXTCLIENT_BATTLE_NOTFRIEND,You cannot add someone to your friends list while dueling.,战斗中无法添加好友
 TEXTCLIENT_MSGDENYINVATE,Invitation has been refused.,邀请已被拒绝。
 TEXTCLIENT_MSGDENY,%s is in the 'Refuse Messenger' setting.,%s目前是关闭好友功能的状态
@@ -274,16 +274,16 @@ TEXTCLIENT_PARTYQUEST_NOTJOIN,"If a member of party is over level %d, he cannot 
 TEXTCLIENT_ERROR_DONTCHECK,You cannot check that anymore.,无法再确认
 TEXTCLIENT_COMACCEPT,You have joined the %s guild.,您加入了%s公会
 TEXTCLIENT_COMLEAVE,You are no longer a member of the %s guild.,你不再是%s公会的成员。
-TEXTCLIENT_GUILDWARERRORLOGO,You cannot change your guild logo during a guild duel.,在公会对战期间您无法更改您的公会图标
-TEXTCLIENT_GUILDWARERRORNAME,You cannot change your guild name during a guild duel.,在公会对战期间您无法更改您的公会名称
+TEXTCLIENT_GUILDWARERRORLOGO,You cannot change your guild logo during a guild duel.,在公会对决期间您无法更改您的公会图标
+TEXTCLIENT_GUILDWARERRORNAME,You cannot change your guild name during a guild duel.,在公会对决期间您无法更改您的公会名称
 TEXTCLIENT_GUILDNOTICEUPDATE,A new Guild Notice has been posted. Please check it in the guild window.,公会的公告事项已更新，请从公会窗口确认内容
 TEXTCLIENT_GUILD_NAMEINUSE,That guild name is already in use. Please choose another one.,公会名字已经被使用了哦，请换一个吧
 TEXTCLIENT_GUILD_INVALIDNAME,This guild name contains unauthorized characters or words.,公会名称含有非法字符哦
 TEXTCLIENT_GUILDCHANGENAME,%s guild has changed their name to %s.,%s公会的名称已经修改为%s公会了
-TEXTCLIENT_GUILDWARNODISMISS,You cannot disband your guild during a guild duel.,在公会战期间无法解散公会
+TEXTCLIENT_GUILDWARNODISMISS,You cannot disband your guild during a guild duel.,在公会对决期间无法解散公会
 TEXTCLIENT_GUILDSALARYCHANGED,Salary for each title has been changed.,支付给该称号的薪水已改变完成
 TEXTCLIENT_GUILDPOWERCHANGED,Authority for each title has been changed.,各称号的权限已改变
-TEXTCLIENT_GUILDWARNOMEMBER,Unable to use the member management function during a guild duel.,在公会战期间无法使用管理公会成员的功能
+TEXTCLIENT_GUILDWARNOMEMBER,Unable to use the member management function during a guild duel.,在公会对决期间无法使用管理公会成员的功能
 TEXTCLIENT_GUILDMEMBER_PROMOTED,%s has been promoted.,将%s的称号提升了
 TEXTCLIENT_GUILDMEMBER_DEMOTED,%s has been demoted.,将%s的称号贬低了
 TEXTCLIENT_GUILD_TRANSFERLEADER,%s has become the guild master.,%s成为公会会长了
@@ -295,7 +295,7 @@ TEXTCLIENT_GUILDCHROFFLINE,The character you invited is offline.,邀请的角色
 TEXTCLIENT_GUILDNOTINCLUDE,You have to wait 2 days before joining another guild.,退出公会不到2天，因此无法加入新公会。
 TEXTCLIENT_GUILDFAILINVITATE,%s has refused to join the guild.,%s 拒绝加入公会。
 TEXTCLIENT_COMNOEXCOM,That guild does not exist.,此公会不存在
-TEXTCLIENT_GUILDWARNOINVATE,Cannot join a guild during a guild duel.,[公会战]公会战中无法加入公会。
+TEXTCLIENT_GUILDWARNOINVATE,Cannot join a guild during a guild duel.,[公会对决]对决中无法加入公会。
 TEXTCLIENT_COMHAVECOM,You are already in a guild.,您已经有所属公会，所以无法加入
 TEXTCLIENT_COMOVERMEMBER,The guild is full.,公会已超过上限人数
 TEXTCLIENT_COMACCEPTWELCOME,%s has joined the guild.,%s加入了公会。
@@ -473,7 +473,7 @@ TEXTCLIENT_NOTUSEVAG,You can use this item after your 1st job change.,一转后�
 TEXTCLIENT_CHECKEQUIP,Please unequip the item first.,请先卸下装备。
 TEXTCLIENT_PK_BLINK_NO,You cannot use a blinkwing at Kebaras.,你不能在卡巴拉斯岛使用翅膀。
 TEXTCLIENT_BLINK_EVENT_NO,You cannot use a blinkwing during event.,活动期间无法使用传送翅膀。
-TEXTCLIENT_GUILDCOMBAT_NO_OUTWAR,You cannot use Blinkwings to escape the Guild Siege arena.,您不能使用回城卷来逃离公会战场。
+TEXTCLIENT_GUILDCOMBAT_NO_OUTWAR,You cannot use Blinkwings to escape the Guild Siege arena.,您不能使用回城卷来逃离战场。
 TEXTCLIENT_ARENA_BLINKPOOL,You cannot use Blinkpool in the Arena.,您无法在竞技场内使用传送翅膀。
 TEXTCLIENT_WARNINGCCLS,Your stats will reset after you change your job. Do you want to change your job?,转职之后，所有的技能变为初始化，您要转职吗？
 TEXTCLIENT_CHANGECLASS,You successfully changed your Job to %s.,您的职业已改变为%s了
@@ -530,32 +530,32 @@ TEXTCLIENT_FATHER,#cff0000ff I am your father!#nc,#cff0000ff我是你老爸啦�
 TEXTCLIENT_MOTHER,#cff0000ff I am your mother!#nc,#cff0000ff我是你老娘啦！#nc
 TEXTCLIENT_COMNOHAVECOM,Cannot cancel because you do not belong to a guild.,您没有所属公会，所以没有可解散的公会
 TEXTCLIENT_COMDELNOKINGPIN,Only the guild leader can disband the guild.,您不是公会首领，所以无法解散公会
-TEXTCLIENT_GUILDWARREQLV6,Your guild level has to be higher than 5 to declare a guild duel.,[公会战]公会级别达到6级才能发出公会战宣言。
-TEXTCLIENT_GUILDWARSTILLNOWAR,Unable to declare war during guild duel.,[公会战]公会战中无法发出公会战宣言。
-TEXTCLIENT_GUILDWARNOTHINGGUILD,That Guild does not exist.,[公会战]无法找到此名称公会。
+TEXTCLIENT_GUILDWARREQLV6,Your guild level has to be higher than 5 to declare a guild duel.,[公会对决]公会级别达到6级才能宣战。
+TEXTCLIENT_GUILDWARSTILLNOWAR,Unable to declare war during guild duel.,[公会对决]对决中无法发出宣战。
+TEXTCLIENT_GUILDWARNOTHINGGUILD,That Guild does not exist.,[公会对决]无法找到此名称公会。
 TEXTCLIENT_GUILDWAROTHERLV6,Unable to declare a guild duel. Opposing guild level is below 6.,对方公会的公会等级未到6级，所以无法对他们宣战
-TEXTCLIENT_GUILDWARMASTEROFF,The opposing Guild Leader is offline.,[公会战]对方公会的公会长不在线状态。
-TEXTCLIENT_GUILDWARMEMBER10,The opposing guild must have at least 10 members.,[公会战]对方公会会员人数要超过10人。
-TEXTCLIENT_GUILDWAROTHERWAR,The other guild is already participating in a guild duel.,其他公会已在进行公会战。
+TEXTCLIENT_GUILDWARMASTEROFF,The opposing Guild Leader is offline.,[公会对决]对方公会会长不在线。
+TEXTCLIENT_GUILDWARMEMBER10,The opposing guild must have at least 10 members.,[公会对决]对方公会会员人数要超过10人。
+TEXTCLIENT_GUILDWAROTHERWAR,The other guild is already participating in a guild duel.,其他公会已在进行公会对决。
 TEXTCLIENT_GUILDWARDECLINED,Opposing guild leader declined the duel.,对方公会会长谢绝了您的战斗邀请哦
-TEXTCLIENT_GUILDWARNOFINDGUILD,Cannot find the guild that declared a guild duel.,[公会战]无法找到发出公会战宣言的公会。
+TEXTCLIENT_GUILDWARNOFINDGUILD,Cannot find the guild that declared a guild duel.,[公会对决]无法找到发出宣战的公会。
 TEXTCLIENT_PK_NOFLIGHT_DURING,You cannot duel when only one player is flying.,当只有一名玩家在飞行时，您无法决斗。
-TEXTCLIENT_GUILDWARERRORDUEL,You cannot duel during a guild duel.,进行公会对战时，无法申请个人对战
-TEXTCLIENT_GUILDWARSTART,A guild duel has started between %s Guild and %s Guild.,[公会战]%s公会和%s公会开始了公会战。
-TEXTCLIENT_GUILDWARSTILL,A guild duel between %s Guild and %s Guild is in progress.,[公会战]%s公会和%s公会的公会战正在进行中。
-TEXTCLIENT_GUILDWARDOING,You are at war with another guild.,[公会战]正在参加公会战。
+TEXTCLIENT_GUILDWARERRORDUEL,You cannot duel during a guild duel.,进行公会对决时，无法申请个人对战
+TEXTCLIENT_GUILDWARSTART,A guild duel has started between %s Guild and %s Guild.,[公会对决]%s公会和%s公会开始了公会对决。
+TEXTCLIENT_GUILDWARSTILL,A guild duel between %s Guild and %s Guild is in progress.,[公会对决]%s公会和%s公会的公会对决正在进行中。
+TEXTCLIENT_GUILDWARDOING,You are at war with another guild.,[公会对决]正在参加对决。
 TEXTCLIENT_SHOUTAGREE,Shout messages allowed,"允许""呼喊""发送消息"
 TEXTCLIENT_SHOUTREFUSE,Shout messages refused,"不允许""呼喊""发送消息"
-TEXTCLIENT_GUILDWARWIN_MASTER,A Guild Leader has been killed!,[公会战]杀掉公会会长。
-TEXTCLIENT_GUILDWARWIN_GIVEUP,Victory! Opponent guild has conceded.,[公会战]对方公会投降。
-TEXTCLIENT_GUILDWARWIN_TIMEUP,Victory by default!,[公会战]因对方弃权而获胜！
-TEXTCLIENT_GUILDWARWIN_KILLNUM,Victory due to number of opponents killed!,[公会战]除掉更多的对方会员。
-TEXTCLIENT_GUILDWARWIN,The guild duel between %s and %s has finished. The Guild %s has won. %s.,[公会战]%s公会和%s公会的公会战中%s公会以%s取得胜利。
-TEXTCLIENT_GUILDWARPEACE,%s and %s have agreed to a truce.,[公会战]%s公会和%s公会达成休战。
-TEXTCLIENT_GUILDWARDRAW,The guild duel between %s and %s resulted in a tie.,[公会战]%s公会和%s公会的公会战以停战告终。
-TEXTCLIENT_GUILDWARNOETC,You are either not participating in a guild duel or have already given up.,您目前不是公会战中或投降状态。
-TEXTCLIENT_GUILDWARGIVEUP,%s of %s Guild has given up.,[公会战]%s公会的%s表示投降。
-TEXTCLIENT_GUILDWARPEACEDECLINED,Opposing guild declined the truce.,对立的公会拒绝了休战
+TEXTCLIENT_GUILDWARWIN_MASTER,A Guild Leader has been killed!,[公会对决]击杀公会会长。
+TEXTCLIENT_GUILDWARWIN_GIVEUP,Victory! Opponent guild has conceded.,[公会对决]对方公会投降。
+TEXTCLIENT_GUILDWARWIN_TIMEUP,Victory by default!,[公会对决]因对方弃权而获胜！
+TEXTCLIENT_GUILDWARWIN_KILLNUM,Victory due to number of opponents killed!,[公会对决]击杀更多的对方会员。
+TEXTCLIENT_GUILDWARWIN,The guild duel between %s and %s has finished. The Guild %s has won. %s.,[公会对决]%s公会和%s公会的对决中，%s公会以%s取得胜利。
+TEXTCLIENT_GUILDWARPEACE,%s and %s have agreed to a truce.,[公会对决]%s公会和%s公会达成休战。
+TEXTCLIENT_GUILDWARDRAW,The guild duel between %s and %s resulted in a tie.,[公会对决]%s公会和%s公会的对决以停战告终。
+TEXTCLIENT_GUILDWARNOETC,You are either not participating in a guild duel or have already given up.,您目前不在公会对决中，或您已投降。
+TEXTCLIENT_GUILDWARGIVEUP,%s of %s Guild has given up.,[公会对决]%s公会的%s表示投降。
+TEXTCLIENT_GUILDWARPEACEDECLINED,Opposing guild declined the truce.,敌对公会拒绝了休战
 TEXTCLIENT_GUILDWARDEAD,"A warrior of %s Guild, %s, has been killed.",%s 公会的一名成员 %s 已被击杀
 TEXTCLIENT_DISGUISE_DNT_WING,You cannot use a Trans and Glow item at the same time.,您不能同时使用变身球和光环物品。
 TEXTCLIENT_NOTUSESKILL_ITEMUSE,You used the same item earlier. Try again after its effects have worn off.,正在使用同样的物品，目前使用的物品使用完毕后再使用
@@ -614,83 +614,83 @@ TEXTCLIENT_ERROR_CHATTING_3,Currently your chat has been blocked.(Remaining: %d 
 TEXTCLIENT_LIMIT_SHOUT,Shouting is only allowed 5 times per 60 seconds.,"60秒内只可以""呼喊""五次。"
 TEXTCLIENT_LIMIT_FULL_SHOUT,Shouting with Full Shout is only allowed once every 2 minutes.,"2分钟内只能使用一次全局""呼喊""哦。"
 TEXTCLIENT_GUILDCOMBAT_NOT_GUILD_LEADER,You are not in a guild or are not the Guild Master.,没有公会或不是公会会长
-TEXTCLIENT_GUILDCOMBAT_REQUESTEND,Guild Siege is closed.,公会战已结束。
+TEXTCLIENT_GUILDCOMBAT_REQUESTEND,Guild Siege is closed.,公会混战已结束。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_LEVEL,Your guild must be at least level %d to apply for the Guild Siege.,公会等级%d以上，才可以申请对战
 TEXTCLIENT_GUILDCOMBAT_REQUEST_BASEPENYA,It will cost you at least %d Penya to apply to the siege.,基本金币%d以上，才可以申请对战
 TEXTCLIENT_GUILDCOMBAT_REQUEST_PENYA,It will cost you %d Penya to apply to the siege.,申请对战将会花费你%d 金币。
 TEXTCLIENT_GUILDCOMBAT_REQUEST_NOTPENYA,You can apply to the guild siege if you have the required Penya.,手中要拥有金币才可以申请对战
 TEXTCLIENT_GUILDCOMBAT_APP_CONFIRM,Your previous bid was %d Penya. You have added %d Penya to increase your bid.,您之前提交的申请费是%d 金币。您现已添加%d 金币的申请费。
-TEXTCLIENT_GUILDCOMBAT_REQUEST_GUILDCOMBAT,You have successfully applied to the Guild Siege.,已成功提交公会战申请。您可以在每周六晚9点组织公会战入场。
-TEXTCLIENT_GUILDCOMBAT_APP,Registration for Guild Siege has finished.,公会战报名已结束
+TEXTCLIENT_GUILDCOMBAT_REQUEST_GUILDCOMBAT,You have successfully applied to the Guild Siege.,已成功提交公会混战申请。您可以在每周六晚9点组织公会混战入场。
+TEXTCLIENT_GUILDCOMBAT_APP,Registration for Guild Siege has finished.,公会混战报名已结束
 TEXTCLIENT_GUILDCOMBAT_NOT_USE,You cannot use it right now.,目前无法使用
-TEXTCLIENT_GUILDCOMBAT_NOTAPP,You did not apply for the Guild Siege.,你没有申请公会战。
-TEXTCLIENT_GUILDCOMBAT_EXPENSE_RETURN,The application fee has been refunded.,未能成功参加公会战时，申请费将会退还。
-TEXTCLIENT_GUILDCOMBAT_CANCEL,Your guild's application for the Guild Siege has been canceled.,取消所申请的公会战了！
-TEXTCLIENT_GC_CANCELREQUEST,Guild Siege Application Refund,因取消公会对战而退回的金额
+TEXTCLIENT_GUILDCOMBAT_NOTAPP,You did not apply for the Guild Siege.,你没有申请公会混战。
+TEXTCLIENT_GUILDCOMBAT_EXPENSE_RETURN,The application fee has been refunded.,未能成功参加公会混战时，申请费将会退还。
+TEXTCLIENT_GUILDCOMBAT_CANCEL,Your guild's application for the Guild Siege has been canceled.,成功取消了公会混战的申请！
+TEXTCLIENT_GC_CANCELREQUEST,Guild Siege Application Refund,因取消公会混战而退回的金额
 TEXTCLIENT_GC_CANCELREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application has been canceled, and the application fee has been refunded. Please note that a 20% commission has been deducted.\nHave a nice day!",你好。我是一个名叫多拿里斯的公会管理员。\n由于您的取消，我将退还您的钱。我将扣除 20% 作为佣金。\n祝你拥有美好的一天！
-TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT,Today's Guild Siege will not be held due to lack of participants.,今日公会战因参战人数不足而暂停。
+TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT,Today's Guild Siege will not be held due to lack of participants.,今日公会混战因参战人数不足而暂停。
 TEXTCLIENT_GUILDCOMBAT_ENJOY,Have a good day!,祝您有个快乐的时光
-TEXTCLIENT_GUILDCOMBAT_JOIN_OK,You have qualified to enter the Guild Siege. Please complete your lineup setup in Flarine.,"你有资格进入公会战！现在请在帕里完成""公会战组织""。"
-TEXTCLIENT_GUILDCOMBAT_JOIN_CANCEL,"You did not qualify for this Guild Siege. Please try again next week. After the Guild Siege ends, you may reclaim the application fee in Flarine.",未获得参加本次公会战的资格。请下周再来。本周公会战结束后，您可以在帕里镇收到申请费退款。
-TEXTCLIENT_GUILDCOMBAT_OPEN_READY_MSG,The Guild Siege will begin soon. You will be automatically teleported to Flaris after %d seconds.,稍后会进行公会战，%d秒后即将移动至帕里
-TEXTCLIENT_GUILDCOMBAT_OPEN_MSG,You can now enter the Guild Siege arena through Franky in Flarine.,从现在开始，在帕里镇的法兰奇可以让您进入公会战场。
-TEXTCLIENT_GUILDCOMBAT_NOW_PLAYER_MAKEUP,You can now set up the Guild Siege lineup.,"""现在开始可以进行 """"组织参加公会战的对战者"""""""
-TEXTCLIENT_GUILDCOMBAT_PLAYER_MAKEUP_FINISH,Lineup Setup Ends In,公会战的组织队伍与准备的时间
-TEXTCLIENT_GUILDCOMBAT_MAINTENANCE,Combat Starts In,公会战开始于
+TEXTCLIENT_GUILDCOMBAT_JOIN_OK,You have qualified to enter the Guild Siege. Please complete your lineup setup in Flarine.,你入选了本轮公会混战！现在请在帕里完成备阵。
+TEXTCLIENT_GUILDCOMBAT_JOIN_CANCEL,"You did not qualify for this Guild Siege. Please try again next week. After the Guild Siege ends, you may reclaim the application fee in Flarine.",未获得参加本次公会混战的资格。请下周再来。本周公会混战结束后，您可以在帕里镇收到申请费退款。
+TEXTCLIENT_GUILDCOMBAT_OPEN_READY_MSG,The Guild Siege will begin soon. You will be automatically teleported to Flaris after %d seconds.,稍后会进行公会混战，%d秒后即将移动至帕里
+TEXTCLIENT_GUILDCOMBAT_OPEN_MSG,You can now enter the Guild Siege arena through Franky in Flarine.,您现在可以于帕里镇的法兰奇处进入战场。
+TEXTCLIENT_GUILDCOMBAT_NOW_PLAYER_MAKEUP,You can now set up the Guild Siege lineup.,现在开始可以组织参加公会混战的对战者
+TEXTCLIENT_GUILDCOMBAT_PLAYER_MAKEUP_FINISH,Lineup Setup Ends In,备阵截止时间
+TEXTCLIENT_GUILDCOMBAT_MAINTENANCE,Combat Starts In,战场开启时间
 TEXTCLIENT_GUILDCOMBAT_WAR_END,Combat Ends In,战斗结束
 TEXTCLIENT_GUILDCOMBAT_EXIT_MSG,Teleporting to Flarine,移动至帕里
-TEXTCLIENT_GUILDCOMBAT_JOIN_NOW,You can now enter the Guild Siege.,公会战已开始，请入场！
-TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP,You cannot edit the lineup at this time.,现在无法组织公会战参加者
-TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP_FAIL,Your guild did not apply for the Guild Siege or was not accepted.,没有申请公会战或没有获得对战资格。
+TEXTCLIENT_GUILDCOMBAT_JOIN_NOW,You can now enter the Guild Siege.,公会混战已开始，请入场！
+TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP,You cannot edit the lineup at this time.,现在无法组织公会混战参加者
+TEXTCLIENT_GUILDCOMBAT_CANNOT_MAKEUP_FAIL,Your guild did not apply for the Guild Siege or was not accepted.,没有申请公会混战或没有获得参战资格。
 TEXTCLIENT_GUILDCOMBAT_SELECTION_MAX,The number %d of people was exceeded.,超过了 %d 人。
 TEXTCLIENT_GUILDCOMBAT_LIMIT_LEVEL_NOTICE,You should be over level %d for an entry.,达到 %d 级后才能进入。
 TEXTCLIENT_GUILDCOMBAT_ALREADY_ENTRY,Be registered. Register again.,已经被注册过，请重新注册。
 TEXTCLIENT_GUILDCOMBAT_MASTER_NOT_ASSIGN_DEFENDER,The Guild Master cannot be assigned as the Defender.,公会会长无法成为防守关键人物
-TEXTCLIENT_GUILDCOMBAT_HAVENOT_MASTER,There is no Guild Master or Kingpin in the lineup.,参加公会对战者，没有公会会长或副会长。
+TEXTCLIENT_GUILDCOMBAT_HAVENOT_MASTER,There is no Guild Master or Kingpin in the lineup.,参战阵容缺少公会会长或副会长。
 TEXTCLIENT_GUILDCOMBAT_NOT_ASSIGN_DEFENDER,No Defender has been assigned. Please select a Defender.,尚未决定防守关键人物，请选择防守关键人物
 TEXTCLIENT_GUILDCOMBAT_HAVENOT_PLAYER,No participants have been selected. Please select participants.,没有出战者，请选择出战者
-TEXTCLIENT_GUILDCOMBAT_ENTER,The Guild Siege is now open.,本周的公会对战即将开始
+TEXTCLIENT_GUILDCOMBAT_ENTER,The Guild Siege is now open.,本周的公会混战即将开始
 TEXTCLIENT_GUILDCOMBAT_NOT_JOIN,Please join after a while.,目前无法进入
 TEXTCLIENT_GUILDCOMBAT_NOT_OPEN,Preparations underway.,准备中
 TEXTCLIENT_GUILDCOMBAT_NOTENTER_VAGRANT,Vagrants are not eligible for the Guild Siege. Please try again after your first job change.,初心者无法进入，请转职后再进入场地
-TEXTCLIENT_GUILDCOMBAT_NOTENTER_SPECIALIST,A character with third class is not eligible for Lv165 guild siege.,三转角色不符合参与165级公会战的要求。
-TEXTCLIENT_GUILDCOMBAT_WELCOME,Welcome to the Guild Siege.,欢迎来到公会战
+TEXTCLIENT_GUILDCOMBAT_NOTENTER_SPECIALIST,A character with third class is not eligible for Lv165 guild siege.,三转角色不符合参与165级公会混战的要求。
+TEXTCLIENT_GUILDCOMBAT_WELCOME,Welcome to the Guild Siege.,欢迎来到公会混战
 TEXTCLIENT_GUILDCOMBAT_ZOOM_USE,You can zoom the camera using the [Scroll Lock] key.,按Scroll Lock时，镜头会拉近。
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_MASTER,You are the Guild Master! Defeating the Defender grants 1 bonus point.,您是公会会长！击败防御者，您会获得奖励
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_DEFENDER,"You are the Defender! If you are defeated, the enemy gains 1 bonus point.",您是防守关键人物！被敌对猎杀时，要给予敌对分数，请注意这一点之后，进行对战！
 TEXTCLIENT_GUILDCOMBAT_JOIN_MSG_GENERAL,Defeat your opponents for the glory of your guild! Defeating the Defender grants 1 bonus point.,为了公会的荣耀，打败你的对手吧！击败防守方，你将获得额外奖励。
-TEXTCLIENT_GUILDCOMBAT_MASTER_MAP,You have entered the Guild Siege combat area!,恭喜，抵达公会战地区了！
+TEXTCLIENT_GUILDCOMBAT_MASTER_MAP,You have entered the Guild Siege combat area!,恭喜，抵达公会混战地区了！
 TEXTCLIENT_GUILDCOMBAT_MAINTENANCE2,Combat will begin after the Preparation Phase. Prepare for battle!,稍后马上进行战斗
 TEXTCLIENT_GUILDCOMBAT_WAR,Start Combat,战斗开始
 TEXTCLIENT_GUILDCOMBAT_POINT_MASTER,The Guild Master has gained %d points!,公会会长获得了%d！
 TEXTCLIENT_GUILDCOMBAT_POINT_GENERAL,Your guild has gained %d points!,你的公会获得了 %d 积分！
 TEXTCLIENT_GUILDCOMBAT_POINT_DEFENDER,Your defender is dead! %s guild has gained an extra point!,你方防守关键人物被击杀！%s公会得分！
 TEXTCLIENT_GUILDCOMBAT_POINT_REVIVAL,You gained %d resurrection points!,你获得了 %d 复活点数!
-TEXTCLIENT_GUILDCOMBAT_WRONG_CHANNEL,You must be connected on Channel 1 to enter the Guild Siege.,你必须连接到1频道才能进入公会战区域。
-TEXTCLIENT_GUILDCOMBAT_END,The Guild Siege has ended.,公会战结束了
+TEXTCLIENT_GUILDCOMBAT_WRONG_CHANNEL,You must be connected on Channel 1 to enter the Guild Siege.,你必须进入1频道才能进入战场。
+TEXTCLIENT_GUILDCOMBAT_END,The Guild Siege has ended.,公会混战结束了
 TEXTCLIENT_GUILDCOMBAT_WINNER,This week's winning guild: %s.,本周获胜的公会是：%s。
 TEXTCLIENT_GUILDCOMBAT_WINNER1,MVP: %s.,MVP是%s
 TEXTCLIENT_GUILDCOMBAT_WINNER2,Congratulations!,恭喜！
 TEXTCLIENT_GUILDCOMBAT_JOIN_LIMIT_TIME,Entry Phase Ends In,时间限制
-TEXTCLIENT_GUILDCOMBAT_NOT_INVITATION_GUILD,You can not invite someone to the guild while in Guild Siege.,公会战过程中无法邀请新成员。
-TEXTCLIENT_GUILDCOMBAT_NOT_DISSOLVE_GUILD,You can disband a guild that has applied for a Guild Siege.,已申请公会战，无法解散公会。
-TEXTCLIENT_GUILDCOMBAT_NOT_LEAVE_GUILD,You can not quit from a guild while in Guild Siege.,公会战对战中无法退出公会。
-TEXTCLIENT_GUILDCOMBAT_NO_MEMBER,Unable to use the member management function during Guild Siege.,公会攻城期间无法使用会员管理功能
-TEXTCLIENT_GUILDCOMBAT_NOT_CHANGE_LOGO,You cannot change your guild logo during Guild Siege.,在公会战期间无法更改您的公会图标
-TEXTCLIENT_GUILDCOMBAT_NOT_CHANGE_NAME,You cannot change your guild name during Guild Siege.,在公会攻城期间无法更改您的公会名称
-TEXTCLIENT_GUILDCOMBAT_NOT_WAR,Unable to declare war during Guild Siege.,公会战期间无法宣战。
+TEXTCLIENT_GUILDCOMBAT_NOT_INVITATION_GUILD,You can not invite someone to the guild while in Guild Siege.,公会混战过程中无法邀请新成员。
+TEXTCLIENT_GUILDCOMBAT_NOT_DISSOLVE_GUILD,You can disband a guild that has applied for a Guild Siege.,已申请公会混战，无法解散公会。
+TEXTCLIENT_GUILDCOMBAT_NOT_LEAVE_GUILD,You can not quit from a guild while in Guild Siege.,公会混战对战中无法退出公会。
+TEXTCLIENT_GUILDCOMBAT_NO_MEMBER,Unable to use the member management function during Guild Siege.,公会混战期间无法使用成员管理功能
+TEXTCLIENT_GUILDCOMBAT_NOT_CHANGE_LOGO,You cannot change your guild logo during Guild Siege.,在公会混战期间无法更改您的公会徽标
+TEXTCLIENT_GUILDCOMBAT_NOT_CHANGE_NAME,You cannot change your guild name during Guild Siege.,在公会混战期间无法更改您的公会名称
+TEXTCLIENT_GUILDCOMBAT_NOT_WAR,Unable to declare war during Guild Siege.,公会混战期间无法宣战。
 TEXTCLIENT_EVENT_STANDS_NOTUSEITEM,You cannot use items during the event.,活动期间你无法使用物品。
 TEXTCLIENT_EVENT_STANDS_NOTUSESKILL,You cannot use skills during the event.,活动期间无法使用技能。
 TEXTCLIENT_EVENT_STANDS_NOTENCHANT,You cannot enchant during the event.,活动期间你无法施法。
 TEXTCLIENT_EVENT_STANDS_NOTSHOUT,You cannot shout during the event.,"活动期间你无法""呼喊""。"
-TEXTCLIENT_GUILDCOMBAT_NOT_GETITEM,That is unavailable during the Guild Siege.,公会战期间无法使用。
-TEXTCLIENT_GC_NOTREQUEST,Guild Siege Application Refund,公会战申请落选后的退回金额
-TEXTCLIENT_GC_NOTREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application was unsuccessful, and the application fee has been refunded. Please note that a 2% commission has been deducted.\nWe hope to see you at the Guild Siege again.\nHave a nice day!",大家好~我是公会对战的主办人多拿里斯。\n因你的公会未进入前8名，所以扣除申请对战的2%手续费，请取回其他剩下的金额。\n希望下次可以参加公会对战~\n感谢您的支持。
-TEXTCLIENT_GUILDCOMBAT_NOT_MVP,"You have already claimed the MVP reward, or you are not the MVP.",已经领取MVP奖金，或您不是公会战的MVP
-TEXTCLIENT_GUILDCOMBAT_JACKPOT_LIMIT,The Penya reward could not be delivered because it would exceed your inventory limit. Please contact a GM through helpshift to receive your reward. We apologize for the inconvenience.,由于收到公会攻城战奖金时，金币数量超过了背包金币的上限，请在网站上向GM领取奖金。对给您带来的不便深感抱歉
+TEXTCLIENT_GUILDCOMBAT_NOT_GETITEM,That is unavailable during the Guild Siege.,公会混战期间无法使用。
+TEXTCLIENT_GC_NOTREQUEST,Guild Siege Application Refund,公会混战申请落选后的退回金额
+TEXTCLIENT_GC_NOTREQUEST1,"Hello, this is [Guild Siege Manager] Donaris.\nYour Guild Siege application was unsuccessful, and the application fee has been refunded. Please note that a 2% commission has been deducted.\nWe hope to see you at the Guild Siege again.\nHave a nice day!",大家好~我是公会混战的主办人多拿里斯。\n因你的公会未进入前8名，所以扣除申请对战的2%手续费，请取回其他剩下的金额。\n希望下次可以参加公会混战~\n感谢您的支持。
+TEXTCLIENT_GUILDCOMBAT_NOT_MVP,"You have already claimed the MVP reward, or you are not the MVP.",已经领取MVP奖金，或您不是公会混战的MVP
+TEXTCLIENT_GUILDCOMBAT_JACKPOT_LIMIT,The Penya reward could not be delivered because it would exceed your inventory limit. Please contact a GM through helpshift to receive your reward. We apologize for the inconvenience.,由于收到公会混战奖金时，金币数量超过了背包金币的上限，请在网站上向GM领取奖金。对给您带来的不便深感抱歉
 TEXTCLIENT_GUILDCOMBAT_MVP_PENYA,You have received %d Penya as the MVP. Congratulations!,作为 MVP，您已获得 %d 金币的奖励 。恭喜！
 TEXTCLIENT_GUILDCOMBAT_WINNER_NOT_GUILD,"You have already received the reward, or you are not eligible to reclaim the application fee.",已经收回奖金或不是收奖金的对象
-TEXTCLIENT_GUILDCOMBAT_JACKPOT,You have received %d Penya as a Guild Siege reward. Congratulations!,你收到了 %d 金币作为公会战的奖金。恭喜！
+TEXTCLIENT_GUILDCOMBAT_JACKPOT,You have received %d Penya as a Guild Siege reward. Congratulations!,你收到了 %d 金币作为公会混战的奖金。恭喜！
 TEXTCLIENT_GUILDCOMBAT_JACKPOT_CANCEL,You received %d Penya minus the amount you paid for the application.,您收到 %d 金币 减去您为申请所支付的金币。
 TEXTCLIENT_BEAUTYSHOP_DISGUISE,You can't use this while a transy is in use.,变身中无法使用。
 TEXTCLIENT_BANNED,This account is banned. Contact FlyFF Support for assistance.,此帐号被冻结或需至官网重新认证
@@ -882,31 +882,31 @@ TEXTCLIENT_ITEM_TRANSMUTE_REMOVE,The transmutation has been removed.,外观转�
 TEXTCLIENT_ADDWARDROBE,The item has been added to your wardrobe.,该物品已被添加到您的衣橱。
 TEXTCLIENT_GUILDWARCHANNEL,Unable to declare war in this channel.,无法在此频道宣战。
 TEXTCLIENT_APP_BATTLEPASS,Flyff Pass,Flyff通行证
-TEXTCLIENT_BATTLEPASS_MISSIONCOMPLETE,%s mission %s completed.,%s 任务 %s 已完成。
-TEXTCLIENT_BATTLEPASS_GETPOINTS,You received %d %s points.,你获得了 %d %s 点数。
+TEXTCLIENT_BATTLEPASS_MISSIONCOMPLETE,%s mission %s completed.,%s任务 - %s 已完成。
+TEXTCLIENT_BATTLEPASS_GETPOINTS,You received %d %s points.,你获得了 %d点 %s的活跃点数。
 TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s赛季已重置！
-TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,您达到了%s等级%d!
-TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,你达到了 %s 额外奖励等级 %d+%d!
-TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,现在不处于战斗通行证赛季。
-TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,感谢您购买%s扩展包！
-TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买%s扩展包以获得更多的奖励!
-TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有80级或以下级别的角色可以申请本次Lv80公会战。
-TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,只有还未完成二转职业的角色才能申请本次Lv60公会战。
-TEXTCLIENT_GUILDCOMBAT165_MAXLEVEL,Only characters who did not complete the third class change can apply to this Lv165 Guild Siege.,只有未完成三转的角色才可申请本次165级公会战。
-TEXTCLIENT_GUILDCOMBAT_ENTER1,The Lv80 Guild Siege is held for this week.,Lv80公会战本周正常举行。
-TEXTCLIENT_GUILDCOMBAT_ENTER2,The Lv60 Guild Siege is held for this week.,Lv60公会战本周正常举行。
-TEXTCLIENT_GUILDCOMBAT_ENTER3,The Lv165 Guild Siege is held for this week.,本周将进行165级公会战。
-TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT1,Today's Lv80 Guild Siege will not be held due to lack of participants.,今天的80级公会战由于缺少参与者而无法进行。
-TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT2,Today's Lv60 Guild Siege will not be held due to lack of participants.,今天的60级公会战由于缺少参与者而无法进行。
-TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT3,Today's Lv165 Guild Siege will not be held due to lack of participants.,今天的165级公会战由于缺少参与者而无法进行。
-TEXTCLIENT_GUILDCOMBAT_END1,The Level 80 Guild Siege has ended.,80级公会战已经结束了。
-TEXTCLIENT_GUILDCOMBAT_END2,The Level 60 Guild Siege has ended.,60级公会战已经结束了。
-TEXTCLIENT_GUILDCOMBAT_END3,The Level 165 Guild Siege has ended.,165级公会战已经结束了。
+TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,您的%s达到了等级 %d!
+TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,您的%s达到了额外奖励等级 %d+%d!
+TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,没有开放的Flyffyff通行证。
+TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,感谢您购买通行证扩展！
+TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买商城在售的扩展通行证以获得更多的奖励!
+TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有80级或以下级别的角色可以申请本次Lv80公会混战。
+TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,只有还未完成二转职业的角色才能申请本次Lv60公会混战。
+TEXTCLIENT_GUILDCOMBAT165_MAXLEVEL,Only characters who did not complete the third class change can apply to this Lv165 Guild Siege.,只有未完成三转的角色才可申请本次165级公会混战。
+TEXTCLIENT_GUILDCOMBAT_ENTER1,The Lv80 Guild Siege is held for this week.,Lv80公会混战本周正常举行。
+TEXTCLIENT_GUILDCOMBAT_ENTER2,The Lv60 Guild Siege is held for this week.,Lv60公会混战本周正常举行。
+TEXTCLIENT_GUILDCOMBAT_ENTER3,The Lv165 Guild Siege is held for this week.,本周将进行165级公会混战。
+TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT1,Today's Lv80 Guild Siege will not be held due to lack of participants.,今天的80级公会混战由于缺少参与者而无法进行。
+TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT2,Today's Lv60 Guild Siege will not be held due to lack of participants.,今天的60级公会混战由于缺少参与者而无法进行。
+TEXTCLIENT_GUILDCOMBAT_NEXT_COMBAT3,Today's Lv165 Guild Siege will not be held due to lack of participants.,今天的165级公会混战由于缺少参与者而无法进行。
+TEXTCLIENT_GUILDCOMBAT_END1,The Level 80 Guild Siege has ended.,80级公会混战已经结束了。
+TEXTCLIENT_GUILDCOMBAT_END2,The Level 60 Guild Siege has ended.,60级公会混战已经结束了。
+TEXTCLIENT_GUILDCOMBAT_END3,The Level 165 Guild Siege has ended.,165级公会混战已经结束了。
 TEXTCLIENT_GUILDCOMBAT_CHIPS,%d %s have been sent to your inventory or mail box.,%d %s 已发送至您的背包或邮箱。
-TEXTCLIENT_GUILDCOMBAT_OPEN_MSG1,"From now on, Atlas in Flarine can let you into the Lv80 Guild Siege arena.",从现在开始，在帕里镇的阿特拉斯可以让您进入Lv80公会战场。
-TEXTCLIENT_GUILDCOMBAT_OPEN_MSG2,"From now on, Olivia in Flarine can let you into the Lv60 Guild Siege arena.",从现在开始，在帕里镇的奥利维娅可以让您进入Lv60公会战场。
-TEXTCLIENT_GUILDCOMBAT_OPEN_MSG3,"From now on, Prune in Flarine can let you into the Lv165 Guild Siege arena.",从现在开始，在帕里镇的普鲁内拉可以让您进入Lv165公会战场。
-TEXTCLIENT_GUILDCOMBAT_ANOTHER,Another Guild Siege is happening.,另一场公会战正在进行。
+TEXTCLIENT_GUILDCOMBAT_OPEN_MSG1,"From now on, Atlas in Flarine can let you into the Lv80 Guild Siege arena.",从现在开始，在帕里镇的阿特拉斯可以让您进入Lv80战场。
+TEXTCLIENT_GUILDCOMBAT_OPEN_MSG2,"From now on, Olivia in Flarine can let you into the Lv60 Guild Siege arena.",从现在开始，在帕里镇的奥利维娅可以让您进入Lv60战场。
+TEXTCLIENT_GUILDCOMBAT_OPEN_MSG3,"From now on, Prune in Flarine can let you into the Lv165 Guild Siege arena.",从现在开始，在帕里镇的普鲁内拉可以让您进入Lv165战场。
+TEXTCLIENT_GUILDCOMBAT_ANOTHER,Another Guild Siege is happening.,有一场公会混战正在进行。
 TEXTCLIENT_SKILL_ROOT,You cannot move right now.,您现在无法移动。
 TEXTCLIENT_WORLDBOSS_KILLED,%s has fallen!,%s 已经倒下！
 TEXTCLIENT_EVENT_REQGUILD,You should join a Guild to participate to the event!,你应该加入一个公会来参加活动！
@@ -942,10 +942,10 @@ TEXTCLIENT_DUNGEON_CHANNEL,Your dungeon is running on another channel.,你的副
 TEXTCLIENT_DUNGEON_COOLDOWN,Please wait before challenging this dungeon again.,想要再次挑战该副本请稍等。
 TEXTCLIENT_DUNGEON_PARTY_REQ,You must be in a Party to enter this dungeon.,想要进入该副本必须在剧团中。
 TEXTCLIENT_DUNGEON_GUILD_REQ,You must be in a Guild to enter this dungeon.,想要进入该副本必须在公会中。
-TEXTCLIENT_GUILDCOMBAT_NOMASTERS,You cannot join a Lv80 Guild Siege or Lv60 Guild Siege when doing a master quest!,大师任务过程中无法参加80级和60级公会战！
+TEXTCLIENT_GUILDCOMBAT_NOMASTERS,You cannot join a Lv80 Guild Siege or Lv60 Guild Siege when doing a master quest!,大师任务过程中无法参加80级和60级公会混战！
 TEXTCLIENT_ACHIEVEMENT_SKILLUNLOCK,You unlocked skill [%s] lv.%d!,你解锁了技能 [%s] lv.%d！
-TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL,Congratulations for your rank %d in the Thief Santa Hunt ranking!,恭喜您在圣诞小偷猎杀排名中排名第 %d名！
-TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Thief Santa Hunt ranking!,恭喜您在圣诞小偷猎杀排名中获得 %d分！
+TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL,Congratulations for your rank %d in the Thief Santa Hunt ranking!,恭喜您在圣诞老贼猎杀排名中排名第 %d名！
+TEXTCLIENT_THIEFSANTAHUNT_RANKING_MAIL1,Congratulations for reaching %d points in the Thief Santa Hunt ranking!,恭喜您在圣诞老贼猎杀排名中获得 %d分！
 TEXTCLIENT_THIEFSANTAHUNT_RECEIVE,You received %d Thief Santa Hunting Points (Total %d)!,您获得了 %d 点圣诞老贼猎杀分数 (总计 %d)！
 TEXTCLIENT_APP_LOTTERY,Lottery,抽奖
 TEXTCLIENT_LOTTERY_LOWLEVEL,"Your level is too low, you must be level %d minimum to start this lottery!",您的等级太低，你必须至少达到 %d 才能开始这个抽奖！
@@ -973,7 +973,7 @@ TEXTCLIENT_DUNGEON_MAXINSTANCE,You already have %d dungeon running. Please wait.
 TEXTCLIENT_DUNGEON_RATELIMIT,Too many players are starting dungeons. Please try again soon.,当前开启副本玩家太多，请重试。
 TEXTCLIENT_DUNGEON_FAILMASTER,You cannot enter dungeons while on a Master quest.,大师任务过程中无法进入副本。
 TEXTCLIENT_ITEM_PK,This item is only usable on a PK Channel.,该物品仅在PK频道可用。
-TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你排名%d在%s中！
+TEXTCLIENT_DUNGEON_RANKING_MAIL,Congratulations for your rank %d in the %s!,恭喜你获得第%d名（%s）
 TEXTCLIENT_DUNGEON_WINNER,This week's winner of the %s is %s Guild,本周 %s 的胜者是 %s 公会！
 TEXTCLIENT_DUNGEON_NOWINNER,There is no winning Guild of the %s,本周的 %s 没有公会取得胜利。
 TEXTCLIENT_CHANNELPK,You cannot teleport on a non-PK channel while using a PK ticket,使用PK门票时你无法传送到非PK频道。
@@ -988,7 +988,7 @@ TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_1,You have nothing to submit.,当前没�
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_2,Achievement collection error 02.,成就收集错误02.
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_3,Achievement collection error 03.,成就收集错误03.
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_4,Achievement collection error 04.,成就收集错误04.
-TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_5,Costume is already used.,该服装已被使用。
+TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_5,Costume is already used.,该时装已被使用。
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_6,Achievement collection error 06.,成就收集错误06.
 TEXTCLIENT_ACHIEVEMENT_COLLECTION_ERROR_7,Achievement collection error 07.,成就收集错误07.
 TEXTCLIENT_ACHIEVEMENT_COLLECTIONSUCCESS,Costumes successfully submitted.,时装已成功登记。
@@ -1455,7 +1455,7 @@ TEXTCLIENT_FISHING_FAIL_NOROD,You need to equip a fishing rod.,你需要装备�
 TEXTCLIENT_FISHING_FAIL_BROKENROD,Your fishing rod must be repaired.,你的钓竿需要修理。
 TEXTCLIENT_FISHING_FAIL_BAIT,Not enough bait.,鱼饵不足
 TEXTCLIENT_FISHING_FAIL,You are unable to fish.,你无法钓鱼。
-TEXTCLIENT_LIFEMASTERY_NEED_SKILL,You do not have the %s skill. You must complete the quest from [Life Master] Livi.,你没有 %s 技能。必须完成[生活大师] 莉薇的任务。
+TEXTCLIENT_LIFEMASTERY_NEED_SKILL,You do not have the %s skill. You must complete the quest from [Life Master] Livi.,你没有相应的生活技能( %s )。必须先完成[生活大师] 莉薇发布的相关任务。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_MASTERYPOINTS,You lack enough mastery points.,你的精通点数不足。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_TITLE,You cannot produce this item without the required title.,没有所需称号，无法生产该物品。
 TEXTCLIENT_LIFEMASTERY_PROUDCTION_FAIL_INGREDIENT,You need to add the correct ingredients.,你需要添加正确的材料。
@@ -1638,9 +1638,9 @@ TEXTCLIENT_TEAMFINDER_JOINED,%s (%s Lv.%d) has joined the team as a %s.,%s(%s Lv
 TEXTCLIENT_TEAMFINDER_FILLED,The team has been filled.,队列已满。
 TEXTCLIENT_TEAMFINDER_UPDATED,The Team Finder listing has been updated.,队列搜寻列表已更新。
 TEXTCLIENT_PARTYFAILENTER_BLOCKED,You were blocked from joining the party.,加入剧团的申请被拒绝。
-TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,你被踢出该剧团，无法通过搜索重新加入。
+TEXTCLIENT_PARTYFAILENTER_KICKED,You were blocked from this party and cannot rejoin via search.,你被该剧团拉黑，无法通过搜索重新加入。
 TEXTCLIENT_PARTYFAILENTER_INPARTY,You can apply after leaving your party.,离开当前剧团后，你可以重新申请。
-TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,The party leader is on channel %d.
+TEXTCLIENT_PARTY_LEADERCHANNEL,The party leader is on channel %d.,剧团团长在频道%d。
 TEXTCLIENT_TEAMFAILENTER_SLOT,This role is no longer available.,队列不需要该职责身份。
 TEXTCLIENT_TEAMFAILENTER_LEVEL,Your level does not match the joining criteria.,你的等级不符合加入条件。
 TEXTCLIENT_TEAMFINDER_CLOSED,The Team Finder listing has closed.,队列搜寻列表已关闭。
@@ -1649,9 +1649,9 @@ TEXTCLIENT_TEAMFINDER_BADWORDS,The description contains forbidden words.,包含�
 TEXTCLIENT_TEAMFINDER_LEVELRANGE,The required level must be between %d and %d.,等级必须在%d到%d之间。
 TEXTCLIENT_TEAMFINDER_LEVELORDER,The minimum level cannot be higher than the maximum level.,最低等级不能高于最高等级。
 TEXTCLIENT_APP_CONTENT_GUIDE,Content Guide,玩法介绍
-TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,The Left or Right game is closed for the daily ranking settlement. Please try again later.
-TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,You need to be at least level %d to play Left or Right.
-TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,You have used all your Left or Right plays for today.
-TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,A Left or Right play is already running.
-TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,The Left or Right game is not available right now.
-TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,The Left or Right event is not running right now.
+TEXTCLIENT_LEFTORRIGHT_LOCKED,The Left or Right game is closed for the daily ranking settlement. Please try again later.,日榜结算中，【左还是右？】暂不可用，请稍后再试。
+TEXTCLIENT_LEFTORRIGHT_LEVEL,You need to be at least level %d to play Left or Right.,等级达到%d以上才能参与小游戏。
+TEXTCLIENT_LEFTORRIGHT_NOPLAYS,You have used all your Left or Right plays for today.,今日挑战次数已达上限。
+TEXTCLIENT_LEFTORRIGHT_PLAYING,A Left or Right play is already running.,小游戏已经开始了。
+TEXTCLIENT_LEFTORRIGHT_FAILED,The Left or Right game is not available right now.,【左还是右？】小游戏暂不可用
+TEXTCLIENT_LEFTORRIGHT_CLOSED,The Left or Right event is not running right now.,【左还是右？】小游戏未开放
