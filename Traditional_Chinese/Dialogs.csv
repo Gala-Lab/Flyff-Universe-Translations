@@ -2,7 +2,7 @@
 NPC_WHOAREYOU,Who are you?,你是誰？
 NPC_GOODBYE,Goodbye!,再見！
 NPC_CARGO,CARGO,貨運
-NPC_WHATSGOINGON,What's going on?,近況
+NPC_WHATSGOINGON,What's going on?,發生什麼事了？
 NPC_EXIT,Exit,離開
 NPC_HOWTOFLY,How to Fly,飛行操作
 NPC_COMBATFLYING,Combat Flying,飛行戰鬥
@@ -77,11 +77,11 @@ NPC_000084,May I help you?,我能幫你什麼呢？
 NPC_000085,"*Cough* I am happy to have a *wheeez* customer! If you need it, we have it... *cough* *huck* You wouldn't happen to have some cough medicine, would you?",*咳* 真高興有 *喘* 客人上門！你需要的，我們都有…… *咳* *咳咳* 你會不會剛好有止咳藥呢？
 NPC_000086,"*Ha-CHEW!* Sorry about that, allow me to clear my throat. *AHEM* My name is Achaben, and I run the General Shop here in Darken City. *cough*",*哈啾！* 抱歉，讓我清個嗓子。*清喉嚨* 我叫安迪，在得肯經營雜貨店。*咳*
 NPC_000087,Thank you for your patronage! Come back and visit sometime! Bring some cough medicine!,謝謝光臨！有空回來看看！還有帶點止咳藥！
-NPC_000088,#b#cff0001ffFlying Information#nc#nb is available here! I also have #b#cffff0000flying boards and brooms#nc#nb in stock!,#b#cff0001ff飛行資訊#nc#nb 這邊提供！另外還有#b#cffff0000飛行滑板跟掃帚#nc#nb 的商品唷！
+NPC_000088,#b#cff0001ffFlying Information#nc#nb is available here! I also have #b#cffff0000flying boards and brooms#nc#nb in stock!,#b#cff0001ff飛行資訊#nc#nb這邊提供！另外還有#b#cffff0000飛行滑板跟掃帚#nc#nb的商品唷！
 NPC_000089,What do you want to do?,你想要做什麼？
 NPC_000090,"Flying through the clouds high above Madrigal is my favorite dream come true. I would be flying right now, but I'm having some family trouble and I need to pay the bills!",在瑪德利賈的雲端翱翔，是我最喜歡的美夢成真。我現在本來應該在飛的，可是家裡有些狀況，我得賺錢付帳單！
 NPC_000091,"My name is Almani, and I run the Station here in Darken city. I sell flying boards and brooms in addition to teaching the basics of flying.",我叫阿爾瑪尼，我在得肯經營這個航空站。我販賣飛行滑板跟掃帚，以及教授飛行的相關知識唷。
-NPC_000092,"1. First, you'll need to buy a broom or a board and be at least level 20 in order to fly. \n 2. Next, double-click the board or broom in your inventory or simply move it to a hot key to climb aboard.",1. 首先，你必須購買掃帚或飛行板，並達到至少 20 級才能飛行。\n2. 接著，在背包中連按兩下飛行板或掃帚，或將它移到快捷欄後使用，即可搭乘。
+NPC_000092,"1. First, you'll need to buy a broom or a board and be at least level 20 in order to fly. \n 2. Next, double-click the board or broom in your inventory or simply move it to a hot key to climb aboard.",1. 首先，你必須購買掃帚或飛行板，並達到至少 20 級才能飛行。\n2. 接著，在背包中雙擊飛行板或掃帚，或將它移到快捷欄後使用，即可搭乘。
 NPC_000093,3. Press the Space Bar to accelerate your flying vehicle. Press the Space Bar key again while moving to stop. Think of the accelerator like a toggle button for *Go* and *Stop*.,3. 按空白鍵開始加速飛行器。移動時再次按下空白鍵就會停下。將按鍵想像為加速與停止的切換按鈕。
 NPC_000094,"4. To navigate, you can simply hold the Right Mouse Button down and angle the camera in the direction that you want to go.\n Alternatively, you can also use the W, A, S and D controls to turn.",4. 若要改變飛行方向，按住滑鼠右鍵並將鏡頭轉向想前往的位置即可。\n你也可以使用 W、A、S、D 鍵來轉向。
 NPC_000095,"5. Additionally, you can simply tap the Right Mouse Button twice to lock the camera to the mouse pointer. This allows you to navigate without holding down the right mouse button. Clicking twice again will turn off this effect.",5. 此外，連按兩下滑鼠右鍵即可將鏡頭鎖定於滑鼠游標，讓你不必持續按住右鍵也能控制方向。再次連按兩下右鍵即可解除。
@@ -350,7 +350,7 @@ NPC_000395,"Hello, I'm Andy Kimu, the Mercenary Master of Flarine. The pay is go
 NPC_000396,"Rhisis will be with you, always, young one.",年輕人，黎席斯會永遠與你同在。
 NPC_000397,Hmm Aha! Why not ask the vagrants? Maybe they can handle this.,嗯……啊！要不要去拜託見習生？或許他們能處理這件事。
 NPC_000398,Merry Christmas! I hope everything goes well this time!,聖誕快樂！希望這次一切順利！
-NPC_000399,My name is Saint Aramy and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老公公亞羅梅，瑪德利賈聖誕協會的聖誕老公公之一。很高興認識你
+NPC_000399,My name is Saint Aramy and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老人亞羅梅，瑪德利賈聖誕協會的聖誕老人之一。很高興認識你
 NPC_000400,Hey! Merry Christmas!,喔耶！聖誕快樂！
 NPC_000401,Hmm It is very hard to track Noie's Planet in the Amedus galaxy. Maybe I have to use the chaos theory.,嗯，要在阿梅杜斯銀河裡追蹤諾也的行星很困難。也許我得用上混沌理論。
 NPC_000402,"*Hmmm... carry the two, divide by zero, and subtract the square root of fourte... Wait a minute. Divide by zero? That's impossible! This would be so much easier if I had more than just this flimsy abacus.",*嗯……進位二，再除以零，然後減去十四的平方根……等等，除以零？這不可能！要是我手邊不只有這把破算盤，事情就簡單多了。
@@ -358,7 +358,7 @@ NPC_000403,"Hi there! My name is Ata Milleniut and I am learning Astronomy from 
 NPC_000404,Argh! Where was I? Distractions...,可惡！我剛才算到哪裡了？老是被打斷……
 NPC_000405,Brothers! What should I do? Huh? Christmas.. Christmas will be Ruined!,兄弟們！我該怎麼辦？嗯？聖誕節……聖誕節要毀了！
 NPC_000406,I hope you have a wonderful Christmas!,祝你有個美好的聖誕節！
-NPC_000407,My name is Saint Atto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老公公亞妥，瑪德利賈聖誕協會的聖誕老公公之一。很高興認識你
+NPC_000407,My name is Saint Atto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是聖誕老人亞妥，瑪德利賈聖誕協會的聖誕老人之一。很高興認識你
 NPC_000408,Merry Christmas! Merry Christmas!,聖誕快樂！聖誕快樂！
 NPC_000409,"The perfect shields of the Bobo family are only here, in the Shield Shop of Boboku!",波波家族的完美盾牌，只有波哥盾牌店才有！
 NPC_000410,What should I ask you to do?,我該請你做什麼呢？
@@ -372,7 +372,7 @@ NPC_000417,"Greetings from the Bobo Family, stranger! I am Boboku Bobo. I run th
 NPC_000418,Thanks for stopping by! Tell Julia I said hello!,謝謝光臨！幫我跟喬艾倫問好！
 NPC_000419,"Do not worry, where there is a will, there is a way.",別擔心，有志者事竟成。
 NPC_000420,Have you been a very good boy this year? Then you should be rewarded with a big present Ha ha ha,你今年有當個乖孩子嗎？那就該得到一份大禮物當獎勵，哈哈哈
-NPC_000421,My name is Saint Buruto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老公公聖音特布魯陀。很高興認識你
+NPC_000421,My name is Saint Buruto and I am one of the Santa's in the Madrigal Christmas Society. Nice to meet you,我是擔任瑪德利賈聖誕協會的聖誕老人聖音特布魯陀。很高興認識你
 NPC_000422,Ha ha ha! Merry Christmas!,呵呵呵！聖誕快樂！
 NPC_000423,"Mommy, I am hungry.",媽媽，我肚子好餓喔。
 NPC_000424,"I moved here with my father I do not have citizenship yet, but I will very soon.",我和爸爸一起搬到這裡來了。雖然還沒拿到公民身分，不過很快就會有了。
@@ -403,7 +403,7 @@ NPC_000448,Welcome to #b#cff0000ffDior Station#nc#nb! You can find #b#cffff0000f
 NPC_000449,"Please, if you can help me, I will be in your debt.",拜託，如果你能幫我，我會很感激你的。
 NPC_000450,My family has managed the Flarine Station for generations. I am proud to continue that tradition. ,我的家族世代管理布拉里斯航空站。我很自豪能夠延續這項傳統。
 NPC_000451,"My name is Dior Christin. I've lived in Flarine all my life and I love this place. Look at me, I can't stop bouncing! Anyway, I manage the station here so let me know if you have any questions! ",我的名字叫寶雅‧克莉絲汀。我一生都住在布拉里斯，我非常喜歡這個地方。看著我，我總是雀躍不已！無論如何，我在這經營航空站，如果你有任何問題，請告訴我！
-NPC_000452,"1. First, you'll need to buy a broom or a board and be at least level 20 in order to fly\n 2. Next, double-click the board or broom in your inventory or simply move it to a hot key to climb aboard.",1. 首先，你必須購買掃帚或飛行板，並達到至少 20 級才能飛行。\n2. 接著，在背包中連按兩下飛行板或掃帚，或將它移到快捷欄後使用，即可搭乘。
+NPC_000452,"1. First, you'll need to buy a broom or a board and be at least level 20 in order to fly\n 2. Next, double-click the board or broom in your inventory or simply move it to a hot key to climb aboard.",1. 首先，你必須購買掃帚或飛行板，並達到至少 20 級才能飛行。\n2. 接著，在背包中雙擊飛行板或掃帚，或將它移到快捷欄後使用，即可搭乘。
 NPC_000453,3. Press the Space Bar to accelerate your flying vehicle. Press the Space Bar key again while moving to stop. Think of the accelerator like a toggle button for *Go* and *Stop*.,3. 按空白鍵開始加速飛行器。移動時再次按下空白鍵就會停下。將按鍵想像為加速與停止的切換按鈕。
 NPC_000454,"4. To navigate, you can simply hold the Right Mouse Button down and angle the camera in the direction that you want to go.\n Alternatively, you can also use the W, A, S and D controls to turn.",4. 若要改變飛行方向，按住滑鼠右鍵並將鏡頭轉向想前往的位置即可。\n你也可以使用 W、A、S、D 鍵來轉向。
 NPC_000455,"5. Additionally, you can simply tap the Right Mouse Button twice to lock the camera to the mouse pointer. This allows you to navigate without holding down the right mouse button. Clicking twice again will turn off this effect.",5. 此外，連按兩下滑鼠右鍵即可將鏡頭鎖定於滑鼠游標，讓你不必持續按住右鍵也能控制方向。再次連按兩下右鍵即可解除。
@@ -496,7 +496,7 @@ NPC_000547,"You can also purchase exotic items from the many private shops in th
 NPC_000548,People from all over Madrigal visit this city every day to shop and enjoy the sights. It is so beautiful here. Is there anything else I can assist you with? ,每天都有來自瑪德利賈各地的人們到這座城市購物、欣賞風景。這裡真的很漂亮。還有什麼我能幫你的嗎？
 NPC_000549,"If your Health Points (HP) reach zero, you will die. Not to worry, though, you have several options when this happens.",如果你的生命力 (HP) 降到零，你就會死亡。不過別擔心，遇到這種情況時，你有幾種選擇。
 NPC_000550,"If you select Lodestar, you will be summoned back to town and resurrected. Alternatively, players who've chosen the Assist Job can often resurrect you where you died.",如果你選擇生命光塔，你將被傳送回城鎮並復活。或者由神職者職業的玩家在你倒下的地方復活你。
-NPC_000551,"In addition to this, you can also purchase a Scroll of Resurrection by selecting the Premium Item Shop icon on your task bar. This allows you to resurrect in place.",此外，你也可以點選工作列上的商城圖示，購買復活卷軸，就能在原地復活。
+NPC_000551,"In addition to this, you can also purchase a Scroll of Resurrection by selecting the Premium Item Shop icon on your task bar. This allows you to resurrect in place.",此外，你也可以點選快捷欄上的商城圖示，購買復活卷軸，就能在原地復活。
 NPC_000554,"Goodbye, adventurer. Enjoy your stay in Flarine!",再見了，冒險者。祝你在布拉里斯玩得愉快！
 NPC_000558,"I am Iske Trinity, and I am one of the guides in Flarine City. I also run a beauty shop. If you need any help or information, just ask me or my twin sisters!",我是愛美麗‧特里尼蒂，是布拉里斯鎮的嚮導之一。我還經營一家美容店。如果你需要任何幫助或資訊，請詢問我或我的雙胞胎姊妹！
 NPC_000564,"My name is Ismerelda Trinity, and I am one of the guides in Flarine City. If you need any help or information, just ask me or one of my twin sisters!",我叫伊斯梅拉達‧特里尼蒂，是布拉里斯鎮的嚮導之一。如果你需要任何幫助或資訊，可詢問我或我的雙胞胎姊妹！
@@ -845,7 +845,7 @@ NPC_000975,"ROOOARRR!! \nSorry... I was just practicing my tiger call. \nDo you 
 NPC_000976,I come from a long line of Pet Tamers. My family has been taming pets for generations and I am the best Pet tamer among them. Feel free to visit me if you ever need help with your pet.,我來自歷史悠久的召喚獸訓練師家族。我們家世世代代都在訓練寵物，而我是其中最優秀的召喚獸訓練師。如果你在寵物方面需要幫助，歡迎隨時來找我。
 NPC_000977,Don't forget to feed your pet!,別忘了餵你的寵物！
 NPC_001016,"Step right up, champions! Welcome to the Chip Emporium!",各位冠軍，快來看看！歡迎來到紅籌碼商場！
-NPC_001017,"Heya stranger! If your guild wins the Guild Siege, you will be awarded Chips for your victory. The armor sets I sell here in my shop are absolutely the best you can find! So, how many Red Chips do you have, hmmm?",嘿，陌生人！如果你的公會贏得公會戰，你將獲得紅籌碼作為你的勝利獎勵。我在我店裡賣的盔甲套裝絕對是你能找到的最好的！那麼，你有多少紅籌碼呢？
+NPC_001017,"Heya stranger! If your guild wins the Guild Siege, you will be awarded Chips for your victory. The armor sets I sell here in my shop are absolutely the best you can find! So, how many Red Chips do you have, hmmm?",嘿，陌生人！如果你的公會贏得公會戰，你將獲得紅籌碼作為你的勝利獎勵。我在我店裡賣的防具套裝絕對是你能找到的最好的！那麼，你有多少紅籌碼呢？
 NPC_001018,"I am Waforu, the Battle Merchant. I've had my share of victories in the sieges, but I'm getting to old for that sort of thing. I still love the competition, however, so I decided to stay in the business and offer my services as a Red Chip Vendor.",我是戰鬥商人瓦普勒。我在公會戰中也曾獲勝過，但我年紀大了，不適合再做那種事。不過我仍然熱愛競賽，所以決定留在這一行，以紅籌碼商人的身分提供服務。
 NPC_001019,"So long, contender. May Rhisis be with you.",再會了，挑戰者。願黎席斯與你同在。
 NPC_001024,You don't want me in that arena. I'll bury you!,你不會想在競技場遇到我的。我會把你埋了！
@@ -971,7 +971,7 @@ NPC_100024,Come back anytime you want!,你隨時都可以過來！
 NPC_100025,"Durandil swords are really great, too bad you can't mine with them...",杜蘭迪爾劍真的很棒，可惜你不能用它們來挖掘……
 NPC_100026,"I am Dekane, the creator of this mine.",我是迪坎，是這個礦坑的創造者。
 NPC_100027,I like brave people like you! Here is the key that seals the door to the secret room. Good luck!,我喜歡像你這樣勇敢的人！這是封印密室大門的鑰匙。祝你好運！
-NPC_100028,It's true that defeating a dragon is not an easy task for an adventurer. Come and try your luck again when you have completed the quest #bThe bottom of the mine#nb.,確實，對冒險者來說，擊敗龍並非易事。完成任務 #b礦坑底部#nb 後，再來試試你的運氣吧。
+NPC_100028,It's true that defeating a dragon is not an easy task for an adventurer. Come and try your luck again when you have completed the quest #bThe bottom of the mine#nb.,確實，對冒險者來說，擊敗龍並非易事。完成任務#b礦坑底部#nb後，再來試試你的運氣吧。
 NPC_100029,See you bye bye!,再見，掰掰！
 NPC_100030,"Hello, what are you doing here?\n1.[Fight Meteonyker][IDS_NPC_Meteo]. \n2.[Who are you?][IDS_NPC_Dekane].",你好，你在這裡做什麼？\n1.[挑戰地炎飛龍][IDS_NPC_Meteo]\n2.[你是誰？][IDS_NPC_Dekane]
 NPC_100031,"I am Dekane, the creator of this mine. Now that you've proven yourself, I'll be able to tell you the real problem at the bottom of the mine.",我是迪坎，這個礦坑的創造者。既然你已經證明了自己，我就可以告訴你礦坑底部真正的問題。
@@ -1064,8 +1064,8 @@ NPC_100117,"Ah! You've brought everything needed to cleanse the evil from your b
 NPC_100118,,
 NPC_100119,,
 NPC_100120,,
-NPC_100121,Who is gonna attend the #bfinals in Manila#nb and win the #bFlyff World Championship 2026#nb? Prove that you are the best!,誰會前往 #b馬尼拉總決賽#nb，贏下 #b2026 飛飛世界錦標賽#nb 呢？證明你就是最強的吧！
-NPC_100122,"Welcome, competitor! I am Ava, the manager of the Flyff World Championship. I will trade you the best equipment you can get to win the competition!",歡迎你，參賽者！我是 FWC 管理員艾娃，飛飛世界錦標賽的管理員。我會和你交換最頂級的裝備，助你贏得這場賽事！
+NPC_100121,Who is gonna attend the #bfinals in Manila#nb and win the #bFlyff World Championship 2026#nb? Prove that you are the best!,誰會前往#b馬尼拉總決賽#nb，贏下 #b2026 Flyff 世界錦標賽#nb呢？證明你就是最強的吧！
+NPC_100122,"Welcome, competitor! I am Ava, the manager of the Flyff World Championship. I will trade you the best equipment you can get to win the competition!",歡迎你，參賽者！我是 FWC 管理員艾娃，Flyff 世界錦標賽的管理員。我會和你交換最頂級的裝備，助你贏得這場賽事！
 NPC_100123,"Hm I can feel that you are the best PvE competitor! No, wait... Maybe PvP? Ha I don't know. Good luck!",嗯，我感覺你會是最強的 PvE 參賽者！不，等等……也可能是 PvP？哈，我也說不準。祝你好運！
 NPC_100124,May the best win!,願最強者獲勝！
 NPC_100125,"I am an automated machine intended to replace and eliminate humans. However, I am also designed to deliver rewards in exchange for coins.",我是被設計來取代並消滅人類的自動化機器。不過，我也同樣被設計成能以硬幣交換獎勵。
@@ -1127,7 +1127,7 @@ NPC_100179,"Hi! I would like to ask you a favor, could you hear me out?",嗨！�
 NPC_100180,"Have you heard of the rumor? The rumor that a blacksmith made a couple ring thinking only about his beloved until he died after losing her in an accident! When lovers put on the couple's ring and think about going to their lover, they fly to their lover in an instant, which is amazing, isn't it?",你聽過那個傳聞嗎？有一位鐵匠在摯愛因意外離世後，懷著對她的思念製作了一枚情侶戒指，直到死去都未曾改變！當戀人戴上那枚情侶戒，心裡想著前往戀人身邊時，就能在一瞬間飛到對方那裡。很神奇，對吧？
 NPC_100181,Do you want to exit the dungeon?,你想離開副本嗎？
 NPC_100182,"Did you know that the more you polish seashells in the sea, the more beautiful they become? I once saw seashells that were very highly polished. It was so beautiful.\nI know where I can get the materials I need to polish clams. Can you get the material there and polish the shells? It's dangerous, but it might be a great vacation for you",你知道嗎？海裡的貝殼越是細心打磨，就會變得越漂亮。我曾經看過被拋磨得非常精緻的貝殼，真的美極了。\n我知道能取得拋磨蛤蜊材料的地方。你願意幫我去拿那些材料，來打磨這些貝殼嗎？雖然有點危險，但說不定也會成為你一場很棒的度假旅程
-NPC_100183,"It's the 20th anniversary of Flyff! How are you celebrating this lovely occasion? I'm going to be reminiscing, reading up on all kinds of history...",飛飛已經 20 週年了！你準備怎麼慶祝這個美好的時刻呢？我打算好好回味，讀遍各式各樣的歷史故事……
+NPC_100183,"It's the 20th anniversary of Flyff! How are you celebrating this lovely occasion? I'm going to be reminiscing, reading up on all kinds of history...",Flyff 已經 20 週年了！你準備怎麼慶祝這個美好的時刻呢？我打算好好回味，讀遍各式各樣的歷史故事……
 NPC_100184,"In order for me to give you a quest, all partners of your couple must be online!",若要讓我給你任務，你們情侶雙方都必須在線上！
 NPC_100185,"I am Cupid, the messenger of love sent from the heavens. I've been dispatched to fill Madrigal with love. If you have someone you love, don't hesitate, confess your feelings using a ring!",我是丘比特，來自天界的愛之使者。我被派來讓瑪德利賈充滿愛意。如果你心中有愛的人，別再猶豫了，拿起戒指向對方表白吧！
 NPC_100186,"Hello there. Enjoying your life in Madrigal? If you wish to expand your horizons, come see me.",你好啊。在瑪德利賈的生活還愉快嗎？若你想拓展自己的視野，就來找我吧。
@@ -1141,7 +1141,7 @@ NPC_100193,"Ahoy! Captain Sovann, scourge o’ the seas of Madrigal! I’ve clas
 NPC_100194,"As ye embark on yer journey through these treacherous waters and enchanted lands, remember Madrigal’s beauty is as deadly as it is mesmerizing. Stay sharp, bold traveler, for adventure may beckon, but danger lurks beneath every wave. Fare thee well, and may the tides favor ye till we cross paths again!",當你啟程穿越這片危險海域與魔幻大地時，要記住，瑪德利賈的美麗和它的致命一樣令人著迷。保持警覺吧，勇敢的旅人——冒險或許正向你招手，但危機也潛伏在每一道浪濤之下。願你一路順風，直到我們再次相逢，願潮汐都站在你這邊！
 NPC_100195,"Ahoy! Fresh faces like yers bring new fire to these old sails. With a mate like ye, I just might find the spark for me next grand venture on the high seas!",嘿！像你這樣的新面孔，替這些老帆又點起了新火花。有你這樣的夥伴在，我說不定真能找到下一場偉大航海冒險的靈感！
 NPC_100196,"Sailing the high seas is more than just a test of strengt it’s an art, a blend of courage, wit, and the call o’ the unknown. If yer heart yearns for the thrill of discovery and the clash of steel, know that I’ll be here, ready to welcome ye on ventures wild and grand!",在汪洋大海上航行，可不只是力量的考驗——那是一門藝術，是勇氣、機智與對未知渴望的交織。若你的心渴望探索的刺激與刀劍交鋒的熱血，那就記住，我會在這裡，隨時準備迎接你投身那些狂野而壯闊的遠航！
-NPC_100197,"Uncover the secrets within the Revolutionary Journal, and great rewards await you",揭開革命日誌中的秘密，豐厚獎勵正等著你
+NPC_100197,"Uncover the secrets within the Revolutionary Journal, and great rewards await you",揭開革命者日誌中的秘密，豐厚獎勵正等著你
 NPC_150001,"I mean… what could really happen in a place this quiet? A short break won’t hurt, right?",我是說……在這麼安靜的地方，能出什麼事呢？稍微休息一下也無妨吧？
 NPC_150002,"My name’s Doran. I’m an airport guard… though it’s honestly duller than I expected. You’re from across the sea, right? Seen anything interesting?",我叫多蘭，是機場守衛……不過老實說，這份工作比我想像中還無聊。你是從海那一頭來的吧？有看到什麼有趣的事嗎？
 NPC_150003,"I don’t recognize any of you. Who are you? You’re not one of those wolves, are you?",我不認得你們。你們是誰？你們該不會是那些狼吧？
@@ -1330,12 +1330,12 @@ NPC_150182,"I'm an elder, and I've seen many things. Help me with this, and I'll
 NPC_150183,The nightmares are getting stronger. I need someone brave enough to help me contain them.,那些惡夢越來越強烈了。我需要一位足夠勇敢的人幫我壓制它們。
 NPC_150184,Hunting's been tough lately. I could use help tracking down some prey.,最近狩獵不太順利。我需要有人幫我追蹤一些獵物。
 NPC_150185,Security is getting worse every day. I need someone to help me investigate a threat.,這裡的安全狀況一天比一天差。我需要有人幫我調查某個威脅。
-NPC_150186,Welcome to the #b#cffff0000Eillun Quest Office#nc#nb! Looking for work? I may have a job for you...,歡迎來到 #b#cffff0000艾爾倫任務委託中心#nc#nb！在找工作嗎？我這裡也許有份差事適合你……
+NPC_150186,Welcome to the #b#cffff0000Eillun Quest Office#nc#nb! Looking for work? I may have a job for you...,歡迎來到#b#cffff0000艾爾倫任務委託中心#nc#nb！在找工作嗎？我這裡也許有份差事適合你……
 NPC_150187,Welcome to the Quest Office! The local citizens have issued the following quests. Please select the quest you wish to take from the list below.,歡迎來到任務委託中心！以下是當地居民提出的委託，請從清單中選擇想接受的任務。
 NPC_150188,"My apologies, there are no quests available for an adventurer of your talent and skill at this time. ",很抱歉，目前沒有適合你這種才能與本領的冒險者的任務。
 NPC_150189,"My name is Miorang and I am the manager of the Eillun Quest Office. When our citizens post a hunting order or another task, it is my job to find the right candidate for the job. Check back in from time to time to see if I have anything available!",我叫米奧朗，是艾爾倫任務委託中心的管理員。當居民張貼狩獵委託或其他工作時，我的職責就是替那份工作找出合適的人選。記得偶爾回來看看，也許我這裡會有新的委託！
 NPC_150190,Farewell!,祝你好運！
-NPC_150191,Welcome to the #b#cffff0000Office.#nc#nb of Eillun. How can I be of service?,歡迎來到艾爾倫的 #b#cffff0000城鎮服務處#nc#nb。請問有什麼能為你效勞的？
+NPC_150191,Welcome to the #b#cffff0000Office.#nc#nb of Eillun. How can I be of service?,歡迎來到艾爾倫的#b#cffff0000城鎮服務處#nc#nb。請問有什麼能為你效勞的？
 NPC_150192,"So what can you do for me, huh?",那麼，你能幫我做什麼？
 NPC_150193,Ugh... maybe next time.,呃……也許下次吧。
 NPC_150194,My name is Cheirang and I manage the Office of Eillun. How can I help you today?,我叫琪朗，負責管理艾爾倫的城鎮服務處。今天有什麼能幫你的？
