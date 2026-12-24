@@ -66,7 +66,7 @@ TEXTCLIENT_DEATH,Press Lodestar to resurrect (Nearest Town) or use an item to re
 TEXTCLIENT_DEATH_ARENA,Press Lodestar to resurrect near the Arena.,按下生命光塔在競技場附近復活。
 TEXTCLIENT_MOBPRIORITY,You cannot attack a monster that is fighting against another player.,你無法攻擊正在與其他玩家戰鬥的怪物。
 TEXTCLIENT_NOQUITCOMBAT,You cannot quit during combat.,戰鬥中，無法退出。
-TEXTCLIENT_LEVELUP,Level up! You can increase your stats in your character window.,等級提升！你可以在角色視窗提升你的能力值。
+TEXTCLIENT_LEVELUP,Level up! You can increase your stats in your character window.,等級提升！你可以在角色視窗增加你的能力值。
 TEXTCLIENT_LEVELUP_CAPTION,Congratulations! Level up!,恭喜！升級啦！
 TEXTCLIENT_CHARSTATUS_APPLY_Q,Do you want to use the current Stat setup?,你要使用目前的能力值設定嗎？
 TEXTCLIENT_CHARSTATUS_FIRSTJOB,Your stat values will reset after your 1st job change.,你的能力值會在第一次轉職完成後重置。
@@ -707,7 +707,7 @@ TEXTCLIENT_EXCHANGE_SUCCESS,You have received %s x%d.,你獲得了 %s x%d。
 TEXTCLIENT_REAPITEM_EVENT,You have received %s as a reward!,你領取了獎勵：%s！
 TEXTCLIENT_DISCONNECTED_CHEAT,"You have been disconnected from server due to abnormal detected activity. A GM will analyse the report and may decide to ban your account. If you think this is an error, please fill out a bug report indicating exactly what you were doing in game before this message. Thank you.",由於偵測到異常活動，你已與伺服器斷線。GM 將分析此報告，並可能決定封鎖你的帳號。若你認為這是誤判，請提交錯誤回報，並詳述在此訊息出現前你在遊戲中的操作。謝謝你。
 TEXTCLIENT_DISCONNECTED_HACK,Your character has been banned because the system detected a cheating software. A partial copy of your client memory has been stored as legal proof. You can create a new character and stop using any external tool. Thank you.,由於系統偵測到你使用了外掛程式，你的角色已被封鎖。部分客戶端記憶體內容已被保存作為法律證據。你可以建立一個新角色，並停止使用任何外部工具。感謝你的配合。
-TEXTCLIENT_CASHMAP_MAPITEMUSE,"If you use the torch, you will be able to see this map. Continue?",如果你使用里昂的火炬，就能看清這張地圖。要使用嗎？
+TEXTCLIENT_CASHMAP_MAPITEMUSE,"If you use the torch, you will be able to see this map. Continue?",如果你使用里昂的火炬，就能看清這張地圖。要繼續嗎？
 TEXTCLIENT_PET_NOWUSE,You already have a pet summoned.,你已經有召喚出來的寵物。
 TEXTCLIENT_CHAOTIC_NO_FLY,A character with a bad Disposition cannot fly.,惡名狀態不良的角色無法飛行。
 TEXTCLIENT_SERVERTEST,[Notice] This is a test! Server will close in %s and characters will be deleted.,[公告] 這是測試！伺服器將在 %s 後關閉，所有角色將會被刪除。
@@ -1447,7 +1447,7 @@ TEXTCLIENT_PRODUCTION_FAIL_INGREDIENT_COUNT,You do not have enough ingredients.,
 TEXTCLIENT_PRODUCTION_FAIL_CHECK_ITEM,Unable to check your ingredients.,無法檢查你的材料。
 TEXTCLIENT_PRODUCTION_FAIL_ALREADY,You are already producing this item.,你已經在生產此物品。
 TEXTCLIENT_PRODUCTION_FAIL_CANCEL_LEGACY,This production was started before the crafting update and cannot be stopped. It will complete normally.,此生產是在製作系統更新前開始的，無法停止，將會正常完成。
-TEXTCLIENT_PROUCTIONREDUCTION_SUCCESS,The production time has been reduced by %d minutes.,生產時間已縮短 %d 分鐘。
+TEXTCLIENT_PROUCTIONREDUCTION_SUCCESS,The production time has been reduced by %d minutes.,生產時間已減少 %d 分鐘。
 TEXTCLIENT_WANDERINGSHOPRENEWAL_SUCCESS,Wondering shop inventory renewed successfully.,流浪商店庫存已成功更新。
 TEXTCLIENT_LIFEMASTERYRANKINGREWARD_FAIL_INVENTORY,"No space in inventory, %d empty slots needed.",背包空間不足，需要 %d 個空欄位。
 TEXTCLIENT_FISHING_FAIL_NOWATER,You can only fish near a body of water.,你只能在水域附近釣魚。
@@ -1518,7 +1518,7 @@ TEXTCLIENT_NO_SPECTATE_WAR,You cannot spectate right now.,你目前無法觀戰�
 TEXTCLIENT_NO_SPECTATE_SELF,You cannot spectate yourself.,你無法觀戰你自己。
 TEXTCLIENT_NO_SPECTATE_POWER,You do not have permission to spectate.,你沒有權限觀戰。
 TEXTCLIENT_START_SPECTATE,You are now spectating %s.,你正在觀戰：%s。
-UI_TOOLTIP_PICKUP_RANGE,Pickup boost range,提升拾取範圍
+UI_TOOLTIP_PICKUP_RANGE,Pickup boost range,增加拾取範圍
 TEXTCLIENT_INVALIDORIGIN,Server refused the connection. Please make sure you are accessing from the official game page.,伺服器拒絕連線，請確保你是從官方遊戲頁面進入。
 TEXTCLIENT_GATHERING_EVE_PICKAXE,[Event] Chroma Pickaxe,[活動] 彩耀十字鎬
 TEXTCLIENT_APP_SHADER_DEBUG,Shader Debug,著色器除錯

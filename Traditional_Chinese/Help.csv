@@ -21,7 +21,7 @@ CLIENT_HELP_INC_000018,,
 CLIENT_HELP_INC_000019,How do I fly?,如何飛行？
 CLIENT_HELP_INC_000020,"To fly, simply equip a flying board or broom and then press the Space bar. You will automatically accelerate until your reach your maximum speed. To stop, press the Space bar again.",裝備飛行滑板或掃帚後，按下空白鍵即可開始飛行。飛行器會自動加速至最高速度，再按一次空白鍵即可停止。
 CLIENT_HELP_INC_000021,"You can steer while flying with your mouse or with the W,A,S,D keys.",你可以在飛行時使用滑鼠或 W、A、S、D 鍵進行轉向。
-CLIENT_HELP_INC_000022,You can buy fuel to increase the speed of your broom or board. Double-click the fuel and press the X key to activate or de-activate the fuel.,你可以購買燃料來提高掃帚或滑板的速度。雙擊燃料後，按 X 鍵即可啟用或停用燃料。
+CLIENT_HELP_INC_000022,You can buy fuel to increase the speed of your broom or board. Double-click the fuel and press the X key to activate or de-activate the fuel.,你可以購買燃料來提升掃帚或滑板的速度。雙擊燃料後，按 X 鍵即可啟用或停用燃料。
 CLIENT_HELP_INC_000023,,
 CLIENT_HELP_INC_000024,,
 CLIENT_HELP_INC_000025,,
@@ -60,7 +60,7 @@ CLIENT_HELP_INC_000057,Interface,介面
 CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,現在為你說明 Flyff 中所使用的各種視窗與欄位。
 CLIENT_HELP_INC_000059,Status Menu,狀態視窗
 CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your character's overall status, including HP (Hit Points), MP (Magic Points), FP (Focus Points), and EXP.",按下 T 鍵即可開啟或關閉此視窗。這裡會顯示角色的整體狀態，包括生命值、魔力值、活力值與經驗值。
-CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",你的生命會因你的體力增加，越多生命你會存活更久；魔力是魔法使施展魔法攻擊或神職者施展輔助技能時所需，如果提升能力值中的智力，就會使魔力最大量上升；活力是勇者和雜技使用攻擊技能時所需要的點數，如果提升能力值中的體力，就會使活力點數增加。
+CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",你的生命會因你的體力增加，越多生命你會存活更久；魔力是魔法使施展魔法攻擊或神職者施展輔助技能時所需，如果增加能力值中的智力，就會使魔力最大量上升；活力是勇者和雜技使用攻擊技能時所需要的點數，如果增加能力值中的體力，就會使活力點數增加。
 CLIENT_HELP_INC_000062,EXP shows how much experience you need to level up. You gain EXP by defeating monsters and completing quests.,EXP 顯示升級所需的經驗值。擊敗怪物與完成任務都能獲得經驗值。
 CLIENT_HELP_INC_000063,Character Menu,角色選單
 CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。基本頁面包含角色名稱、職業與等級等基本資料；詳細頁面會依目前裝備與等級顯示角色狀態；PvP/PK 頁面則會記錄你的 PvP 資訊。
