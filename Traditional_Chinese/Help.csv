@@ -183,7 +183,7 @@ CLIENT_HELP_INC_000181,"Use this ability to gain an almost guaranteed critical h
 CLIENT_HELP_INC_000182,Linked Attack,聲援團長
 CLIENT_HELP_INC_000183,"While the Party Leader is attacking a target, damage increase for all Party members attacking the same target. Available at party level 20, consumes 3 Party Points.",團長攻擊目標時，所有攻擊相同目標的團員都會獲得傷害加成。劇團等級 20 可使用，消耗 3 點劇團點數。
 CLIENT_HELP_INC_000184,Lucky Drop,幸運降臨
-CLIENT_HELP_INC_000185,"Increases the chance of Masquerpets dropping unique items. Available at party level 25, consumes 5 Party Points.",提高魔物掉落傳說物品的機率。劇團等級 25 可使用，消耗 5 點劇團點數。
+CLIENT_HELP_INC_000185,"Increases the chance of Masquerpets dropping unique items. Available at party level 25, consumes 5 Party Points.",提升魔物掉落獨特物品的機率。劇團等級 25 可使用，消耗 5 點劇團點數。
 CLIENT_HELP_INC_000186,Resting,寂靜的祝福
 CLIENT_HELP_INC_000187,"Party members recover 1.5 times faster. It the Party Leader is an Assist, Party members recover 1.8 times faster. Available at party level 30, consumes 2 Party Points.",團員的恢復速度提升為 1.5 倍。若團長是神職者，則提升為 1.8 倍。劇團等級 30 可使用，消耗 2 點劇團點數。
 CLIENT_HELP_INC_000188,Gift Box,愛的禮物
@@ -583,7 +583,7 @@ CLIENT_HELP_INC_000581,"When you refine an item with the Earth property, you’l
 CLIENT_HELP_INC_000582,General Upgrade,一般精煉
 CLIENT_HELP_INC_000583,"Normal upgrade means a non-element upgrade. Power Dice are required to upgrade, there are 5 types of Power Dice, 4, 6, 8, 10 and 12.",一般精煉指的是非元素精煉。精煉需要能量骰子，能量骰子共有 5 種類型，分別為 (D)、(C)、(B)、(A) 和 (S)。
 CLIENT_HELP_INC_000584,Ultimate Weapon Upgrade,究極武器精煉
-CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",你可以透過究極武器精煉，將 +10 精煉的傳說武器製作成究極武器。究極武器和其他物品一樣，最多可以精煉到 +10，但需要「閃耀奧里哈鋼」。究極精煉只適用於武器，失敗時物品會損毀。從 +6 開始，可以在武器上鑲嵌寶石。
+CLIENT_HELP_INC_000585,"You can make an Ultimate Weapon with a +10 upgraded unique weapon by using the Ultimate Weapon Upgrade. The maximum upgrade for an Ultimate weapon is up to +10 the same as any other item upgrade but it needs 'Shining Orikalkum'. The Ultimate upgrade is available only for weapons, and the item is destroyed in case of a failure. From +6 you are able to socket your weapon.",你可以透過究極武器精煉，將 +10 精煉的獨特武器製作成究極武器。究極武器和其他物品一樣，最多可以精煉到 +10，但需要「閃耀奧里哈鋼」。究極精煉只適用於武器，失敗時物品會損毀。從 +6 開始，可以在武器上鑲嵌寶石。
 CLIENT_HELP_INC_000586,placholder 39,佔位文字 39
 CLIENT_HELP_INC_000587,placholder 40,佔位文字 40
 CLIENT_HELP_INC_000588,placholder 41,佔位文字 41

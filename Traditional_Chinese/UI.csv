@@ -1212,8 +1212,8 @@ UI_TOOLTIP_RARITY,Rarity:,稀有度：
 UI_TOOLTIP_RARITY_NORMAL,Common,普通
 UI_TOOLTIP_RARITY_RARE,Uncommon,精良
 UI_TOOLTIP_RARITY_STRONG,Rare,稀有
-UI_TOOLTIP_RARITY_UNIQUE,Unique,傳說
-UI_TOOLTIP_RARITY_VERYRARE,Very Rare,史詩
+UI_TOOLTIP_RARITY_UNIQUE,Unique,獨特
+UI_TOOLTIP_RARITY_VERYRARE,Very Rare,極稀有
 UI_TOOLTIP_RARITY_ULTIMATE,Ultimate,究極
 UI_WORLD_CASTING,Casting,施法中
 UI_WORLD_HARVESTING,Harvesting,收成
@@ -1506,7 +1506,7 @@ UI_TOOLTIP_DURATION_VENDOR,Shop Time:,商店時間：
 UI_TOOLTIP_VISUAL_CLOAK,Can be worn over another cloak.,可套用在另一件披風上。
 UI_MESSAGE_ADMINCLIENT,Only Game Masters can login. Please use the public client to play.,僅限 GM 登入，請使用一般客戶端遊玩。
 UI_CONVERTWEAP_WEAPON,Weapon,武器
-UI_CONVERTWEAP_WEAPON_TIP,Insert a common weapon to upgrade it to a Unique weapon.,在視窗放置普通武器即可將其升級為傳說武器。
+UI_CONVERTWEAP_WEAPON_TIP,Insert a common weapon to upgrade it to a Unique weapon.,在視窗放置普通武器即可將其升級為獨特武器。
 UI_CONVERTWEAP_DICE,Shining Power Dice,閃耀的能量骰子
 UI_CONVERTWEAP_DICE_TIP,You need to use Shining Power Dice.,你需要使用閃耀的能量骰子。
 UI_CONVERTWEAP_GEM,Jewel,寶石
@@ -2115,7 +2115,7 @@ UI_RAINBOWRACE_RANKING_TIP,View the rankings of the previous race.,檢視上一�
 UI_RAINBOWRACE_APP_DISABLE_TIP,Registration is not currently open.,目前尚未開放報名。
 UI_RAINBOWRACE_APP_TIMELEFT,Next Race: ,下一場比賽：
 UI_CREATEULTIMATEWEAPON_TITLE,Create Ultimate Weapon,製作究極武器
-UI_CREATEULTIMATEWEAPON_DETAIL,"Level 150+ Unique weapons can be converted into Ultimate weapons.\nTo convert, your unique weapon must be upgraded to +10, and you must provide 3 Shining Oricalkums, 3 Ultimate Orbs, and 100,000,000 Penya. Ultimate weapons retain all elemental upgrades, piercings, and stats upon conversion.",等級 150 以上的傳說武器可以轉換為究極武器。\n轉換時，你的傳說武器必須精煉至 +10，並提供 3 個閃耀奧里哈鋼、3 個終極寶珠和 1 億金幣。轉換後，究極武器會保留所有元素精煉、穿洞和能力值。
+UI_CREATEULTIMATEWEAPON_DETAIL,"Level 150+ Unique weapons can be converted into Ultimate weapons.\nTo convert, your unique weapon must be upgraded to +10, and you must provide 3 Shining Oricalkums, 3 Ultimate Orbs, and 100,000,000 Penya. Ultimate weapons retain all elemental upgrades, piercings, and stats upon conversion.",等級 150 以上的獨特武器可以轉換為究極武器。\n轉換時，你的獨特武器必須精煉至 +10，並提供 3 個閃耀奧里哈鋼、3 個終極寶珠和 1 億金幣。轉換後，究極武器會保留所有元素精煉、穿洞和能力值。
 UI_CREATEULTIMATEWEAPON_CONFIRM,Confirm Ultimate weapon conversion?,確定要轉換為究極武器嗎？
 UI_CREATEULTIMATEWEAPON_ERROR_ITEM,This item cannot be made Ultimate.,此物品無法製成究極武器。
 UI_CREATEULTIMATEWEAPON_ERROR_UPGRADELEVEL,You can only convert +10 weapons.,只能轉換 +10 武器。
@@ -2819,14 +2819,14 @@ UI_ACHIEVEMENTS_TITLE_TITLE,Achievement titles,成就稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_TITLE,Independent titles,獨立稱號
 UI_ACHIEVEMENTS_INDEPENDENTTITLE_REMAININGTIME,remaining time: \n%d day(s) %d:%d:%d,剩餘時間：\n%d 天 %d:%d:%d
 UI_LIFE_MASTERY_UNIQUE_HERB,A rare herb that is difficult to find. You can obtain A-grade herbs.,難以尋得的稀有藥草。可採得 A 級藥草。
-UI_LIFE_MASTERY_RARE_HERB,Rare herb that is difficult to find. Yields Common-Very Rare herbs.,難以尋得的稀有藥草。可採得普通~史詩藥草。
-UI_LIFE_MASTERY_LEGENDARY_HERB,Legendary herb known to few. Yields Rare-Very Rare herbs.,鮮為人知的傳說藥草。可採得稀有~史詩藥草。
+UI_LIFE_MASTERY_RARE_HERB,Rare herb that is difficult to find. Yields Common-Very Rare herbs.,難以尋得的稀有藥草。可採得普通~極稀有藥草。
+UI_LIFE_MASTERY_LEGENDARY_HERB,Legendary herb known to few. Yields Rare-Very Rare herbs.,鮮為人知的傳說藥草。可採得稀有~極稀有藥草。
 UI_LIFE_MASTERY_UNIQUE_TREE,A rare tree that is difficult to find. You can obtain A-grade wood.,難以尋得的稀有樹木。可獲得 A 級木材。
-UI_LIFE_MASTERY_RARE_TREE,Rare tree that is difficult to find. Yields Common-Very Rare logs.,難以尋得的稀有樹木。可獲得普通~史詩木材。
-UI_LIFE_MASTERY_LEGENDARY_TREE,Legendary tree known to few. Yields Rare-Very Rare logs.,鮮為人知的傳說樹木。可獲得稀有~史詩木材。
+UI_LIFE_MASTERY_RARE_TREE,Rare tree that is difficult to find. Yields Common-Very Rare logs.,難以尋得的稀有樹木。可獲得普通~極稀有木材。
+UI_LIFE_MASTERY_LEGENDARY_TREE,Legendary tree known to few. Yields Rare-Very Rare logs.,鮮為人知的傳說樹木。可獲得稀有~極稀有木材。
 UI_LIFE_MASTERY_UNIQUE_ORE,A rare ore that is difficult to find. You can obtain A-grade ores.,難以尋得的稀有礦石。可採得 A 級礦石。
-UI_LIFE_MASTERY_RARE_ORE,Rare rock that is difficult to find. Yields Common-Very Rare ores.,難以尋得的稀有礦石。可採得普通~史詩礦石。
-UI_LIFE_MASTERY_LEGENDARY_ORE,Legendary rock known to few. Yields Rare-Very Rare ores.,鮮為人知的傳說礦石。可採得稀有~史詩礦石。
+UI_LIFE_MASTERY_RARE_ORE,Rare rock that is difficult to find. Yields Common-Very Rare ores.,難以尋得的稀有礦石。可採得普通~極稀有礦石。
+UI_LIFE_MASTERY_LEGENDARY_ORE,Legendary rock known to few. Yields Rare-Very Rare ores.,鮮為人知的傳說礦石。可採得稀有~極稀有礦石。
 UI_LIFE_PRODUCTION_START,Production Start,開始製作
 UI_LIFE_CRAFT_START,Start,開始
 UI_LIFE_CRAFT_STOP,Stop,停止
