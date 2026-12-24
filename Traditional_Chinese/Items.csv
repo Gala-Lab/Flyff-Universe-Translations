@@ -6363,7 +6363,7 @@ PROPITEM_TXT_100106,Entanale Wand,安托娜利魔杖
 PROPITEM_TXT_009996,Scroll of Element Change,元素轉換卷軸
 PROPITEM_TXT_009997,A mysterious scroll that allows the owner to change the type of element on an item without losing the upgrade amount.,一個神秘的卷軸，能在不減少元素等級的狀況下更改元素。
 PROPITEM_TXT_012988,Scroll of Unbinding,解除綁定卷軸
-PROPITEM_TXT_012989,This scroll makes a Soul-Bound item tradable again. Does not work with Soul-Linked items.,此卷軸使靈魂綁定物品可再次交易。不適用於靈魂連結物品。
+PROPITEM_TXT_012989,This scroll makes a Soul-Bound item tradable again. Does not work with Soul-Linked items.,此卷軸使綁定物品可再次交易。不適用於角色綁定物品。
 PROPITEM_TXT_014698,Marble Hairband,珠玉髮帶
 PROPITEM_TXT_014944,Sharp Edge,鋒利的刃
 PROPITEM_TXT_014942,Hobo Sword,獨刀的刀
@@ -6822,7 +6822,7 @@ PROPITEM_TXT_005044,Fortrin Mask,暴氣面具
 PROPITEM_TXT_100367,Mocomochi Lucky Box (Event),摩可摩奇幸運箱 (活動)
 PROPITEM_TXT_100368,A reward found on a Mocomochi! Open it before the end of the event period.,在摩可摩奇上發現的獎勵！活動結束前開啟。
 PROPITEM_TXT_100369,Limited Penya Box,限量金幣箱
-PROPITEM_TXT_100370,A Gacha Box containing Premium Consumables! The last player to open it receives a Shower Costume Box. All items are Soul-Linked.,內含高級消耗品的轉蛋箱！最後一個打開它的玩家會收到一個淋浴服裝箱。所有物品皆為綁定。
+PROPITEM_TXT_100370,A Gacha Box containing Premium Consumables! The last player to open it receives a Shower Costume Box. All items are Soul-Linked.,內含高級消耗品的轉蛋箱！最後一個打開它的玩家會收到一個淋浴服裝箱。所有物品皆為角色綁定。
 PROPITEM_TXT_011024,Shower Set (M),淋浴套裝 (男)
 PROPITEM_TXT_011025,Complete Shower Set for male characters.,男角色使用的完整淋浴套裝。
 PROPITEM_TXT_011034,Shower Set (F),淋浴套裝 (女)
@@ -7587,8 +7587,8 @@ PROPITEM_TXT_100972,Beach Box A,沙灘箱 A
 PROPITEM_TXT_100973,Beach Box B,沙灘箱 B
 PROPITEM_TXT_100974,Superior Beach Box A,高級沙灘箱 A
 PROPITEM_TXT_100975,Superior Beach Box B,高級沙灘箱 B
-PROPITEM_TXT_100976,There is a chance to get a time-limited soul-linked Beachwear Costume Box.,有機會獲得限時綁定海灘裝服裝箱。
-PROPITEM_TXT_100977,There is a chance to get a time-limited soul-linked Swimwear Costume Box.,有機會獲得限時綁定泳裝服裝箱。
+PROPITEM_TXT_100976,There is a chance to get a time-limited soul-linked Beachwear Costume Box.,有機會獲得限時角色綁定海灘裝服裝箱。
+PROPITEM_TXT_100977,There is a chance to get a time-limited soul-linked Swimwear Costume Box.,有機會獲得限時角色綁定泳裝服裝箱。
 PROPITEM_TXT_100978,There is a chance to get a Scroll of SProtect or a Beachwear Costume Box.,有機會獲得精煉防爆卷軸或海灘裝服裝箱。
 PROPITEM_TXT_100979,There is a chance to get a Scroll of SProtect or a Swimwear Costume Box.,有機會獲得精煉防爆卷軸或泳裝服裝箱。
 PROPITEM_TXT_100980,Baby Shark Costume Lucky Box,鯊鯊寶寶服裝幸運箱
@@ -19558,7 +19558,7 @@ PROPITEM_TXT_145012,A quest item acquired from Dreadfin in Herneos. The Dreadfin
 PROPITEM_TXT_145013,Dreadscale Medallion,怖鱗徽記
 PROPITEM_TXT_145014,A quest item acquired from Dreadscale in Herneos. The dreadscale believe this medallion increases their power.,一件從海尼爾遺都的怖鱗身上獲得的任務物品。怖鱗們相信這枚徽記能提升它們的力量。
 PROPITEM_TXT_145015,Random Housing NPC Box (7 Days),隨機小屋 NPC 箱 (7 天)
-PROPITEM_TXT_145016,Contains a random 7 days housing NPC. The NPC will be soul-linked.,內含一個隨機的 7 天小屋 NPC。該 NPC 將是綁定的。
+PROPITEM_TXT_145016,Contains a random 7 days housing NPC. The NPC will be soul-linked.,內含一個隨機的 7 天小屋 NPC。該 NPC 將是角色綁定的。
 PROPITEM_TXT_145017,Shop Advertisement (Gold),商店廣告 (金色)
 PROPITEM_TXT_145018,This scroll makes your Private or Vendor Shop appear at the top of the Search Shop results with a golden adorner. It is consumed when opening the shop and disappears when closing it.,此卷軸可讓你的個人商店或行動商店以金色標記顯示在搜尋商店結果的最上方。開啟商店時會消耗，關閉商店後效果消失。
 PROPITEM_TXT_145019,Shop Advertisement (Green),商店廣告 (綠色)
@@ -21901,11 +21901,11 @@ PROPITEM_TXT_134744,Candle Weapon Selection Box,蠟燭武器選擇箱
 PROPITEM_TXT_134745,A box containing a Candle Weapon item. You can choose 1 item to receive.,內含蠟燭武器物品的箱子。你可選擇其中 1 項獲得。
 PROPITEM_TXT_134746,3rd Anniversary Egg Upgrade Ticket,三週年彩蛋升級券
 PROPITEM_TXT_134747,3rd Anniversary Random Box Package,三週年隨機箱禮包
-PROPITEM_TXT_134748,"A package containing 1X 3rd Anniversary Roulette Ticket, 1X 3rd Anniversary Random Box.\nAll items are Soul-Linked.",禮包內含 1x 三週年輪盤券與 1x 三週年隨機箱。\n所有物品皆為綁定。
+PROPITEM_TXT_134748,"A package containing 1X 3rd Anniversary Roulette Ticket, 1X 3rd Anniversary Random Box.\nAll items are Soul-Linked.",禮包內含 1x 三週年輪盤券與 1x 三週年隨機箱。\n所有物品皆為角色綁定。
 PROPITEM_TXT_134749,3rd Anniversary Infinite Skill Package,三週年無限技能禮包
-PROPITEM_TXT_134750,"A package containing 2X 3rd Anniversary Roulette Ticket, 3X 3rd Anniversary Egg I, 10X Vital Drink X or Refresher Hold, 10X Activition.\nAll items are Soul-Linked.",禮包內含 2x 三週年輪盤券、3x 三週年彩蛋 I、10x 無限活力多或無限魔力多與 10x 無限技能卷軸。\n所有物品皆為綁定。
+PROPITEM_TXT_134750,"A package containing 2X 3rd Anniversary Roulette Ticket, 3X 3rd Anniversary Egg I, 10X Vital Drink X or Refresher Hold, 10X Activition.\nAll items are Soul-Linked.",禮包內含 2x 三週年輪盤券、3x 三週年彩蛋 I、10x 無限活力多或無限魔力多與 10x 無限技能卷軸。\n所有物品皆為角色綁定。
 PROPITEM_TXT_134751,3rd Anniversary Upgrade Package,三週年精煉禮包
-PROPITEM_TXT_134752,"A package containing 2X 3rd Anniversary Roulette Ticket, 3X 3rd Anniversary Egg I, 5X Smelting Scroll Box, 2X Scroll of Weapon Bonus, 6X Stat Scroll Box.\nAll items are Soul-Linked.",禮包內含 2x 三週年輪盤券、3x 三週年彩蛋 I、5x 精煉卷軸箱、2x 武器喚醒卷軸與 6x 能力值卷軸箱。\n所有物品皆為綁定。
+PROPITEM_TXT_134752,"A package containing 2X 3rd Anniversary Roulette Ticket, 3X 3rd Anniversary Egg I, 5X Smelting Scroll Box, 2X Scroll of Weapon Bonus, 6X Stat Scroll Box.\nAll items are Soul-Linked.",禮包內含 2x 三週年輪盤券、3x 三週年彩蛋 I、5x 精煉卷軸箱、2x 武器喚醒卷軸與 6x 能力值卷軸箱。\n所有物品皆為角色綁定。
 PROPITEM_TXT_134753,Mechamochi Box,機械摩可摩奇箱
 PROPITEM_TXT_134754,A reward found on a Mecamochi! Open it before the end of the event period,在機械摩可摩奇上發現的獎勵！活動結束前開啟
 PROPITEM_TXT_134755,I am PANG!,我是胖胖！
@@ -23493,9 +23493,9 @@ PROPITEM_TXT_901614,Select which Pet you want to receive,選擇你想獲得的�
 PROPITEM_TXT_901615,Halloween Costume Select Box 1,萬聖節服裝選擇箱 1
 PROPITEM_TXT_901616,Select which Costume you want to receive,選擇你想獲得的服裝
 PROPITEM_TXT_901617,2025 FWC Cheer up Box,2025 FWC 加油盒
-PROPITEM_TXT_901618,A package containing 5x 2025 FWC PopCorn Select box and 5x Scroll of Amplification ES. All items are Soul-Linked.,禮包內含 5x 2025 FWC 爆米花選擇箱與 5x 經驗值加成卷軸 ES。所有物品皆為綁定。
+PROPITEM_TXT_901618,A package containing 5x 2025 FWC PopCorn Select box and 5x Scroll of Amplification ES. All items are Soul-Linked.,禮包內含 5x 2025 FWC 爆米花選擇箱與 5x 經驗值加成卷軸 ES。所有物品皆為角色綁定。
 PROPITEM_TXT_901619,Festive Piyoko Box,節慶皮悠凱箱
-PROPITEM_TXT_901620,A package containing 1x Festive Piyoko and 5x 2025 FWC PopCorn Select box. All items are Soul-Linked.,禮包內含 1x 節慶皮悠凱與 5x 2025 FWC 爆米花選擇箱。所有物品皆為綁定。
+PROPITEM_TXT_901620,A package containing 1x Festive Piyoko and 5x 2025 FWC PopCorn Select box. All items are Soul-Linked.,禮包內含 1x 節慶皮悠凱與 5x 2025 FWC 爆米花選擇箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901621,Halloween Puppet Select Box,萬聖節木偶選擇箱
 PROPITEM_TXT_901622,Select which Pet you want to receive,選擇你想獲得的寵物
 PROPITEM_TXT_901623,Witch Cat Select Box,魔女貓選擇箱
@@ -23632,29 +23632,29 @@ PROPITEM_TXT_901753,Special Casual Set,特別休閒套裝
 PROPITEM_TXT_901754,FWC Consumable SET (Finalist),FWC 消耗品套組 (決賽選手)
 PROPITEM_TXT_901755,"May the odds be ever in your favor, young adventurer.",願好運永遠眷顧你，年輕的冒險者。
 PROPITEM_TXT_901756,2025 FWC Grand Final Coupon 1,2025 FWC 總決賽兌換券 1
-PROPITEM_TXT_901757,"A package containing 1x Card Disc (7days), 3x Vital Drink X or Refresher Hold, 3x Upcut Stone and 3x Activition. All items are Soul-Linked.",禮包內含 1x 卡片儲存盤 (7 天)、3x 無限活力多或無限魔力多、3x 力量之石與 3x 無限技能卷軸。所有物品皆為綁定。
+PROPITEM_TXT_901757,"A package containing 1x Card Disc (7days), 3x Vital Drink X or Refresher Hold, 3x Upcut Stone and 3x Activition. All items are Soul-Linked.",禮包內含 1x 卡片儲存盤 (7 天)、3x 無限活力多或無限魔力多、3x 力量之石與 3x 無限技能卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_901758,2025 FWC Grand Final Coupon 2,2025 FWC 總決賽兌換券 2
-PROPITEM_TXT_901759,"A package containing 2x Lifestyle Bag Select Box (15 Days), 3x Scroll of Resurrection, 3x Def-Upcut Stone and 2x Extra Bag (15 days). All items are Soul-Linked. ",禮包內含 2x 生活技能背包選擇箱 (15 天)、3x 復活卷軸、3x 防禦之石與 2x 背包擴充 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_901759,"A package containing 2x Lifestyle Bag Select Box (15 Days), 3x Scroll of Resurrection, 3x Def-Upcut Stone and 2x Extra Bag (15 days). All items are Soul-Linked. ",禮包內含 2x 生活技能背包選擇箱 (15 天)、3x 復活卷軸、3x 防禦之石與 2x 背包擴充 (15 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_901760,2025 FWC Grand Final Coupon 3,2025 FWC 總決賽兌換券 3
-PROPITEM_TXT_901761,"A package containing 1x Feed Bag (7 day), 3x Scroll of Amplification ES, 3x Power Scroll and 3x Grilled Eel. All items are Soul-Linked. ",禮包內含 1x 飼料包 (7 天)、3x 經驗值加成卷軸 ES、3x 力量卷軸與 3x 蒲燒鰻魚。所有物品皆為綁定。
+PROPITEM_TXT_901761,"A package containing 1x Feed Bag (7 day), 3x Scroll of Amplification ES, 3x Power Scroll and 3x Grilled Eel. All items are Soul-Linked. ",禮包內含 1x 飼料包 (7 天)、3x 經驗值加成卷軸 ES、3x 力量卷軸與 3x 蒲燒鰻魚。所有物品皆為角色綁定。
 PROPITEM_TXT_901762,2025 FWC Grand Final Online Coupon 1,2025 FWC 總決賽線上兌換券 1
-PROPITEM_TXT_901763,"A package containing 2x Vital Drink X or Refresher Hold, 2x Scroll of Amplification ES, 4x Amplification Potion Box and 4x Flask Box. All items are Soul-Linked. ",禮包內含 2x 無限活力多或無限魔力多、2x 經驗值加成卷軸 ES、4x 增幅藥水箱與 4x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_901763,"A package containing 2x Vital Drink X or Refresher Hold, 2x Scroll of Amplification ES, 4x Amplification Potion Box and 4x Flask Box. All items are Soul-Linked. ",禮包內含 2x 無限活力多或無限魔力多、2x 經驗值加成卷軸 ES、4x 增幅藥水箱與 4x 強效藥水箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901764,2025 FWC Grand Final Online Coupon 2,2025 FWC 總決賽線上兌換券 2
-PROPITEM_TXT_901765,"A package containing 1x Extra Bag (30 days), 2x Blinkwing of Madrigal, 1x Activition and 1x Scroll of Resurrection. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、2x 瑪德利賈傳送翅膀、1x 無限技能卷軸與 1x 復活卷軸。所有物品皆為綁定。
+PROPITEM_TXT_901765,"A package containing 1x Extra Bag (30 days), 2x Blinkwing of Madrigal, 1x Activition and 1x Scroll of Resurrection. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、2x 瑪德利賈傳送翅膀、1x 無限技能卷軸與 1x 復活卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_901766,2025 FWC Grand Final Online Coupon 3,2025 FWC 總決賽線上兌換券 3
-PROPITEM_TXT_901767,"A package containing 2x Scroll of SProtect, 2x Scroll of AProtect, 1x Scroll of GProtect and 1x Scroll of EProtect. All items are Soul-Linked. ",禮包內含 2x 精煉防爆卷軸、2x 飾品防爆卷軸、1x 穿洞防爆卷軸與 1x 卡片防爆卷軸。所有物品皆為綁定。
+PROPITEM_TXT_901767,"A package containing 2x Scroll of SProtect, 2x Scroll of AProtect, 1x Scroll of GProtect and 1x Scroll of EProtect. All items are Soul-Linked. ",禮包內含 2x 精煉防爆卷軸、2x 飾品防爆卷軸、1x 穿洞防爆卷軸與 1x 卡片防爆卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_901768,2025 FWC VIP Premium Box,2025 FWC VIP 高級獎勵禮盒
-PROPITEM_TXT_901769,"A package containing 40x FWC Special combo, 1x 2025 Premium Costume Select Box 1 and 2025 Premium Costume Select Box 2. All items are Soul-Linked. ",禮包內含 40x FWC 特製套組、1x 2025 高級服裝選擇箱 1 與 2025 高級服裝選擇箱 2。所有物品皆為綁定。
+PROPITEM_TXT_901769,"A package containing 40x FWC Special combo, 1x 2025 Premium Costume Select Box 1 and 2025 Premium Costume Select Box 2. All items are Soul-Linked. ",禮包內含 40x FWC 特製套組、1x 2025 高級服裝選擇箱 1 與 2025 高級服裝選擇箱 2。所有物品皆為角色綁定。
 PROPITEM_TXT_901770,2025 Premium Costume Select Box 1,2025 高級服裝選擇箱 1
-PROPITEM_TXT_901771,Select your favorite costume between Spy Set and Dark Scions Set. All items are Soul-Linked.,選擇你最喜歡的時裝：情報員套裝與闇黑後裔套裝。所有物品皆為綁定。
+PROPITEM_TXT_901771,Select your favorite costume between Spy Set and Dark Scions Set. All items are Soul-Linked.,選擇你最喜歡的時裝：情報員套裝與闇黑後裔套裝。所有物品皆為角色綁定。
 PROPITEM_TXT_901772,2025 FWC VIP Gold Box,2025 FWC VIP 金級獎勵禮盒
-PROPITEM_TXT_901773,A package containing 20x FWC Special combo and 1x 2025 Gold Costume Select Box. All items are Soul-Linked.,禮包內含 20x FWC 特製套組與 1x 2025 金級服裝選擇箱。所有物品皆為綁定。
+PROPITEM_TXT_901773,A package containing 20x FWC Special combo and 1x 2025 Gold Costume Select Box. All items are Soul-Linked.,禮包內含 20x FWC 特製套組與 1x 2025 金級服裝選擇箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901774,2025 Gold Costume Select Box,2025 金級服裝選擇箱
-PROPITEM_TXT_901775,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set and Black Wedding Set. All items are Soul-Linked. ",選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝與黑色禮服套裝。所有物品皆為綁定。
+PROPITEM_TXT_901775,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set and Black Wedding Set. All items are Soul-Linked. ",選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝與黑色禮服套裝。所有物品皆為角色綁定。
 PROPITEM_TXT_901776,2025 FWC Welcome Box,2025 FWC 歡迎禮盒
-PROPITEM_TXT_901777,A package containing 10x FWC Special combo and 3x Box of Lucky. All items are Soul-Linked.,禮包內含 10x FWC 特製套組與 3x 幸運之箱。所有物品皆為綁定。
+PROPITEM_TXT_901777,A package containing 10x FWC Special combo and 3x Box of Lucky. All items are Soul-Linked.,禮包內含 10x FWC 特製套組與 3x 幸運之箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901778,2025 Premium Costume Select Box 2,2025 高級服裝選擇箱 2
-PROPITEM_TXT_901779,Select your favorite costume between Warlord Set and Black Wedding Set. All items are Soul-Linked.,選擇你最喜歡的時裝：軍閥套裝與黑色禮服套裝。所有物品皆為綁定。
+PROPITEM_TXT_901779,Select your favorite costume between Warlord Set and Black Wedding Set. All items are Soul-Linked.,選擇你最喜歡的時裝：軍閥套裝與黑色禮服套裝。所有物品皆為角色綁定。
 PROPITEM_TXT_901780,Dark Prince Set (M),闇黑王子套裝 (男)
 PROPITEM_TXT_901781,Dark Prince set for Male characters,男角色使用的闇黑王子套裝
 PROPITEM_TXT_901782,Dark Princess Set (F),闇黑公主套裝 (女)
@@ -23668,15 +23668,15 @@ PROPITEM_TXT_901789,Black Wedding set for Female characters,女角色使用的�
 PROPITEM_TXT_901790,Black Wedding,黑色禮服
 PROPITEM_TXT_901791,Select which Gender you want to receive!,選擇你想獲得的性別！
 PROPITEM_TXT_901792,2025 FWC Streamer Event Coupon 1,2025 FWC 實況主活動兌換券 1
-PROPITEM_TXT_901793,"A package containing 10x 2025 FWC PopCorn Select box, 1x Lifestyle Bag Select Box (15 day) and 3x Box of Lucky. All items are Soul-Linked.",禮包內含 10x 2025 FWC 爆米花選擇箱、1x 生活技能背包選擇箱 (15 天) 與 3x 幸運之箱。所有物品皆為綁定。
+PROPITEM_TXT_901793,"A package containing 10x 2025 FWC PopCorn Select box, 1x Lifestyle Bag Select Box (15 day) and 3x Box of Lucky. All items are Soul-Linked.",禮包內含 10x 2025 FWC 爆米花選擇箱、1x 生活技能背包選擇箱 (15 天) 與 3x 幸運之箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901794,2025 FWC Streamer Event Coupon 2,2025 FWC 實況主活動兌換券 2
-PROPITEM_TXT_901795,"A package containing 1x Lifestyle Bag Select Box (15 day), 2x Balloon Select Box (6h) and 10x FWC Snack Select Box. All items are Soul-Linked.",禮包內含 1x 生活技能背包選擇箱 (15 天)、2x 氣球選擇箱 (6 小時) 與 10x FWC 零食選擇箱。所有物品皆為綁定。
+PROPITEM_TXT_901795,"A package containing 1x Lifestyle Bag Select Box (15 day), 2x Balloon Select Box (6h) and 10x FWC Snack Select Box. All items are Soul-Linked.",禮包內含 1x 生活技能背包選擇箱 (15 天)、2x 氣球選擇箱 (6 小時) 與 10x FWC 零食選擇箱。所有物品皆為角色綁定。
 PROPITEM_TXT_901796,2025 FWC Streamer Event Coupon 3,2025 FWC 實況主活動兌換券 3
-PROPITEM_TXT_901797,"A package containing 3x Cotton Candy Box, 1x Bonus Playtime Coupon, 1x Aura Selection Box (15 Days) and 5x FWC Special combo. All items are Soul-Linked.",禮包內含 3x 棉花糖箱、1x 額外遊玩時間券、1x 光環選擇箱 (15 天) 與 5x FWC 特製套組。所有物品皆為綁定。
+PROPITEM_TXT_901797,"A package containing 3x Cotton Candy Box, 1x Bonus Playtime Coupon, 1x Aura Selection Box (15 Days) and 5x FWC Special combo. All items are Soul-Linked.",禮包內含 3x 棉花糖箱、1x 額外遊玩時間券、1x 光環選擇箱 (15 天) 與 5x FWC 特製套組。所有物品皆為角色綁定。
 PROPITEM_TXT_901798,Myth Costume Select Box 1,神話服裝選擇箱 1
-PROPITEM_TXT_901799,"Select your favorite Myth costume between Little Butterflies Set, Shadow Hunter Set and Snake Samurai Set. All items are Soul-Linked.",選擇你最喜歡的神話時裝：小小蝴蝶套裝、暗影獵人套裝與蛇武士套裝。所有物品皆為綁定。
+PROPITEM_TXT_901799,"Select your favorite Myth costume between Little Butterflies Set, Shadow Hunter Set and Snake Samurai Set. All items are Soul-Linked.",選擇你最喜歡的神話時裝：小小蝴蝶套裝、暗影獵人套裝與蛇武士套裝。所有物品皆為角色綁定。
 PROPITEM_TXT_901800,Butterflies Pet select box,蝴蝶寵物選擇箱
-PROPITEM_TXT_901801,"Select your favorite Pet between Brown Butterflies, Purple Butterflies, Green Butterflies, Pink Butterflies, Red Butterflies, White Butterflies and Black Butterflies. All items are Soul-Linked.",選擇你最喜歡的寵物：棕色蝴蝶、紫色蝴蝶、綠色蝴蝶、粉色蝴蝶、紅色蝴蝶、白色蝴蝶或黑色蝴蝶。所有物品皆為綁定。
+PROPITEM_TXT_901801,"Select your favorite Pet between Brown Butterflies, Purple Butterflies, Green Butterflies, Pink Butterflies, Red Butterflies, White Butterflies and Black Butterflies. All items are Soul-Linked.",選擇你最喜歡的寵物：棕色蝴蝶、紫色蝴蝶、綠色蝴蝶、粉色蝴蝶、紅色蝴蝶、白色蝴蝶或黑色蝴蝶。所有物品皆為角色綁定。
 PROPITEM_TXT_901802,Pumpkin Soup,南瓜湯
 PROPITEM_TXT_901803,A cauldron-warm brew of pumpkin power! Slurp it down to instantly refill FP and enjoy unlimited FP for a full 1 hour. Perfect for midnight sprints and monster chases,大鍋熬煮的溫熱南瓜能量湯！咕嚕喝下即可立即回滿活力，並在整整 1 小時內享有無限活力。最適合午夜衝刺和追逐怪物
 PROPITEM_TXT_901804,Witch's Potion,女巫的藥水
@@ -24812,22 +24812,22 @@ PROPITEM_TXT_134993,"A magnificent cloak that grants powerful strength for a lim
 PROPITEM_TXT_134994,[20~160] Amplification ES Scroll Select Box,[20~160] 經驗值加成卷軸 ES 選擇箱
 PROPITEM_TXT_134995,Select which Amplification Scroll you want!,選擇你想要的經驗值加成卷軸！
 PROPITEM_TXT_134996,Equilibrium Package,平衡禮包
-PROPITEM_TXT_134997,"A package containing 1x Cloak of Equilibrium, 5x Power Scroll, 7x Def-Upcut Stone, 7x Upcut Stone, 6x Elemental Attack Stone Select Box and +6 Elemental Defense Stone Select Box. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 1x 平衡披風、5x 力量卷軸、7x 防禦之石、7x 力量之石、6x 元素攻擊石選擇箱與 6x 元素防禦石選擇箱。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為綁定。
+PROPITEM_TXT_134997,"A package containing 1x Cloak of Equilibrium, 5x Power Scroll, 7x Def-Upcut Stone, 7x Upcut Stone, 6x Elemental Attack Stone Select Box and +6 Elemental Defense Stone Select Box. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 1x 平衡披風、5x 力量卷軸、7x 防禦之石、7x 力量之石、6x 元素攻擊石選擇箱與 6x 元素防禦石選擇箱。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為角色綁定。
 PROPITEM_TXT_134998,Ascension Package,昇華禮包
-PROPITEM_TXT_134999,"A package containing 20x Scroll of Amplification ES, 1x Cloak of Ascension and 1x Scroll of PickUp Boost (7days). The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 20x 經驗值加成卷軸 ES、1x 昇華披風與 1x 拾取加速卷軸 (7 天)。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為綁定。
+PROPITEM_TXT_134999,"A package containing 20x Scroll of Amplification ES, 1x Cloak of Ascension and 1x Scroll of PickUp Boost (7days). The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only. All items are Soul-Linked.",禮包內含 20x 經驗值加成卷軸 ES、1x 昇華披風與 1x 拾取加速卷軸 (7 天)。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。所有物品皆為角色綁定。
 PROPITEM_TXT_135000,Advanced Ascension Package,進階昇華禮包
-PROPITEM_TXT_135001,"A package containing 1x New Amplification ES Scroll Select Box, 1x Cloak of Ascension and 1x Scroll of PickUp Boost (7days). All items are Soul-Linked.",禮包內含 1x 新版經驗值加成卷軸 ES 選擇箱、1x 昇華披風與 1x 拾取加速卷軸 (7 天)。所有物品皆為綁定。
+PROPITEM_TXT_135001,"A package containing 1x New Amplification ES Scroll Select Box, 1x Cloak of Ascension and 1x Scroll of PickUp Boost (7days). All items are Soul-Linked.",禮包內含 1x 新版經驗值加成卷軸 ES 選擇箱、1x 昇華披風與 1x 拾取加速卷軸 (7 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_155622,[Event] 2025 Thanksgiving Gift Box,[活動] 2025 感恩節禮盒
 PROPITEM_TXT_155623,Shop Advertisement Random Box,商店廣告隨機箱
 PROPITEM_TXT_155624,"This package randomly contains a Shop Advertisement Gold, Green, Red, Blue, Purple or Pink.",此禮包會隨機獲得 1 種商店廣告顏色：金色、綠色、紅色、藍色、紫色或粉色。
 PROPITEM_TXT_155625,2025 Thanksgiving Buff Package,2025 感恩節增益禮包
-PROPITEM_TXT_155626,"A package containing 10x Upcut Stone, 10x Vital Drink X or Refresher Hold, 10x Activition, 2x Shop Advertisement Random Box and 1x Turkey Buff Box. All items are Soul-Linked.",禮包內含 10x 力量之石、10x 無限活力多或無限魔力多、10x 無限技能卷軸、2x 商店廣告隨機箱與 1x 火雞加成箱。所有物品皆為綁定。
+PROPITEM_TXT_155626,"A package containing 10x Upcut Stone, 10x Vital Drink X or Refresher Hold, 10x Activition, 2x Shop Advertisement Random Box and 1x Turkey Buff Box. All items are Soul-Linked.",禮包內含 10x 力量之石、10x 無限活力多或無限魔力多、10x 無限技能卷軸、2x 商店廣告隨機箱與 1x 火雞加成箱。所有物品皆為角色綁定。
 PROPITEM_TXT_155627,2025 Thanksgiving Smelting Scroll Package,2025 感恩節精煉卷軸禮包
-PROPITEM_TXT_155628,"A package containing 30x Scroll of GProtect, 30x Scroll of SProtect and 30x Scroll of AProtect. All items are Soul-Linked.",禮包內含 30x 穿洞防爆卷軸、30x 精煉防爆卷軸與 30x 飾品防爆卷軸。所有物品皆為綁定。
+PROPITEM_TXT_155628,"A package containing 30x Scroll of GProtect, 30x Scroll of SProtect and 30x Scroll of AProtect. All items are Soul-Linked.",禮包內含 30x 穿洞防爆卷軸、30x 精煉防爆卷軸與 30x 飾品防爆卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_155629,2025 Thanksgiving Turkey Box Package,2025 感恩節火雞箱禮包
-PROPITEM_TXT_155630,"A package containing 3x Turkey Box, 3x Potion Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 火雞箱、3x 藥水盒與 3x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_155630,"A package containing 3x Turkey Box, 3x Potion Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 火雞箱、3x 藥水盒與 3x 強效藥水箱。所有物品皆為角色綁定。
 PROPITEM_TXT_155631,2025 Thanksgiving Power Box,2025 感恩節能量箱
-PROPITEM_TXT_155632,"A package containing 5x Power Scroll, 5x Potion Box, 5x Flask Box and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 5x 力量卷軸、5x 藥水盒、5x 強效藥水箱與 5x 蒲燒鰻魚。所有物品皆為綁定。
+PROPITEM_TXT_155632,"A package containing 5x Power Scroll, 5x Potion Box, 5x Flask Box and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 5x 力量卷軸、5x 藥水盒、5x 強效藥水箱與 5x 蒲燒鰻魚。所有物品皆為角色綁定。
 PROPITEM_TXT_155633,Warriors Costume Select Box 1,勇士服裝選擇箱 1
 PROPITEM_TXT_155634,Select which Warriors costume you want to receive!,選擇你想獲得的勇士服裝！
 PROPITEM_TXT_155635,Medieval Horse Pet select box,中世紀戰馬選擇箱
@@ -24839,14 +24839,14 @@ PROPITEM_TXT_155640,Select which Northern Dragon you want to receive!,選擇你�
 PROPITEM_TXT_155641,Eastern Warrior Horse Flying Select Box,東方戰馬選擇箱
 PROPITEM_TXT_155642,Select which Warrior Horse you want to receive!,選擇你想獲得的東方戰馬！
 PROPITEM_TXT_155643,Demian Server Welcome Coupon,Demian 伺服器歡迎兌換券
-PROPITEM_TXT_155644,"A package containing 5x [Event] Adventurer's Fortune Flask (3 Days), 12x Scroll of Amplification ES, 3x Activition, 10x Vital Drink X or Refresher Hold, 1x Extra Bag (30 days), 10x Blinkwing of Madrigal, 5x Def-Upcut Stone, 10x Scroll of Resurrection, 1x Madrigal Flying Selection Box (30 days), 1x Madrigal PickupPet Selection Box (30 days), 1x I am PANG! and 1x Aura Selection Box (15 days). All items are Soul-Linked.",禮包內含 5x [活動] 冒險者的財富強效藥水瓶 (3 天)、12x 經驗值加成卷軸 ES、3x 無限技能卷軸、10x 無限活力多或無限魔力多、1x 背包擴充 (30 天)、10x 瑪德利賈傳送翅膀、5x 防禦之石、10x 復活卷軸、1x 瑪德利賈飛行選擇箱 (30 天)、1x 瑪德利賈撿寵選擇箱 (30 天)、1x 我是胖胖！與 1x 光環選擇箱 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_155644,"A package containing 5x [Event] Adventurer's Fortune Flask (3 Days), 12x Scroll of Amplification ES, 3x Activition, 10x Vital Drink X or Refresher Hold, 1x Extra Bag (30 days), 10x Blinkwing of Madrigal, 5x Def-Upcut Stone, 10x Scroll of Resurrection, 1x Madrigal Flying Selection Box (30 days), 1x Madrigal PickupPet Selection Box (30 days), 1x I am PANG! and 1x Aura Selection Box (15 days). All items are Soul-Linked.",禮包內含 5x [活動] 冒險者的財富強效藥水瓶 (3 天)、12x 經驗值加成卷軸 ES、3x 無限技能卷軸、10x 無限活力多或無限魔力多、1x 背包擴充 (30 天)、10x 瑪德利賈傳送翅膀、5x 防禦之石、10x 復活卷軸、1x 瑪德利賈飛行選擇箱 (30 天)、1x 瑪德利賈撿寵選擇箱 (30 天)、1x 我是胖胖！與 1x 光環選擇箱 (15 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_155645,FWC 2025 Shiny Bloody Tiger,FWC 2025 閃亮血腥老虎
-PROPITEM_TXT_155646,[Soul-Linked] 2025 Mycard Promotion Box A,[綁定] 2025 MyCard 促銷禮盒 A
-PROPITEM_TXT_155647,"A package containing 3x Scroll of Amplification ES, 3x Upcut Stone, 7x Def-Upcut Stone and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、3x 力量之石、7x 防禦之石與 3x 無限活力多或無限魔力多。所有物品皆為綁定。
-PROPITEM_TXT_155648,[Soul-Linked] 2025 Mycard Promotion Box B,[綁定] 2025 MyCard 促銷禮盒 B
-PROPITEM_TXT_155649,"A package containing 10x Grilled Eel, 3x Power Scroll, 10x Flask Box and 1x Blue Snowboarder Set. All items are Soul-Linked.",禮包內含 10x 蒲燒鰻魚、3x 力量卷軸、10x 強效藥水箱與 1x 藍色單板滑雪套裝。所有物品皆為綁定。
-PROPITEM_TXT_155650,[Soul-Linked] 2025 Mycard Promotion Box C,[綁定] 2025 MyCard 促銷禮盒 C
-PROPITEM_TXT_155651,"A package containing 10x Scroll of Amplification ES, 10x Power Scroll, 10x Balloon Select Box(6h), 1x Extra Bag (30 days), 10x Scroll of SProtect and 1x Winter Casual 10% Black Set. All items are Soul-Linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 力量卷軸、10x 氣球選擇箱 (6 小時)、1x 背包擴充 (30 天)、10x 精煉防爆卷軸與 1x 冬日休閒 10% 黑色套裝。所有物品皆為綁定。
+PROPITEM_TXT_155646,[Soul-Linked] 2025 Mycard Promotion Box A,[角色綁定] 2025 MyCard 促銷禮盒 A
+PROPITEM_TXT_155647,"A package containing 3x Scroll of Amplification ES, 3x Upcut Stone, 7x Def-Upcut Stone and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、3x 力量之石、7x 防禦之石與 3x 無限活力多或無限魔力多。所有物品皆為角色綁定。
+PROPITEM_TXT_155648,[Soul-Linked] 2025 Mycard Promotion Box B,[角色綁定] 2025 MyCard 促銷禮盒 B
+PROPITEM_TXT_155649,"A package containing 10x Grilled Eel, 3x Power Scroll, 10x Flask Box and 1x Blue Snowboarder Set. All items are Soul-Linked.",禮包內含 10x 蒲燒鰻魚、3x 力量卷軸、10x 強效藥水箱與 1x 藍色單板滑雪套裝。所有物品皆為角色綁定。
+PROPITEM_TXT_155650,[Soul-Linked] 2025 Mycard Promotion Box C,[角色綁定] 2025 MyCard 促銷禮盒 C
+PROPITEM_TXT_155651,"A package containing 10x Scroll of Amplification ES, 10x Power Scroll, 10x Balloon Select Box(6h), 1x Extra Bag (30 days), 10x Scroll of SProtect and 1x Winter Casual 10% Black Set. All items are Soul-Linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 力量卷軸、10x 氣球選擇箱 (6 小時)、1x 背包擴充 (30 天)、10x 精煉防爆卷軸與 1x 冬日休閒 10% 黑色套裝。所有物品皆為角色綁定。
 PROPITEM_TXT_155652,Winter Costume Select Box 1,冬季服裝選擇箱 1
 PROPITEM_TXT_155653,Select which Winter Costume you want to receive!,選擇你想獲得的冬季服裝！
 PROPITEM_TXT_155654,Winter Pixie Pet Select Box,冬季精靈選擇箱
@@ -25406,7 +25406,7 @@ PROPITEM_TXT_902539,A package containing 1x Glory Wings Select Box and 1x Nitro 
 PROPITEM_TXT_902540,Glory Wings Select Box,榮耀之翼選擇箱
 PROPITEM_TXT_902541,Select your favorite color for your Glory Wings!,為你的榮耀之翼選擇你最喜歡的顏色！
 PROPITEM_TXT_902542,Myth Costume Select Box 2,神話服裝選擇箱 2
-PROPITEM_TXT_902543,"Select your favorite Myth costume between Oni Set, Banana Hero Set and Cacti Set. All items are Soul-Linked.",從鬼族套裝、香蕉英雄套裝和仙人掌套裝中選擇你最喜歡的神話服裝。所有物品皆為綁定。
+PROPITEM_TXT_902543,"Select your favorite Myth costume between Oni Set, Banana Hero Set and Cacti Set. All items are Soul-Linked.",從鬼族套裝、香蕉英雄套裝和仙人掌套裝中選擇你最喜歡的神話服裝。所有物品皆為角色綁定。
 PROPITEM_TXT_902544,Floating Oni Select Box,浮游鬼選擇箱
 PROPITEM_TXT_902545,Choose your favorite color for your Floating Oni!,為你的浮游鬼選擇你最喜歡的顏色！
 PROPITEM_TXT_902546,Junior Banana Hero Pet Select Box,小香蕉勇士寵物選擇箱
@@ -25557,11 +25557,11 @@ PROPITEM_TXT_902684,A package containing 1x Hanbok (F) and 5x Hot Ddukguk.,禮�
 PROPITEM_TXT_902685,Valentine's Ultimate Package,情人節究極禮包
 PROPITEM_TXT_902686,"A package containing 5x Scroll of Ultimate Bonus Select Box, 3x Scroll of Weapon Bonus(Job) Select box and 5x Chocolate Select Box. All items are also linked.",禮包內含 5x 究極賦能卷軸選擇箱、3x 武器喚醒卷軸 (職業) 選擇箱與 5x 巧克力選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_902687,POP Costume Select Box 1,流行服裝選擇箱 1
-PROPITEM_TXT_902688,"Select your favorite POP costume between Neo, White Stripes, Glitch Pop and Disco Set. All items are Soul-Linked.",從新潮、白條紋、故障流行與迪斯可套裝中，選擇你最喜歡的流行時裝。所有物品皆為綁定。
+PROPITEM_TXT_902688,"Select your favorite POP costume between Neo, White Stripes, Glitch Pop and Disco Set. All items are Soul-Linked.",從新潮、白條紋、故障流行與迪斯可套裝中，選擇你最喜歡的流行時裝。所有物品皆為角色綁定。
 PROPITEM_TXT_902689,Neo Robot Pet Select Box,新潮機器人寵物選擇箱
-PROPITEM_TXT_902690,Select your favorite color for your Neo Robot Pet. All items are Soul-Linked.,為你的新潮機器人寵物選擇你最喜歡的顏色。所有物品皆為綁定。
+PROPITEM_TXT_902690,Select your favorite color for your Neo Robot Pet. All items are Soul-Linked.,為你的新潮機器人寵物選擇你最喜歡的顏色。所有物品皆為角色綁定。
 PROPITEM_TXT_902691,White Stripe Bear Pet Select Box,白條紋熊寵物選擇箱
-PROPITEM_TXT_902692,Select your favorite color for your White Stripe Bear. All items are Soul-Linked.,為你的白條紋熊選擇你最喜歡的顏色。所有物品皆為綁定。
+PROPITEM_TXT_902692,Select your favorite color for your White Stripe Bear. All items are Soul-Linked.,為你的白條紋熊選擇你最喜歡的顏色。所有物品皆為角色綁定。
 PROPITEM_TXT_902693,Hunter Set Select Box,獵人套裝選擇箱
 PROPITEM_TXT_902694,Select which Gender you want to receive!,選擇你想獲得的性別！
 PROPITEM_TXT_902695,Potion of Blind Love,盲目愛情藥水
@@ -26593,7 +26593,7 @@ PROPITEM_TXT_903680,White Nala,白色虎紋娜菈
 PROPITEM_TXT_903681,Blue Nala,藍色虎紋娜菈
 PROPITEM_TXT_903682,"Nala charges ahead with wild enthusiasm and fearless resolve. More eager than cautious, this striped companion carries its rider into adventure with unmatched energy and loyal determination. Maximum Speed: 64 km/h.",娜菈帶著狂野熱情與無畏決心勇往直前。比起謹慎，這位虎紋夥伴更顯得躍躍欲試，以無與倫比的活力與忠誠決心載著騎乘者奔赴冒險。最高速度：64 km/h。
 PROPITEM_TXT_903683,[FWC 2026 Support Kit],[FWC 2026 支援套組]
-PROPITEM_TXT_903684,"A kit containing 1x Lifestyle Bag Select Box (15 Days), 2x Extra Bag (7 Days), 2x Scroll of Resurrection, 2x Scroll of Velocity, 3x Def-Upcut Stone and 3x Power Scroll. All items are Soul-Linked. ",內含 1x 生活技能背包選擇箱 (15 天)、2x 背包擴充 (7 天)、2x 復活卷軸、2x 迅捷卷軸、3x 防禦之石與 3x 力量卷軸。所有物品皆為綁定。
+PROPITEM_TXT_903684,"A kit containing 1x Lifestyle Bag Select Box (15 Days), 2x Extra Bag (7 Days), 2x Scroll of Resurrection, 2x Scroll of Velocity, 3x Def-Upcut Stone and 3x Power Scroll. All items are Soul-Linked. ",內含 1x 生活技能背包選擇箱 (15 天)、2x 背包擴充 (7 天)、2x 復活卷軸、2x 迅捷卷軸、3x 防禦之石與 3x 力量卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_903685,Extra Bag (7 days),背包擴充 (7 天)
 PROPITEM_TXT_903686,Expands item carrying limit by 24 items for characters. You can only use 2 at the same time. Lasts 7 days.,角色的背包空間增加 24 格。同時最多只能使用 2 個。持續 7 天。
 PROPITEM_TXT_903687,FWC 2026 Mycard Promotion Box A,FWC 2026 MyCard 平台促銷活動禮盒 A
@@ -30431,7 +30431,7 @@ PROPITEM_TXT_1903544,This FWC 2026 Yellow Popcorn will grant you +25 STA for 30 
 PROPITEM_TXT_1903545,FWC 2026 Popcorn Select box,FWC 2026 爆米花選擇箱
 PROPITEM_TXT_1903546,A Select Box filled with variety FWC buff items. You can choose 1 item from it,內含各式 FWC 增益物品的選擇箱。你可從中選擇 1 項
 PROPITEM_TXT_1903547,FWC 2026 Cheer up Box,FWC 2026 應援箱
-PROPITEM_TXT_1903548,A package containing 5x FWC 2026 Popcorn Select box and 5x Scroll of Amplification ES. All items are Soul-Linked.,禮包內含 5x FWC 2026 爆米花選擇箱與 5x 經驗值加成卷軸 ES。所有物品皆為綁定。
+PROPITEM_TXT_1903548,A package containing 5x FWC 2026 Popcorn Select box and 5x Scroll of Amplification ES. All items are Soul-Linked.,禮包內含 5x FWC 2026 爆米花選擇箱與 5x 經驗值加成卷軸 ES。所有物品皆為角色綁定。
 PROPITEM_TXT_1903549,Chuseok Hanbok Set (M),秋夕韓服套裝 (男)
 PROPITEM_TXT_1903550,"A package containing 1x Chuseok Hanbok Set (M), 2x White Cake, 2x Green Cake and 2x Pink Cake.",禮包內含 1x 秋夕韓服套裝 (男)、2x 白麻糬、2x 綠茶麻糬與 2x 紅豆麻糬。
 PROPITEM_TXT_1903551,Chuseok Hanbok Set (F),秋夕韓服套裝 (女)
@@ -32130,9 +32130,9 @@ PROPITEM_TXT_1903823,Botanist Musician Brown Set (F),植物樂師棕色套裝 (�
 PROPITEM_TXT_1903824,The Botanist Musician Brown Set for female characters.,女角色使用的植物樂師棕色套裝。
 PROPITEM_TXT_1903825,Brown Pawsy,棕絨帕西
 PROPITEM_TXT_1903826,Autumn Hunting Package,秋季狩獵禮包
-PROPITEM_TXT_1903827,"A package containing 5x Scroll of Amplification ES, 5x Scroll of Resurrection, 5x Scroll of Return Town, 5x Scroll of Velocity and 5x Activition. All items are Soul-Linked.",禮包內含 5x 經驗值加成卷軸 ES、5x 復活卷軸、5x 回城卷軸、5x 迅捷卷軸與 5x 無限技能卷軸。所有物品皆為綁定。
+PROPITEM_TXT_1903827,"A package containing 5x Scroll of Amplification ES, 5x Scroll of Resurrection, 5x Scroll of Return Town, 5x Scroll of Velocity and 5x Activition. All items are Soul-Linked.",禮包內含 5x 經驗值加成卷軸 ES、5x 復活卷軸、5x 回城卷軸、5x 迅捷卷軸與 5x 無限技能卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_1903828,POP Costume Select Box 2,流行服裝選擇箱 2
-PROPITEM_TXT_1903829,"Select your favorite POP costume between Carnival Traveler, Aero Streetwear, Button Mark and Street Bunny Set. All items are Soul-Linked.",從嘉年華旅者、空力街潮、鈕扣徽記與街頭兔兔套裝中，選擇你最喜歡的流行時裝。所有物品皆為綁定。
+PROPITEM_TXT_1903829,"Select your favorite POP costume between Carnival Traveler, Aero Streetwear, Button Mark and Street Bunny Set. All items are Soul-Linked.",從嘉年華旅者、空力街潮、鈕扣徽記與街頭兔兔套裝中，選擇你最喜歡的流行時裝。所有物品皆為角色綁定。
 PROPITEM_TXT_1903830,High-Noon Scouts 10% Red Set,正午偵察隊 10% 紅色套裝
 PROPITEM_TXT_1903831,High-Noon Scouts Red Backpack,正午偵察隊紅色背包
 PROPITEM_TXT_1903832,High-Noon Scouts Red Mask,正午偵察隊紅色面具
@@ -32289,31 +32289,31 @@ PROPITEM_TXT_1903967,Select which Eternal Nightmare Weapon you want to receive!,
 PROPITEM_TXT_1903968,Eternal Nightmare Wings,永恆夢魘翅膀
 PROPITEM_TXT_1903969,"These tattered wings, once pure and radiant, have been twisted by nightmares, carrying their bearer through Madrigal with an eerie grace.",這對殘破的羽翼曾經純潔而燦爛，如今已被夢魘扭曲，以詭異的優雅姿態載著主人翱翔瑪德利賈。
 PROPITEM_TXT_1903970,FWC 2026 Grand Final Coupon 1,FWC 2026 總決賽兌換券 1
-PROPITEM_TXT_1903971,"A package containing 5x FWC Special combo, 5x FWC 2026 Popcorn Select Box, 5x Upcut Stone and 5x Activition. All items are Soul-Linked.",禮包內含 5x FWC 特製套組、5x FWC 2026 爆米花選擇箱、5x 力量之石與 5x 無限技能卷軸。所有物品皆為綁定。
+PROPITEM_TXT_1903971,"A package containing 5x FWC Special combo, 5x FWC 2026 Popcorn Select Box, 5x Upcut Stone and 5x Activition. All items are Soul-Linked.",禮包內含 5x FWC 特製套組、5x FWC 2026 爆米花選擇箱、5x 力量之石與 5x 無限技能卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_1903972,FWC 2026 Grand Final Coupon 2,FWC 2026 總決賽兌換券 2
-PROPITEM_TXT_1903973,"A package containing 3x Scroll of Amplification ES, 2x Extra Bag (3 days), 1x Feed Bag (3 Days) and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、2x 背包擴充 (3 天)、1x 飼料包 (3 天) 與 3x 無限活力多或無限魔力多。所有物品皆為綁定。
+PROPITEM_TXT_1903973,"A package containing 3x Scroll of Amplification ES, 2x Extra Bag (3 days), 1x Feed Bag (3 Days) and 3x Vital Drink X or Refresher Hold. All items are Soul-Linked.",禮包內含 3x 經驗值加成卷軸 ES、2x 背包擴充 (3 天)、1x 飼料包 (3 天) 與 3x 無限活力多或無限魔力多。所有物品皆為角色綁定。
 PROPITEM_TXT_1903974,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽兌換券 3
-PROPITEM_TXT_1903975,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 1x 1 Day Scroll of Combined Party Effects, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行空間擴充 (3 天)、5x 強效藥水箱、1x 組合劇團效果卷軸 (1 天)、1x 榮耀之翼選擇箱與 1x 硝基推進器 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_1903975,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 1x 1 Day Scroll of Combined Party Effects, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行空間擴充 (3 天)、5x 強效藥水箱、1x 組合劇團效果卷軸 (1 天)、1x 榮耀之翼選擇箱與 1x 硝基推進器 (15 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_1903976,FWC 2026 Grand Final Online Coupon 1,FWC 2026 總決賽線上兌換券 1
-PROPITEM_TXT_1903977,"A package containing 10x Scroll of Return Town, 1x Scroll of Amplification ES, 5x Scroll of Velocity and 5x Balloon Select Box(6h). All items are Soul-Linked.",禮包內含 10x 回城卷軸、1x 經驗值加成卷軸 ES、5x 迅捷卷軸與 5x 氣球選擇箱 (6 小時)。所有物品皆為綁定。
+PROPITEM_TXT_1903977,"A package containing 10x Scroll of Return Town, 1x Scroll of Amplification ES, 5x Scroll of Velocity and 5x Balloon Select Box(6h). All items are Soul-Linked.",禮包內含 10x 回城卷軸、1x 經驗值加成卷軸 ES、5x 迅捷卷軸與 5x 氣球選擇箱 (6 小時)。所有物品皆為角色綁定。
 PROPITEM_TXT_1903978,FWC 2026 Grand Final Online Coupon 2,FWC 2026 總決賽線上兌換券 2
-PROPITEM_TXT_1903979,"A package containing 1x Extra Bag (15 days), 1x Power Scroll, 3x FWC 2026 Popcorn Select Box and 1x Upcut Stone. All items are Soul-Linked.",禮包內含 1x 背包擴充 (15 天)、1x 力量卷軸、3x FWC 2026 爆米花選擇箱與 1x 力量之石。所有物品皆為綁定。
+PROPITEM_TXT_1903979,"A package containing 1x Extra Bag (15 days), 1x Power Scroll, 3x FWC 2026 Popcorn Select Box and 1x Upcut Stone. All items are Soul-Linked.",禮包內含 1x 背包擴充 (15 天)、1x 力量卷軸、3x FWC 2026 爆米花選擇箱與 1x 力量之石。所有物品皆為角色綁定。
 PROPITEM_TXT_1903980,FWC 2026 Grand Final Online Coupon 3,FWC 2026 總決賽線上兌換券 3
-PROPITEM_TXT_1903981,"A package containing 3x Smelting Scroll Box, 1x Stat Scroll Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 精煉卷軸箱、1x 能力值卷軸箱與 3x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_1903981,"A package containing 3x Smelting Scroll Box, 1x Stat Scroll Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 精煉卷軸箱、1x 能力值卷軸箱與 3x 強效藥水箱。所有物品皆為角色綁定。
 PROPITEM_TXT_1903982,FWC 2026 Welcome Coupon,FWC 2026 歡迎兌換券
-PROPITEM_TXT_1903983,"A package containing 1x Flyffer's Flying Select Box (15 days), 3x Power Scroll and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x Flyffer 的飛行選擇箱 (15 天)、3x 力量卷軸與 20x FWC 特製套組。所有物品皆為綁定。
+PROPITEM_TXT_1903983,"A package containing 1x Flyffer's Flying Select Box (15 days), 3x Power Scroll and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x Flyffer 的飛行選擇箱 (15 天)、3x 力量卷軸與 20x FWC 特製套組。所有物品皆為角色綁定。
 PROPITEM_TXT_1903984,FWC 2026 Ultimate Coupon,FWC 2026 究極兌換券
-PROPITEM_TXT_1903985,"A package containing 2x 2026 Premium Costume Select Box, 10x Scroll of Resurrection, 15x Flask Box, 10x Power Scroll, 15x Upcut Stone, 15x Def-Upcut Stone, 10x Scroll of SProtect, 10x Scroll of AProtect, 2x Extra Bag (30 days), 1x Madrigal PickupPet Selection Box (15 days), 1x Scroll of PickUp Boost (15 days), 1x Scroll of PickUp Range (15 Days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 2x 2026 高級服裝選擇箱、10x 復活卷軸、15x 強效藥水箱、10x 力量卷軸、15x 力量之石、15x 防禦之石、10x 精煉防爆卷軸、10x 飾品防爆卷軸、2x 背包擴充 (30 天)、1x 瑪德利賈撿寵選擇箱 (15 天)、1x 拾取加速卷軸 (15 天)、1x 自動拾取範圍卷軸 (15 天) 與 20x FWC 特製套組。所有物品皆為綁定。
+PROPITEM_TXT_1903985,"A package containing 2x 2026 Premium Costume Select Box, 10x Scroll of Resurrection, 15x Flask Box, 10x Power Scroll, 15x Upcut Stone, 15x Def-Upcut Stone, 10x Scroll of SProtect, 10x Scroll of AProtect, 2x Extra Bag (30 days), 1x Madrigal PickupPet Selection Box (15 days), 1x Scroll of PickUp Boost (15 days), 1x Scroll of PickUp Range (15 Days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 2x 2026 高級服裝選擇箱、10x 復活卷軸、15x 強效藥水箱、10x 力量卷軸、15x 力量之石、15x 防禦之石、10x 精煉防爆卷軸、10x 飾品防爆卷軸、2x 背包擴充 (30 天)、1x 瑪德利賈撿寵選擇箱 (15 天)、1x 拾取加速卷軸 (15 天)、1x 自動拾取範圍卷軸 (15 天) 與 20x FWC 特製套組。所有物品皆為角色綁定。
 PROPITEM_TXT_1903986,FWC 2026 Unique Coupon,FWC 2026 傳說兌換券
-PROPITEM_TXT_1903987,"A package containing 1x 2026 Premium Costume Select Box, 5x Flask Box, 5x Vital Drink X or Refresher Hold, 5x Activition, 5x Power Scroll, 5x Scroll of Resurrection, 5x Scroll of SProtect, 5x Scroll of AProtect, 5x Grilled Eel, 2x Extra Bag (30 days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x 2026 高級服裝選擇箱、5x 強效藥水箱、5x 無限活力多或無限魔力多、5x 無限技能卷軸、5x 力量卷軸、5x 復活卷軸、5x 精煉防爆卷軸、5x 飾品防爆卷軸、5x 蒲燒鰻魚、2x 背包擴充 (30 天) 與 20x FWC 特製套組。所有物品皆為綁定。
+PROPITEM_TXT_1903987,"A package containing 1x 2026 Premium Costume Select Box, 5x Flask Box, 5x Vital Drink X or Refresher Hold, 5x Activition, 5x Power Scroll, 5x Scroll of Resurrection, 5x Scroll of SProtect, 5x Scroll of AProtect, 5x Grilled Eel, 2x Extra Bag (30 days) and 20x FWC Special combo. All items are Soul-Linked.",禮包內含 1x 2026 高級服裝選擇箱、5x 強效藥水箱、5x 無限活力多或無限魔力多、5x 無限技能卷軸、5x 力量卷軸、5x 復活卷軸、5x 精煉防爆卷軸、5x 飾品防爆卷軸、5x 蒲燒鰻魚、2x 背包擴充 (30 天) 與 20x FWC 特製套組。所有物品皆為角色綁定。
 PROPITEM_TXT_1903988,FWC 2026 Streamer Event Coupon 1,FWC 2026 實況主活動兌換券 1
-PROPITEM_TXT_1903989,"A package containing 5x FWC 2026 Popcorn Select Box, 5x Potion Box, 1x Power Scroll and 1x Extra Bag (15 days). All items are Soul-Linked.",禮包內含 5x FWC 2026 爆米花選擇箱、5x 藥水盒、1x 力量卷軸與 1x 背包擴充 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_1903989,"A package containing 5x FWC 2026 Popcorn Select Box, 5x Potion Box, 1x Power Scroll and 1x Extra Bag (15 days). All items are Soul-Linked.",禮包內含 5x FWC 2026 爆米花選擇箱、5x 藥水盒、1x 力量卷軸與 1x 背包擴充 (15 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_1903990,FWC 2026 Streamer Event Coupon 2,FWC 2026 實況主活動兌換券 2
-PROPITEM_TXT_1903991,"A package containing 2x Scroll of Amplification ES, 5x FWC Special combo, 5x Scroll of Resurrection and 5x Upcut Stone. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、5x FWC 特製套組、5x 復活卷軸與 5x 力量之石。所有物品皆為綁定。
+PROPITEM_TXT_1903991,"A package containing 2x Scroll of Amplification ES, 5x FWC Special combo, 5x Scroll of Resurrection and 5x Upcut Stone. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、5x FWC 特製套組、5x 復活卷軸與 5x 力量之石。所有物品皆為角色綁定。
 PROPITEM_TXT_1903992,FWC 2026 Streamer Event Coupon 3,FWC 2026 實況主活動兌換券 3
-PROPITEM_TXT_1903993,"A package containing 5x Scroll of Food Shop, 5x Activition, 4x Scroll of Amplification ES and 5x Scroll of Velocity. All items are Soul-Linked.",禮包內含 5x 餐飲店卷軸、5x 無限技能卷軸、4x 經驗值加成卷軸 ES 與 5x 迅捷卷軸。所有物品皆為綁定。
+PROPITEM_TXT_1903993,"A package containing 5x Scroll of Food Shop, 5x Activition, 4x Scroll of Amplification ES and 5x Scroll of Velocity. All items are Soul-Linked.",禮包內含 5x 餐飲店卷軸、5x 無限技能卷軸、4x 經驗值加成卷軸 ES 與 5x 迅捷卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_1903994,2026 Premium Costume Select Box,2026 高級服裝選擇箱
-PROPITEM_TXT_1903995,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set, Black Wedding Set, Blue Snowboarder Set and Wolf & Hunter Set Select Box. All items are Soul-Linked.","選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝、黑色禮服套裝、藍色單板滑雪套裝與狼與獵人套裝選擇箱。所有物品皆為綁定。"
+PROPITEM_TXT_1903995,"Select your favorite costume between Spy Set, Dark Scions Set, Warlord Set, Black Wedding Set, Blue Snowboarder Set and Wolf & Hunter Set Select Box. All items are Soul-Linked.",選擇你最喜歡的時裝：情報員套裝、闇黑後裔套裝、軍閥套裝、黑色禮服套裝、藍色單板滑雪套裝與狼與獵人套裝選擇箱。所有物品皆為角色綁定。
 PROPITEM_TXT_1903996,Provides a new title for your character!,為你的角色新增一個稱號！
 PROPITEM_TXT_1903997,Neon Pang's Best Friend Title,霓虹胖胖的摯友稱號
 PROPITEM_TXT_1903998,Master of Eternal Nightmare Title,永恆夢魘主宰稱號
@@ -32324,7 +32324,7 @@ PROPITEM_TXT_1904002,The Shadow Hunter Pink Set for male characters.,男角色�
 PROPITEM_TXT_1904003,Shadow Hunter Pink Set (F),暗影獵人粉色套裝 (女)
 PROPITEM_TXT_1904004,The Shadow Hunter Pink Set for female characters.,女角色使用的暗影獵人粉色套裝。
 PROPITEM_TXT_1904006,10K Subscriber Reward Coupon,1 萬訂閱獎勵兌換券
-PROPITEM_TXT_1904007,"A package containing 1x Eternal Nightmare Set, 1x Eternal Nightmare Weapon Set, 1x Eternal Nightmare Wings and 1x Master of Eternal Nightmare Title. All items are Soul-Linked.",禮包內含 1x 永恆夢魘套裝、1x 永恆夢魘武器套組、1x 永恆夢魘翅膀與 1x 永恆夢魘主宰稱號。所有物品皆為綁定。
+PROPITEM_TXT_1904007,"A package containing 1x Eternal Nightmare Set, 1x Eternal Nightmare Weapon Set, 1x Eternal Nightmare Wings and 1x Master of Eternal Nightmare Title. All items are Soul-Linked.",禮包內含 1x 永恆夢魘套裝、1x 永恆夢魘武器套組、1x 永恆夢魘翅膀與 1x 永恆夢魘主宰稱號。所有物品皆為角色綁定。
 PROPITEM_TXT_1904008,Twilight Dusk 10% Red Set,黃昏暮光 10% 紅色套裝
 PROPITEM_TXT_1904009,Twilight Dusk Red Cloak,黃昏暮光紅色披風
 PROPITEM_TXT_1904010,Twilight Dusk Red Lollipop,黃昏暮光紅色棒棒糖
@@ -32432,7 +32432,7 @@ PROPITEM_TXT_1904111,The Twilight Dusk 2% Grey Set for female characters.,女角
 PROPITEM_TXT_1904112,Twilight Dusk Costume Lucky Box,黃昏暮光服裝幸運箱
 PROPITEM_TXT_1904113,This box contains a Twilight Dusk Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的黃昏暮光套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_1904114,FWC 2026 Grand Final Coupon 3,FWC 2026 總決賽兌換券 3
-PROPITEM_TXT_1904115,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 3x Scroll of Resurrection, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行空間擴充 (3 天)、5x 強效藥水箱、3x 復活卷軸、1x 榮耀之翼選擇箱與 1x 硝基推進器 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_1904115,"A package containing 2x Bank Extra Bag (3 Days), 5x Flask Box, 3x Scroll of Resurrection, 1x Glory Wings Select Box and 1x Nitro Booster (15 Days). All items are Soul-Linked.",禮包內含 2x 銀行空間擴充 (3 天)、5x 強效藥水箱、3x 復活卷軸、1x 榮耀之翼選擇箱與 1x 硝基推進器 (15 天)。所有物品皆為角色綁定。
 PROPITEM_TXT_1904116,Celestial Champion Set,天穹冠軍套裝
 PROPITEM_TXT_1904117,Celestial Champion Cloak,天穹冠軍披風
 PROPITEM_TXT_1904118,Celestial Champion Hat (M),天穹冠軍帽子 (男)
@@ -32996,11 +32996,11 @@ PROPITEM_TXT_1910343,A Lady Bloom appearance obtainable from the Mythic Pet Tran
 PROPITEM_TXT_1910344,Mushbro Cage,菇菇兄弟寵物籠
 PROPITEM_TXT_1910345,A Mushbro appearance obtainable from the Mythic Pet Transmute.,可從神話寵物外觀轉化獲得的菇菇兄弟外觀。
 PROPITEM_TXT_1910346,2026 Thanksgiving Smelting Scroll Package,2026 感恩節精煉卷軸禮包
-PROPITEM_TXT_1910347,"A package containing 30x Scroll of GProtect, 30x Scroll of SProtect and 30x Scroll of AProtect. All items are Soul-Linked.",禮包內含 30x 穿洞防爆卷軸、30x 精煉防爆卷軸與 30x 飾品防爆卷軸。所有物品皆為綁定。
+PROPITEM_TXT_1910347,"A package containing 30x Scroll of GProtect, 30x Scroll of SProtect and 30x Scroll of AProtect. All items are Soul-Linked.",禮包內含 30x 穿洞防爆卷軸、30x 精煉防爆卷軸與 30x 飾品防爆卷軸。所有物品皆為角色綁定。
 PROPITEM_TXT_1910348,2026 Thanksgiving Turkey Box Package,2026 感恩節火雞箱禮包
-PROPITEM_TXT_1910349,"A package containing 3x Turkey Box, 3x Potion Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 火雞箱、3x 藥水盒與 3x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_1910349,"A package containing 3x Turkey Box, 3x Potion Box and 3x Flask Box. All items are Soul-Linked.",禮包內含 3x 火雞箱、3x 藥水盒與 3x 強效藥水箱。所有物品皆為角色綁定。
 PROPITEM_TXT_1910350,2026 Thanksgiving Power Box,2026 感恩節能量箱
-PROPITEM_TXT_1910351,"A package containing 5x Power Scroll, 5x Potion Box, 5x Flask Box and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 5x 力量卷軸、5x 藥水盒、5x 強效藥水箱與 5x 蒲燒鰻魚。所有物品皆為綁定。
+PROPITEM_TXT_1910351,"A package containing 5x Power Scroll, 5x Potion Box, 5x Flask Box and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 5x 力量卷軸、5x 藥水盒、5x 強效藥水箱與 5x 蒲燒鰻魚。所有物品皆為角色綁定。
 PROPITEM_TXT_1910352,2026 Black Friday Costume Lucky Box A,2026 黑色星期五服裝幸運箱 A
 PROPITEM_TXT_1910353,A package containing a random costume in celebration of Black Friday! You can only receive one random item.,為慶祝黑色星期五而準備的隨機時裝禮包！僅可獲得 1 件隨機物品。
 PROPITEM_TXT_1910354,2026 Black Friday Costume Lucky Box B,2026 黑色星期五服裝幸運箱 B
@@ -33189,11 +33189,11 @@ PROPITEM_TXT_1910536,Black Spirit Wolf,黑色靈狼
 PROPITEM_TXT_1910537,White Spirit Wolf,白色靈狼
 PROPITEM_TXT_1910538,"Swift and loyal, the Spirit Wolf roams the great plains alongside its rider. Guided by the ancestors, it races across the wilderness on silent paws with untamed grace. Maximum Speed: 64 km/h.",迅捷而忠誠的靈狼，與騎乘者一同馳騁於遼闊平原。在先祖的指引下，牠踏著無聲的步伐，以奔放不羈的優雅姿態穿越荒野。最高速度：64 km/h。
 PROPITEM_TXT_1910539,1.6 Update Part 2 Special Coupon,1.6 更新第 2 部分特別兌換券
-PROPITEM_TXT_1910540,"A package containing 1x Extra Bag (30 days), 5x Scroll of General Shop, 5x Scroll of Food Shop, 1x Flyffer's Flying Select Box (15 days), 5x Scroll of Amplification ES, 5x Upcut Stone and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、5x 雜貨店卷軸、5x 餐飲店卷軸、1x Flyffer 的飛行選擇箱 (15 天)、5x 經驗值加成卷軸 ES、5x 力量之石與 5x 蒲燒鰻魚。所有物品皆為綁定。
+PROPITEM_TXT_1910540,"A package containing 1x Extra Bag (30 days), 5x Scroll of General Shop, 5x Scroll of Food Shop, 1x Flyffer's Flying Select Box (15 days), 5x Scroll of Amplification ES, 5x Upcut Stone and 5x Grilled Eel. All items are Soul-Linked.",禮包內含 1x 背包擴充 (30 天)、5x 雜貨店卷軸、5x 餐飲店卷軸、1x Flyffer 的飛行選擇箱 (15 天)、5x 經驗值加成卷軸 ES、5x 力量之石與 5x 蒲燒鰻魚。所有物品皆為角色綁定。
 PROPITEM_TXT_1910541,1.6 Update Part 2 Celebration Coupon,1.6 更新第 2 部分慶祝兌換券
-PROPITEM_TXT_1910542,"A package containing 2x Scroll of Amplification ES, 2x Vital Drink X or Refresher Hold, 2x Power Scroll, 2x Scroll of Resurrection and 2x Flask Box. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、2x 無限活力多或無限魔力多、2x 力量卷軸、2x 復活卷軸與 2x 強效藥水箱。所有物品皆為綁定。
+PROPITEM_TXT_1910542,"A package containing 2x Scroll of Amplification ES, 2x Vital Drink X or Refresher Hold, 2x Power Scroll, 2x Scroll of Resurrection and 2x Flask Box. All items are Soul-Linked.",禮包內含 2x 經驗值加成卷軸 ES、2x 無限活力多或無限魔力多、2x 力量卷軸、2x 復活卷軸與 2x 強效藥水箱。所有物品皆為角色綁定。
 PROPITEM_TXT_1910543,2027 Happy New Year Coupon,2027 新年快樂兌換券
-PROPITEM_TXT_1910544,"A package containing 5x Vital Drink X or Refresher Hold, 1x Christmas Sweets Box, 5x Server Shout, 5x Channel Shout, 1x Transy, 1x Item Transy (B), 27x New Year's Bomb and 1x Trans Random Box. All items are Soul-Linked.",禮包內含 5x 無限活力多或無限魔力多、1x 聖誕糖果盒、5x 伺服器大聲公、5x 頻道大聲公、1x 性別轉換卷軸、1x 物品變性卷軸 (B)、27x 新年煙火與 1x 變身隨機箱。所有物品皆為綁定。
+PROPITEM_TXT_1910544,"A package containing 5x Vital Drink X or Refresher Hold, 1x Christmas Sweets Box, 5x Server Shout, 5x Channel Shout, 1x Transy, 1x Item Transy (B), 27x New Year's Bomb and 1x Trans Random Box. All items are Soul-Linked.",禮包內含 5x 無限活力多或無限魔力多、1x 聖誕糖果盒、5x 伺服器大聲公、5x 頻道大聲公、1x 性別轉換卷軸、1x 物品變性卷軸 (B)、27x 新年煙火與 1x 變身隨機箱。所有物品皆為角色綁定。
 PROPITEM_TXT_906301,Mini Game Random Box,小遊戲隨機箱
 PROPITEM_TXT_906302,A random box given by the daily mini game ranking. Contains one useful item.,依每日小遊戲排行榜發放的隨機箱，內含一件實用物品。
 PROPITEM_TXT_1910545,Officer Snowfield 10% Red Set,雪原警官 10% 紅色套裝
