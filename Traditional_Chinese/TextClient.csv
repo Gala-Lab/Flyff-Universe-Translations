@@ -1089,7 +1089,7 @@ TEXTCLIENT_BANKEXTRABAG_INUSE,You are already using Bank Extra Bag.,你已使用
 TEXTCLIENT_BANKEXTRABAG_USED,Bank is now expanded.,銀行現已擴充。
 TEXTCLIENT_CANNOT_USE_COMBAT,You cannot use the item during combat.,你無法在戰鬥中使用該物品。
 TEXTCLIENT_RAINBOWRACE_ITEMUSED,%s Used %s on you!,%s 已對你使用 %s！
-TEXTCLIENT_RAINBOWRACE_USEITEM,You used %s on %s!,你對 %s 使用了 %s！
+TEXTCLIENT_RAINBOWRACE_USEITEM,You used %s on %s!,你將 %s 用在 %s 身上！
 TEXTCLIENT_RAINBOWRACE_USEITEM_SELF,You used %s!,你使用了 %s！
 TEXTCLIENT_RAINBOWRACE_USEITEM_NOTARGET,No target found.,未找到目標。
 TEXTCLIENT_RAINBOWRACE_USEITEM_TARGETBARRIER,The target blocked with a Rainbow Barrier!,對目標的攻擊被彩虹護盾阻擋了！

@@ -218,7 +218,7 @@ UI_TOOLTIP_KILL_MP_RATE,MP Recovery Rate on Kill,擊殺時魔力恢復率
 UI_TOOLTIP_KILL_FP_RATE,FP Recovery Rate on Kill,擊殺時活力恢復率
 UI_TOOLTIP_KILL_ALL_RATE,"HP, MP & FP Recovery Rate on Kill",擊殺時生命、魔力和活力恢復率
 UI_TOOLTIP_ALL_DEC_RATE,Decreased Rate of MP & FP Consumption,減少魔力和活力的消耗率
-UI_TOOLTIP_CHRDMG,Additional Damage,追加傷害
+UI_TOOLTIP_CHRDMG,Additional Damage,追加基礎攻擊力
 UI_TOOLTIP_PARRY,Parry,迴避
 UI_TOOLTIP_ATKPOWER,Attack,攻擊力
 UI_TOOLTIP_JUMPING,Jump Height,跳躍高度
@@ -237,16 +237,16 @@ UI_TOOLTIP_DST_MASTRY_WATER,Mastery: Water,精通：水
 UI_TOOLTIP_DST_MASTRY_ELECTRICITY,Mastery: Electricity,精通：雷
 UI_TOOLTIP_DST_MASTRY_WIND,Mastery: Wind,精通：風
 UI_TOOLTIP_DST_MASTRY_ALL,All Elements Mastery,元素精通
-UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,風元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,地元素攻擊
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,風元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,地元素防禦
+UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,風元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,地元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,風元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,地元素防禦力
 UI_TOOLTIP_DST_REFLECT_DAMAGE,Reflect Damage,反彈傷害
 UI_TOOLTIP_DST_MP_DEC_RATE,MP Consumption Decrease,魔力消耗減少
 UI_TOOLTIP_DST_FP_DEC_RATE,FP Consumption Decrease,活力消耗減少
@@ -1072,7 +1072,7 @@ UI_TOOLTIP_COMBO_CIRCLE,Link,連接
 UI_TOOLTIP_COMBO_FINISH,Finisher,終結
 UI_TOOLTIP_BASE_DAMAGE,Base Damage: %d ~ %d,基礎傷害：%d~%d
 UI_TOOLTIP_DMG_MUL,Damage Multiplier: %.2f,傷害倍率：%.2f
-UI_TOOLTIP_SCALE_ATTACK,Attack Scaling,傷害轉換比例
+UI_TOOLTIP_SCALE_ATTACK,Attack Scaling,攻擊轉換比例
 UI_TOOLTIP_SCALE_HEAL,Heal Scaling,治癒量轉換比例
 UI_TOOLTIP_SCALE_TIME,Time Scaling,持續時間轉換比例
 UI_TOOLTIP_SCALE_CHARGE,Dec. Charging Time Scaling,蓄力時間減少轉換比例
@@ -1597,7 +1597,7 @@ UI_BATTLEPASS_SEASON,Season,賽季
 UI_BATTLEPASS_MISSION_KILLMONSTER,Defeat Lv. %s+ Monsters,擊殺 Lv.%s+ 怪物
 UI_BATTLEPASS_MISSION_KILLMONSTER2,Defeat %s,擊殺 %s
 UI_BATTLEPASS_MISSION_KILLGIANT,Defeat Lv. %s+ Giant or Violet Monsters,擊殺 Lv.%s+ 巨型怪物或邪惡怪物
-UI_BATTLEPASS_MISSION_CHEER,Cheer Another Player,為玩家加油
+UI_BATTLEPASS_MISSION_CHEER,Cheer Another Player,鼓勵其他玩家
 UI_BATTLEPASS_MISSION_COLLECT,Collect from a Catcher,在礦獸身上收集
 UI_BATTLEPASS_MISSION_LOGIN,Log In for a Certain Number of Days,登入指定天數
 UI_BATTLEPASS_MISSION_KILLSUPER,Defeat Boss Monsters,擊殺首領怪物
@@ -3393,7 +3393,7 @@ UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息疊加機率
 UI_TOOLTIP_VS_BURN_DEF,Damage from Burned Enemies,來自燃燒敵人的傷害
 UI_TOOLTIP_VS_WATER_DEF,Damage from Watered Enemies,來自潮濕敵人的傷害
 UI_TOOLTIP_VS_SUFFOCATE_DEF,Damage from Suffocated Enemies,來自窒息敵人的傷害
-UI_TOOLTIP_VS_SHOCK_DEF,Damage from Shocked Enemies,來自感電敵人的傷害
+UI_TOOLTIP_VS_SHOCK_DEF,Damage from Shocked Enemies,來自觸電敵人的傷害
 UI_TOOLTIP_HP_SHIELD,Max. Health Shield,最大生命防禦護盾
 UI_TOOLTIP_AA_DMG,Auto Attack Damage,普攻傷害
 UI_LEVELCHANGE_NONE,No available jobs at this level,此等級沒有可選擇的職業
