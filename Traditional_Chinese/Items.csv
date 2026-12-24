@@ -2486,7 +2486,7 @@ PROPITEM_TXT_004501,Gives a character golden wings for a limited time,時限內�
 PROPITEM_TXT_004502,Twister Cracker,迴旋炮
 PROPITEM_TXT_004503,"Creates a twisting, shining tornado",產生旋轉閃耀的龍捲風
 PROPITEM_TXT_004504,Upcut Stone,力量之石
-PROPITEM_TXT_004505,"A Magic Stone that increases your Attack Power (ATK) by 20%. Lasts 1 Hour. If you listen closely, you can hear it humming slightly.",增加攻擊力 (ATK) 20% 的魔法石。持續 1 小時。如果你仔細聽，你可以聽到它輕微的嗡嗡聲。
+PROPITEM_TXT_004505,"A Magic Stone that increases your Attack Power (ATK) by 20%. Lasts 1 Hour. If you listen closely, you can hear it humming slightly.",使攻擊力 (ATK) 增加 20% 的魔法石，持續 1 小時。如果你仔細聽，你可以聽到它輕微的嗡嗡聲。
 PROPITEM_TXT_004514,Cloak of Strong,霹靂力量披風
 PROPITEM_TXT_004515,STR Cloak,力量披風
 PROPITEM_TXT_004516,Cloak of Accord,霹靂華麗披風
@@ -2583,7 +2583,7 @@ PROPITEM_TXT_004663,Prevents the loss of Exp through death. (Prevents the loss o
 PROPITEM_TXT_004664,Scroll of Resurrection,復活卷軸
 PROPITEM_TXT_004665,"Allows the character to revive where it died, and prevents the loss of Exp through death. (Prevents the loss of 10% Exp for users with Karma)",角色死亡時可原地復活，並防止死亡時損失經驗值。(有惡名點數的玩家，可防止損失 10% 經驗值)
 PROPITEM_TXT_004666,Scroll of Velocity,迅捷卷軸
-PROPITEM_TXT_004667,Increases Moving Speed by 30% and Jump Height,增加 30% 的移動速度和跳躍高度
+PROPITEM_TXT_004667,Increases Moving Speed by 30% and Jump Height,移動速度提升 30%，並增加跳躍高度
 PROPITEM_TXT_004668,Box of Lucky,幸運之箱
 PROPITEM_TXT_004669,What on earth is in this box?,猜猜裡面有什麼？
 PROPITEM_TXT_004670,Re-Skill,技能重置卷軸
@@ -2603,9 +2603,9 @@ PROPITEM_TXT_004683,Possess Exp.and Party Skill 30 and Selected Party,劇團經�
 PROPITEM_TXT_004684,Resurrection Box,復活寶箱
 PROPITEM_TXT_004685,"Contains 10x Scrolls of Blessing, 20x Scrolls of Sprint, 10x Scrolls of Holy, 10x Scrolls of Resurrection.",祝福卷軸 x10，疾走卷軸 x20，神聖卷軸 x10，復活卷軸 x10。
 PROPITEM_TXT_004686,Pumpkin Soup,南瓜湯
-PROPITEM_TXT_004687,+50% Max. FP,活力最大值提升 +50%
+PROPITEM_TXT_004687,+50% Max. FP,最大活力 +50%
 PROPITEM_TXT_004688,Uriel Cold noodle,涼麵
-PROPITEM_TXT_004689,+50% Max. MP,魔力最大值提升 +50%
+PROPITEM_TXT_004689,+50% Max. MP,最大魔力 +50%
 PROPITEM_TXT_004690,Scroll of G-Name Change,公會改名卷軸
 PROPITEM_TXT_004691,Changes Guild Name,變更公會名稱
 PROPITEM_TXT_004692,Scroll of SProtect,精煉防爆卷軸
@@ -2619,19 +2619,19 @@ PROPITEM_TXT_008935,"This scroll prevents the loss of an accessory when an upgra
 PROPITEM_TXT_004698,Scroll of Expansion,恢復之卷軸
 PROPITEM_TXT_004699,"HP, FP & MP Recovery becomes possible in any situation, including combat. Lasts 15 Min.",在任何情況下 (包括戰鬥中) 都能恢復生命、魔力、活力，持續 15 分鐘。
 PROPITEM_TXT_004700,Gloves of Cheering,鼓勵手套
-PROPITEM_TXT_004701,Gives the character 1 cheer point and +10% Exp. for 10 Min.,給予玩家 1 點鼓勵點數，並在 10 分鐘內經驗值 +10%。
+PROPITEM_TXT_004701,Gives the character 1 cheer point and +10% Exp. for 10 Min.,給予玩家 1 點鼓勵點數，且經驗值 +10%，持續 10 分鐘。
 PROPITEM_TXT_004702,Scroll of SFusion,精煉卷軸
 PROPITEM_TXT_004703,"Upgrade success rate x1.1 up to +7. To use, place scroll in the appropriate box on the Upgrade Menu before attempting the upgrade. The scroll is consumed in the process.",精煉成功率 x1.1，最高適用至 +7。使用時，請在嘗試精煉前將卷軸放入精煉選單中的對應欄位。卷軸會在過程中被消耗。
 PROPITEM_TXT_004704,Scroll of Return,回程卷軸
 PROPITEM_TXT_004705,Teleport where you want in Madrigal and return later where the scroll was activated.,傳送到瑪德利賈中你想去的地方，之後可返回啟用卷軸的地點。
 PROPITEM_TXT_004706,Shout of Blood,血之吶喊
-PROPITEM_TXT_004707,x2 HP Recovery per Second for 15 Min.,15 分鐘內，生命的每秒恢復變成 2 倍。
+PROPITEM_TXT_004707,x2 HP Recovery per Second for 15 Min.,生命的每秒恢復變成 2 倍，持續 15 分鐘。
 PROPITEM_TXT_004708,Swirl of Soul,靈魂漩渦
-PROPITEM_TXT_004709,x2 MP Recovery per Second for 15 Min.,15 分鐘內，魔力的每秒恢復變成 2 倍。
+PROPITEM_TXT_004709,x2 MP Recovery per Second for 15 Min.,魔力的每秒恢復變成 2 倍，持續 15 分鐘。
 PROPITEM_TXT_004710,Pain of Patience,忍受之苦
-PROPITEM_TXT_004711,x2 FP Recovery per Second for 15 Min.,15 分鐘內，活力的每秒恢復變成 2 倍。
+PROPITEM_TXT_004711,x2 FP Recovery per Second for 15 Min.,活力的每秒恢復變成 2 倍，持續 15 分鐘。
 PROPITEM_TXT_004712,Cheer,鼓勵
-PROPITEM_TXT_004713,+5% Exp. for 10 Minutes. Legend has it that it also works as a good luck charm!,10 分鐘內經驗值 +5%。傳說它也是個能帶來好運的護身符！
+PROPITEM_TXT_004713,+5% Exp. for 10 Minutes. Legend has it that it also works as a good luck charm!,經驗值 +5%，持續 10 分鐘。傳說它也是個能帶來好運的護身符！
 PROPITEM_TXT_004714,Scroll of Amplification ES,經驗值加成卷軸 ES
 PROPITEM_TXT_004715,x1.5 Exp. for 1 hour. This buff is not stackable.,經驗值加成 x1.5 倍，持續 1 小時。此效果不可疊加。
 PROPITEM_TXT_004716,Scroll of Amplification EM,經驗值加成卷軸 EM
@@ -2663,10 +2663,10 @@ PROPITEM_TXT_004743,Change the sex of items levels 1-60 (Does not work on Costum
 PROPITEM_TXT_004744,Item Transy (B),物品變性卷軸 (B)
 PROPITEM_TXT_004745,Change the sex of items levels 61 and above. (Does not work on Costume Items),轉換 61 級以上物品的使用性別。(不適用於時裝道具)
 PROPITEM_TXT_004746,[20] Scroll of Amplification ES,[20] 經驗值加成卷軸 ES
-PROPITEM_TXT_004747,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 3 times for a total of x2.5 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 3 次，總計經驗值加成 x2.5 倍。不能與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
+PROPITEM_TXT_004747,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 3 times for a total of x2.5 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 3 次，總計經驗值加成 x2.5 倍。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
 PROPITEM_TXT_004748,[40] Scroll of Amplification ES,[40] 經驗值加成卷軸 ES
 PROPITEM_TXT_004750,[60] Scroll of Amplification ES,[60] 經驗值加成卷軸 ES
-PROPITEM_TXT_004751,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 2 times for a total of x2 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 2 次，總計經驗值加成 x2 倍。不能與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
+PROPITEM_TXT_004751,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 2 times for a total of x2 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 2 次，總計經驗值加成 x2 倍。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
 PROPITEM_TXT_004752,[80] Scroll of Amplification ES,[80] 經驗值加成卷軸 ES
 PROPITEM_TXT_004753,Increases Exp gain by 50% (x1.5) for 1h. This item is not stackable.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品不可疊加。
 PROPITEM_TXT_004754,[120] Scroll of Amplification ES,[120] 經驗值加成卷軸 ES
@@ -3005,7 +3005,7 @@ PROPITEM_TXT_005158,Hunter Bow Board,獵弓滑板
 PROPITEM_TXT_005178,Riding Cloud (Sky Blue),筋斗雲
 PROPITEM_TXT_005179,A fluffy blue flying cloud!,蓬鬆的藍色飛行雲朵！
 PROPITEM_TXT_005180,Acceleration Fuel,渦輪燃料
-PROPITEM_TXT_005181,"Use of this experimental fuel can increase your flying speed by up to 20% for a limited time. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",使用這種實驗性燃料，可在限定時間內提升飛行速度最多 20%。使用時，請在乘坐飛行器時雙擊，並按下 <X> 鍵開啟或關閉加速。
+PROPITEM_TXT_005181,"Use of this experimental fuel can increase your flying speed by up to 20% for a limited time. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",使用這種實驗性燃料，可在有限時間內將你的飛行速度提升最多 20%。使用時，請在騎乘時雙擊，然後按 <X> 鍵以開啟或關閉加速。
 PROPITEM_TXT_005272,Redyspawn,赤螳螂卵
 PROPITEM_TXT_005273,Quest Item: Egg of a Red Mantis C,[任務道具] 嫩嫩的赤螳螂的卵
 PROPITEM_TXT_005288,Bearer Heart,苦命超人的心臟
@@ -3792,15 +3792,15 @@ PROPITEM_TXT_007085,The perfect box for Assists or Acrobats!,給神職者或雜�
 PROPITEM_TXT_007086,Lucky Ring Chance Box,幸運戒指禮盒
 PROPITEM_TXT_007087,"This box can contain Meteofy, Vigor, Stam, Arek, or Intelli Rings. Possibly even partially upgraded ones. Additionally, it can contain assorted Ddukguk, Heart Crackers, or Activitions as well.",此箱子可能包含星耀、活力、體力、敏捷或智力戒指，甚至可能出現已部分精煉的戒指。此外，也可能包含各式年糕湯、示愛煙火或無限技能卷軸。
 PROPITEM_TXT_007088,Cloak box,披風禮盒
-PROPITEM_TXT_007089,Contains random items and a chance to get a Cloak,內含隨機物品並有機會得到披風的禮物盒
+PROPITEM_TXT_007089,Contains random items and a chance to get a Cloak,內含隨機物品，並有機會獲得披風
 PROPITEM_TXT_007090,Necklace box,項鍊禮盒
-PROPITEM_TXT_007091,Contains random items and a chance to get a Necklace,內含隨機物品並有機會得到項鍊的禮物盒
+PROPITEM_TXT_007091,Contains random items and a chance to get a Necklace,內含隨機物品，並有機會獲得項鍊
 PROPITEM_TXT_007092,Transportation Box 1,飛行禮物盒 (飛行歐兜麥) 1
-PROPITEM_TXT_007093,Contains random items and a small chance for a Hera Hoverbike,內含隨機物品並有小機率獲得飛行歐兜麥的禮物盒
+PROPITEM_TXT_007093,Contains random items and a small chance for a Hera Hoverbike,內含隨機物品，並有小機率獲得飛行歐兜麥
 PROPITEM_TXT_007094,Transportation Box 3,飛行禮物盒 (飛刀) 3
-PROPITEM_TXT_007095,Contains random items and a small chance for a Sword Board,內含隨機物品並有小機率獲得飛刀的禮物盒
+PROPITEM_TXT_007095,Contains random items and a small chance for a Sword Board,內含隨機物品，並有小機率獲得飛刀
 PROPITEM_TXT_007096,Transportation Box 2,飛行禮物盒 (龍頭掃帚) 2
-PROPITEM_TXT_007097,Contains random items and a small chance for a Dragon Stick,內含隨機物品並有小機率獲得龍頭掃帚的禮物盒
+PROPITEM_TXT_007097,Contains random items and a small chance for a Dragon Stick,內含隨機物品，並有小機率獲得龍頭掃帚
 PROPITEM_TXT_007098,Yukata Set (M),浴衣套裝 (男)
 PROPITEM_TXT_007099,Yukata set for Male characters,男角色使用的浴衣套裝
 PROPITEM_TXT_007100,Yukata Set (F),浴衣套裝 (女)
@@ -3921,7 +3921,7 @@ PROPITEM_TXT_007243,Slipper (F),拖鞋 (女)
 PROPITEM_TXT_007246,Swimwear (M) Set,泳衣套裝 (男)
 PROPITEM_TXT_007248,Swimwear (F) Set,泳衣套裝 (女)
 PROPITEM_TXT_007250,Transportation Box 4,飛行禮物盒 (虎皮滑板) 4
-PROPITEM_TXT_007251,Contains random items and a small chance for a Tiger Board,內含隨機物品並有小機率獲得虎皮滑板
+PROPITEM_TXT_007251,Contains random items and a small chance for a Tiger Board,內含隨機物品，並有小機率獲得虎皮滑板
 PROPITEM_TXT_007252,Elixir of Stone,防禦藥水
 PROPITEM_TXT_007253,Increases your Defense (DEF) by +100. Lasts 30 minutes.,防禦力 +100，持續 30 分鐘。
 PROPITEM_TXT_007254,Elixir of Anti-Magic,魔防藥水
@@ -3935,7 +3935,7 @@ PROPITEM_TXT_007261,Increases your Parry Rate by 5%. Lasts 30 minutes.,迴避率
 PROPITEM_TXT_007262,Concoction of Profuse Bleeding,狂暴藥水
 PROPITEM_TXT_007263,"This dark concoction makes you blood-thirsty, increasing additional damage of critical hits by +10%. Lasts 30 minutes.",這個黑暗的混合物讓你嗜血，發動暴擊時追加暴擊傷害 +10%，持續 30 分鐘。
 PROPITEM_TXT_007264,Mask Box,面具禮物盒
-PROPITEM_TXT_007265,Contains random items and a small chance to get a mask,內含隨機物品並有小機率可獲得面具
+PROPITEM_TXT_007265,Contains random items and a small chance to get a mask,內含隨機物品，並有小機率獲得面具
 PROPITEM_TXT_007266,Piece of Key,魔法鑰匙碎塊
 PROPITEM_TXT_007267,Quest Item: Piece of a key.,[任務道具] 賽羅斯復活的證據。
 PROPITEM_TXT_007268,Male Police set + Police Club,警察套裝 (男) + 警察棍棒
@@ -3969,7 +3969,7 @@ PROPITEM_TXT_007296,Ruby of Sorrow,哀傷的紅寶石
 PROPITEM_TXT_007298,Font Editor,彩色筆
 PROPITEM_TXT_007299,Color your chat message! Just highlight your text and right click with your mouse!,為你的聊天訊息加上顏色！只要選取文字，再按滑鼠右鍵即可！
 PROPITEM_TXT_007300,Level Booster Pack (Level 20),經驗禮盒 (等級 20)
-PROPITEM_TXT_007301,"Contains several useful items for the average adventurer including Scrolls of Amplification ES20, Bull Hamstern, and Upcut Stones.",內含多種對一般冒險者有用的物品，包括經驗值加成卷軸 ES20、飛鼠肉和力量之石。
+PROPITEM_TXT_007301,"Contains several useful items for the average adventurer including Scrolls of Amplification ES20, Bull Hamstern, and Upcut Stones.",內含幾個對普通冒險者有用的物品，包括經驗值加成卷軸 ES20、飛鼠肉和力量之石。
 PROPITEM_TXT_007302,Level Booster Pack (Level 40),經驗禮盒 (等級 40)
 PROPITEM_TXT_007303,"Contains several useful items for the average adventurer including Scrolls of Amplification ES40, Grilled Eel, and Upcut Stones.",內含幾個對普通冒險者有用的物品，包括經驗值加成卷軸 ES40、蒲燒鰻魚和力量之石。
 PROPITEM_TXT_007304,Level Booster Pack (Level 60),經驗禮盒 (等級 60)
@@ -3999,9 +3999,9 @@ PROPITEM_TXT_007327,Increases your Stamina (STA) by +20. Lasts 30 minutes.,體�
 PROPITEM_TXT_007328,Flask of Stone,強效防禦藥水
 PROPITEM_TXT_007329,Increases your Defense (DEF) by +200. Lasts 30 minutes.,防禦力 +200，持續 30 分鐘。
 PROPITEM_TXT_007330,Syila Box,飛行禮物盒 (火焰歐兜麥)
-PROPITEM_TXT_007331,Contains random items and a small chance for a Syila Hovebike,內含隨機物品並有小機率獲得火焰歐兜麥
+PROPITEM_TXT_007331,Contains random items and a small chance for a Syila Hovebike,內含隨機物品，並有小機率獲得火焰歐兜麥
 PROPITEM_TXT_007332,Wooden Horse Box,飛行禮物盒 (木馬)
-PROPITEM_TXT_007333,Contains random items and a small chance for a Wooden Horse,內含隨機物品並有小機率獲得木馬
+PROPITEM_TXT_007333,Contains random items and a small chance for a Wooden Horse,內含隨機物品，並有小機率獲得木馬
 PROPITEM_TXT_007334,Shield of Iblis,伊普里司的盾
 PROPITEM_TXT_007336,Knighert Helmet,納音赫特帽子
 PROPITEM_TXT_007338,Knighert Suit,納音赫特制服
@@ -4075,7 +4075,7 @@ PROPITEM_TXT_007468,Ex Scroll of Amplification ES (A),特殊經驗值加成卷�
 PROPITEM_TXT_007470,Scroll of Blessing (Event),祝福卷軸 (活動)
 PROPITEM_TXT_007471,Prevents the loss of Exp. through death,防止死亡時損失經驗值
 PROPITEM_TXT_007472,Riding Cloud Box,飛行禮物盒 (筋斗雲)
-PROPITEM_TXT_007473,Contains random items and a small chance for a Riding Cloud,內含隨機物品並有小機率獲得筋斗雲
+PROPITEM_TXT_007473,Contains random items and a small chance for a Riding Cloud,內含隨機物品，並有小機率獲得筋斗雲
 PROPITEM_TXT_007474,Fashion Sunglasses (Red),流行太陽眼鏡 (紅色)
 PROPITEM_TXT_007476,Fashion Sunglasses (Orange),流行太陽眼鏡 (橙色)
 PROPITEM_TXT_007478,Fashion Sunglasses (Green),流行太陽眼鏡 (綠色)
@@ -4357,17 +4357,17 @@ PROPITEM_TXT_007793,Teddy Bear shoes for Female characters,女角色使用的卡
 PROPITEM_TXT_007794,Teddy Bear Set (F),卡哇伊泰迪熊套裝 (女)
 PROPITEM_TXT_007795,Teddy Bear set for Female characters,女角色使用的卡哇伊泰迪熊套裝
 PROPITEM_TXT_007796,Pet Box (Baby Leyena),寵物寶箱 (可愛血狼)
-PROPITEM_TXT_007797,Contains various items and a small chance of getting a Baby Leyena Pet,內含多種類的物品，並有小機率可獲得可愛血狼
+PROPITEM_TXT_007797,Contains various items and a small chance of getting a Baby Leyena Pet,內含多種類的物品，並有小機率獲得可愛血狼
 PROPITEM_TXT_007798,Pet Box (Baby Lawolf),寵物寶箱 (可愛布魯狼)
-PROPITEM_TXT_007799,Contains various items and a small chance of getting a Baby Lawolf Pet,內含多種類的物品，並有小機率可獲得可愛布魯狼
+PROPITEM_TXT_007799,Contains various items and a small chance of getting a Baby Lawolf Pet,內含多種類的物品，並有小機率獲得可愛布魯狼
 PROPITEM_TXT_007800,Pet Box (Baby Luia),寵物寶箱 (優秀的小火雞)
-PROPITEM_TXT_007801,Contains various items and a small chance of getting a Baby Luia,內含多種類的物品，並有小機率可獲得優秀的小火雞
+PROPITEM_TXT_007801,Contains various items and a small chance of getting a Baby Luia,內含多種類的物品，並有小機率獲得優秀的小火雞
 PROPITEM_TXT_007802,Pet Box (Baby Aibatt),寵物寶箱 (可愛獨眼蝙蝠)
-PROPITEM_TXT_007803,Contains various items and a small chance of getting a Baby Aibatt,內含多種類的物品，並有小機率可獲得可愛獨眼蝙蝠
+PROPITEM_TXT_007803,Contains various items and a small chance of getting a Baby Aibatt,內含多種類的物品，並有小機率獲得可愛獨眼蝙蝠
 PROPITEM_TXT_007804,Snowboard Box 2,飛行禮物盒 (滑雪板) 2
-PROPITEM_TXT_007805,Contains various items and a small chance of getting a Snowboard,內含多種類的物品，並有小機率可獲得滑雪板
+PROPITEM_TXT_007805,Contains various items and a small chance of getting a Snowboard,內含多種類的物品，並有小機率獲得滑雪板
 PROPITEM_TXT_007806,Magic Carpet Box 2,飛行禮物盒 (魔法飛毯) 2
-PROPITEM_TXT_007807,Contains various items and a small chance of getting a Magic Carpet,內含多種類的物品，並有小機率可獲得魔法飛毯
+PROPITEM_TXT_007807,Contains various items and a small chance of getting a Magic Carpet,內含多種類的物品，並有小機率獲得魔法飛毯
 PROPITEM_TXT_007808,Baby Aibatt (1 Day),可愛獨眼蝙蝠 (1 天)
 PROPITEM_TXT_007809,"A cute, baby, Aibatt that follows its master around and picks up dropped items. (Lasts 1 Day)",可愛的獨眼蝙蝠寶寶會跟隨主人並撿起掉落的物品。(持續 1 天)
 PROPITEM_TXT_007810,Baby Aibatt (7 Days),可愛獨眼蝙蝠 (7 天)
@@ -4636,7 +4636,7 @@ PROPITEM_TXT_016436,"The Reaper won't slay its master. There is no telling what 
 PROPITEM_TXT_016437,Baby Gray Earl,小灰伯爵
 PROPITEM_TXT_016438,A tiny Gray Earl with a teapot but no kettle! How the tea remains hot is a mystery. This pet follows its owner around and picks up dropped items.,小小的灰伯爵帶著茶壺卻沒有水壺！茶到底怎麼保持溫熱仍是個謎。這隻寵物會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_017285,Tamed Bolo,溫馴的哈薩拉
-PROPITEM_TXT_017286,Summons a Tamed Bolo. A Tamed Bolo automatically collects items nearby.,可以召喚溫馴的哈薩拉。召喚時，會自動獲得周圍的物品。
+PROPITEM_TXT_017286,Summons a Tamed Bolo. A Tamed Bolo automatically collects items nearby.,可以召喚溫馴的哈薩拉。召喚時，會自動獲得附近的物品。
 PROPITEM_TXT_019753,Pink Mocomochi Pet,櫻粉摩可摩奇
 PROPITEM_TXT_019754,"A cute, pink Mocomochi that follows its master around and picks up dropped items.",可愛的粉色摩可摩奇會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_019755,Rainbow Mocomochi Pet,彩虹摩可摩奇寵物
@@ -4658,7 +4658,7 @@ PROPITEM_TXT_009458,Meteo Bike (Green),綠焰星艦飛艇
 PROPITEM_TXT_009606,Limousine Bike,豪華飛車
 PROPITEM_TXT_009607,Lord-exclusive flying bike.,領主專用飛行坐騎。
 PROPITEM_TXT_010510,Flying Cloud (Bind),筋斗雲 (綁定)
-PROPITEM_TXT_010511,A mysterious flying cloud. Can not be traded.,神秘的飛雲，不可交易。
+PROPITEM_TXT_010511,A mysterious flying cloud. Can not be traded.,神秘的飛雲，無法交易。
 PROPITEM_TXT_008758,Riding Cloud (Light pink),紅蓮筋斗雲
 PROPITEM_TXT_008759,A mysterious flying cloud.,神秘的飛雲。
 PROPITEM_TXT_008760,Riding Cloud (Orange),天界筋斗雲
@@ -6056,7 +6056,7 @@ PROPITEM_TXT_009926,Rabbit Shoes (F),棉花糖粉紅兔鞋子 (女)
 PROPITEM_TXT_010173,This Cloak has a full length depiction of the flag of Australia on it.,這件披風上有完整的澳洲國旗圖案。
 PROPITEM_TXT_015435,Traditional Taiwan Outfit for female characters.,女角色使用的賽德克服裝。
 PROPITEM_TXT_008098,Pink Balloons,粉色氣球
-PROPITEM_TXT_008099,Stunning Pink Balloons that increase your Attack Power (ATK) by +50. Lasts 3 days.,令人驚嘆的粉色氣球，可將你的攻擊力 (ATK) 提高 +50，持續 3 天。
+PROPITEM_TXT_008099,Stunning Pink Balloons that increase your Attack Power (ATK) by +50. Lasts 3 days.,攻擊力 +50 的令人驚嘆粉色氣球，持續 3 天。
 PROPITEM_TXT_008528,Blue Balloons,藍色氣球
 PROPITEM_TXT_008529,Beautiful Blue Balloons that increase your Defense (DEF) by +100. Lasts 3 days.,防禦力 +100 的漂亮藍色氣球，持續 3 天。
 PROPITEM_TXT_008530,Yellow Balloons,黃色氣球
@@ -6101,7 +6101,7 @@ PROPITEM_TXT_008493,"Randomly changes the level of a pet's current and previous 
 PROPITEM_TXT_008494,Pet Medicine (A),召喚獸專用營養劑 (A)
 PROPITEM_TXT_008495,Pet HP does not decrease for 10 minutes.,10 分鐘內召喚獸的生命不會減少。
 PROPITEM_TXT_008496,Pet Medicine (B),召喚獸專用營養劑 (B)
-PROPITEM_TXT_008497,Pet HP does not decrease for 10 minute and growing speed become * 1.5,10 分鐘內召喚獸的生命不會減少，同時成長速度增加 1.5 倍
+PROPITEM_TXT_008497,Pet HP does not decrease for 10 minute and growing speed become * 1.5,10 分鐘內召喚獸的生命不會減少，同時成長速度提升為 1.5 倍
 PROPITEM_TXT_008498,Pet Energy,壽命增加液
 PROPITEM_TXT_008499,Add a random life amount (1-5) to your Pet. Does not revive pets.,隨機增加召喚獸 1~5 點生命，無法復活召喚獸。
 PROPITEM_TXT_008500,Feed Bag,飼料包
@@ -6113,15 +6113,15 @@ PROPITEM_TXT_008507,Makes the maximum amount of pet food with the materials avai
 PROPITEM_TXT_009330,Scroll of Pet Recovery,召喚獸生命恢復卷軸
 PROPITEM_TXT_009331,Increases the life of a raised pet by 1,召喚獸生命 +1 的神秘卷軸
 PROPITEM_TXT_009242,Feed Bag (6 hrs),飼料包 (6 小時)
-PROPITEM_TXT_009243,Does not reduce the energy of Raised pets for 6 hours when used.,使用時 6 小時內不會減少召喚獸的能量。
+PROPITEM_TXT_009243,Does not reduce the energy of Raised pets for 6 hours when used.,使用後 6 小時內不會減少召喚獸的能量。
 PROPITEM_TXT_009265,Feed Bag (1 day),飼料包 (1 天)
 PROPITEM_TXT_009266,Feed Bag (7 days),飼料包 (7 天)
 PROPITEM_TXT_009267,Feed Bag (15 days),飼料包 (15 天)
 PROPITEM_TXT_009268,Feed Bag (30 days),飼料包 (30 天)
-PROPITEM_TXT_009269,Does not reduce the energy of Raised pets for 1 day when used.,使用時 1 天內不會減少召喚獸的能量。
-PROPITEM_TXT_009270,Does not reduce the energy of Raised pets for 7 days when used.,使用時 7 天內不會減少召喚獸的能量。
-PROPITEM_TXT_009271,Does not reduce the energy of Raised pets for 15 days when used.,使用時 15 天內不會減少召喚獸的能量。
-PROPITEM_TXT_009272,Does not reduce the energy of Raised pets for 30 days when used.,使用時 30 天內不會減少召喚獸的能量。
+PROPITEM_TXT_009269,Does not reduce the energy of Raised pets for 1 day when used.,使用後 1 天內不會減少召喚獸的能量。
+PROPITEM_TXT_009270,Does not reduce the energy of Raised pets for 7 days when used.,使用後 7 天內不會減少召喚獸的能量。
+PROPITEM_TXT_009271,Does not reduce the energy of Raised pets for 15 days when used.,使用後 15 天內不會減少召喚獸的能量。
+PROPITEM_TXT_009272,Does not reduce the energy of Raised pets for 30 days when used.,使用後 30 天內不會減少召喚獸的能量。
 PROPITEM_TXT_010008,Scroll of Change Raised Pet Name,召喚獸命名卷軸
 PROPITEM_TXT_010009,A Special Scroll used to name your summoned pet. This scroll only works on raised pets.,可為你的召喚獸命名，僅限被召喚出來的召喚獸。
 PROPITEM_TXT_009056,Scroll of Pet Revival Piece (S Class),召喚獸復活卷軸碎片 (S)
@@ -6140,7 +6140,7 @@ PROPITEM_TXT_008020,Free Makeup Coupon,免費整容券
 PROPITEM_TXT_017355,Scroll of EProtect,卡片防爆卷軸
 PROPITEM_TXT_017356,Prevents a card from being destroyed when an upgrade fails.,當卡片升級失敗時可防止卡片被破壞。
 PROPITEM_TXT_100000,Scroll of Guild Members,公會成員卷軸
-PROPITEM_TXT_100001,Permanently increases the amount of members you can have in a guild by 5. Only works on the current guild you are in.,永久增加 5 名公會成員，僅適用當前所在公會。
+PROPITEM_TXT_100001,Permanently increases the amount of members you can have in a guild by 5. Only works on the current guild you are in.,公會成員上限永久增加 5 人，僅適用於目前所在的公會。
 PROPITEM_TXT_100002,Change Channel,切換頻道
 PROPITEM_TXT_100003,Change the current channel.,切換目前的頻道。
 PROPITEM_TXT_009278,7 Days Scroll of Party Exp,劇團經驗值加成卷軸 (7 天)
@@ -6222,7 +6222,7 @@ PROPITEM_TXT_011753,This Re-Stat scroll allows you to recover 50 points previous
 PROPITEM_TXT_011754,Intelligence Re-Stat: Low,重置智力卷軸：低
 PROPITEM_TXT_011755,This Re-Stat scroll allows you to recover 50 points previously allocated to Intelligence (INT). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給智力 (INT) 的 50 點。僅適用於你當前的數值頁面。
 PROPITEM_TXT_018781,Jump Scroll,跳高提升卷軸
-PROPITEM_TXT_018782,Enables you to jump much higher than usual for 3 minutes.,使用時 3 分內可以跳得比平時還要高。
+PROPITEM_TXT_018782,Enables you to jump much higher than usual for 3 minutes.,讓你能跳得比平時高出許多，持續 3 分鐘。
 PROPITEM_TXT_100032,Demon Effect (7 days),惡魔擁護 (7 天)
 PROPITEM_TXT_100033,A mystical Demon aura will appear on your character. Lasts 7 days.,神秘的惡魔光輝圍繞在你身旁，持續 7 天。
 PROPITEM_TXT_100034,Angel Effect (7 days),天使擁護 (7 天)
@@ -6240,7 +6240,7 @@ PROPITEM_TXT_100045,A mystical Fire aura will appear on your character. Lasts 15
 PROPITEM_TXT_100046,Rain Effect (15 days),雨滴擁護 (15 天)
 PROPITEM_TXT_100047,A cute Rainy Cloud will appear on your character's head. Lasts 15 days.,可愛雨雲降落在你頭上，持續 15 天。
 PROPITEM_TXT_010864,Scroll of Sprint,疾走卷軸
-PROPITEM_TXT_010865,Substantially increases your run speed. Lasts 5 Minutes.,大大提升你的跑步速度。持續 5 分鐘。
+PROPITEM_TXT_010865,Substantially increases your run speed. Lasts 5 Minutes.,移動速度大幅提升，持續 5 分鐘。
 PROPITEM_TXT_009598,Giant Monster Ball (D),巨大的召喚晶球 (D)
 PROPITEM_TXT_009599,"Will summon a Giant Nautrepy, Syliaca, Greemong, or Boo nearby. To use, double click it, and select an area on the ground to summon the Giant.",能夠召喚出愛美酷帥鼠、巨型獅頭魚、巨型史萊膿、終極魔花獸其中之一的晶球。要使用，請雙擊它，然後選擇地面上的一個區域來進行召喚。
 PROPITEM_TXT_009600,Giant Monster Ball (C),巨大的召喚晶球 (C)
@@ -6350,9 +6350,9 @@ PROPITEM_TXT_100097,This scroll gives a random skill bonus to your weapon. If th
 PROPITEM_TXT_100098,Scroll of Shield Bonus,盾牌喚醒卷軸
 PROPITEM_TXT_100099,This scroll gives a random bonus to your shield. If the shield already has a bonus it will be overwritten.,此卷軸會給予你的盾牌一個隨機的加成，如果盾牌已經有加成了，將會被覆蓋掉。
 PROPITEM_TXT_008916,Scroll of Reduction B,裝備降等卷軸 (B)
-PROPITEM_TXT_008917,"Reduces the required level to use an item by 5. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 5，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
+PROPITEM_TXT_008917,"Reduces the required level to use an item by 5. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",物品的裝備要求等級降低 5，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
 PROPITEM_TXT_008918,Scroll of Reduction A,裝備降等卷軸 (A)
-PROPITEM_TXT_008919,"Reduces the required level to use an item by 10. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",減少物品的裝備要求等級 10，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
+PROPITEM_TXT_008919,"Reduces the required level to use an item by 10. Once changed, it cannot be traded or dropped. You cannot stack scrolls of reduction on a single item. Visit Jewel Manager Peach in Flarine to remove the reduction.",物品的裝備要求等級降低 10，一旦更改後，將無法交易或丟棄。同一件物品無法疊加使用裝備降等卷軸。需要尋找布拉里斯的寶石專家波奇移除效果。
 PROPITEM_TXT_100100,Entanale Axe,安托娜利斧
 PROPITEM_TXT_100101,Entanale Bow,安托娜利弓
 PROPITEM_TXT_100102,Entanale Yo-Yo,安托娜利溜刃
@@ -6562,17 +6562,17 @@ PROPITEM_TXT_100149,Unique cloak for players who participated in the FlyForFun.i
 PROPITEM_TXT_100150,Beta Tester Cloak,Beta 測試者披風
 PROPITEM_TXT_100151,Unique cloak for players who reached the level 40 in Flyff Project M!,給在 Flyff Project M 達到 40 級玩家的獨特披風！
 PROPITEM_TXT_022179,White Cherub Wings,白色小天使翅膀
-PROPITEM_TXT_022180,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022180,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_022291,Bloody Cherub Wings,血腥小天使翅膀
-PROPITEM_TXT_022292,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022292,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_022293,Cherub Wings of Blossom,花簇小天使翅膀
-PROPITEM_TXT_022294,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022294,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_022295,Aqua Cherub Wings,小水天使翅膀
-PROPITEM_TXT_022296,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022296,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_022297,Dark Cherub Wings,暗黑小天使翅膀
-PROPITEM_TXT_022298,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022298,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_022299,Golden Cherub Wings,黃金小天使翅膀
-PROPITEM_TXT_022300,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你不能用它們飛行。
+PROPITEM_TXT_022300,"A set of angelic wings, which give you the appearance of a cherub. You can't fly with them, though.",讓你看起來像小天使的一對神聖翅膀，不過你無法用它們飛行。
 PROPITEM_TXT_100152,Scroll of Return Town,回城卷軸
 PROPITEM_TXT_100153,Teleport to one of the towns and return later where the scroll was activated.,傳送到其中一個城鎮，之後可返回卷軸啟用的位置。
 PROPITEM_TXT_100154,Nearest Town Blinkwing,最近城鎮傳送翅膀
@@ -6647,9 +6647,9 @@ PROPITEM_TXT_100220,"A cute and fast, baby, Giant Aibatt that follows its master
 PROPITEM_TXT_100221,Baby Glaphan,巫獸皮皮寶貝
 PROPITEM_TXT_100222,"A scary but fast, baby, Glaphan that follows its master around and picks up dropped items",可怕但快速的巫獸皮皮寶寶會跟隨主人並撿起掉落的物品
 PROPITEM_TXT_100223,Box of Element Attack,元素攻擊石箱
-PROPITEM_TXT_100224,"This box contains one Attack Stone per natural element, increasing Element Attack by 20% for 1 hour. Each Stone's element must match the Weapon's element.",此箱子內含每種元素各一塊攻擊石，在 1 小時內增加 20% 的元素攻擊力，每塊石頭的元素必須與武器的元素相匹配。
+PROPITEM_TXT_100224,"This box contains one Attack Stone per natural element, increasing Element Attack by 20% for 1 hour. Each Stone's element must match the Weapon's element.",此箱子內含每種元素各一塊攻擊石，使元素攻擊力增加 20%，持續 1 小時。每塊石頭的元素必須與武器的元素相匹配。
 PROPITEM_TXT_100225,Box of Element Defense,元素防禦石箱
-PROPITEM_TXT_100226,"This box contains one Defense Stone per natural element, increasing Element Defense by 20% for 1 hour. Each Stone's element must match the Suit's element.",此箱子內含每種元素各一塊防禦石，在 1 小時內增加 20% 的元素防禦力，每塊石頭的元素必須與衣服的元素相匹配。
+PROPITEM_TXT_100226,"This box contains one Defense Stone per natural element, increasing Element Defense by 20% for 1 hour. Each Stone's element must match the Suit's element.",此箱子內含每種元素各一塊防禦石，使元素防禦力增加 20%，持續 1 小時。每塊石頭的元素必須與衣服的元素相匹配。
 PROPITEM_TXT_010742,Big Bad Wolf Set (M),大灰狼套裝 (男)
 PROPITEM_TXT_010743,This box contains a Male Big Bad Wolf Set. 'Caution when opening. Contents Ferocious.',此箱子內含一個男性大灰狼套裝。「打開時要小心，內容物兇猛。」
 PROPITEM_TXT_010752,Red Riding Hood Set (F),小紅帽套裝 (女)
@@ -7269,15 +7269,15 @@ PROPITEM_TXT_011131,"Space Cadet Set for male characters comes complete with hai
 PROPITEM_TXT_011140,Space Cadet Set (F),宇宙制服套裝 (女)
 PROPITEM_TXT_011141,"Space Cadet Set for female characters comes complete with hair piece, Space Fleet Uniform, hands, and boots.",女角色使用的宇宙制服套裝配有髮飾、宇宙制服、手套和靴子。
 PROPITEM_TXT_100711,Low Refresher Hold,低階無限魔力多
-PROPITEM_TXT_100712,A curious blue potion that reduces MP consumption by 50%. Last 1 hour.,一種奇特的藍色藥水，可以減少 50% 的魔力消耗，持續 1 小時。
+PROPITEM_TXT_100712,A curious blue potion that reduces MP consumption by 50%. Last 1 hour.,一種奇特的藍色藥水，可使魔力消耗減少 50%，持續 1 小時。
 PROPITEM_TXT_100713,Low Vital Drink X,低階無限活力多
-PROPITEM_TXT_100714,A very strong energy drink that reduces FP consumption by 50%. Lasts 1 hour.,一種非常強的能量飲料，可減少 50% 的活力消耗，持續 1 小時。
+PROPITEM_TXT_100714,A very strong energy drink that reduces FP consumption by 50%. Lasts 1 hour.,一種非常強的能量飲料，可使活力消耗減少 50%，持續 1 小時。
 PROPITEM_TXT_100715,Low Grilled Eel,低階蒲燒鰻魚
 PROPITEM_TXT_100716,Provides +25% HP for 30 minutes.,生命 +25%，持續 30 分鐘。
 PROPITEM_TXT_100717,Low Upcut Stone,低階力量之石
-PROPITEM_TXT_100718,"A Magic Stone that increases your Attack Power (ATK) by 10%. Lasts 1 Hour. If you listen closely, you can hear it humming slightly.",增加攻擊力 (ATK) 10% 的魔法石，持續 1 小時。如果你仔細聽，你可以聽到它輕微的嗡嗡聲。
+PROPITEM_TXT_100718,"A Magic Stone that increases your Attack Power (ATK) by 10%. Lasts 1 Hour. If you listen closely, you can hear it humming slightly.",使攻擊力 (ATK) 增加 10% 的魔法石，持續 1 小時。如果你仔細聽，你可以聽到它輕微的嗡嗡聲。
 PROPITEM_TXT_100719,Low Scroll of Velocity,低階迅捷卷軸
-PROPITEM_TXT_100720,Increases Moving Speed by 15% and Jump Height,增加 15% 的移動速度和跳躍高度
+PROPITEM_TXT_100720,Increases Moving Speed by 15% and Jump Height,移動速度提升 15%，並增加跳躍高度
 PROPITEM_TXT_100721,Low Def-Upcut Stone,低階防禦之石
 PROPITEM_TXT_100722,Adds 10% Defense for 1 hour.,防禦力 +10%，持續 1 小時。
 PROPITEM_TXT_100723,Prismatic Guild Cloak,燦爛閃耀公會披風
@@ -7899,9 +7899,9 @@ PROPITEM_TXT_101264,"Allows Party Skills to be stacked, combining their duration
 PROPITEM_TXT_101265,Scroll of Party Amplification (30 Days),劇團點數加成卷軸 (30 天)
 PROPITEM_TXT_101266,Your party will get twice the number of points when reaching a new level. Lasts 30 days. Note that the counter on this item will continue to count down even when logged out.,當達到新的等級時，你的劇團將獲得兩倍的點數。持續 30 天，即使登出也會持續計時。
 PROPITEM_TXT_101267,15 Days Scroll of Combined Party Effects,組合劇團效果卷軸 (15 天)
-PROPITEM_TXT_101268,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 15 days from activation, even if logged off)",將劇團經驗值的獲得率提高 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 15 天，即使登出也會持續計時)
+PROPITEM_TXT_101268,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 15 days from activation, even if logged off)",將劇團經驗值的獲得率提升 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 15 天，即使登出也會持續計時)
 PROPITEM_TXT_101269,30 Days Scroll of Combined Party Effects,組合劇團效果卷軸 (30 天)
-PROPITEM_TXT_101270,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 30 days from activation, even if logged off)",將劇團經驗值的獲得率提高 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 30 天，即使登出也會持續計時)
+PROPITEM_TXT_101270,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 30 days from activation, even if logged off)",將劇團經驗值的獲得率提升 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 30 天，即使登出也會持續計時)
 PROPITEM_TXT_101271,Party Scroll Package (15 Days),劇團卷軸禮包 (15 天)
 PROPITEM_TXT_101272,"This box contains 1x 15 Days Scroll of Party Exp, 1x 15 Days Scroll of Party Skill, 1x Scroll of Party Amplification (15 Days) and 1x Enhanced Party Skill Range 15.",此箱子內含 1x 劇團經驗值加成卷軸 (15 天)、1x 劇團技能無限卷軸 (15 天)、1x 劇團點數加成卷軸 (15 天) 和 1x 劇團範圍無限卷軸 (15 天)。
 PROPITEM_TXT_101273,Party Scroll Package (30 Days),劇團卷軸禮包 (30 天)
@@ -8419,11 +8419,11 @@ PROPITEM_TXT_101743,Creepy Giraffe Set,毛骨悚然的長頸鹿套裝
 PROPITEM_TXT_101744,Halloween Balloons Box,萬聖節氣球箱
 PROPITEM_TXT_101745,Select which balloons you want to select!,選擇你想獲得的氣球！
 PROPITEM_TXT_101746,Halloween Ogre Balloons,萬聖節食人魔氣球
-PROPITEM_TXT_101747,Stunning Halloween Balloons that increase your Exp by +50% and Attack Power (ATK) by +50.,令人驚嘆的萬聖節氣球，可讓你的經驗值提高 +50%，攻擊力 (ATK) 提高 +50。
+PROPITEM_TXT_101747,Stunning Halloween Balloons that increase your Exp by +50% and Attack Power (ATK) by +50.,令人驚嘆的萬聖節氣球，經驗值 +50%、攻擊力 +50。
 PROPITEM_TXT_101748,Halloween Skull Balloons,萬聖節骷髏氣球
-PROPITEM_TXT_101749,Beautiful Halloween Balloons that increase your Exp by +50% and your Defense (DEF) by +100.,美麗的萬聖節氣球，可讓你的經驗值增加 +50%，防禦 (DEF) 增加 +100。
+PROPITEM_TXT_101749,Beautiful Halloween Balloons that increase your Exp by +50% and your Defense (DEF) by +100.,美麗的萬聖節氣球，經驗值 +50%、防禦力 +100。
 PROPITEM_TXT_101750,Halloween Pumpkin Balloons,萬聖節南瓜氣球
-PROPITEM_TXT_101751,Pretty Halloween Balloons that increase your Exp by +50% and your Health Points (HP) by +150.,漂亮的萬聖節氣球，可讓你的經驗值增加 +50%，生命增加 +150。
+PROPITEM_TXT_101751,Pretty Halloween Balloons that increase your Exp by +50% and your Health Points (HP) by +150.,漂亮的萬聖節氣球，經驗值 +50%、生命 +150。
 PROPITEM_TXT_008106,Pumpkin Mask,南瓜面具
 PROPITEM_TXT_101752,Special Event Reward (1st),特殊活動獎勵 (第一)
 PROPITEM_TXT_101753,Special Event Reward (2nd),特殊活動獎勵 (第二)
@@ -8587,7 +8587,7 @@ PROPITEM_TXT_101912,Giant Hunting Box (Rank B),巨型怪物狩獵箱 (B 級)
 PROPITEM_TXT_101913,Giant Hunting Box (Rank C),巨型怪物狩獵箱 (C 級)
 PROPITEM_TXT_101914,Giant Hunting Box (Rank D),巨型怪物狩獵箱 (D 級)
 PROPITEM_TXT_101915,Giant Hunting Box (Rank E),巨型怪物狩獵箱 (E 級)
-PROPITEM_TXT_101916,A special reward for Giant Hunting participants. Congratulations!,恭喜！這是巨型怪物狩獵參與者的特殊獎勵！
+PROPITEM_TXT_101916,A special reward for Giant Hunting participants. Congratulations!,給參與巨型怪物狩獵者的特別獎勵。恭喜！
 PROPITEM_TXT_101917,Sport Pop 10% Red Set,運動流行 10% 紅色套裝
 PROPITEM_TXT_101919,Sport Pop Red Hat (M),運動流行紅色帽子 (男)
 PROPITEM_TXT_101920,Sport Pop Red Suit (M),運動流行紅色服裝 (男)
@@ -9014,7 +9014,7 @@ PROPITEM_TXT_200087,"A package containing 25 Scroll of SProtect, 25 Scroll of We
 PROPITEM_TXT_200088,Christmas Smelting Scroll Package B,聖誕精煉卷軸禮包 B
 PROPITEM_TXT_200089,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Christmas Costume Select Box. All items are also linked. ",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個聖誕服裝選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_200090,Christmas Costume Select Box,聖誕服裝選擇箱
-PROPITEM_TXT_200091,Merry Christmas! Choose the set you want and be proud to show it to the world!,聖誕節快樂！選擇你想要的套裝，並自豪地向世界展示它！
+PROPITEM_TXT_200091,Merry Christmas! Choose the set you want and be proud to show it to the world!,聖誕快樂！選擇你想要的套裝，並自豪地向世界展示它！
 PROPITEM_TXT_200092,Snowman Sword,雪人劍
 PROPITEM_TXT_200093,Snowman Axe,雪人斧
 PROPITEM_TXT_200094,Snowman Knuckle,雪人拳套
@@ -9164,7 +9164,7 @@ PROPITEM_TXT_200288,Rabbit Set for male characters.,男角色使用的兔兔套�
 PROPITEM_TXT_200289,Rabbit Set (F),兔兔套裝 (女)
 PROPITEM_TXT_200290,Rabbit Set for female characters.,女角色使用的兔兔套裝。
 PROPITEM_TXT_200291,New Year Rice Cake,新年年糕
-PROPITEM_TXT_200292,20% HP recovered upon use.,使用時恢復 20% 生命。
+PROPITEM_TXT_200292,20% HP recovered upon use.,使用後恢復 20% 生命。
 PROPITEM_TXT_200293,Common Bank 1,共用銀行 1
 PROPITEM_TXT_200294,Red Rice Cake Soup,紅色年糕湯
 PROPITEM_TXT_200295,This soup made of rice cake will grant you +23 STR for 30 minutes.,這碗用年糕熬煮的湯能使你的力量 +23，持續 30 分鐘。
@@ -9410,7 +9410,7 @@ PROPITEM_TXT_200438,Archangel Broom,大天使掃帚
 PROPITEM_TXT_200439,Fox,狐狸
 PROPITEM_TXT_200440,A cute Fox that follows its master around and picks up dropped items.,可愛的狐狸會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_200441,Tonge Cage,通格寵物籠
-PROPITEM_TXT_200442,"The extremely rare, limited Tonge. Besides all the benefits he definitely gives a confidence boost!",極其稀有的限量通格。除了所有的好處，他肯定會提升信心！
+PROPITEM_TXT_200442,"The extremely rare, limited Tonge. Besides all the benefits he definitely gives a confidence boost!",極為稀有、限量的通格。除了所有的好處，他肯定會增強信心！
 PROPITEM_TXT_130001,Piccolo's Giveaway,短笛的贈品
 PROPITEM_TXT_130002,A special gift for lucky players watching Piccolo's streams!,為觀看短笛直播的幸運玩家準備的特別禮物！
 PROPITEM_TXT_130003,Mushpang Cap,咚咚菇帽
@@ -9675,7 +9675,7 @@ PROPITEM_TXT_110210,The Valentine's 2% Purple Rabbit Set for female characters.,
 PROPITEM_TXT_110211,Valentine's Rabbit Lucky Box,情人節兔幸運箱
 PROPITEM_TXT_110212,This box contains a Valentine's Rabbit Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的情人節兔套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_110213,Mocomochi Box (Event),摩可摩奇箱 (活動)
-PROPITEM_TXT_110214,This box dropped by mocomochi drop various rewards! Get as much as possible!,摩可摩奇掉落的箱子，內含各種獎勵！盡可能多多收集吧！
+PROPITEM_TXT_110214,This box dropped by mocomochi drop various rewards! Get as much as possible!,此箱子由摩可摩奇掉落，內含各種獎勵！盡可能多收集吧！
 PROPITEM_TXT_110215,Blue Snowboarder Select Box,藍色單板滑雪選擇箱
 PROPITEM_TXT_008350,Madrigal Guardian (M) Blue Set,瑪德利賈守護者藍色套裝 (男)
 PROPITEM_TXT_008351,Blue Madrigal Guardian set for Male characters that was made with the latest technique.,男角色使用的瑪德利賈守護者藍色套裝，用最新技術製作。
@@ -9779,7 +9779,7 @@ PROPITEM_TXT_110302,This box contains a Cacti Set with Speed bonus. You can sele
 PROPITEM_TXT_230114,PK Chip,PK 籌碼
 PROPITEM_TXT_230115,Exchange this PK chip to Waforu for wonderful rewards!,將此 PK 籌碼交給瓦普勒，即可兌換豐厚獎勵！
 PROPITEM_TXT_230116,1 Day Kebaras Ticket,卡巴拉斯入場券 (1 天)
-PROPITEM_TXT_230117,You have unlimited access to Kebaras  area for 1 day after activating this Ticket. Kebaras contains monsters from level 16 to 140.,啟用此入場券後，你可以在 1 天內無限次進入卡巴拉斯區域。卡巴拉斯包含 16 到 140 級的怪物。
+PROPITEM_TXT_230117,You have unlimited access to Kebaras  area for 1 day after activating this Ticket. Kebaras contains monsters from level 16 to 140.,啟用此入場券後，你可以在 1 天內無限次進入卡巴拉斯區域。卡巴拉斯棲息著 16 至 140 級的怪物。
 PROPITEM_TXT_230118,6 hours Tower Ticket,深淵之塔入場券 (6 小時)
 PROPITEM_TXT_230119,You have unlimited access to Tower area for 6 hours after activating this Ticket. Tower contains monsters from level 89 to 190.,啟用此入場券後，你可以在 6 小時內無限次進入深淵之塔區域。深淵之塔包含 89 到 190 級的怪物。
 PROPITEM_TXT_230120,Change your name color for 7 days!,改變你的名字顏色 7 天！
@@ -10207,7 +10207,7 @@ PROPITEM_TXT_110629,Unique cloak for players who completed the last master quest
 PROPITEM_TXT_110630,Master Cloak,大師披風
 PROPITEM_TXT_110631,A special cloak for players who completed the last master quest.,為完成最後一個大師任務的玩家提供的特殊披風。
 PROPITEM_TXT_110632,Hantiger Cage,悍虎寵物籠
-PROPITEM_TXT_110633,"The extremely rare, limited Hantiger. Besides all the benefits he definitely gives a confidence boost!",極稀有、限量的悍虎。除了所有的好處之外，他絕對可以增強信心！
+PROPITEM_TXT_110633,"The extremely rare, limited Hantiger. Besides all the benefits he definitely gives a confidence boost!",極為稀有、限量的悍虎。除了所有的好處，他肯定會增強信心！
 PROPITEM_TXT_110634,Star Fragment,星星碎片
 PROPITEM_TXT_110635,Exchange them with the Galaxy Scout to get extraordinary rewards!,與銀河斥候交換以獲得非凡獎勵！
 PROPITEM_TXT_110636,Teddy Bear Costume Select Box,卡哇伊泰迪熊服裝選擇箱
@@ -10510,9 +10510,9 @@ PROPITEM_TXT_120811,HP/MP Statted Fox Mask,生命/魔力數值狐狸面具
 PROPITEM_TXT_120812,Pink Balloon 3h,粉色氣球 (3 小時)
 PROPITEM_TXT_120813,Blue Balloon 3h,藍色氣球 (3 小時)
 PROPITEM_TXT_120814,Yellow Balloon 3h,黃色氣球 (3 小時)
-PROPITEM_TXT_120815,Pretty Pink Balloons that increase your attack by +50. Lasts for 3 hours.,漂亮的粉色氣球可以讓你的攻擊力提高 +50。持續 3 小時。
-PROPITEM_TXT_120816,Beautiful Blue Balloons that increase your Defense (DEF) by +100. Lasts for 3 hours.,美麗的藍色氣球可以使你的防禦 (DEF) 增加 +100。持續 3 小時。
-PROPITEM_TXT_120817,Pretty Yellow Balloons that increase your Health Points (HP) by +150. Lasts for 3 hours.,漂亮的黃色氣球可以讓你的生命增加 +150。持續 3 小時。
+PROPITEM_TXT_120815,Pretty Pink Balloons that increase your attack by +50. Lasts for 3 hours.,攻擊力 +50 的漂亮粉色氣球，持續 3 小時。
+PROPITEM_TXT_120816,Beautiful Blue Balloons that increase your Defense (DEF) by +100. Lasts for 3 hours.,防禦力 +100 的漂亮藍色氣球，持續 3 小時。
+PROPITEM_TXT_120817,Pretty Yellow Balloons that increase your Health Points (HP) by +150. Lasts for 3 hours.,生命 +150 的漂亮黃色氣球，持續 3 小時。
 PROPITEM_TXT_120818,Extended 1 Year Anniversary Pass,一週年擴充通行證
 PROPITEM_TXT_120819,This purchase gives you many advantages during the 1 Year Anniversary Pass season:\n-More Update Pass rewards\n-Common Bank\n-2 days Vendor Shops\n-Unlimited Acceleration Fuel\n-Unlimited Exp Lock\n-Dungeons Map and Navigator\n-Faster Safe Upgrades\n-1 More Free Dungeon Entrance\n-5 Daily Search Shop Teleports,購買此商品後，你可在一週年通行證賽季期間享有多項優勢：\n- 更多更新通行證獎勵\n- 共用銀行\n- 2 天行動商店\n- 無限渦輪燃料\n- 無限經驗值鎖定\n- 副本地圖與導航\n- 更快的安全精煉\n- 額外 1 次免費副本入場\n- 每日 5 次搜尋商店傳送
 PROPITEM_TXT_120820,FWC Golden Sword,榮耀‧劍
@@ -10639,7 +10639,7 @@ PROPITEM_TXT_300013,Adventurer's Fortune Flask (15 Days),冒險者的財富強�
 PROPITEM_TXT_300014,Champion's Bounty Flask (15 Days),冠軍賞金強效藥水瓶 (15 天)
 PROPITEM_TXT_300015,Adventurer's Fortune Flask (30 Days),冒險者的財富強效藥水瓶 (30 天)
 PROPITEM_TXT_300016,Champion's Bounty Flask (30 Days),冠軍賞金強效藥水瓶 (30 天)
-PROPITEM_TXT_300017,This powerful buff is only available on the Flyff World Championship server. You cannot use it at the same time as another Adventurer's Fortune or Champion's Bounty buff.,這個強大的增益僅在 Flyff 世界錦標賽伺服器上可用。不能與其他冒險者的財富或冠軍賞金增益同時使用。
+PROPITEM_TXT_300017,This powerful buff is only available on the Flyff World Championship server. You cannot use it at the same time as another Adventurer's Fortune or Champion's Bounty buff.,這個強大的增益僅在 Flyff 世界錦標賽伺服器上可用。無法與其他冒險者的財富或冠軍賞金增益同時使用。
 PROPITEM_TXT_300018,Warbringer's Ring,戰爭使者戒指
 PROPITEM_TXT_300019,Increases STR. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加力量。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
 PROPITEM_TXT_300020,Sentinel's Ring,哨兵戒指
@@ -11344,9 +11344,9 @@ PROPITEM_TXT_121506,Berry Select box,莓果選擇箱
 PROPITEM_TXT_121507,"Select 1 of Cloudberry, Lightberry, Exoberry x300 to obtain",選擇以下物品之一獲得 (x300)：雲朵莓、燈莓、外莓
 PROPITEM_TXT_121508,[Event] Yellow Pill,[活動] 黃色藥丸
 PROPITEM_TXT_121510,Baby Beagle (30 Days),可愛獵犬 (30 天)
-PROPITEM_TXT_121511,Cute Beagle that follows its owner around and picks up dropped items. (Lasts 30 Days),可愛的小獵犬會跟隨主人並撿起掉落的物品。(持續 30 天)
+PROPITEM_TXT_121511,Cute Beagle that follows its owner around and picks up dropped items. (Lasts 30 Days),可愛獵犬會跟隨主人並撿起掉落的物品。(持續 30 天)
 PROPITEM_TXT_121512,Flyff Board (30 Days),飛飛滑板 (30 天)
-PROPITEM_TXT_121513,A beginner board with the Flyff logo. (Lasts 30 Days),帶有 Flyff 標誌的初學者板。(持續 30 天)
+PROPITEM_TXT_121513,A beginner board with the Flyff logo. (Lasts 30 Days),印有 Flyff 標誌的初階板。(持續 30 天)
 PROPITEM_TXT_121514,Swimwear Set,泳衣套裝
 PROPITEM_TXT_121515,Choose the set you want and be proud to show it to the world!,選擇你想要的套裝，並自豪地向世界展示它！
 PROPITEM_TXT_121516,Extended Summer Pass,夏季擴充通行證
@@ -11947,14 +11947,14 @@ PROPITEM_TXT_221920,Use it to access a remote food shop!,用它來進入遠端�
 PROPITEM_TXT_221921,Scroll of Multi-Shop,多商店卷軸
 PROPITEM_TXT_221922,Use it to access the ultimate remote shop!,用它來進入終極遠端商店！
 PROPITEM_TXT_221923,Nitro Booster,硝基推進器
-PROPITEM_TXT_221924,"Use of this nitro booster can increase your flying speed by up to 30% for a limited time. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",使用此硝基推進器，可在有限時間內將你的飛行速度提高最多 30%。使用時，請在騎乘時雙擊，然後按 <X> 鍵以開啟或關閉加速。
+PROPITEM_TXT_221924,"Use of this nitro booster can increase your flying speed by up to 30% for a limited time. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",使用此硝基推進器，可在有限時間內將你的飛行速度提升最多 30%。使用時，請在騎乘時雙擊，然後按 <X> 鍵以開啟或關閉加速。
 PROPITEM_TXT_221925,Nitro Booster (7 Days),硝基推進器 (7 天)
-PROPITEM_TXT_221926,"Provides unlimited Nitro Booster for 7 days, increasing your flying speed by up to 30%.",提供 7 天無限硝基推進器，使你的飛行速度提高最多 30%。
+PROPITEM_TXT_221926,"Provides unlimited Nitro Booster for 7 days, increasing your flying speed by up to 30%.",提供 7 天無限硝基推進器，使你的飛行速度提升最多 30%。
 PROPITEM_TXT_221927,Nitro Booster (15 Days),硝基推進器 (15 天)
-PROPITEM_TXT_221928,"Provides unlimited nitro booster for 15 days, increasing your flying speed by up to 30%.",提供 15 天無限硝基推進器，使你的飛行速度提高最多 30%。
+PROPITEM_TXT_221928,"Provides unlimited nitro booster for 15 days, increasing your flying speed by up to 30%.",提供 15 天無限硝基推進器，使你的飛行速度提升最多 30%。
 PROPITEM_TXT_221929,Nitro Booster (30 Days),硝基推進器 (30 天)
-PROPITEM_TXT_221930,"Provides unlimited nitro booster for 30 days, increasing your flying speed by up to 30%.",提供 30 天無限硝基推進器，使你的飛行速度提高最多 30%。
-PROPITEM_TXT_221931,"Provides unlimited nitro booster increasing your flying speed by up to 30%. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",提供無限的硝基推進器，使你的飛行速度提高最多 30%。使用時，請在騎乘時雙擊，然後按 <X> 鍵以開啟或關閉加速。
+PROPITEM_TXT_221930,"Provides unlimited nitro booster for 30 days, increasing your flying speed by up to 30%.",提供 30 天無限硝基推進器，使你的飛行速度提升最多 30%。
+PROPITEM_TXT_221931,"Provides unlimited nitro booster increasing your flying speed by up to 30%. To use, double click while mounted and press the <X> Key to toggle the boost on or off.",提供無限的硝基推進器，使你的飛行速度提升最多 30%。使用時，請在騎乘時雙擊，然後按 <X> 鍵以開啟或關閉加速。
 PROPITEM_TXT_221932,Extended November Pass,十一月擴充通行證
 PROPITEM_TXT_221933,This purchase gives you many advantages during the November Pass season:\n-More Flyff Pass rewards\n-Common Bank\n-2 days Vendor Shops\n-Unlimited Acceleration Fuel\n-Unlimited Exp Lock\n-Dungeons Map and Navigator\n-Faster Safe Upgrades\n-1 More Free Dungeon Entrance\n-5 Daily Search Shop Teleports\n...and more to come over the game updates!,購買此商品後，你可在十一月通行證賽季期間享有多項優勢：\n- 更多 Flyff 通行證獎勵\n- 共用銀行\n- 2 天行動商店\n- 無限渦輪燃料\n- 無限經驗值鎖定\n- 副本地圖與導航\n- 更快的安全精煉\n- 額外 1 次免費副本入場\n- 每日 5 次搜尋商店傳送\n……以及更多將隨遊戲更新推出的內容！
 PROPITEM_TXT_221934,Modern Halloween 10% Orange Set,現代萬聖節 10% 橙色套裝
@@ -12161,7 +12161,7 @@ PROPITEM_TXT_222134,Select which Pumpkin weapon or shield skin you want to recei
 PROPITEM_TXT_222135,Red Riding Hood Set,小紅帽套裝
 PROPITEM_TXT_222136,Select if you want to receive Big Bad Wolf Set (M) or Red Riding Hood Set (F)!,選擇你想獲得的大灰狼套裝 (男) 或小紅帽套裝 (女)！
 PROPITEM_TXT_222137,1 Day Scroll of Combined Party Effects,組合劇團效果卷軸 (1 天)
-PROPITEM_TXT_222138,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 1 day from activation, even if logged off)",將劇團經驗值的獲得率提高 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 1 天，即使登出也會持續計時)
+PROPITEM_TXT_222138,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 1 day from activation, even if logged off)",將劇團經驗值的獲得率提升 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 1 天，即使登出也會持續計時)
 PROPITEM_TXT_222139,"A package containing 20x Upcut Stone, 10x Activition, 10x Halloween Balloons Box, 20x Vital Drink X or Refresher Hold and 1x Mr. Pumpkin Vendor Shop. All items are also linked.",禮包內含 20x 力量之石、10x 無限技能卷軸、10x 萬聖節氣球箱、20x 無限活力多或無限魔力多與 1x 南瓜先生行動商店。所有物品皆為綁定。
 PROPITEM_TXT_222140,Bank Extra Bag (15 Days),銀行空間擴充 (15 天)
 PROPITEM_TXT_222141,Expands the bank space limit by 24 items for current character. You can only use 1 at the same time. Lasts 15 days.,目前角色的銀行空間增加 24 格。同時最多只能使用 1 個。持續 15 天。
@@ -12426,18 +12426,18 @@ PROPITEM_TXT_019466,Lusaka's Shield,盧薩卡戰盾
 PROPITEM_TXT_019467,Lusaka's Crystal Shield,盧薩卡水晶戰盾
 PROPITEM_TXT_019468,An exquisitely crafted shield found in The Wilds. It hums with power.,一面精緻打造的盾牌，發現於荒野叢境之地，散發著強大的能量。
 PROPITEM_TXT_150000,Lightning Strike,雷霆之怒
-PROPITEM_TXT_150001,"Call a lightning strike upon the person ahead of you in points, slowing them down by 20% for 10 seconds.",對積分榜上位於你前方的玩家召喚一道雷擊，使其 10 秒內緩速 20%。
+PROPITEM_TXT_150001,"Call a lightning strike upon the person ahead of you in points, slowing them down by 20% for 10 seconds.",對積分榜上位於你前方的玩家召喚一道雷擊，使其緩速 20%，持續 10 秒。
 PROPITEM_TXT_150002,Guided Missile,導引飛彈
-PROPITEM_TXT_150003,"Attack the current first place player, slowing them down by 25% for 10 seconds. This missile can be stacked up to 2 times.",攻擊當前第一名玩家，使其 10 秒內緩速 25%。此飛彈最多可疊加 2 層。
+PROPITEM_TXT_150003,"Attack the current first place player, slowing them down by 25% for 10 seconds. This missile can be stacked up to 2 times.",攻擊當前第一名玩家，使其緩速 25%，持續 10 秒。此飛彈最多可疊加 2 層。
 PROPITEM_TXT_150004,Net,捕網
-PROPITEM_TXT_150005,"Throw a net to the person right behind you in points, slowing them down by 20% for 10 seconds.",向積分榜上緊隨身後的玩家投擲一張網，使其 10 秒內緩速 20%。
+PROPITEM_TXT_150005,"Throw a net to the person right behind you in points, slowing them down by 20% for 10 seconds.",向積分榜上緊隨身後的玩家投擲一張網，使其緩速 20%，持續 10 秒。
 PROPITEM_TXT_150006,Rainbow Barrier,彩虹護盾
 PROPITEM_TXT_150007,Cast a barrier upon yourself that protects you from the next attack.,為自己施加一道護盾，抵擋下一次攻擊。
 PROPITEM_TXT_150008,Rainbow Fuel,彩虹燃料
-PROPITEM_TXT_150009,Increase your speed by 30% for 10 seconds.,10 秒內提升自身速度 30%。
+PROPITEM_TXT_150009,Increase your speed by 30% for 10 seconds.,你的速度提升 30%，持續 10 秒。
 PROPITEM_TXT_150010,Rainbow Boost,彩虹加速
 PROPITEM_TXT_150011,Rainbow Flashbang,彩虹閃光彈
-PROPITEM_TXT_150012,"Flashbang the player behind you in points, covering their screen and slowing them down by 20% for 5 seconds.",對積分榜上緊隨其後的玩家投擲閃光彈，遮擋其畫面並使其 5 秒內緩速 20%。
+PROPITEM_TXT_150012,"Flashbang the player behind you in points, covering their screen and slowing them down by 20% for 5 seconds.",對積分榜上緊隨其後的玩家投擲閃光彈，遮擋其畫面並使其緩速 20%，持續 5 秒。
 PROPITEM_TXT_150013,Blue Star 10% Set,藍色星星 10% 套裝
 PROPITEM_TXT_150014,Blue Star Hat (M),藍色星星帽子 (男)
 PROPITEM_TXT_150015,Blue Star Suit (M),藍色星星服裝 (男)
@@ -12682,7 +12682,7 @@ PROPITEM_TXT_722041,Rainbow Race First Place Box,彩虹競賽冠軍寶箱
 PROPITEM_TXT_422041,[140] Scroll of Amplification ES,[140] 經驗值加成卷軸 ES
 PROPITEM_TXT_422042,[160] Scroll of Amplification ES,[160] 經驗值加成卷軸 ES
 PROPITEM_TXT_422043,Old Scroll of Return Town,舊回城卷軸
-PROPITEM_TXT_422044,Teleport to one of the towns and return later where the scroll was activated. The buff is removed once you return.,傳送到其中一個城鎮，稍後返回卷軸被啟動的地方。一旦你回來，增益就會被移除。
+PROPITEM_TXT_422044,Teleport to one of the towns and return later where the scroll was activated. The buff is removed once you return.,傳送到其中一個城鎮，之後可返回卷軸啟用的位置。一旦你返回，增益就會被移除。
 PROPITEM_TXT_422045,Master's Chip 2,大師籌碼 2
 PROPITEM_TXT_422046,A chip obtained from the new Lifestyle system. It can be exchanged for materials via NPC Livi.,從新版生活技能系統取得的籌碼，可透過 NPC 莉薇兌換材料。
 PROPITEM_TXT_124000,Forest World Template (XL),森林世界模板 (XL)
@@ -12905,7 +12905,7 @@ PROPITEM_TXT_131202,White Rolling Clown,雪旋小丑
 PROPITEM_TXT_131203,Carnival Traveler Lucky Box,嘉年華旅者幸運箱
 PROPITEM_TXT_131204,This box contains a Carnival Traveler with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的嘉年華旅者套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_131205,Mind Control,心靈控制
-PROPITEM_TXT_131206,Reverse mouse left and right direction for 10 seconds to front and back users. (can't be stacked),使前方與後方玩家的滑鼠左右方向反轉 10 秒。(不可疊加)
+PROPITEM_TXT_131206,Reverse mouse left and right direction for 10 seconds to front and back users. (can't be stacked),使前方與後方玩家的滑鼠左右方向反轉 10 秒。(無法疊加)
 PROPITEM_TXT_131207,Thanksgiving Gacha Box 2023,2023 感恩節轉蛋箱
 PROPITEM_TXT_131208,This box dropped by Wild Turkey drop various rewards! Get as much as possible!,此箱子由荒野火雞掉落，內含各種獎勵！盡可能多收集吧！
 PROPITEM_TXT_131209,Extended December Pass,十二月擴充通行證
@@ -12996,7 +12996,7 @@ PROPITEM_TXT_131293,Bank Extra Bag (30 Days),銀行空間擴充 (30 天)
 PROPITEM_TXT_131294,Expands the bank space limit by 24 items for current character. You can only use 1 at the same time. Lasts 30 days.,目前角色的銀行空間增加 24 格。同時最多只能使用 1 個。持續 30 天。
 PROPITEM_TXT_131295,One-seater. Good for lone wolves,單人乘坐。很適合獨行俠
 PROPITEM_TXT_131300,Christmas Gift Box,聖誕禮盒
-PROPITEM_TXT_131301,One of Santa's lost gifts. Take it back to every city in exchange for a reward!,這是聖誕老人遺失的其中一份禮物。把它帶回各個城市即可兌換獎勵！
+PROPITEM_TXT_131301,One of Santa's lost gifts. Take it back to every city in exchange for a reward!,聖誕老人丟失的禮物之一。帶回各個城市，換取獎勵！
 PROPITEM_TXT_131302,Christmas Pass,聖誕通行證
 PROPITEM_TXT_131303,This purchase will give you access to many advantages until the end of the Christmas Pass 2023 season,購買此商品後，你可在 2023 聖誕通行證賽季結束前享有多項優勢
 PROPITEM_TXT_131304,Artificial 10% Purple Set,人造 10% 紫色套裝
@@ -13101,7 +13101,7 @@ PROPITEM_TXT_300100,Weather Attack Boost,天候攻擊提升
 PROPITEM_TXT_300101,Weather HP and Speed Boost,天候生命與速度提升
 PROPITEM_TXT_300102,Weather Critical Damage Boost,天候暴擊傷害提升
 PROPITEM_TXT_300103,Weather Critical Chance Boost,天候暴擊率提升
-PROPITEM_TXT_300104,This boost only lasts with the current weather. Enjoy it!,此強化僅在目前天氣下生效。好好享受吧！
+PROPITEM_TXT_300104,This boost only lasts with the current weather. Enjoy it!,此強化僅在目前天氣下生效。享受它吧！
 PROPITEM_TXT_131416,New Year Gift Box,新年禮盒
 PROPITEM_TXT_131401,"This is a luxury commemorative gift box for the New Year 2024. When used, you can get various gifts depending on the probability.",這是 2024 新年的豪華紀念禮盒。使用後可依機率獲得各種禮物。
 PROPITEM_TXT_131402,New Year Gift Box (Low),新年禮盒 (低階)
@@ -13128,10 +13128,10 @@ PROPITEM_TXT_209265,Feed Bag (1 day),飼料包 (1 天)
 PROPITEM_TXT_209266,Feed Bag (7 days),飼料包 (7 天)
 PROPITEM_TXT_209267,Feed Bag (15 days),飼料包 (15 天)
 PROPITEM_TXT_209268,Feed Bag (30 days),飼料包 (30 天)
-PROPITEM_TXT_209269,Does not reduce the energy of Raised pets for 1 day when used.,使用時 1 天內不會減少召喚獸的能量。
-PROPITEM_TXT_209270,Does not reduce the energy of Raised pets for 7 days when used.,使用時 7 天內不會減少召喚獸的能量。
-PROPITEM_TXT_209271,Does not reduce the energy of Raised pets for 15 days when used.,使用時 15 天內不會減少召喚獸的能量。
-PROPITEM_TXT_209272,Does not reduce the energy of Raised pets for 30 days when used.,使用時 30 天內不會減少召喚獸的能量。
+PROPITEM_TXT_209269,Does not reduce the energy of Raised pets for 1 day when used.,使用後 1 天內不會減少召喚獸的能量。
+PROPITEM_TXT_209270,Does not reduce the energy of Raised pets for 7 days when used.,使用後 7 天內不會減少召喚獸的能量。
+PROPITEM_TXT_209271,Does not reduce the energy of Raised pets for 15 days when used.,使用後 15 天內不會減少召喚獸的能量。
+PROPITEM_TXT_209272,Does not reduce the energy of Raised pets for 30 days when used.,使用後 30 天內不會減少召喚獸的能量。
 PROPITEM_TXT_209332,Scroll of PickUp Boost (30 days),拾取加速卷軸 (30 天)
 PROPITEM_TXT_209333,Pet's pickup speed is increased by 100% for 30 days,寵物拾取速度 +100%，持續 30 天
 PROPITEM_TXT_209334,Scroll of PickUp Boost (15 days),拾取加速卷軸 (15 天)
@@ -14502,13 +14502,13 @@ PROPITEM_TXT_132001,A candy shell that someone ate the candy and threw it away. 
 PROPITEM_TXT_132002,Love Candy Random Box,愛心糖果隨機箱
 PROPITEM_TXT_132003,You can get 1~3 pieces of random 1 type of cotton candy when you use an item.,使用後可隨機獲得 1 種棉花糖 1~3 個。
 PROPITEM_TXT_132004,Red Love Candy,紅色愛心糖果
-PROPITEM_TXT_132005,Increases strength and hit rate for 30 minutes.,30 分鐘內提升力量與命中率。
+PROPITEM_TXT_132005,Increases strength and hit rate for 30 minutes.,增加力量與命中率，持續 30 分鐘。
 PROPITEM_TXT_132006,Orange Love Candy,橙色愛心糖果
-PROPITEM_TXT_132007,Increases stamina and defense for 30 minutes.,30 分鐘內提升體力與防禦力。
+PROPITEM_TXT_132007,Increases stamina and defense for 30 minutes.,增加體力與防禦力，持續 30 分鐘。
 PROPITEM_TXT_132008,Yellow Love Candy,黃色愛心糖果
-PROPITEM_TXT_132009,Increases intelligence and casting speed for 30 minutes.,30 分鐘內提升智力與施法速度。
+PROPITEM_TXT_132009,Increases intelligence and casting speed for 30 minutes.,增加智力與施法速度，持續 30 分鐘。
 PROPITEM_TXT_132010,Green Love Candy,綠色愛心糖果
-PROPITEM_TXT_132011,Increases dexterity and parry rate for 30 minutes.,30 分鐘內提升敏捷與迴避率。
+PROPITEM_TXT_132011,Increases dexterity and parry rate for 30 minutes.,增加敏捷與迴避率，持續 30 分鐘。
 PROPITEM_TXT_132012,Blue Love Candy,藍色愛心糖果
 PROPITEM_TXT_132013,Increases critical chance and attack speed for 30 minutes.,30 分鐘內提升暴擊率與攻擊速度。
 PROPITEM_TXT_132014,Rainbow Love Candy,彩虹愛心糖果
@@ -14625,7 +14625,7 @@ PROPITEM_TXT_722960,Select one of the Valentine's Weapon skins!,請選擇一款�
 PROPITEM_TXT_131900,Team Rainbow Barrier,隊伍彩虹護盾
 PROPITEM_TXT_131901,Generate shield that doesn't disappear before being attacked only to the teammate.,為隊友產生一個在受到攻擊前不會消失的護盾。
 PROPITEM_TXT_131902,Team Rainbow Fuel,隊伍彩虹燃料
-PROPITEM_TXT_131903,35% increase in speed for you and your teammates for 10 seconds.,你與隊友的速度提高 35%，持續 10 秒。
+PROPITEM_TXT_131903,35% increase in speed for you and your teammates for 10 seconds.,你與隊友的速度提升 35%，持續 10 秒。
 PROPITEM_TXT_131904,Team Guided Missile,隊伍導引飛彈
 PROPITEM_TXT_131905,Decrease the speed of user in first place and his teammates by 25% for 10 seconds. Can be applied up to 2 times.,使第一名玩家及其隊友的速度降低 25%，持續 10 秒。最多可套用 2 次。
 PROPITEM_TXT_722961,Heart Breaker's Weapon Skin Box,心碎武器外觀箱
@@ -14974,9 +14974,9 @@ PROPITEM_TXT_723263,A package containing 2x Extra Bag (30 Days) and 2x Bank Extr
 PROPITEM_TXT_723264,Remote-Access Kit,遠端存取套件
 PROPITEM_TXT_723265,"A package containing 10x Scroll of Guild Custody, 10x Scroll of General Shop, 10x Scroll of Food Shop and 10x Scroll of Multi-Shop. All items are also linked.",禮包內含 10x 公會保管卷軸、10x 雜貨店卷軸、10x 餐飲店卷軸與 10x 多商店卷軸。所有物品皆為綁定。
 PROPITEM_TXT_723266,Elemental Attack Stone Select Box,元素攻擊石選擇箱
-PROPITEM_TXT_723267,"This box contains an elemental stone of your choice, increasing Element Attack by 20% for 1 hour. Each Stone's element must match the Weapon's element.",此箱子內含一塊可選擇的元素攻擊石，在 1 小時內增加 20% 的元素攻擊力，每塊石頭的元素必須與武器的元素相匹配。
+PROPITEM_TXT_723267,"This box contains an elemental stone of your choice, increasing Element Attack by 20% for 1 hour. Each Stone's element must match the Weapon's element.",此箱子內含一塊可選擇的元素攻擊石，使元素攻擊力增加 20%，持續 1 小時。每塊石頭的元素必須與武器的元素相匹配。
 PROPITEM_TXT_723268,Elemental Defense Stone Select Box,元素防禦石選擇箱
-PROPITEM_TXT_723269,"This box contains an elemental stone of your choice, increasing Element Defense by 20% for 1 hour. Each Stone's element must match the Suit's element.",此箱子內含一塊可選擇的元素防禦石，在 1 小時內增加 20% 的元素防禦力，每塊石頭的元素必須與衣服的元素相匹配。
+PROPITEM_TXT_723269,"This box contains an elemental stone of your choice, increasing Element Defense by 20% for 1 hour. Each Stone's element must match the Suit's element.",此箱子內含一塊可選擇的元素防禦石，使元素防禦力增加 20%，持續 1 小時。每塊石頭的元素必須與衣服的元素相匹配。
 PROPITEM_TXT_723270,Metaverse random box,元宇宙隨機箱
 PROPITEM_TXT_723271,This box contains a random metaverse furniture.,此箱子內含隨機元宇宙家具。
 PROPITEM_TXT_723272,PickUp Pet Package,撿寵禮包
@@ -15665,7 +15665,7 @@ PROPITEM_TXT_724813,[80~140] Amplification ES Scroll Box,[80~140] 經驗值加�
 PROPITEM_TXT_724814,Fake Couple Ring,假情侶戒指
 PROPITEM_TXT_724815,A ring that look very similar to the legendary couple ring. Let's take this to Defconn for now,一枚與傳說中的情侶戒指非常相似的戒指。現在先把它帶去給迪康吧
 PROPITEM_TXT_724816,Defconn's Reward Box,迪康的獎勵箱
-PROPITEM_TXT_724817,"This is a reward box given to you by Defcon as a reward for your efforts. When used, you can get 1 of various rewards based on chances.",這是迪康送給你的獎勵箱，作為你努力的獎勵。使用時，根據機率可以獲得 1 種各式獎勵。
+PROPITEM_TXT_724817,"This is a reward box given to you by Defcon as a reward for your efforts. When used, you can get 1 of various rewards based on chances.",這是迪康送給你的獎勵箱，作為你努力的獎勵。使用後，根據機率可以獲得 1 種各式獎勵。
 PROPITEM_TXT_724818,Vagrant's Scroll Bag,見習生卷軸包
 PROPITEM_TXT_724819,"A package containing 10x Scroll of Return Town, 10x Scroll of Resurrection, 10x Scroll of Velocity and 10x Activition. All items are also linked.",禮包內含 10x 回城卷軸、10x 復活卷軸、10x 迅捷卷軸與 10x 無限技能卷軸。所有物品皆為綁定。
 PROPITEM_TXT_724820,Space Engineer 10% Green Set,太空工程師 10% 綠色套裝
@@ -15964,7 +15964,7 @@ PROPITEM_TXT_132141,Drops when you kill a Creper monster in an event dungeon.,�
 PROPITEM_TXT_132142,[Event] Crab Meat,[活動] 蟹肉
 PROPITEM_TXT_132143,This Crab Meat gives you various buffs,這種蟹肉帶給你各種增益
 PROPITEM_TXT_132144,[Event] Catalyst,[活動] 催化劑
-PROPITEM_TXT_132145,It contains contents that seem to make anything great.\nIt is known to be especially effective in making seashells shine.,其中的成分似乎能讓任何東西變得更出色。\n眾所周知，它對於使貝殼閃閃發光特別有效。
+PROPITEM_TXT_132145,It contains contents that seem to make anything great.\nIt is known to be especially effective in making seashells shine.,其中的成分似乎能讓任何東西變得更出色。\n眾所周知，它對於讓貝殼閃閃發光特別有效。
 PROPITEM_TXT_132146,[Event] Low Catalyst,[活動] 低催化劑
 PROPITEM_TXT_132147,It contains chemicals that seem to make anything look great.\nIt is known to be especially effective in making seashells shine.,它含有的化學物質似乎可以讓任何東西看起來都很棒。\n眾所周知，它對於讓貝殼閃閃發光特別有效。
 PROPITEM_TXT_132148,[Event] Red Sea Shell,[活動] 紅色海貝殼
@@ -16710,7 +16710,7 @@ PROPITEM_TXT_132291,Pirate Red Suit (F),海盜紅色服裝 (女)
 PROPITEM_TXT_132292,Pirate Red Suit for female characters,女角色使用的海盜紅色服裝
 PROPITEM_TXT_132293,Pirate Red Shoes (F),海盜紅色鞋子 (女)
 PROPITEM_TXT_132294,Pirate Red Shoes for female characters,女角色使用的海盜紅色鞋子
-PROPITEM_TXT_725802,Gives +200 HP during 3 hours.,在 3 小時內提供 +200 生命。
+PROPITEM_TXT_725802,Gives +200 HP during 3 hours.,生命 +200，持續 3 小時。
 PROPITEM_TXT_008698,Purple Bikini (F),紫色比基尼 (女)
 PROPITEM_TXT_008699,Let's stroll along the beach!,讓我們沿著海灘漫步吧！
 PROPITEM_TXT_008700,Purple Beach Shoes (F),紫色海灘鞋 (女)
@@ -17277,7 +17277,7 @@ PROPITEM_TXT_800190,Recovers between 1 and 3 jewels if fusion fails.,融合失�
 PROPITEM_TXT_800191,Mana Stone,法力石
 PROPITEM_TXT_800192,Recovers all the jewel pieces if creation fails.,製作失敗時，回收全部寶石碎片。
 PROPITEM_TXT_800193,[Personal House NPC] Klock,[小屋 NPC] 克洛可 (寶石)
-PROPITEM_TXT_800194,"This NPC will grant you the following bonus when placed on the Personal House: Ultimate Jewel features.\nEarn that jewel with a 30% chance of removing Ultimate Jewel.\nUltimate Jewelry Manufacture, Compose Success Rate Increased",當將此 NPC 放置於小屋時，將帶給你以下加成：終極寶石相關功能。\n移除終極寶石時，有 30% 機率保留寶石。\n提高終極寶石的製造與合成成功率
+PROPITEM_TXT_800194,"This NPC will grant you the following bonus when placed on the Personal House: Ultimate Jewel features.\nEarn that jewel with a 30% chance of removing Ultimate Jewel.\nUltimate Jewelry Manufacture, Compose Success Rate Increased",當將此 NPC 放置於小屋時，將帶給你以下加成：終極寶石相關功能。\n移除終極寶石時，有 30% 機率保留寶石。\n提升終極寶石的製造與合成成功率
 PROPITEM_TXT_800195,Ultimate Jewel Gemstone,終極寶石原石
 PROPITEM_TXT_800196,First-grade jewels and jewel pieces can be extracted from this gemstone.,從這顆原石中可以提取一級寶石和寶石碎片。
 PROPITEM_TXT_800197,Cutting Knife,切割刀
@@ -17427,11 +17427,11 @@ PROPITEM_TXT_133043,Hammer that repairs gathering tools. Recover %d of gathering
 PROPITEM_TXT_133044,Premium Repair Hammer,高級修理錘
 PROPITEM_TXT_133045,Hammer that repairs gathering tools. Recover %d%% of gathering item's durability.,可修理採集工具的鐵鎚。恢復採集工具 %d%% 的耐久度。
 PROPITEM_TXT_133046,Scroll of Success,成功卷軸
-PROPITEM_TXT_133047,The production success rate increases by 10% for 30 minutes upon use.,使用後，30 分鐘內生產成功率提高 10%。
+PROPITEM_TXT_133047,The production success rate increases by 10% for 30 minutes upon use.,使用後，生產成功率提升 10%，持續 30 分鐘。
 PROPITEM_TXT_133048,Scroll of Great Success,大成功卷軸
-PROPITEM_TXT_133049,The production great success rate increases by 10% for 30 minutes upon use.,使用後，30 分鐘內生產大成功率提高 10%。
+PROPITEM_TXT_133049,The production great success rate increases by 10% for 30 minutes upon use.,使用後，生產大成功率提升 10%，持續 30 分鐘。
 PROPITEM_TXT_133050,Scroll of Production Boost,生產加速卷軸
-PROPITEM_TXT_133051,The production time per 1 item decreases by 20% for 10 minutes upon use.,使用後，10 分鐘內每件物品的生產時間減少 20%。
+PROPITEM_TXT_133051,The production time per 1 item decreases by 20% for 10 minutes upon use.,使用後，每件物品的生產時間減少 20%，持續 10 分鐘。
 PROPITEM_TXT_133052,Scroll of Production Reduction (5 Min),生產縮時卷軸 (5 分鐘)
 PROPITEM_TXT_133053,The remaining production time decreases by 5 minutes when used. The item will be consumed even if the remaining time is 0 after using the item.,使用後，剩餘生產時間減少 5 分鐘。即使使用後剩餘時間為 0，物品仍會被消耗。
 PROPITEM_TXT_133054,Scroll of Production Reduction (10 Min),生產縮時卷軸 (10 分鐘)
@@ -18168,13 +18168,13 @@ PROPITEM_TXT_133783,Concoction of Tough Skin (C),硬皮合劑 (C)
 PROPITEM_TXT_133784,Concoction of Tough Skin (B),硬皮合劑 (B)
 PROPITEM_TXT_133785,Concoction of Tough Skin (A),硬皮合劑 (A)
 PROPITEM_TXT_133786,Concoction of Tough Skin (A+),硬皮合劑 (A+)
-PROPITEM_TXT_133787,A mixture that increases critical resist when consumed.,服用後可提高暴擊抗性的混合藥劑。
+PROPITEM_TXT_133787,A mixture that increases critical resist when consumed.,服用後可增加暴擊抗性的混合藥劑。
 PROPITEM_TXT_133788,Concoction of Rising Power (D),沸騰之力合劑 (D)
 PROPITEM_TXT_133789,Concoction of Rising Power (C),沸騰之力合劑 (C)
 PROPITEM_TXT_133790,Concoction of Rising Power (B),沸騰之力合劑 (B)
 PROPITEM_TXT_133791,Concoction of Rising Power (A),沸騰之力合劑 (A)
 PROPITEM_TXT_133792,Concoction of Rising Power (A+),沸騰之力合劑 (A+)
-PROPITEM_TXT_133793,A mixture that increases max FP when consumed.,服用後可提高最大活力的混合藥劑。
+PROPITEM_TXT_133793,A mixture that increases max FP when consumed.,服用後可增加最大活力的混合藥劑。
 PROPITEM_TXT_133794,Potion of Tiger (D),猛虎藥水 (D)
 PROPITEM_TXT_133795,Potion of Tiger (C),猛虎藥水 (C)
 PROPITEM_TXT_133796,Potion of Tiger (B),猛虎藥水 (B)
@@ -18204,13 +18204,13 @@ PROPITEM_TXT_133819,Concoction of Accuracy (C),命中合劑 (C)
 PROPITEM_TXT_133820,Concoction of Accuracy (B),命中合劑 (B)
 PROPITEM_TXT_133821,Concoction of Accuracy (A),命中合劑 (A)
 PROPITEM_TXT_133822,Concoction of Accuracy (A+),命中合劑 (A+)
-PROPITEM_TXT_133823,A mixture that increases accuracy when consumed.,服用後可提高命中的混合藥劑。
+PROPITEM_TXT_133823,A mixture that increases accuracy when consumed.,服用後可增加命中的混合藥劑。
 PROPITEM_TXT_133824,Concoction of Evasion (D),迴避合劑 (D)
 PROPITEM_TXT_133825,Concoction of Evasion (C),迴避合劑 (C)
 PROPITEM_TXT_133826,Concoction of Evasion (B),迴避合劑 (B)
 PROPITEM_TXT_133827,Concoction of Evasion (A),迴避合劑 (A)
 PROPITEM_TXT_133828,Concoction of Evasion (A+),迴避合劑 (A+)
-PROPITEM_TXT_133829,A mixture that increases evasion when consumed.,服用後可提高迴避的混合藥劑。
+PROPITEM_TXT_133829,A mixture that increases evasion when consumed.,服用後可增加迴避的混合藥劑。
 PROPITEM_TXT_133830,Concoction of Swiftness (D),迅捷合劑 (D)
 PROPITEM_TXT_133831,Concoction of Swiftness (C),迅捷合劑 (C)
 PROPITEM_TXT_133832,Concoction of Swiftness (B),迅捷合劑 (B)
@@ -18234,37 +18234,37 @@ PROPITEM_TXT_133849,Concoction of Bleeding (C),出血合劑 (C)
 PROPITEM_TXT_133850,Concoction of Bleeding (B),出血合劑 (B)
 PROPITEM_TXT_133851,Concoction of Bleeding (A),出血合劑 (A)
 PROPITEM_TXT_133852,Concoction of Bleeding (A+),出血合劑 (A+)
-PROPITEM_TXT_133853,A mixture that increases critical damage when consumed.,服用後可提高暴擊傷害的混合藥劑。
+PROPITEM_TXT_133853,A mixture that increases critical damage when consumed.,服用後可增加暴擊傷害的混合藥劑。
 PROPITEM_TXT_133854,Concoction of Swift Footsteps (D),迅足合劑 (D)
 PROPITEM_TXT_133855,Concoction of Swift Footsteps (C),迅足合劑 (C)
 PROPITEM_TXT_133856,Concoction of Swift Footsteps (B),迅足合劑 (B)
 PROPITEM_TXT_133857,Concoction of Swift Footsteps (A),迅足合劑 (A)
 PROPITEM_TXT_133858,Concoction of Swift Footsteps (A+),迅足合劑 (A+)
-PROPITEM_TXT_133859,A mixture that increases jump height when consumed.,服用後可提高跳躍高度的混合藥劑。
+PROPITEM_TXT_133859,A mixture that increases jump height when consumed.,服用後可增加跳躍高度的混合藥劑。
 PROPITEM_TXT_133860,Concoction of Swift HP Recovery (D),高速生命恢復合劑 (D)
 PROPITEM_TXT_133861,Concoction of Swift HP Recovery (C),高速生命恢復合劑 (C)
 PROPITEM_TXT_133862,Concoction of Swift HP Recovery (B),高速生命恢復合劑 (B)
 PROPITEM_TXT_133863,Concoction of Swift HP Recovery (A),高速生命恢復合劑 (A)
 PROPITEM_TXT_133864,Concoction of Swift HP Recovery (A+),高速生命恢復合劑 (A+)
-PROPITEM_TXT_133865,A mixture that increases HP recovery when consumed.,服用後可提高生命恢復的混合藥劑。
+PROPITEM_TXT_133865,A mixture that increases HP recovery when consumed.,服用後可增加生命恢復的混合藥劑。
 PROPITEM_TXT_133866,Concoction of Swift MP Recovery (D),高速魔力恢復合劑 (D)
 PROPITEM_TXT_133867,Concoction of Swift MP Recovery (C),高速魔力恢復合劑 (C)
 PROPITEM_TXT_133868,Concoction of Swift MP Recovery (B),高速魔力恢復合劑 (B)
 PROPITEM_TXT_133869,Concoction of Swift MP Recovery (A),高速魔力恢復合劑 (A)
 PROPITEM_TXT_133870,Concoction of Swift MP Recovery (A+),高速魔力恢復合劑 (A+)
-PROPITEM_TXT_133871,A mixture that increases MP recovery when consumed.,服用後可提高魔力恢復的混合藥劑。
+PROPITEM_TXT_133871,A mixture that increases MP recovery when consumed.,服用後可增加魔力恢復的混合藥劑。
 PROPITEM_TXT_133872,Concoction of Swift FP Recovery (D),高速活力恢復合劑 (D)
 PROPITEM_TXT_133873,Concoction of Swift FP Recovery (C),高速活力恢復合劑 (C)
 PROPITEM_TXT_133874,Concoction of Swift FP Recovery (B),高速活力恢復合劑 (B)
 PROPITEM_TXT_133875,Concoction of Swift FP Recovery (A),高速活力恢復合劑 (A)
 PROPITEM_TXT_133876,Concoction of Swift FP Recovery (A+),高速活力恢復合劑 (A+)
-PROPITEM_TXT_133877,A mixture that increases the FP recovery when consumed.,服用後可提高活力恢復的混合藥劑。
+PROPITEM_TXT_133877,A mixture that increases the FP recovery when consumed.,服用後可增加活力恢復的混合藥劑。
 PROPITEM_TXT_133878,Power Refresher (D),強效魔力多 (D)
 PROPITEM_TXT_133879,Power Refresher (C),強效魔力多 (C)
 PROPITEM_TXT_133880,Power Refresher (B),強效魔力多 (B)
 PROPITEM_TXT_133881,Power Refresher (A),強效魔力多 (A)
 PROPITEM_TXT_133882,Power Refresher (A+),強效魔力多 (A+)
-PROPITEM_TXT_133883,A mixture that decreases MP consumption when consumed.,服用後可降低魔力消耗的混合藥劑。
+PROPITEM_TXT_133883,A mixture that decreases MP consumption when consumed.,服用後可減少魔力消耗的混合藥劑。
 PROPITEM_TXT_133884,Sawdust,木屑
 PROPITEM_TXT_133885,"This is the wood from a failed carpentry attempt. Unfortunately, there doesn't seem to be any use for it.",這是木工製作失敗後留下的木材。很遺憾，看起來沒有任何用途。
 PROPITEM_TXT_133886,Plywood (D),夾板 (D)
@@ -18852,7 +18852,7 @@ PROPITEM_TXT_134467,Jewel String (D),寶石絲線 (D)
 PROPITEM_TXT_134468,Jewel String (C),寶石絲線 (C)
 PROPITEM_TXT_134469,Jewel String (B),寶石絲線 (B)
 PROPITEM_TXT_134470,Jewel String (A),寶石絲線 (A)
-PROPITEM_TXT_134471,A thread that has been treated with gemstone powder to increase its strength. It can be used for many purposes.,經寶石粉末處理以提高強度的絲線，可用於多種用途。
+PROPITEM_TXT_134471,A thread that has been treated with gemstone powder to increase its strength. It can be used for many purposes.,經寶石粉末處理以增加強度的絲線，可用於多種用途。
 PROPITEM_TXT_134472,Silverwork (D),銀飾工藝品 (D)
 PROPITEM_TXT_134473,Silverwork (C),銀飾工藝品 (C)
 PROPITEM_TXT_134474,Silverwork (B),銀飾工藝品 (B)
@@ -19034,7 +19034,7 @@ PROPITEM_TXT_134650,Power Vital Drink (C),強效活力多 (C)
 PROPITEM_TXT_134651,Power Vital Drink (B),強效活力多 (B)
 PROPITEM_TXT_134652,Power Vital Drink (A),強效活力多 (A)
 PROPITEM_TXT_134653,Power Vital Drink (A+),強效活力多 (A+)
-PROPITEM_TXT_134654,A mixture that decreases the FP Consumption when consumed.,飲用後可降低活力消耗的混合藥劑。
+PROPITEM_TXT_134654,A mixture that decreases the FP Consumption when consumed.,飲用後可減少活力消耗的混合藥劑。
 PROPITEM_TXT_140054,Wand of Maleficar,邪術使魔杖
 PROPITEM_TXT_140055,Quest item that drops from Maleficar,邪術使掉落的任務物品
 PROPITEM_TXT_140056,Cursed Warden Gem,詛咒守衛寶石
@@ -19812,7 +19812,7 @@ PROPITEM_TXT_201076,Shop Advertisement (Purple),商店廣告 (紫色)
 PROPITEM_TXT_201077,This scroll makes your Private or Vendor Shop appear at the top of the Search Shop results with a purple adorner. It is consumed when opening the shop and disappears when closing it.,此卷軸可讓你的個人商店或行動商店以紫色標記顯示在搜尋商店結果的最上方。開啟商店時會消耗，關閉商店後效果消失。
 PROPITEM_TXT_201078,Shop Advertisement (Pink),商店廣告 (粉色)
 PROPITEM_TXT_201079,This scroll makes your Private or Vendor Shop appear at the top of the Search Shop results with a pink adorner. It is consumed when opening the shop and disappears when closing it.,此卷軸可讓你的個人商店或行動商店以粉色標記顯示在搜尋商店結果的最上方。開啟商店時會消耗，關閉商店後效果消失。
-PROPITEM_TXT_201081,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless you use a Blessing of the Goddess item to overwrite the status. (You CAN'T remove it from the Jewel Manager Peach),可為商城時裝與披風附加額外屬性。目標物品會變為不可交易，除非使用女神祝福覆寫該狀態。(無法透過寶石專家波奇移除)
+PROPITEM_TXT_201081,Adds an additional stat to Premium Shop fashion items and cloaks. Target item becomes no-trade unless you use a Blessing of the Goddess item to overwrite the status. (You CAN'T remove it from the Jewel Manager Peach),為商城的時裝和披風附加額外能力。目標物品會變為不可交易，除非使用女神祝福覆寫該狀態。(無法透過寶石專家波奇移除)
 PROPITEM_TXT_201082,Kalgas' Fury Sword,卡爾加斯狂怒劍
 PROPITEM_TXT_201083,Kalgas' Fury Axe,卡爾加斯狂怒斧
 PROPITEM_TXT_201084,Kalgas' Fury Big Sword,卡爾加斯狂怒巨劍
@@ -20229,7 +20229,7 @@ PROPITEM_TXT_826663,Ice Ribbon Book,冰緞帶魔法書
 PROPITEM_TXT_826664,Ice Ribbon Weapon Set,冰緞帶武器套組
 PROPITEM_TXT_826665,Select which Ice Ribbon Weapon you want to receive!,選擇你想獲得的冰緞帶武器外觀！
 PROPITEM_TXT_826666,2025 New year Lucky Box,2025 新年幸運箱
-PROPITEM_TXT_826667,A Lucky Box filled with good luck for the 2025 new year!\nYou'll get 1 random item from a variety of different items,裝滿 2025 新年好運的幸運箱！\n你可從各式各樣的物品中隨機獲得 1 項
+PROPITEM_TXT_826667,A Lucky Box filled with good luck for the 2025 new year!\nYou'll get 1 random item from a variety of different items,一個充滿 2025 新年好運的幸運箱！\n你將從各種不同的物品中隨機獲得 1 個物品
 PROPITEM_TXT_826668,[Event] 2025 New Year Gift Box 1,[活動] 2025 新年禮盒 1
 PROPITEM_TXT_826669,"First reward for New Year Event!\nYou can earn 5x Upcut Stone, 1x Grilled Eel, 1x Scroll of Amplification ES, and 5x Repair Hammer",新年活動第一階段獎勵！\n可獲得 5x 力量之石、1x 蒲燒鰻魚、1x 經驗值加成卷軸 ES，以及 5x 修理錘
 PROPITEM_TXT_826670,[Event] 2025 New Year Gift Box 2,[活動] 2025 新年禮盒 2
@@ -20408,7 +20408,7 @@ PROPITEM_TXT_826852,The Snake Samurai 2% White Set for female characters.,女角
 PROPITEM_TXT_826853,Snake Samurai Costume Lucky Box,蛇武士服裝幸運箱
 PROPITEM_TXT_826854,This box contains a Snake Samurai Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的蛇武士套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_201139,[Event] 2025 Spring Gift Box,[活動] 2025 春季禮盒
-PROPITEM_TXT_201140,A box full of spring energy.\nYou can obtain 1 random gift when you use it.,充滿春天能量的盒子。\n使用時可隨機獲得 1 個禮物。
+PROPITEM_TXT_201140,A box full of spring energy.\nYou can obtain 1 random gift when you use it.,充滿春天能量的盒子。\n使用後可隨機獲得 1 份禮物。
 PROPITEM_TXT_826855,Lunar ES Scroll Select Pack,過年 ES 卷軸選擇包
 PROPITEM_TXT_826856,"A package containing 3x Amplification ES Scroll Select Box, 3x Power Scroll, 3x Potion Select Box and 3x Flask Select Box. All items are also linked.",禮包內含 3x 經驗值加成卷軸 ES 選擇箱、3x 力量卷軸、3x 藥水選擇箱與 3x 強效藥水選擇箱。所有物品皆為綁定。
 PROPITEM_TXT_826857,Wedding Set,婚禮套裝
@@ -22391,7 +22391,7 @@ PROPITEM_TXT_900475,A package containing 30x 3rd Anniversary Egg I and 200x Anni
 PROPITEM_TXT_900476,Revolutionary Secret Journal,革命者的秘密日誌
 PROPITEM_TXT_900477,*Quest Start Item* A secret journal cherished by the revolutionary. Use it to reveal their goals.\n*Deleted after the event ends on July 24.,*任務起始物品*革命者珍藏的秘密日誌。用它來揭示他們的目標。\n*7 月 24 日活動結束後刪除。
 PROPITEM_TXT_134774,Secret Letter,密信
-PROPITEM_TXT_134775,"Dropped by monsters. When used, grants a random alphabet item.",由怪物掉落。使用時，可隨機獲得一個字母物品。
+PROPITEM_TXT_134775,"Dropped by monsters. When used, grants a random alphabet item.",由怪物掉落。使用後，可隨機獲得一個字母物品。
 PROPITEM_TXT_134776,Letter Bag,信袋
 PROPITEM_TXT_134777,"Stores only items obtained from ""Secret Letter"". After the event ends, only item retrieval is available.",只儲存從「密信」中獲得的物品。活動結束後，只能取得物品。
 PROPITEM_TXT_134778,Torn Letter A,撕破的字母 A
@@ -22425,7 +22425,7 @@ PROPITEM_TXT_134805,"This is the second reward of the Revolutionary Secret Journ
 PROPITEM_TXT_134806,[Event] Revolution Supply Box C,[活動] 革命補給箱 C
 PROPITEM_TXT_134807,"This is the first reward of the Revolutionary Secret Journal event!\nYou can obtain: Upcut Stone x1, Grilled Eel x1, Scroll of Amplification ES x1, Scroll of Food Shop x3.",這是革命者的秘密日誌活動的第一階段獎勵！\n可獲得：力量之石 x1、蒲燒鰻魚 x1、經驗值加成卷軸 ES x1、餐飲店卷軸 x3。
 PROPITEM_TXT_134808,[Event] Revolution Random Box,[活動] 革命隨機箱
-PROPITEM_TXT_134809,This is a random box received for completing all of the Revolutionary's quests.\nYou can obtain one random item from a variety of options.,這是完成革命者的所有任務後收到的隨機箱。\n你可以從多種選項中獲得一個隨機物品。
+PROPITEM_TXT_134809,This is a random box received for completing all of the Revolutionary's quests.\nYou can obtain one random item from a variety of options.,這是完成革命者的所有任務後收到的隨機箱。\n你可以從多種選項中隨機獲得一件物品。
 PROPITEM_TXT_134810,[Event] Revolutionary’s Gift Box,[活動] 革命者的禮盒
 PROPITEM_TXT_134811,This is a random box obtainable from the Revolutionary Supply Box A. You can obtain one random item from a variety of options.,這是一個可從革命補給箱 A 中獲得的隨機箱子。你可以從多種選項中隨機獲得一件物品。
 PROPITEM_TXT_900588,Orange Flumos,橙焰靈
@@ -22552,7 +22552,7 @@ PROPITEM_TXT_900710,The Obsidian Flame 2% Black Set for female characters.,女�
 PROPITEM_TXT_900711,Obsidian Flame Costume Lucky Box,黑曜烈焰服裝幸運箱
 PROPITEM_TXT_900712,This box contains a Obsidian Flame Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的黑曜烈焰套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_134772,[Event] Experiment Material Box,[活動] 實驗材料箱
-PROPITEM_TXT_134773,"A Box with full of materials required for an experiment. Take it to the Mayor. If you don't give it to Mayor and open it yourself, you may get some good ingredients.",一個盒子，裡面裝滿了實驗所需的材料。拿去給市長。如果不交給市長，自己打開的話，說不定能得到一些不錯的材料。
+PROPITEM_TXT_134773,"A Box with full of materials required for an experiment. Take it to the Mayor. If you don't give it to Mayor and open it yourself, you may get some good ingredients.",一個盒子，裡面裝滿了實驗所需的材料。把它交給市長吧。若你不交給市長而選擇自己打開，或許能獲得一些不錯的材料。
 PROPITEM_TXT_900713,Obsidian Flame Orange Sword,黑曜烈焰橙色劍
 PROPITEM_TXT_900714,Obsidian Flame Orange Axe,黑曜烈焰橙色斧
 PROPITEM_TXT_900715,Obsidian Flame Orange Big Sword,黑曜烈焰橙色巨劍
@@ -23368,7 +23368,7 @@ PROPITEM_TXT_134828,Recovers 9999 FP,恢復 9999 活力
 PROPITEM_TXT_134829,FWC Sparkling Lemon Water,FWC 氣泡檸檬水
 PROPITEM_TXT_134830,Recovers 9999 MP,恢復 9999 魔力
 PROPITEM_TXT_134831,FWC Special combo,FWC 特製套組
-PROPITEM_TXT_134832,20% HP recovered upon use,使用時恢復 20% 生命
+PROPITEM_TXT_134832,20% HP recovered upon use,使用後恢復 20% 生命
 PROPITEM_TXT_134833,2025 FWC Red PopCorn,2025 FWC 紅色爆米花
 PROPITEM_TXT_134834,This 2025 FWC Red PopCorn will grant you +25 STR for 30 minutes.,這份 2025 FWC 紅色爆米花可在 30 分鐘內賦予你 +25 STR。
 PROPITEM_TXT_134835,2025 FWC Green PopCorn,2025 FWC 綠色爆米花
@@ -23483,7 +23483,7 @@ PROPITEM_TXT_901604,"Second completion reward for Roll your Lucky Dice!\nYou can
 PROPITEM_TXT_901605,"Third completion reward for Roll your Lucky Dice!\nYou can earn 3 [Event] Shop Advertisement Random Box, 3 Font editor, and 20 2025 FWC PopCorn Select box",幸運擲骰第三階段完成獎勵！\n可獲得 3x [活動] 商店廣告隨機箱、3x 彩色筆與 20x 2025 FWC 爆米花選擇箱
 PROPITEM_TXT_901606,"Fourth completion reward for Roll your Lucky Dice!\nYou can earn 5 Upcut Stone, 5 Power Scroll, 5 FWC Special combo, and 5 Scrolls of Return.",幸運擲骰第四階段完成獎勵！\n可獲得 5x 力量之石、5x 力量卷軸、5x FWC 特製套組與 5x 回程卷軸。
 PROPITEM_TXT_901607,[Event] Shop Advertisement Random Box,[活動] 商店廣告隨機箱
-PROPITEM_TXT_901608,This box contains Shop Advertisement item.\nOpen it to see what's inside.,此箱子內含商店廣告物品。\n打開它看看裡面有什麼。
+PROPITEM_TXT_901608,This box contains Shop Advertisement item.\nOpen it to see what's inside.,此箱子內含商店廣告物品。\n打開看看裡面有什麼吧。
 PROPITEM_TXT_901609,Sci-Fi Costume Select Box 1,科幻服裝選擇箱 1
 PROPITEM_TXT_901610,Select which Costume you want to receive,選擇你想獲得的服裝
 PROPITEM_TXT_901611,Space Engineer Bike Select Box,太空工程師自行車選擇箱
@@ -24661,7 +24661,7 @@ PROPITEM_TXT_155609,[Event] Champion's Bounty Flask (3 Days),[活動] 冠軍賞�
 PROPITEM_TXT_155610,[Event] Champion's Bounty Flask (7 Days),[活動] 冠軍賞金強效藥水瓶 (7 天)
 PROPITEM_TXT_155611,[Event] Champion's Bounty Flask (15 Days),[活動] 冠軍賞金強效藥水瓶 (15 天)
 PROPITEM_TXT_155612,[Event] Champion's Bounty Flask (30 Days),[活動] 冠軍賞金強效藥水瓶 (30 天)
-PROPITEM_TXT_155613,A powerful buff potion provided to celebrate the Korean server launch. Cannot be used together with the Adventurer’s Fortune or Champion’s Bounty buffs.,為慶祝韓國伺服器上線而提供的強力增益藥水。不能與冒險者的財富或冠軍賞金增益一起使用。
+PROPITEM_TXT_155613,A powerful buff potion provided to celebrate the Korean server launch. Cannot be used together with the Adventurer’s Fortune or Champion’s Bounty buffs.,為慶祝韓國伺服器上線而提供的強力增益藥水。無法與冒險者的財富或冠軍賞金增益一起使用。
 PROPITEM_TXT_155614,Madrigal Flying Selection Box,瑪德利賈飛行選擇箱
 PROPITEM_TXT_155615,Madrigal Flying Selection Box (7 days),瑪德利賈飛行選擇箱 (7 天)
 PROPITEM_TXT_155616,Madrigal Flying Selection Box (30 days),瑪德利賈飛行選擇箱 (30 天)
@@ -24692,10 +24692,10 @@ PROPITEM_TXT_902153,You can obtain one Unique-tier weapon at random.,你可以�
 PROPITEM_TXT_902154,[Event] Smith's Experimental Material,[活動] 鐵匠的實驗材料
 PROPITEM_TXT_902155,This is the material needed for the smiths' technology research. Let's take it to the Mayor.,這是鐵匠們進行技術研究所需的材料。我們把它交給市長吧。
 PROPITEM_TXT_902156,Smith's Elixir Box,鐵匠的藥水箱
-PROPITEM_TXT_902157,"A gift from the Mayor to show his appreciation. When used, You can choose one of the following: Smith's Fortune Elixir (1 Hour) or Smith's Bounty Elixir (1 Hour).",來自市長的謝禮。使用後可從以下物品中擇一：鐵匠的財富藥水 (1 小時) 或鐵匠的賞金藥水 (1 小時)。
+PROPITEM_TXT_902157,"A gift from the Mayor to show his appreciation. When used, You can choose one of the following: Smith's Fortune Elixir (1 Hour) or Smith's Bounty Elixir (1 Hour).",這是市長為表達謝意所贈送的禮盒。使用後可從以下物品中擇一：鐵匠的財富藥水 (1 小時) 或鐵匠的賞金藥水 (1 小時)。
 PROPITEM_TXT_902158,Smith's Fortune Elixir (1 Hour),鐵匠的財富藥水 (1 小時)
 PROPITEM_TXT_902159,Smith's Bounty Elixir (1 Hour),鐵匠的賞金藥水 (1 小時)
-PROPITEM_TXT_902160,This powerful buff is available only during the event period. It cannot be used simultaneously with Smith's Fortune or Smith's Bounty. This item will be removed once the event ends.,此強力增益僅在活動期間可用。它不能與鐵匠的財富或鐵匠的賞金同時使用。活動結束後，該物品將被刪除。
+PROPITEM_TXT_902160,This powerful buff is available only during the event period. It cannot be used simultaneously with Smith's Fortune or Smith's Bounty. This item will be removed once the event ends.,此強力增益僅在活動期間可用。它無法與鐵匠的財富或鐵匠的賞金同時使用。活動結束後，該物品將被刪除。
 PROPITEM_TXT_902170,Exp+10%,經驗值 +10%
 PROPITEM_TXT_902171,Exp+20%,經驗值 +20%
 PROPITEM_TXT_902172,Exp+30%,經驗值 +30%
@@ -24806,9 +24806,9 @@ PROPITEM_TXT_134987,Opening this box gives you a chance to receive 1 to 100 Scro
 PROPITEM_TXT_134988,Lucky Box Blessing of the Goddess and the Demon (1-100),女神祝福與惡魔契印幸運箱 (1-100)
 PROPITEM_TXT_134989,Opening this box gives you a chance to receive 1 to 100 Blessing of the Goddess or the Demon.,開啟此箱子，有機會獲得 1 至 100 個女神祝福或惡魔契印。
 PROPITEM_TXT_134990,Cloak of Equilibrium,平衡披風
-PROPITEM_TXT_134991,"A magnificent cloak that grants powerful strength for a limited time. A well-balanced cloak that enhances overall abilities. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only.",一件華麗的披風，可以在有限的時間內提供強大的力量。一款平衡性良好的披風，可增強整體能力。披風上的選項將在 1.5 更新後刪除，僅作為裝飾物品。
+PROPITEM_TXT_134991,"A magnificent cloak that grants powerful strength for a limited time. A well-balanced cloak that enhances overall abilities. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only.",一件華麗的披風，可以在有限的時間內提供強大的力量。一款平衡性良好的披風，可增強整體能力。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。
 PROPITEM_TXT_134992,Cloak of Ascension,昇華披風
-PROPITEM_TXT_134993,"A magnificent cloak that grants powerful strength for a limited time. Provides a strong buff that aids in combat and growth. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only.",一件華麗的披風，可以在有限的時間內提供強大的力量。提供強大的增益，有助於戰鬥和成長。披風上的選項將在 1.5 更新後刪除，僅作為裝飾物品。
+PROPITEM_TXT_134993,"A magnificent cloak that grants powerful strength for a limited time. Provides a strong buff that aids in combat and growth. The options on the cloak will be removed after the 1.5 update, leaving them as cosmetic items only.",一件華麗的披風，可以在有限的時間內提供強大的力量。提供強力增益，協助戰鬥與成長。披風上的能力選項將於 1.5 更新後移除，僅保留外觀用途。
 PROPITEM_TXT_134994,[20~160] Amplification ES Scroll Select Box,[20~160] 經驗值加成卷軸 ES 選擇箱
 PROPITEM_TXT_134995,Select which Amplification Scroll you want!,選擇你想要的經驗值加成卷軸！
 PROPITEM_TXT_134996,Equilibrium Package,平衡禮包
@@ -24860,7 +24860,7 @@ PROPITEM_TXT_155661,"A package containing 5x New Amplification ES Scroll Select 
 PROPITEM_TXT_155662,1.5 Scroll of Ultimate Bonus Package,1.5 究極賦能卷軸禮包
 PROPITEM_TXT_155663,A package containing 3x Scroll of Ultimate Bonus and 3x Scroll of Ultimate Bonus II. All items are also linked.,禮包內含 3x 究極賦能卷軸與 3x 究極賦能卷軸 II。所有物品皆為綁定。
 PROPITEM_TXT_155664,[20~160] Amplification ES Scroll Bundle Select Box,[20~160] 經驗值加成卷軸 ES 禮包選擇箱
-PROPITEM_TXT_155665,"Select which Amplification Scroll you want! \n※ This item only includes Scroll of Amplification ES 20, 40, 60, 80, 120 and 160. Please be aware.",選擇你想要的經驗值加成卷軸 ES！\n※ 本物品僅包含經驗值加成卷軸 ES 20、40、60、80、120 及 160。敬請留意。
+PROPITEM_TXT_155665,"Select which Amplification Scroll you want! \n※ This item only includes Scroll of Amplification ES 20, 40, 60, 80, 120 and 160. Please be aware.",選擇你想要的經驗值加成卷軸！\n※ 本物品僅包含經驗值加成卷軸 ES 20、40、60、80、120 及 160。敬請留意。
 PROPITEM_TXT_155666,Turkeylicious Neon Pink Set,火雞盛宴霓虹粉色套裝
 PROPITEM_TXT_155667,Turkeylicious Neon Pink Tail,火雞盛宴霓虹粉色尾巴
 PROPITEM_TXT_155668,Turkeylicious Neon Pink Hat (M),火雞盛宴霓虹粉色帽子 (男)
@@ -24990,11 +24990,11 @@ PROPITEM_TXT_902192,"Muran Guardian Lion was born to rule the skies. With wings 
 PROPITEM_TXT_902193,A cursed bulwark forged from the asylum's iron doors. It weighs heavy with the souls it has denied.,由幽禁所鐵門鍛造而成的詛咒壁壘。它沉重地承載著被拒之在外的靈魂。
 PROPITEM_TXT_902194,Ancient pages whisper forbidden secrets of death itself. To read it is to glimpse the void.,古老書頁低語著死亡的禁忌秘密。翻開閱讀，便如窺見虛無。
 PROPITEM_TXT_902195,A crystallized fragment of the death god's essence. It pulses with stolen life.,死神精華的結晶碎片。它伴隨著被偷走的生命而脈動。
-PROPITEM_TXT_135020,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 3 days from activation, even if logged off)",將劇團經驗值的獲得率提高 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 3 天，即使登出也會持續計時)
+PROPITEM_TXT_135020,"Increase the rate at which Party Exp is gained by 50% and enhances Party Skills, negating their distance limitations. Allows Party Skills to be stacked, combining their duration, but not effect. Your party will get twice the number of points when reaching a new level. Works when the party leader has it activated. (Lasts 3 days from activation, even if logged off)",將劇團經驗值的獲得率提升 50%，並增強劇團技能，消除距離限制。允許疊加劇團技能，結合其持續時間，但不結合效果。當達到新的等級時，你的劇團將獲得兩倍的點數。當團長啟用時生效。(啟用後持續 3 天，即使登出也會持續計時)
 PROPITEM_TXT_135021,Pet's pickup range is increased by 100% for 3 days,寵物的自動拾取範圍提升 100%，持續 3 天
 PROPITEM_TXT_135022,A package containing a random costume in celebration of Black Friday! You can only receive one random item.,為慶祝黑色星期五而準備的隨機時裝禮包！僅可獲得 1 件隨機物品。
 PROPITEM_TXT_135023,2025 Black Friday Costume Lucky Box,2025 黑色星期五服裝幸運箱
-PROPITEM_TXT_135024,A package containing various items in celebration of v1.5 update! You can only receive one random item.,禮包內含各種物品，以慶祝 v1.5 更新！你只能收到一件隨機物品。
+PROPITEM_TXT_135024,A package containing various items in celebration of v1.5 update! You can only receive one random item.,禮包內含各種物品，以慶祝 v1.5 更新！僅可獲得 1 件隨機物品。
 PROPITEM_TXT_902196,Thanksgiving 2025 10% Blue Set,2025 感恩節 10% 藍色套裝
 PROPITEM_TXT_902197,Thanksgiving 2025 Blue Flower,2025 感恩節藍色花飾
 PROPITEM_TXT_902198,Thanksgiving 2025 Blue Glasses,2025 感恩節藍色眼鏡
@@ -25108,7 +25108,7 @@ PROPITEM_TXT_902305,Christmas Gingy Pet Select Box,聖誕薑餅寵物選擇箱
 PROPITEM_TXT_902306,This box holds all Gingy you could wish for. Pick your favorite color !,這個盒子裡裝滿了你想要的所有薑餅。選擇你最喜歡的顏色！
 PROPITEM_TXT_902307,Candy Select Box,糖果選擇箱
 PROPITEM_TXT_902308,This box holds all the Love Candy you could wish for. Pick your favorite color !,這個盒子裡裝滿了你想要的所有愛情糖果。選擇你最喜歡的顏色！
-PROPITEM_TXT_135025,First reward for the Christmas Invasion!\nYou can earn 5 2025 Santa's Present and 5 Christmas Cookie.,聖誕入侵的第一階段獎勵！\n可獲得 5x 2025 聖誕老人的禮物與 5x 聖誕餅乾。
+PROPITEM_TXT_135025,First reward for the Christmas Invasion!\nYou can earn 5 2025 Santa's Present and 5 Christmas Cookie.,聖誕入侵的第一階段獎勵！\n可獲得 5 個 2025 聖誕老人的禮物與 5 個聖誕餅乾。
 PROPITEM_TXT_135026,Final reward for the Christmas Invasion!\nYou can earn 1 Dark Christmas Adventurer Dark Gold Set.,聖誕入侵的最終獎勵！\n可獲得 1x 闇黑聖誕冒險者暗金色套裝。
 PROPITEM_TXT_135027,[Event] 2025 Santa's Present,[活動] 2025 聖誕老人的禮物
 PROPITEM_TXT_135028,Snow Effect (7 Days),雪花效果 (7 天)
@@ -25565,13 +25565,13 @@ PROPITEM_TXT_902692,Select your favorite color for your White Stripe Bear. All i
 PROPITEM_TXT_902693,Hunter Set Select Box,獵人套裝選擇箱
 PROPITEM_TXT_902694,Select which Gender you want to receive!,選擇你想獲得的性別！
 PROPITEM_TXT_902695,Potion of Blind Love,盲目愛情藥水
-PROPITEM_TXT_902696,"The power of reckless love maximizes your attack, increasing Critical Chance by 10%. Lasts for 30 minutes.",魯莽的愛的力量可以最大化你的攻擊，將暴擊率提高 10%。持續 30 分鐘。
+PROPITEM_TXT_902696,"The power of reckless love maximizes your attack, increasing Critical Chance by 10%. Lasts for 30 minutes.",魯莽的愛的力量可以最大化你的攻擊，使暴擊率提升 10%，持續 30 分鐘。
 PROPITEM_TXT_902697,Perfume of Heart fluttering,心動香氛
-PROPITEM_TXT_902698,"Your heart races as if meeting a first love, increasing Attack Speed by 10%. Lasts for 30 minutes.",你的心跳加速，就像遇見初戀一樣，攻擊速度提高 10%。持續 30 分鐘。
+PROPITEM_TXT_902698,"Your heart races as if meeting a first love, increasing Attack Speed by 10%. Lasts for 30 minutes.",你的心跳加速，就像遇見初戀一樣，攻擊速度提升 10%，持續 30 分鐘。
 PROPITEM_TXT_902699,Eye of Sincere Heart,誠心之眼
-PROPITEM_TXT_902700,"A gaze of unwavering sincerity that sees only one person, increasing Hit Rate by 10%. Lasts for 30 minutes.",眼中只有一人、堅定不移的真誠目光，命中率增加 10%。持續 30 分鐘。
+PROPITEM_TXT_902700,"A gaze of unwavering sincerity that sees only one person, increasing Hit Rate by 10%. Lasts for 30 minutes.",眼中只有一人、堅定不移的真誠目光，命中率提升 10%，持續 30 分鐘。
 PROPITEM_TXT_902701,Dew of Transparent Affection,透明情意的露珠
-PROPITEM_TXT_902702,"Complex thoughts vanish, leaving only your beloved in sight. Clears the mind to reduce Casting Time by 10%. Lasts for 30 minutes.",複雜的思緒消失殆盡，只剩下心愛的人。清理思緒，將施法時間減少 10%。持續 30 分鐘。
+PROPITEM_TXT_902702,"Complex thoughts vanish, leaving only your beloved in sight. Clears the mind to reduce Casting Time by 10%. Lasts for 30 minutes.",複雜的思緒消失殆盡，只剩下心愛的人。清理思緒，使施法時間減少 10%，持續 30 分鐘。
 PROPITEM_TXT_902703,Scroll of Ultimate Bonus Select Box,究極賦能卷軸選擇箱
 PROPITEM_TXT_902704,Select which scroll you want to receive!,選擇你想獲得的卷軸！
 PROPITEM_TXT_902705,Begging Emote,乞討表情動作
@@ -26740,7 +26740,7 @@ PROPITEM_TXT_135154,[Event] 4th Anniversary Supply Box C,[活動] 四週年補�
 PROPITEM_TXT_135155,[Event] 4th Anniversary Supply Box D,[活動] 四週年補給箱 D
 PROPITEM_TXT_135156,A 4th Anniversary Supply Box containing various rewards depending on its grade.,依等級不同，內含各種獎勵的四週年補給箱。
 PROPITEM_TXT_135157,[Event] 4th Anniversary Random Box,[活動] 四週年隨機箱
-PROPITEM_TXT_135158,A lucky box that grants random rewards when used.,使用時可獲得隨機獎勵的幸運箱。
+PROPITEM_TXT_135158,A lucky box that grants random rewards when used.,使用後可獲得隨機獎勵的幸運箱。
 PROPITEM_TXT_135159,4th Anniversary Pass,四週年通行證
 PROPITEM_TXT_135160,This purchase will give you access to many advantages until the end of the 4th Anniversary Pass season,購買此商品後，你可在四週年通行證賽季結束前享有多項優勢
 PROPITEM_TXT_135161,4th Anniversary Lucky Box I,四週年幸運箱 I
@@ -26749,7 +26749,7 @@ PROPITEM_TXT_135163,4th Anniversary Lucky Box III,四週年幸運箱 III
 PROPITEM_TXT_135164,4th Anniversary Lucky Box IV,四週年幸運箱 IV
 PROPITEM_TXT_135165,A box with a gift for our fourth anniversary. Open it to see what's inside.,裝有四週年禮物的箱子。打開看看裡面有什麼吧。
 PROPITEM_TXT_135166,Feed Bag (3 day),飼料包 (3 天)
-PROPITEM_TXT_135167,Does not reduce the energy of Raised pets for 3 day when used.,使用時 3 天內不會減少召喚獸的能量。
+PROPITEM_TXT_135167,Does not reduce the energy of Raised pets for 3 day when used.,使用後 3 天內不會減少召喚獸的能量。
 PROPITEM_TXT_135168,Party Toy Sword,派對玩具劍
 PROPITEM_TXT_135169,Party Toy Axe,派對玩具斧
 PROPITEM_TXT_135170,Party Toy Big Sword,派對玩具巨劍
@@ -27156,7 +27156,7 @@ PROPITEM_TXT_904082,Amethyst Fawkes,紫水晶色福克斯
 PROPITEM_TXT_904083,Magenta Fawkes,洋紅色福克斯
 PROPITEM_TXT_904084,Gold Fawkes,金色福克斯
 PROPITEM_TXT_904085,"Blazing across the skies with radiant wings and fiery grace, Fawkes embodies rebirth, courage, and untamed power. This legendary phoenix mount carries its rider through every battle and journey with dazzling speed and an eternal flame that never fades. Maximum Speed: 64 km/h.",炫目雙翼與烈焰英姿劃破天際，福克斯象徵重生、勇氣與不受束縛的力量。這隻傳說中的鳳凰坐騎以耀眼速度與永不熄滅的永恆火焰，載著騎乘者穿越每一場戰鬥與旅程。最高速度：64 km/h。
-PROPITEM_TXT_135198,Obtained by defeating monsters.\nCan be exchanged for Music Notes and Music Score Scrolls from the NPC 'Bach' in town,擊敗怪物後可獲得。\n可向城鎮中的 NPC「巴赫」兌換音符與樂譜卷軸
+PROPITEM_TXT_135198,Obtained by defeating monsters.\nCan be exchanged for Music Notes and Music Score Scrolls from the NPC 'Bach' in town,透過擊敗怪物來獲得。\n可向城鎮中的 NPC「巴赫」兌換音符與樂譜卷軸
 PROPITEM_TXT_135199,Mysterious Music Score Scroll,神秘樂譜卷軸
 PROPITEM_TXT_135200,Obtained by defeating monsters with a low chance.\nCan obtain one of the 3 scores at random,擊敗怪物時有低機率獲得。\n可隨機獲得 3 種樂譜之一
 PROPITEM_TXT_135201,Fantastic Music Score Scroll,奇幻樂譜卷軸
@@ -27228,7 +27228,7 @@ PROPITEM_TXT_135255,FWC Flask(7 days) Select Box,FWC 強效藥水選擇箱 (7 �
 PROPITEM_TXT_135256,Personal House NPC(7 days) Select Box,個人小屋 NPC 選擇箱 (7 天)
 PROPITEM_TXT_135257,Select which NPC you want to receive!,選擇你想獲得的 NPC！
 PROPITEM_TXT_135258,[Event] Cloak of Ascension,[活動] 昇華披風
-PROPITEM_TXT_135259,A magnificent cloak that grants powerful strength for 7 days.\nProvides a strong buff that aids in combat and growth.,一件能在 7 天內賦予強大力量的華麗披風。\n提供強力增益，協助戰鬥與成長。
+PROPITEM_TXT_135259,A magnificent cloak that grants powerful strength for 7 days.\nProvides a strong buff that aids in combat and growth.,一件賦予強大力量的華麗披風，持續 7 天。\n提供強力增益，協助戰鬥與成長。
 PROPITEM_TXT_135260,[Personal House NPC] Mac (F Grade) (7 Day),[小屋 NPC] 麥克 (F 級) (7 天)
 PROPITEM_TXT_135261,[Personal House NPC] Mac (E Grade) (7 Day),[小屋 NPC] 麥克 (E 級) (7 天)
 PROPITEM_TXT_135262,[Personal House NPC] Mac (D Grade) (7 Day),[小屋 NPC] 麥克 (D 級) (7 天)
@@ -30458,7 +30458,7 @@ PROPITEM_TXT_1903571,FWC 2026 Buff - PvP Critical Chance,FWC 2026 增益 - PvP �
 PROPITEM_TXT_1903572,This FWC 2026 Buff will grant you PvP Critical Chance +3% for 1 hour.,此 FWC 2026 增益可使 PvP 暴擊率提升 3%，持續 1 小時。
 PROPITEM_TXT_1903573,FWC 2026 Buff - PvP Critical Damage,FWC 2026 增益 - PvP 暴擊傷害
 PROPITEM_TXT_1903574,This FWC 2026 Buff will grant you PvP Critical Damage +3% for 1 hour.,此 FWC 2026 增益可使 PvP 暴擊傷害提升 3%，持續 1 小時。
-PROPITEM_TXT_1903575,FWC 2026 Buff - Healing,FWC 2026 增益 - 治療量
+PROPITEM_TXT_1903575,FWC 2026 Buff - Healing,FWC 2026 增益 - 治療效果
 PROPITEM_TXT_1903576,This FWC 2026 Buff will grant you Healing +3% for 1 hour.,此 FWC 2026 增益可使治療量提升 3%，持續 1 小時。
 PROPITEM_TXT_1903577,FWC 2026 Buff - Magic Resistance,FWC 2026 增益 - 魔法抗性
 PROPITEM_TXT_1903578,This FWC 2026 Buff will grant you Magic Resistance +3% for 1 hour.,此 FWC 2026 增益可使魔法抗性提升 3%，持續 1 小時。
