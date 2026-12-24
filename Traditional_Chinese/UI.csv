@@ -663,7 +663,7 @@ UI_PERSONAL_SHOP_LEAVE,%s has left the shop.,%s 離開了。
 UI_PERSONAL_SHOP_SALE,%s has purchased %s (%d) for %lld Penya.,角色：%s 已購買 %s (%d)，花費了 %lld 金幣。
 UI_CONFIRM_SELL_PREMIUM_TITLE,Confirm Selling Premium Item,確認出售商城物品
 UI_CONFIRM_SELL_PREMIUM_MSG,This is a premium item. Are you sure you want to sell it?,這是商城物品，確定要出售嗎？
-UI_TOOLTIP_ITEM_BINDS,[Soul-Linked],[綁定]
+UI_TOOLTIP_ITEM_BINDS,[Soul-Linked],[角色綁定]
 UI_TOOLTIP_ACCOUNT_BINDS,[Account-Linked],[帳號綁定]
 UI_BEAUTY_SHOP_TITLE,Hair Salon,美容院
 UI_BEAUTY_SHOP_RESET,Reset,重設
@@ -1142,8 +1142,8 @@ UI_RESHUFFLECARD_TITLE,Weapon Socket Card Reroll,武器穿洞卡重置
 UI_RESHUFFLECARD_REGISTER,Insert weapon cards to use as materials.,放入武器穿洞卡。
 UI_RESHUFFLECARD_INFO,Fuse 3 weapon cards to receive 1 card of the same grade.,融合 3 張武器穿洞卡，以獲得 1 張相同等級的穿洞卡。
 UI_RESHUFFLECARD_CONFIRM,Rerolling will consume the material cards. Proceed?,重置將消耗作為材料的卡片。要繼續嗎？
-UI_CONVERTSOULLINK_TITLE,Convert to Soul-Linked,轉換為綁定
-UI_CONVERTSOULLINK_INFO,"The item will become soul-linked and can no longer be sold to NPCs. You can use this process to stack identical items that otherwise cannot be stacked due to differing properties. Note: Soul-linked items cannot be traded, and this action cannot be undone.",該物品將變為綁定物品，無法再出售給 NPC。你可以使用此方法堆疊綁定狀態不同的相同物品 (原本無法堆疊的物品)。請注意：綁定物品無法交易，且此操作無法撤銷。
+UI_CONVERTSOULLINK_TITLE,Convert to Soul-Linked,轉換為角色綁定
+UI_CONVERTSOULLINK_INFO,"The item will become soul-linked and can no longer be sold to NPCs. You can use this process to stack identical items that otherwise cannot be stacked due to differing properties. Note: Soul-linked items cannot be traded, and this action cannot be undone.",該物品將變為角色綁定物品，無法再出售給 NPC。你可以使用此方法堆疊綁定狀態不同的相同物品 (原本無法堆疊的物品)。請注意：角色綁定物品無法交易，且此操作無法復原。
 UI_CONVERTSOULLINK_CONFIRM,This action cannot be undone.\nProceed?,轉換後的物品無法復原。\n你想繼續嗎？
 UI_CONVERTSOULLINK_NOTAVAILABLE,This item cannot be converted.,該物品無法轉換。
 UI_GUILD_SCROLLGADD_CONFIRM,This scroll permanently increases your guild's member limit by 5. It only applies to your current guild and will not affect any guild you join later. Use it now?,此卷軸將永久增加你公會成員上限 5 人。只對你目前的公會有效，不會影響你之後加入的任何公會。你確認使用嗎？
@@ -1343,7 +1343,7 @@ UI_CHAT_TITLE,Chat,聊天
 UI_CHAT_FILTERS,Filters,過濾
 UI_CHAT_VIEW_LANGUAGES,View Languages,檢視語言
 UI_CHAT_YOUR_LANGUAGE,Your Language,你的語言
-UI_INVENTORY_CONVERT_SOULLINK,Convert to Soul-Linked,轉換為綁定
+UI_INVENTORY_CONVERT_SOULLINK,Convert to Soul-Linked,轉換為角色綁定
 UI_INVENTORY_PUTCHAT,Link in Chat,貼到聊天
 UI_INVENTORY_LOCK,Mark Favorite,加入我的最愛
 UI_INVENTORY_UNLOCK,Unmark Favorite,移除我的最愛
@@ -1512,7 +1512,7 @@ UI_CONVERTWEAP_DICE_TIP,You need to use Shining Power Dice.,你需要使用閃�
 UI_CONVERTWEAP_GEM,Jewel,寶石
 UI_CONVERTWEAP_GEM_TIP,Please use the correct jewel.,請使用正確的寶石。
 UI_TRANSMUTE_TITLE,Item Transmutation,物品外觀轉換
-UI_TRANSMUTE_DESTROY,"By transmuting this item, it will become account-linked. You can undo the transmutation by using a Revert Transmutation Scroll on it. Do you want to continue?",將此物品進行外觀轉換後，它將與帳號綁定。你可以對它使用外觀復原卷軸來復原外觀。你是否要繼續？
+UI_TRANSMUTE_DESTROY,"By transmuting this item, it will become account-linked. You can undo the transmutation by using a Revert Transmutation Scroll on it. Do you want to continue?",將此物品進行外觀轉換後，它將與帳號綁定。你可以對它使用外觀復原卷軸來復原外觀。你要繼續嗎？
 UI_TRANSMUTE_PRIMARY,Item to Transmute,要外觀轉換的物品
 UI_TRANSMUTE_HEADER,You have #b%d#nb items in your wardrobe.,你有 #b%d#nb 件衣櫥物品。
 UI_TRANSMUTE_INFO,Add items to your wardrobe by using \na #bScroll of Transmutation#nb on an item.,對物品使用#b蛻變卷軸#nb，\n即可將物品加入你的衣櫥。
@@ -2235,7 +2235,7 @@ UI_UPGRADE_ULTIMATE_WEAPON_LVL4,Achieve Ultimate Upgrade +4,達成究極精煉 +
 UI_UPGRADE_ULTIMATE_WEAPON_LVL5,Achieve Ultimate Upgrade +5,達成究極精煉 +5
 UI_RAINBOWRACE_RANKING,Leaderboard,排行榜
 UI_EXCHANGE_ACCOUNTLINK,#cffff0000The result will be Account-Linked because some of the materials are Account-Linked.#nc,#cffff0000結果將被帳號綁定，因為某些材料是帳號綁定的。#nc
-UI_EXCHANGE_SOULLINK,#cffff0000The result will be Soul-Linked because some of the materials are Soul-Linked.#nc,#cffff0000結果將被綁定，因為某些材料是綁定的。#nc
+UI_EXCHANGE_SOULLINK,#cffff0000The result will be Soul-Linked because some of the materials are Soul-Linked.#nc,#cffff0000結果將被角色綁定，因為某些材料是角色綁定的。#nc
 UI_RAINBOWRACE_TELEPORT_TITLE,Rainbow Race,彩虹競賽
 UI_RAINBOWRACE_TELEPORT_MSG,"The Rainbow Race will begin shortly. Teleport to the starting point? If you decline, you will be disqualified with no refund.",彩虹競賽即將開始。你想傳送到起點嗎？拒絕將取消你的比賽資格，且不予退款。
 UI_BATTLEPASS_CHRISTMAS2023,Christmas Pass 2023,2023 聖誕通行證
@@ -2884,7 +2884,7 @@ UI_GENERALAWAKE_TITLEDEMONBLESSING,Blessing of the Demon,惡魔契印
 UI_TOOLTIP_FREEBLESSING,Demon Blessing,惡魔契印
 UI_CHARINFO_HOUSING_SLOTS,Pet Inventory Slots,寵物倉庫欄位
 UI_GENERALAWAKE_SOULBIND_TITLE,Use Blessing?,使用祝福？
-UI_GENERALAWAKE_SOULBIND,Applying a blessing will make the item soul-linked while the blessing is active. Proceed? Blessings of the Goddess can be removed by Jewel Manager NPCs.,使用祝福後，物品在祝福生效期間將變為綁定。繼續嗎？女神祝福可以由寶石專家 NPC 移除。
+UI_GENERALAWAKE_SOULBIND,Applying a blessing will make the item soul-linked while the blessing is active. Proceed? Blessings of the Goddess can be removed by Jewel Manager NPCs.,使用祝福後，物品在祝福生效期間將變為角色綁定。要繼續嗎？女神祝福可以由寶石專家 NPC 移除。
 UI_RECIPE_NOT_FULL,"The recipe is not fully understood, so only one of each ingredient is used.",尚未完全理解此配方，因此每種材料只會使用 1 個。
 UI_CHRISTMAS_INVANSION_MISSION,Quest completed,任務已完成
 UI_TELEPORT_ARENA,Exit the arena?,離開競技場？
@@ -3276,7 +3276,7 @@ UI_ADDATTRIBUTE_START,Start,開始
 UI_ADDATTRIBUTE_HEADERITEM,Item to be upgraded,待升級物品
 UI_ADDATTRIBUTE_NOMATERIAL,You ran out of materials.,你的材料用完了。
 UI_ADDATTRIBUTE_SOULBIND_TITLE,Upgrade Item?,升級物品？
-UI_ADDATTRIBUTE_SOULBIND,Upgrading this item will make the item soul-bound. Proceed?,升級此物品後，該物品將變為綁定。是否繼續？
+UI_ADDATTRIBUTE_SOULBIND,Upgrading this item will make the item soul-bound. Proceed?,升級此物品後，該物品將變為綁定。要繼續嗎？
 UI_OPTION_PVPMATCH_CAPTION,PvP Match/Contest Captions,PvP 比賽/競賽字幕
 UI_PTS_POPUP_DESC,"You are eligible to apply as a tester for the Public Test Server using the form below. This server is used to test upcoming features. For more information, please visit our website.",你可透過下方表單申請成為公開測試伺服器的測試員。此伺服器用於測試即將推出的新功能。更多資訊請參閱我們的官方網站。
 UI_PTS_POPUP_TITLE,Public Test Server Form,公開測試伺服器申請表
