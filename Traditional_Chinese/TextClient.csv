@@ -603,7 +603,7 @@ TEXTCLIENT_ITEM_TRANSY_SUCCESS,The change from %s to %s was successful.,已成�
 TEXTCLIENT_GUILDCREATE,Only the guild master can use this function.,只有公會長才能使用此功能。
 TEXTCLIENT_CHANGENAME,Player name successfully changed.,玩家名稱已成功更改。
 TEXTCLIENT_MAP_MARK_MAX_NUMBER,You can't save your position any more. Please arrange your saved postion first and try again.,無法再標記位置了，請整理原有的標記後再新增。
-TEXTCLIENT_UPGRADE_ERROR_NOUNICK,You cannot upgrade a unique item.,你無法精煉傳說物品。
+TEXTCLIENT_UPGRADE_ERROR_NOUNICK,You cannot upgrade a unique item.,你無法精煉獨特物品。
 TEXTCLIENT_NOTEQUALELEM,The attribute of %s and the applied attribute of the item are not the same.,%s 的元素與物品目前的元素不相同。
 TEXTCLIENT_NOTELEMENT,The attribute has not been applied to the selected item. Please finish the attribute refining first.,選擇的物品沒有任何元素，請先完成元素精煉。
 TEXTCLIENT_ALREADYELEM,Charge attribute has already been applied.,已使用元素。
@@ -833,8 +833,8 @@ TEXTCLIENT_GEM_FAILURE,Jewel creation failed.,寶石製造失敗。
 TEXTCLIENT_COMBATPOWER_RANKING_MAIL,Congratulations for your rank %d (%s) in the Combat Power ranking!,恭喜你在戰鬥力排名中位列 %d (%s)！
 TEXTCLIENT_PVPLIMIT,This PvP kill is not counted because you already fought together a little while ago.,這次的 PvP 擊殺不會計算，因為不久前你們已經交戰過了。
 TEXTCLIENT_GEM_WRONG,Please use the correct Jewel for the weapon.,請為武器選擇正確的寶石。
-TEXTCLIENT_CONVERTUNIQUE_SUCCESS,Conversion to Unique weapon successful!,成功轉化為傳說武器！
-TEXTCLIENT_CONVERTUNIQUE_FAIL,Conversion to Unique weapon failed.,轉化為傳說武器失敗。
+TEXTCLIENT_CONVERTUNIQUE_SUCCESS,Conversion to Unique weapon successful!,成功轉化為獨特武器！
+TEXTCLIENT_CONVERTUNIQUE_FAIL,Conversion to Unique weapon failed.,轉化為獨特武器失敗。
 TEXTCLIENT_BOUNTY_OTHERCHANNEL,The player is currently in a different channel.,該玩家目前在其他頻道中。
 TEXTCLIENT_BOUNTY_SAFETY,The player is currently in a safety zone.,該玩家目前處於安全區。
 TEXTCLIENT_TELEPORT_NEAR,You are already very close to this place!,你已經在目的地附近了！
