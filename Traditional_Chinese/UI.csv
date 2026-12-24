@@ -237,16 +237,16 @@ UI_TOOLTIP_DST_MASTRY_WATER,Mastery: Water,精通：水
 UI_TOOLTIP_DST_MASTRY_ELECTRICITY,Mastery: Electricity,精通：雷
 UI_TOOLTIP_DST_MASTRY_WIND,Mastery: Wind,精通：風
 UI_TOOLTIP_DST_MASTRY_ALL,All Elements Mastery,元素精通
-UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,風元素攻擊
-UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,地元素攻擊
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,風元素防禦
-UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,地元素防禦
+UI_TOOLTIP_DST_ELEMENT_ATTACK_FIRE,Fire Attack,火元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WATER,Water Attack,水元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_ELECTRICITY,Electricity Attack,雷元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_WIND,Wind Attack,風元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_ATTACK_EARTH,Earth Attack,地元素攻擊力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_FIRE,Fire Defense,火元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WATER,Water Defense,水元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_ELECTRICITY,Electricity Defense,雷元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_WIND,Wind Defense,風元素防禦力
+UI_TOOLTIP_DST_ELEMENT_DEFENSE_EARTH,Earth Defense,地元素防禦力
 UI_TOOLTIP_DST_REFLECT_DAMAGE,Reflect Damage,反彈傷害
 UI_TOOLTIP_DST_MP_DEC_RATE,MP Consumption Decrease,魔力消耗減少
 UI_TOOLTIP_DST_FP_DEC_RATE,FP Consumption Decrease,活力消耗減少
@@ -3393,7 +3393,7 @@ UI_TOOLTIP_SUFFOCATE_STACKS,Suffocate Stack Chance,窒息疊加機率
 UI_TOOLTIP_VS_BURN_DEF,Damage from Burned Enemies,來自燃燒敵人的傷害
 UI_TOOLTIP_VS_WATER_DEF,Damage from Watered Enemies,來自潮濕敵人的傷害
 UI_TOOLTIP_VS_SUFFOCATE_DEF,Damage from Suffocated Enemies,來自窒息敵人的傷害
-UI_TOOLTIP_VS_SHOCK_DEF,Damage from Shocked Enemies,來自感電敵人的傷害
+UI_TOOLTIP_VS_SHOCK_DEF,Damage from Shocked Enemies,來自觸電敵人的傷害
 UI_TOOLTIP_HP_SHIELD,Max. Health Shield,最大生命防禦護盾
 UI_TOOLTIP_AA_DMG,Auto Attack Damage,普攻傷害
 UI_LEVELCHANGE_NONE,No available jobs at this level,此等級沒有可選擇的職業

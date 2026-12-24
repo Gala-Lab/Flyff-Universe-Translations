@@ -2085,17 +2085,17 @@ PROPITEM_TXT_004070,Peision Necklace +5,活力項鍊 +5
 PROPITEM_TXT_004071,+346 Max. FP Necklace,最大活力 +346 的項鍊
 PROPITEM_TXT_004072,Peision Necklace +6,活力項鍊 +6
 PROPITEM_TXT_004073,+424 Max. FP Necklace,最大活力 +424 的項鍊
-PROPITEM_TXT_004074,Vigor Ring +1,活力戒指 +1
+PROPITEM_TXT_004074,Vigor Ring +1,力量戒指 +1
 PROPITEM_TXT_004075,STR +2 Ring,力量 +2 的戒指
-PROPITEM_TXT_004076,Vigor Ring +2,活力戒指 +2
+PROPITEM_TXT_004076,Vigor Ring +2,力量戒指 +2
 PROPITEM_TXT_004077,STR +3 Ring,力量 +3 的戒指
-PROPITEM_TXT_004078,Vigor Ring +3,活力戒指 +3
+PROPITEM_TXT_004078,Vigor Ring +3,力量戒指 +3
 PROPITEM_TXT_004079,STR +4 Ring,力量 +4 的戒指
-PROPITEM_TXT_004080,Vigor Ring +4,活力戒指 +4
+PROPITEM_TXT_004080,Vigor Ring +4,力量戒指 +4
 PROPITEM_TXT_004081,STR +5 Ring,力量 +5 的戒指
-PROPITEM_TXT_004082,Vigor Ring +5,活力戒指 +5
+PROPITEM_TXT_004082,Vigor Ring +5,力量戒指 +5
 PROPITEM_TXT_004083,STR +6 Ring,力量 +6 的戒指
-PROPITEM_TXT_004084,Vigor Ring +6,活力戒指 +6
+PROPITEM_TXT_004084,Vigor Ring +6,力量戒指 +6
 PROPITEM_TXT_004085,STR +7 Ring,力量 +7 的戒指
 PROPITEM_TXT_004086,Intelli Ring +1,智力戒指 +1
 PROPITEM_TXT_004087,INT +2 Ring,智力 +2 的戒指
@@ -2133,7 +2133,7 @@ PROPITEM_TXT_004118,Stam Ring +5,體力戒指 +5
 PROPITEM_TXT_004119,STA +6 Ring,體力 +6 的戒指
 PROPITEM_TXT_004120,Stam Ring +6,體力戒指 +6
 PROPITEM_TXT_004121,STA +7 Ring,體力 +7 的戒指
-PROPITEM_TXT_004122,Vigor Ring +0,活力戒指 +0
+PROPITEM_TXT_004122,Vigor Ring +0,力量戒指 +0
 PROPITEM_TXT_004123,STR +1 Ring,力量 +1 的戒指
 PROPITEM_TXT_004124,Intelli Ring +0,智力戒指 +0
 PROPITEM_TXT_004125,INT +1 Ring,智力 +1 的戒指
@@ -3790,7 +3790,7 @@ PROPITEM_TXT_007083,The perfect box for Magicians!,給魔法使的完美禮物�
 PROPITEM_TXT_007084,Duel Box,決鬥寶箱
 PROPITEM_TXT_007085,The perfect box for Assists or Acrobats!,給神職者或雜技師的完美禮物！
 PROPITEM_TXT_007086,Lucky Ring Chance Box,幸運戒指禮盒
-PROPITEM_TXT_007087,"This box can contain Meteofy, Vigor, Stam, Arek, or Intelli Rings. Possibly even partially upgraded ones. Additionally, it can contain assorted Ddukguk, Heart Crackers, or Activitions as well.",此箱子可能包含星耀、活力、體力、敏捷或智力戒指，甚至可能出現已部分精煉的戒指。此外，也可能包含各式年糕湯、示愛煙火或無限技能卷軸。
+PROPITEM_TXT_007087,"This box can contain Meteofy, Vigor, Stam, Arek, or Intelli Rings. Possibly even partially upgraded ones. Additionally, it can contain assorted Ddukguk, Heart Crackers, or Activitions as well.",此箱子可能包含星耀、力量、體力、敏捷或智力戒指，甚至可能出現已部分精煉的戒指。此外，也可能包含各式年糕湯、示愛煙火或無限技能卷軸。
 PROPITEM_TXT_007088,Cloak box,披風禮盒
 PROPITEM_TXT_007089,Contains random items and a chance to get a Cloak,內含隨機物品，並有機會獲得披風
 PROPITEM_TXT_007090,Necklace box,項鍊禮盒
@@ -3927,7 +3927,7 @@ PROPITEM_TXT_007253,Increases your Defense (DEF) by +100. Lasts 30 minutes.,防�
 PROPITEM_TXT_007254,Elixir of Anti-Magic,魔防藥水
 PROPITEM_TXT_007255,Increases your Magic Resistance by +5%. Lasts 30 minutes.,魔法抗性 +5%，持續 30 分鐘。
 PROPITEM_TXT_007256,Elixir of Flowing Thought,魔力藥水
-PROPITEM_TXT_007257,Increases your Maximum MP amount by 10%. Lasts 30 minutes.,最大魔力量 +10%，持續 30 分鐘。
+PROPITEM_TXT_007257,Increases your Maximum MP amount by 10%. Lasts 30 minutes.,最大魔力增加 10%，持續 30 分鐘。
 PROPITEM_TXT_007258,Elixir of the Sorcerer,狂魔藥水
 PROPITEM_TXT_007259,Increases your Magic Attack bonus by +5%. Lasts 30 minutes,魔法攻擊力 +5%，持續 30 分鐘
 PROPITEM_TXT_007260,Elixir of Evasion,快閃藥水
@@ -6067,7 +6067,7 @@ PROPITEM_TXT_009315,Beautiful Blue Balloons that increase your Defense (DEF) by 
 PROPITEM_TXT_009316,Yellow Balloons (Event),黃色氣球 (活動)
 PROPITEM_TXT_009317,Pretty Yellow Balloons that increase your Health Points (HP) by +150. Lasts 6 hours.,生命 +150 的漂亮黃色氣球，持續 6 小時。
 PROPITEM_TXT_011000,Potato Balloon,馬鈴薯氣球
-PROPITEM_TXT_011001,Gives user +200 Max HP for 5 days.,給予使用者最大生命值 +200，持續 5 天。
+PROPITEM_TXT_011001,Gives user +200 Max HP for 5 days.,給予使用者最大生命 +200，持續 5 天。
 PROPITEM_TXT_011002,Japan Easter Balloon,日本復活節氣球
 PROPITEM_TXT_011004,Philippines Easter Balloon,菲律賓復活節氣球
 PROPITEM_TXT_011006,Chameleon Balloon,變色龍氣球
@@ -6214,13 +6214,13 @@ PROPITEM_TXT_008875,Resets your STA stats. Only applies to your current stat pag
 PROPITEM_TXT_008876,Re-Stat (INT),能力重置卷軸 (智力)
 PROPITEM_TXT_008877,Resets your INT stats. Only applies to your current stat page.,重置你的智力數值。僅適用於你當前的數值頁面。
 PROPITEM_TXT_011748,Strength Re-Stat: Low,重置力量卷軸：低
-PROPITEM_TXT_011749,This Re-Stat scroll allows you to recover 50 points previously allocated to Strength (STR). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給力量 (STR) 的 50 點。僅適用於你當前的數值頁面。
+PROPITEM_TXT_011749,This Re-Stat scroll allows you to recover 50 points previously allocated to Strength (STR). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給力量的 50 點。僅適用於你當前的數值頁面。
 PROPITEM_TXT_011750,Dexterity Re-Stat: Low,重置敏捷卷軸：低
-PROPITEM_TXT_011751,This Re-Stat scroll allows you to recover 50 points previously allocated to Dexterity (DEX). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給敏捷 (DEX) 的 50 點。僅適用於你當前的數值頁面。
+PROPITEM_TXT_011751,This Re-Stat scroll allows you to recover 50 points previously allocated to Dexterity (DEX). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給敏捷的 50 點。僅適用於你當前的數值頁面。
 PROPITEM_TXT_011752,Stamina Re-Stat: Low,重置體力卷軸：低
-PROPITEM_TXT_011753,This Re-Stat scroll allows you to recover 50 points previously allocated to Stamina (STA). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給體力 (STA) 的 50 點。僅適用於你當前的數值頁面。
+PROPITEM_TXT_011753,This Re-Stat scroll allows you to recover 50 points previously allocated to Stamina (STA). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給體力的 50 點。僅適用於你當前的數值頁面。
 PROPITEM_TXT_011754,Intelligence Re-Stat: Low,重置智力卷軸：低
-PROPITEM_TXT_011755,This Re-Stat scroll allows you to recover 50 points previously allocated to Intelligence (INT). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給智力 (INT) 的 50 點。僅適用於你當前的數值頁面。
+PROPITEM_TXT_011755,This Re-Stat scroll allows you to recover 50 points previously allocated to Intelligence (INT). Only applies to your current stat page.,此重置數值卷軸可讓你恢復之前分配給智力的 50 點。僅適用於你當前的數值頁面。
 PROPITEM_TXT_018781,Jump Scroll,跳高提升卷軸
 PROPITEM_TXT_018782,Enables you to jump much higher than usual for 3 minutes.,讓你能跳得比平時高出許多，持續 3 分鐘。
 PROPITEM_TXT_100032,Demon Effect (7 days),惡魔擁護 (7 天)
@@ -6519,7 +6519,7 @@ PROPITEM_TXT_010537,"Increases Max HP by +300 and Attack Power by 5% for 1 hour.
 PROPITEM_TXT_010538,Mature Flowerpot of Love,熟成的愛情盆栽
 PROPITEM_TXT_010539,"Increases Max HP by +300 and Attack Power by 10% for 1 hour. After it expires, it becomes an Ancient Flowerpot of Love.",最大生命 +300 和攻擊力 +10%，持續 1 小時，時間一到將會變成古老的愛情盆栽。
 PROPITEM_TXT_010540,Ancient Flowerpot of Love,古老的愛情盆栽
-PROPITEM_TXT_010541,"Increases Max HP by +300, Attack Power by 15%, and Exp gain by 10% for 1 hour. Once expired, the item is consumed.",最大生命值 +300、攻擊力 +15%、經驗值獲得 +10%，持續 1 小時，時間一到將會消失。
+PROPITEM_TXT_010541,"Increases Max HP by +300, Attack Power by 15%, and Exp gain by 10% for 1 hour. Once expired, the item is consumed.",最大生命 +300、攻擊力 +15%、經驗值獲得 +10%，持續 1 小時，時間一到將會消失。
 PROPITEM_TXT_010574,Power Scroll,力量卷軸
 PROPITEM_TXT_010575,"Increases your Health Points (HP) by +150 and your Attack Power (ATK) by +100 for one hour. Once it wears off, it becomes a Charged Power Scroll.",生命 +150 和攻擊力 +100，持續 1 小時，時間一到將會變成充能力量卷軸。
 PROPITEM_TXT_010576,Charged Power Scroll,充能力量卷軸
@@ -6542,7 +6542,7 @@ PROPITEM_TXT_008954,Mental Necklace,魔力項鍊
 PROPITEM_TXT_008955,Increases Max MP. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加最大魔力。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
 PROPITEM_TXT_008956,Peision Necklace,活力項鍊
 PROPITEM_TXT_008957,Increases Max FP. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加最大活力。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
-PROPITEM_TXT_008958,Vigor Ring,活力戒指
+PROPITEM_TXT_008958,Vigor Ring,力量戒指
 PROPITEM_TXT_008959,Increases STR. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加力量。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
 PROPITEM_TXT_008960,Intelli Ring,智力戒指
 PROPITEM_TXT_008961,Increases INT. Can be upgraded with a Power Dice 8 or 10 up to level 20.,增加智力。可使用能量骰子 (B) 或 (A) 精煉至 20 級。
@@ -9390,13 +9390,13 @@ PROPITEM_TXT_200418,Chocolate Lucky Box,巧克力幸運箱
 PROPITEM_TXT_200419,This box was obtained by exchanging Letters to Cupid! Open it to get random rewards!,這個箱子是交換給丘比特的信所獲得的！打開它可獲得隨機獎勵！
 PROPITEM_TXT_200420,Regular Chocolate,普通巧克力
 PROPITEM_TXT_200421,Strawberry Chocolate,草莓巧克力
-PROPITEM_TXT_200422,This strawberry flavoured chocolate will grant you +5 STR for 15 minutes.,這種草莓味巧克力將使你在 15 分鐘內獲得 +5 STR。
+PROPITEM_TXT_200422,This strawberry flavoured chocolate will grant you +5 STR for 15 minutes.,這種草莓味巧克力將使你獲得力量 +5，持續 15 分鐘。
 PROPITEM_TXT_200423,Kiwi Chocolate,奇異果巧克力
-PROPITEM_TXT_200424,This kiwi flavoured chocolate will grant you +5 DEX for 15 minutes.,這種奇異果味巧克力將使你在 15 分鐘內獲得 +5 DEX。
+PROPITEM_TXT_200424,This kiwi flavoured chocolate will grant you +5 DEX for 15 minutes.,這種奇異果味巧克力將使你獲得敏捷 +5，持續 15 分鐘。
 PROPITEM_TXT_200425,Blueberry Chocolate,藍莓巧克力
-PROPITEM_TXT_200426,This blueberry flavoured chocolate will grant you +5 INT for 15 minutes.,這種藍莓味巧克力將使你在 15 分鐘內獲得 +5 INT。
+PROPITEM_TXT_200426,This blueberry flavoured chocolate will grant you +5 INT for 15 minutes.,這種藍莓味巧克力將使你獲得智力 +5，持續 15 分鐘。
 PROPITEM_TXT_200427,Lemon Chocolate,檸檬巧克力
-PROPITEM_TXT_200428,This lemon flavoured chocolate will grant you +5 STA for 15 minutes.,這種檸檬味的巧克力會讓你在 15 分鐘內獲得 +5 STA。
+PROPITEM_TXT_200428,This lemon flavoured chocolate will grant you +5 STA for 15 minutes.,這種檸檬味的巧克力將使你獲得體力 +5，持續 15 分鐘。
 PROPITEM_TXT_200429,Valentine's Day Letter,情人節信
 PROPITEM_TXT_200430,This anonymous love letter has been lost! Bring it to Cupid so he can give it to his recipient!,這封匿名情書丟了！把它帶給丘比特，這樣他就可以把它送給他的收件人！
 PROPITEM_TXT_200431,Old Broom,舊掃帚
@@ -15240,7 +15240,7 @@ PROPITEM_TXT_724385,A cute lost spirit. Rare sighting!,可愛的迷途之靈。�
 PROPITEM_TXT_724386,Ninja Toad Cage,忍蛙寵物籠
 PROPITEM_TXT_724387,An extremely powerful toad. Very rare sighting!,一隻極為強大的蟾蜍。非常罕見的景象！
 PROPITEM_TXT_724388,Steambot Cage,蒸氣機器人寵物籠
-PROPITEM_TXT_724389,An intricate mechanism full of life. Very rare sighting!,充滿生命力的精密機械裝置。非常罕見！
+PROPITEM_TXT_724389,An intricate mechanism full of life. Very rare sighting!,充滿生命力的精密機械裝置。非常罕見的景象！
 PROPITEM_TXT_724390,White Lion Cage,皓鬃獅寵物籠
 PROPITEM_TXT_724391,An elegant mythical creature. Very rare sighting!,優雅的神話生物。非常罕見的景象！
 PROPITEM_TXT_724392,Phio Cage,菲歐寵物籠
@@ -17532,9 +17532,9 @@ PROPITEM_TXT_133148,Vitality Herb (A),活力藥草 (A)
 PROPITEM_TXT_133149,Mana Herb,魔力藥草
 PROPITEM_TXT_133150,A herb that is known to increase your mana when consumed.,據說服用後可增加魔力的藥草。
 PROPITEM_TXT_133151,Mana Herb (A),魔力藥草 (A)
-PROPITEM_TXT_133152,Stamina Herb (B),耐力藥草 (B)
-PROPITEM_TXT_133153,A herb that is known to increase your stamina when consumed.,據說服用後可提升耐力的藥草。
-PROPITEM_TXT_133154,Stamina Herb (A),耐力藥草 (A)
+PROPITEM_TXT_133152,Stamina Herb (B),體力藥草 (B)
+PROPITEM_TXT_133153,A herb that is known to increase your stamina when consumed.,據說服用後可增加體力的藥草。
+PROPITEM_TXT_133154,Stamina Herb (A),體力藥草 (A)
 PROPITEM_TXT_133155,Eternal Herb (A),永恆藥草 (A)
 PROPITEM_TXT_133156,A herb that is known to be very potent to even stop you from death.,據說藥效極強，甚至能讓人免於死亡的藥草。
 PROPITEM_TXT_133157,Venom Herb,毒藥草
@@ -18180,25 +18180,25 @@ PROPITEM_TXT_133795,Potion of Tiger (C),猛虎藥水 (C)
 PROPITEM_TXT_133796,Potion of Tiger (B),猛虎藥水 (B)
 PROPITEM_TXT_133797,Potion of Tiger (A),猛虎藥水 (A)
 PROPITEM_TXT_133798,Potion of Tiger (A+),猛虎藥水 (A+)
-PROPITEM_TXT_133799,A potion that increases STR when consumed.,服用後可提高 STR 的藥水。
+PROPITEM_TXT_133799,A potion that increases STR when consumed.,服用後可增加力量的藥水。
 PROPITEM_TXT_133800,Potion of Fox (D),靈狐藥水 (D)
 PROPITEM_TXT_133801,Potion of Fox (C),靈狐藥水 (C)
 PROPITEM_TXT_133802,Potion of Fox (B),靈狐藥水 (B)
 PROPITEM_TXT_133803,Potion of Fox (A),靈狐藥水 (A)
 PROPITEM_TXT_133804,Potion of Fox (A+),靈狐藥水 (A+)
-PROPITEM_TXT_133805,A potion that increases INT when consumed.,服用後可提高 INT 的藥水。
+PROPITEM_TXT_133805,A potion that increases INT when consumed.,服用後可增加智力的藥水。
 PROPITEM_TXT_133806,Potion of Rabbit (D),玉兔藥水 (D)
 PROPITEM_TXT_133807,Potion of Rabbit (C),玉兔藥水 (C)
 PROPITEM_TXT_133808,Potion of Rabbit (B),玉兔藥水 (B)
 PROPITEM_TXT_133809,Potion of Rabbit (A),玉兔藥水 (A)
 PROPITEM_TXT_133810,Potion of Rabbit (A+),玉兔藥水 (A+)
-PROPITEM_TXT_133811,A potion that increases DEX when consumed.,服用後可提高 DEX 的藥水。
+PROPITEM_TXT_133811,A potion that increases DEX when consumed.,服用後可增加敏捷的藥水。
 PROPITEM_TXT_133812,Potion of Lion (D),雄獅藥水 (D)
 PROPITEM_TXT_133813,Potion of Lion (C),雄獅藥水 (C)
 PROPITEM_TXT_133814,Potion of Lion (B),雄獅藥水 (B)
 PROPITEM_TXT_133815,Potion of Lion (A),雄獅藥水 (A)
 PROPITEM_TXT_133816,Potion of Lion (A+),雄獅藥水 (A+)
-PROPITEM_TXT_133817,A potion that increases STA when consumed.,服用後可提高 STA 的藥水。
+PROPITEM_TXT_133817,A potion that increases STA when consumed.,服用後可增加體力的藥水。
 PROPITEM_TXT_133818,Concoction of Accuracy (D),命中合劑 (D)
 PROPITEM_TXT_133819,Concoction of Accuracy (C),命中合劑 (C)
 PROPITEM_TXT_133820,Concoction of Accuracy (B),命中合劑 (B)
@@ -23370,13 +23370,13 @@ PROPITEM_TXT_134830,Recovers 9999 MP,恢復 9999 魔力
 PROPITEM_TXT_134831,FWC Special combo,FWC 特製套組
 PROPITEM_TXT_134832,20% HP recovered upon use,使用後恢復 20% 生命
 PROPITEM_TXT_134833,2025 FWC Red PopCorn,2025 FWC 紅色爆米花
-PROPITEM_TXT_134834,This 2025 FWC Red PopCorn will grant you +25 STR for 30 minutes.,這份 2025 FWC 紅色爆米花可在 30 分鐘內賦予你 +25 STR。
+PROPITEM_TXT_134834,This 2025 FWC Red PopCorn will grant you +25 STR for 30 minutes.,這份 2025 FWC 紅色爆米花可賦予你力量 +25，持續 30 分鐘。
 PROPITEM_TXT_134835,2025 FWC Green PopCorn,2025 FWC 綠色爆米花
-PROPITEM_TXT_134836,This 2025 FWC Green PopCorn will grant you +25 DEX for 30 minutes.,這份 2025 FWC 綠色爆米花可在 30 分鐘內賦予你 +25 DEX。
+PROPITEM_TXT_134836,This 2025 FWC Green PopCorn will grant you +25 DEX for 30 minutes.,這份 2025 FWC 綠色爆米花可賦予你敏捷 +25，持續 30 分鐘。
 PROPITEM_TXT_134837,2025 FWC Blue PopCorn,2025 FWC 藍色爆米花
-PROPITEM_TXT_134838,This 2025 FWC Blue PopCorn will grant you +25 INT for 30 minutes.,這份 2025 FWC 藍色爆米花可在 30 分鐘內賦予你 +25 INT。
+PROPITEM_TXT_134838,This 2025 FWC Blue PopCorn will grant you +25 INT for 30 minutes.,這份 2025 FWC 藍色爆米花可賦予你智力 +25，持續 30 分鐘。
 PROPITEM_TXT_134839,2025 FWC Yellow PopCorn,2025 FWC 黃色爆米花
-PROPITEM_TXT_134840,This 2025 FWC Yellow PopCorn will grant you +25 STA for 30 minutes.,這份 2025 FWC 黃色爆米花可在 30 分鐘內賦予你 +25 STA。
+PROPITEM_TXT_134840,This 2025 FWC Yellow PopCorn will grant you +25 STA for 30 minutes.,這份 2025 FWC 黃色爆米花可賦予你體力 +25，持續 30 分鐘。
 PROPITEM_TXT_134841,Fortune Pang,招財胖胖
 PROPITEM_TXT_134842,Pick up pet,撿寵
 PROPITEM_TXT_134843,Obsidian Flame Weapon Skin Select Box,黑曜烈焰武器外觀選擇箱
@@ -30444,8 +30444,8 @@ PROPITEM_TXT_1903557,FWC 2026 Buff - FP Consumption Decrease,FWC 2026 增益 - �
 PROPITEM_TXT_1903558,This FWC 2026 Buff will grant you FP Consumption Decrease +10% for 1 hour.,此 FWC 2026 增益可使活力消耗減少 10%，持續 1 小時。
 PROPITEM_TXT_1903559,FWC 2026 Buff - Max FP,FWC 2026 增益 - 最大活力
 PROPITEM_TXT_1903560,This FWC 2026 Buff will grant you Increased FP +10% for 1 hour.,此 FWC 2026 增益可使最大活力 +10%，持續 1 小時。
-PROPITEM_TXT_1903561,FWC 2026 Buff - Max HP,FWC 2026 增益 - 最大生命值
-PROPITEM_TXT_1903562,This FWC 2026 Buff will grant you Increased HP +10% for 1 hour.,此 FWC 2026 增益可使最大生命值提升 10%，持續 1 小時。
+PROPITEM_TXT_1903561,FWC 2026 Buff - Max HP,FWC 2026 增益 - 最大生命
+PROPITEM_TXT_1903562,This FWC 2026 Buff will grant you Increased HP +10% for 1 hour.,此 FWC 2026 增益可使最大生命 +10%，持續 1 小時。
 PROPITEM_TXT_1903563,FWC 2026 Buff - PvP Damage,FWC 2026 增益 - 對玩家傷害
 PROPITEM_TXT_1903564,This FWC 2026 Buff will grant you PvP Damage +3% for 1 hour.,此 FWC 2026 增益可使對玩家傷害 +3%，持續 1 小時。
 PROPITEM_TXT_1903565,FWC 2026 Buff - PvP Damage Reduction,FWC 2026 增益 - 玩家傷害減免
@@ -30776,36 +30776,36 @@ PROPITEM_TXT_522586,Increased Defense: 10%. Lasts 10 Mins.,防禦力增加 10%�
 PROPITEM_TXT_522587,Increased Magic Resistance: 8%. Lasts 10 Mins.,魔法抗性增加 8%，持續 10 分鐘。
 PROPITEM_TXT_522588,Increased Magic Resistance: 8%. Lasts 10 Mins.,魔法抗性增加 8%，持續 10 分鐘。
 PROPITEM_TXT_522589,Increased Magic Resistance: 8%. Lasts 10 Mins.,魔法抗性增加 8%，持續 10 分鐘。
-PROPITEM_TXT_522590,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522591,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522592,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522593,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522594,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522595,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522596,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522597,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522598,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522599,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522600,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522601,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522602,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522603,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522604,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊 +15%，持續 20 分鐘。
-PROPITEM_TXT_522605,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522606,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522607,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522608,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522609,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522610,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522611,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522612,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522613,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522614,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522615,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522616,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522617,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522618,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
-PROPITEM_TXT_522619,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦 +15%，持續 20 分鐘。
+PROPITEM_TXT_522590,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522591,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522592,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522593,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522594,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522595,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522596,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522597,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522598,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522599,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522600,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522601,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522602,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522603,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522604,Increased Elemental Attack: 15%. Lasts 20 Mins.,元素攻擊力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522605,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522606,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522607,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522608,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522609,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522610,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522611,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522612,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522613,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522614,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522615,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522616,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522617,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522618,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
+PROPITEM_TXT_522619,Increased Elemental Defense: 15%. Lasts 20 Mins.,元素防禦力增加 15%，持續 20 分鐘。
 PROPITEM_TXT_522620,"Recovers 400 HP, up to a maximum of 2000.",恢復 400 生命，上限 2000。
 PROPITEM_TXT_522621,"Recovers 1600 HP, up to a maximum of 22000.",恢復 1600 生命，上限 22000。
 PROPITEM_TXT_522622,"Recovers 2800 HP, up to a maximum of 62000.",恢復 2800 生命，上限 62000。
@@ -31160,9 +31160,9 @@ PROPITEM_TXT_422370,[OLD] Intelli Ring +5,[舊] 智力戒指 +5
 PROPITEM_TXT_422371,[OLD] Stam Ring +1,[舊] 體力戒指 +1
 PROPITEM_TXT_422372,[OLD] Stam Ring +3,[舊] 體力戒指 +3
 PROPITEM_TXT_422373,[OLD] Stam Ring +5,[舊] 體力戒指 +5
-PROPITEM_TXT_422374,[OLD] Vigor Ring +1,[舊] 活力戒指 +1
-PROPITEM_TXT_422375,[OLD] Vigor Ring +3,[舊] 活力戒指 +3
-PROPITEM_TXT_422376,[OLD] Vigor Ring +5,[舊] 活力戒指 +5
+PROPITEM_TXT_422374,[OLD] Vigor Ring +1,[舊] 力量戒指 +1
+PROPITEM_TXT_422375,[OLD] Vigor Ring +3,[舊] 力量戒指 +3
+PROPITEM_TXT_422376,[OLD] Vigor Ring +5,[舊] 力量戒指 +5
 PROPITEM_TXT_422377,Strente +1,神力戒指 +1
 PROPITEM_TXT_422378,Strente +3,神力戒指 +3
 PROPITEM_TXT_422379,Intiret +1,神意戒指 +1

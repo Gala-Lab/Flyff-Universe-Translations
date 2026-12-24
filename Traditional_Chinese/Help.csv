@@ -59,14 +59,14 @@ CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you 
 CLIENT_HELP_INC_000057,Interface,介面
 CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,現在為你說明 Flyff 中所使用的各種視窗與欄位。
 CLIENT_HELP_INC_000059,Status Menu,狀態視窗
-CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your character's overall status, including HP (Hit Points), MP (Magic Points), FP (Focus Points), and EXP.",按下 T 鍵即可開啟或關閉此視窗。這裡會顯示角色的整體狀態，包括生命值、魔力值、活力值與經驗值。
+CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your character's overall status, including HP (Hit Points), MP (Magic Points), FP (Focus Points), and EXP.",按下 T 鍵即可開啟或關閉此視窗。這裡會顯示角色的整體狀態，包括生命、魔力、活力與經驗值。
 CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",你的生命會因你的體力增加，越多生命你會存活更久；魔力是魔法使施展魔法攻擊或神職者施展輔助技能時所需，如果增加能力值中的智力，就會使魔力最大量上升；活力是勇者和雜技使用攻擊技能時所需要的點數，如果增加能力值中的體力，就會使活力點數增加。
 CLIENT_HELP_INC_000062,EXP shows how much experience you need to level up. You gain EXP by defeating monsters and completing quests.,EXP 顯示升級所需的經驗值。擊敗怪物與完成任務都能獲得經驗值。
 CLIENT_HELP_INC_000063,Character Menu,角色選單
 CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",按下 H 鍵即可開啟或關閉角色視窗，其中會顯示角色的重要資訊。基本頁面包含角色名稱、職業與等級等基本資料；詳細頁面會依目前裝備與等級顯示角色狀態；PvP/PK 頁面則會記錄你的 PvP 資訊。
 CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",當你升等時將獲得能力點，可以在這選單上使用。升級時會獲得能力點，並且可以增加基礎能力。
 CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻擊力代表你可以對敵人造成多少傷害；防禦力是代表可以從敵人的攻擊中吸收多少傷害；暴擊代表著你有多少機率造成暴擊傷害；攻擊速度代表你的角色攻擊時的速度。
-CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影響所有近戰武器的攻擊力。體力影響防禦力、最大生命值、最大活力值，以及生命與活力的恢復量。敏捷影響攻擊速度、迴避、格擋、暴擊率與弓的攻擊力。智力影響最大魔力值、魔力恢復量、魔法傷害與魔法防禦力。
+CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影響所有近戰武器的攻擊力。體力影響防禦力、最大生命、最大活力，以及生命與活力的恢復量。敏捷影響攻擊速度、迴避、格擋、暴擊率與弓的攻擊力。智力影響最大魔力、魔力恢復量、魔法傷害與魔法防禦力。
 CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,名聲/大師標籤將顯示你所有獲得的稱號，選擇其一，讓大家知道你完成了什麼！
 CLIENT_HELP_INC_000069,Chat Menu,聊天視窗
 CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",按下 Enter 鍵即可啟用聊天視窗並輸入文字。你可以使用一般聊天、密語、大喊、劇團聊天與公會聊天。點選系統按鈕，即可查看顯示過的系統訊息。
@@ -110,7 +110,7 @@ CLIENT_HELP_INC_000107,This is the FAQ window. When you have questions you shoul
 CLIENT_HELP_INC_000108,Information Tab,資訊選項
 CLIENT_HELP_INC_000109,This tab will give you access to the In-Game notice. Various information and major news will be listed here from time to time. This notice is also displayed by default when the game launches.,此選項可讓你知道遊戲內通知，此處將不時列出各種消息和重大新聞，遊戲啟動時將會自動開啟顯示。
 CLIENT_HELP_INC_000110,Revive Menu,復活視窗
-CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",生命值降至 0 時會開啟此視窗。視窗中有三個選項：選擇「生命光塔」可在最近的城鎮復活；若持有「復活卷軸」，選擇「原地」可在死亡地點復活；你也可以從這個選單前往 Flyff 商店。
+CLIENT_HELP_INC_000111,"This window opens when your HP reaches 0. There are three options, 'Lodestar' which allows you to revive from the nearest town. If you have a 'Scroll of Resurrection' you can revive from the spot with the 'Original Place' option. You can also visit the Cash item shop through this menu.",生命降至 0 時會開啟此視窗。視窗中有三個選項：選擇「生命光塔」可在最近的城鎮復活；若持有「復活卷軸」，選擇「原地」可在死亡地點復活；你也可以從這個選單前往 Flyff 商店。
 CLIENT_HELP_INC_000112,Trade Menu,交易視窗
 CLIENT_HELP_INC_000113,"If you either initiate a Trade or Accept another players Trade Request, you will be presented with this menu. From here you can trade Penya and other various items. The trade will have to be confirmed before it is completed.",當你發起交易，或接受其他玩家的交易請求時，就會出現此視窗。你可以在這裡交易金幣與各種物品。交易必須經過確認才會完成。
 CLIENT_HELP_INC_000114,Bank Menu,銀行選單
@@ -569,7 +569,7 @@ CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but 
 CLIENT_HELP_INC_000568,Enchant,精煉
 CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",精煉可讓物品變得更強。每個物品都可以進行 10 個階段以上的一般精煉，武器與防具上衣還可以進行 10 個階段以上的元素精煉。精煉失敗時，1 級到 3 級沒有懲罰，但 4 級到 10 級物品會消失。
 CLIENT_HELP_INC_000570,Attribute Enchant,屬性強化
-CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",物品可透過各種方式獲得屬性修飾詞 (會顯示在物品名稱中)，並提供額外的力量 (STR)、體力 (STA)、敏捷 (DEX) 及／或智力 (INT)。
+CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",物品可透過各種方式獲得屬性修飾詞 (會顯示在物品名稱中)，並提供額外的力量、體力、敏捷及／或智力。
 CLIENT_HELP_INC_000572,Fire Upgrade,火元素精煉
 CLIENT_HELP_INC_000573,"When you refine an item with the Fire property, you’ll need a Fire Property Card. When an item is imbued with the Fire Property the item becomes weak to Water but stronger against Wind.",為物品進行火元素精煉時，需要使用火元素卡。賦予火元素後，物品會被水元素剋制，但能剋制風元素。
 CLIENT_HELP_INC_000574,Water Upgrade,水元素精煉
@@ -607,7 +607,7 @@ CLIENT_HELP_INC_000605,"This place sells armor for Mercenaries, Assists, and Acr
 CLIENT_HELP_INC_000606,Magic store,魔法店
 CLIENT_HELP_INC_000607,"This place sells weapons, armor, and magic items best suited for Magicians.",販賣魔法使的武器、防具和魔法物品。
 CLIENT_HELP_INC_000608,Food shop,餐飲店
-CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫助恢復生命力的各種食品
+CLIENT_HELP_INC_000609,This shop sells food items that help recover HP,販賣幫助恢復生命的各種食品
 CLIENT_HELP_INC_000610,General merchandise,雜貨店
 CLIENT_HELP_INC_000611,"This place sells Arrows, Posters, and those sorts of things.",販賣箭矢、符咒等各種物品。
 CLIENT_HELP_INC_000612,Public Office,城鎮服務處
