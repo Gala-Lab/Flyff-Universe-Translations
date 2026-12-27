@@ -2096,6 +2096,7 @@ UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / 
 UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,Fin de la saison %s : #b%s#nb (heure UTC)\nLimite de points pour cette semaine : #b%d / %d#nb\n#iLes points gagnés grâce aux missions de saison ne sont pas inclus dans la limite hebdomadaire.#ni
 UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,Fin de la saison %s : #b%s#nb (heure UTC)\n#ni\n#iCertaines récompenses sont améliorées après avoir atteint le niveau %d#ni
 UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),Fin de la saison %s : #b%s#nb (heure UTC)\n#ni
+UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),Lasts until the pass ends: #b%s#nb (Server Time)
 UI_REMOTE_SHOP_TITLE,Remote Shop,Boutique générale à distance
 UI_HALLOWEENPASS,Halloween Pass,Pass d'Halloween
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,Ajouter un emplacement
@@ -3588,6 +3589,7 @@ UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?,Ê
 UI_FWC_PASS_2026,2026 FWC Championship Pass,Pass du Championnat FWC 2026
 UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,Pass de Noël 2026
 UI_NEWYEARPASS_2027,2027 New Year Pass,Pass du Nouvel An 2027
+UI_WINTER_GROWTH_PASS,Winter Growth Pass,Winter Growth Pass
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today,Récompense quotidienne : %d / %d récupérée(s) aujourd'hui
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass,2026 PvP Commemorative Pass
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026.",Cet élément sera supprimé après la maintenance du 29 octobre 2026.
@@ -3610,7 +3612,7 @@ UI_MINIGAMES_WAITING,Waiting for the server...,En attente du serveur...
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),Calcul du classement quotidien en cours (encore %s)
 UI_MINIGAMES_NONE,No minigame event is running right now.,Aucun événement de mini-jeu n'est en cours actuellement.
 UI_LEFTORRIGHT_TITLE,Left or Right,Gauche ou Droite
-UI_LEFTORRIGHT_DESC,"Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.","Choisissez le côté correspondant à la couleur de l'Aibatt à l'avant !\nBonne réponse : +10 points. Mauvaise réponse : OUPS et -2 secondes.\nEnchaînez 20 bonnes réponses pour déclencher une fièvre de 10 secondes avec des points doublés.\nLes récompenses sont distribuées chaque jour à minuit. Seuls les joueurs ayant obtenu un meilleur score d'au moins 100 points sont pris en compte dans le classement des récompenses.\nLe Top % affiché dans le jeu prend en compte tous les joueurs de la journée."
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,Choisissez le côté correspondant à la couleur de l'Aibatt à l'avant !\nBonne réponse : +10 points. Mauvaise réponse : OUPS et -2 secondes.\nEnchaînez 20 bonnes réponses pour déclencher une fièvre de 10 secondes avec des points doublés.\nLes récompenses sont distribuées chaque jour à minuit. Seuls les joueurs ayant obtenu un meilleur score d'au moins 100 points sont pris en compte dans le classement des récompenses.\nLe Top % affiché dans le jeu prend en compte tous les joueurs de la journée.
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,Tentatives restantes aujourd'hui : %d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,Mon meilleur score aujourd'hui : %d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,Niveau minimum : %d

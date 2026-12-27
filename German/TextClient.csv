@@ -888,7 +888,7 @@ TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,Die %s Saison wurde zu
 TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,Du hast den %s Rang %d erreicht!
 TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,You reached the %s bonus grade %d+%d!
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,Es gibt keinen aktiven Battle Pass mehr.
-TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,"Vielen Dank, dass du den Extended %s gekauft hast!"
+TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,"Vielen Dank, dass du den Extended %s gekauft hast!"
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,Erhalte durch den Kauf vom Extended %s noch mehr Belohnungen!
 TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,Nur Charaktere Level 80 oder weniger können sich für diesen Lvl 80 Gildenkrieg anmelden.
 TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,"Nur Charaktere, die den zweiten Klassenwechsel nicht abgeschlossen haben, können sich für diesen Lvl 60 Gildenkrieg anmelden."
@@ -1392,6 +1392,7 @@ TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,The couple skill %s h
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,You already have the %s skill active.
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,You do not have enough points.
 TEXTCLIENT_COUPLE_SKILL_NOPARTY,You must be in the same party to use this skill.,You must be in the same party to use this skill.
+TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,You cannot use a couple skill while you or your partner is dead.
 TEXTCLIENT_COUPLE_REPLACE_RING,This will replace your current couple ring. Are you sure you would like to send this request to your partner?,This will replace your current couple ring. Are you sure you would like to send this request to your partner?
 TEXTCLIENT_COUPLE_NEW_RING,Your ring has been replaced!,Your ring has been replaced!
 TEXTCLIENT_COUPLE_SAME_RING,You are already using this ring.,You are already using this ring.

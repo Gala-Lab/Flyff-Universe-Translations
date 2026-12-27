@@ -888,8 +888,8 @@ TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s赛季已重置！
 TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,您的%s达到了等级 %d!
 TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,您的%s达到了额外奖励等级 %d+%d!
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,没有开放的Flyffyff通行证。
-TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,感谢您购买通行证扩展！
-TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买商城在售的扩展通行证以获得更多的奖励!
+TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,感谢您购买扩展%s！
+TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买扩展%s以获得更多的奖励！
 TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有80级或以下级别的角色可以申请本次Lv80公会混战。
 TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,只有还未完成二转职业的角色才能申请本次Lv60公会混战。
 TEXTCLIENT_GUILDCOMBAT165_MAXLEVEL,Only characters who did not complete the third class change can apply to this Lv165 Guild Siege.,只有未完成三转的角色才可申请本次165级公会混战。
@@ -1392,6 +1392,7 @@ TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,伴侣技能 %s 已�
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,你已激活 %s 技能。
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,你的点数不足。
 TEXTCLIENT_COUPLE_SKILL_NOPARTY,You must be in the same party to use this skill.,你必须与对方处于同一队伍才能使用此技能。
+TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,You cannot use a couple skill while you or your partner is dead.
 TEXTCLIENT_COUPLE_REPLACE_RING,This will replace your current couple ring. Are you sure you would like to send this request to your partner?,这将替换你当前的伴侣戒指。确定要向伴侣发送此请求吗？
 TEXTCLIENT_COUPLE_NEW_RING,Your ring has been replaced!,你的戒指已被替换！
 TEXTCLIENT_COUPLE_SAME_RING,You are already using this ring.,你已经在佩戴这枚戒指了。

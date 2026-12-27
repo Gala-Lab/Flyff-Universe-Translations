@@ -2096,6 +2096,7 @@ UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / 
 UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni
 UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni
 UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time)
+UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time)
 UI_REMOTE_SHOP_TITLE,Remote Shop
 UI_HALLOWEENPASS,Halloween Pass
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag
@@ -3588,6 +3589,7 @@ UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?
 UI_FWC_PASS_2026,2026 FWC Championship Pass
 UI_CHRISTMAS_PASS_2026,2026 Christmas Pass
 UI_NEWYEARPASS_2027,2027 New Year Pass
+UI_WINTER_GROWTH_PASS,Winter Growth Pass
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026."
@@ -3610,7 +3612,7 @@ UI_MINIGAMES_WAITING,Waiting for the server...
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left)
 UI_MINIGAMES_NONE,No minigame event is running right now.
 UI_LEFTORRIGHT_TITLE,Left or Right
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d
