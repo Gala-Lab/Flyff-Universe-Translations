@@ -2096,7 +2096,7 @@ UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / 
 UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,Fin de la saison %s : #b%s#nb (heure UTC)\nLimite de points pour cette semaine : #b%d / %d#nb\n#iLes points gagnés grâce aux missions de saison ne sont pas inclus dans la limite hebdomadaire.#ni
 UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,Fin de la saison %s : #b%s#nb (heure UTC)\n#ni\n#iCertaines récompenses sont améliorées après avoir atteint le niveau %d#ni
 UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),Fin de la saison %s : #b%s#nb (heure UTC)\n#ni
-UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),Lasts until the pass ends: #b%s#nb (Server Time)
+UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),Dure jusqu’à la fin du pass : #b%s#nb (heure du serveur)
 UI_REMOTE_SHOP_TITLE,Remote Shop,Boutique générale à distance
 UI_HALLOWEENPASS,Halloween Pass,Pass d'Halloween
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,Ajouter un emplacement
@@ -3589,7 +3589,7 @@ UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?,Ê
 UI_FWC_PASS_2026,2026 FWC Championship Pass,Pass du Championnat FWC 2026
 UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,Pass de Noël 2026
 UI_NEWYEARPASS_2027,2027 New Year Pass,Pass du Nouvel An 2027
-UI_WINTER_GROWTH_PASS,Winter Growth Pass,Winter Growth Pass
+UI_WINTER_GROWTH_PASS,Winter Growth Pass,Pass Croissance Hivernale
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today,Récompense quotidienne : %d / %d récupérée(s) aujourd'hui
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass,2026 PvP Commemorative Pass
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026.",Cet élément sera supprimé après la maintenance du 29 octobre 2026.
