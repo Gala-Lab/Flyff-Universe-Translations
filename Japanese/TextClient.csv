@@ -888,7 +888,7 @@ TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s シーズンがリ�
 TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,%s のティアが %d に到達しました!
 TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,%s のボーナスティアが %d+%d に到達しました！
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,アクティブなバトルパスはもうありません。
-TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,拡張%sをお買い上げいただきありがとうございます!
+TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,%sをお買い上げいただきありがとうございます!
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,拡張 %s を購入すると、より多くの報酬を獲得できます!
 TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,このLv80ギルドコンバットは、レベル80以下のキャラクターのみ適用可能です。
 TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,今回のLv60ギルドコンバットは、2次転職を完了していないキャラクターのみ応募可能です。
@@ -1162,7 +1162,7 @@ TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_SUCCESS,You successfully set your artifact s
 TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_NORIGHTS,You don't have the authority to set the artifact spawn position.,アーティファクトの出現位置を設定する権限がありません。
 TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_NOGOLDS,You don't have enough Penya in your guild bank to set the artifact spawn position.,ギルドバンクにアーティファクトの出現位置を設定するのに十分なペニャがありません。
 TEXTCLIENT_GUILDHOUSING_ARTIFACTNOTICE_PLACEMENT,"Your guild can now place the ship artifact! Check the Guild window tab ""Housing"" for more information.",ギルドシップのアーティファクトを設置できるようになりました!詳細については、ギルドウィンドウタブの「ハウジング」を確認してください。
-TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_NOTTIME,It's not time to set the artifact spawn position yet.,アーティファクトの出現位置をまだ設定する時期ではありません。
+TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_NOTTIME,It's not time to set the artifact spawn position yet.,アーティファクトの出現位置を設定できる時間になっていません。
 TEXTCLIENT_GUILDHOUSING_ARTIFACTPOS_NOTSET,Your guild has lost ownership of the guild ship as no Artifact was placed this week.,今週アーティファクトが設置されなかったため、ギルドはギルドシップの所有権を失いました。
 TEXTCLIENT_GUILDHOUSING_ARTIFACT_ANNOUNCE,Guild Ship Artifacts have spawned! Hunt them for ownership of the ship on the PK channel!,ギルドシップのアーティファクトが出現しました!PKチャンネルでギルドシップの所有権を求めてアーティファクトを破壊しましょう!
 TEXTCLIENT_GUILDHOUSING_ARTIFACTDESTROYED_ATTACKER_1,Your team has destroyed a guild ship artifact! That guild ship now belongs to your guild!,あなたのチームがギルドシップのアーティファクトを破壊しました!そのギルドシップは今、あなたのギルドに属しています!
@@ -1392,7 +1392,7 @@ TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,カップルスキル
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,%s スキルは既に発動中です。
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,ポイントが不足しています。
 TEXTCLIENT_COUPLE_SKILL_NOPARTY,You must be in the same party to use this skill.,このスキルを使用するには、同じパーティーに所属している必要があります。
-TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,You cannot use a couple skill while you or your partner is dead.
+TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,自分またはパートナーが死亡している場合、カップルスキルは使用できません。
 TEXTCLIENT_COUPLE_REPLACE_RING,This will replace your current couple ring. Are you sure you would like to send this request to your partner?,現在のカップルリングが変更されます。パートナーにこのリクエストを送信してもよろしいですか？
 TEXTCLIENT_COUPLE_NEW_RING,Your ring has been replaced!,リングが変更されました！
 TEXTCLIENT_COUPLE_SAME_RING,You are already using this ring.,このリングは既に使用中です。

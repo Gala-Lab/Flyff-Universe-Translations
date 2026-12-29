@@ -2079,24 +2079,24 @@ UI_PURCHASE_LIMIT,Purchase Limit: %d / %d,購入制限: %d / %d
 UI_FITTINGROOM_BG,Background,バックグラウンド
 UI_OPTION_PRECISECURSOR,Pixel-Perfect Cursor Selection,ピクセルパーフェクトカーソル選択
 UI_WEBVIEW_OPEN,Please open your web browser to continue.,続行するには、Webブラウザを開いてください。
-UI_BATTLEPASS_JAN,January %d Pass,1 月 %d パス
-UI_BATTLEPASS_FEB,February %d Pass,2 月 %d パス
-UI_BATTLEPASS_MAR,March %d Pass,3 月 %d パス
-UI_BATTLEPASS_APR,April %d Pass,4 月 %d パス
-UI_BATTLEPASS_MAY,May %d Pass,5 月 %d パス
-UI_BATTLEPASS_JUN,June %d Pass,6 月 %d パス
-UI_BATTLEPASS_JUL,July %d Pass,7 月 %d パス
-UI_BATTLEPASS_AUG,August %d Pass,8 月 %d パス
-UI_BATTLEPASS_SEP,September %d Pass,9 月 %d パス
-UI_BATTLEPASS_OCT,October %d Pass,10 月 %d パス
-UI_BATTLEPASS_NOV,November %d Pass,11月 %d パス
-UI_BATTLEPASS_DEC,December %d Pass,12 月 %d パス
-UI_BATTLEPASS_MISSION_CONSECUTIVE_LOGIN,Log In for %s Consecutive Days,ログイン 連続 %s 日
-UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni\n#iSome rewards are enhanced after reaching level %d.#ni,%s シーズン終了日: #b%s#nb（サーバー時間）\n今週のポイント上限: #b%d / %d#nb\nシーズンミッションで獲得したポイントは週の上限には含まれません。\n拡張報酬はプレイヤーレベルが%dに到達すると強化されます。
-UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s シーズン終了日: #b%s#nb（サーバー時間）\n今週のポイント上限: #b%d / %d#nb\nシーズンミッションで獲得したポイントは週の上限には含まれません。
-UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s シーズン終了日: #b%s#nb（サーバー時間）\n拡張報酬はプレイヤーレベルが%dに到達すると強化されます。
-UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s シーズン終了日: #b%s#nb（サーバー時間）
-UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),Lasts until the pass ends: #b%s#nb (Server Time)
+UI_BATTLEPASS_JAN,January %d Pass,%d 1月パス
+UI_BATTLEPASS_FEB,February %d Pass,%d 2月パス
+UI_BATTLEPASS_MAR,March %d Pass,%d 3月パス
+UI_BATTLEPASS_APR,April %d Pass,%d 4月パス
+UI_BATTLEPASS_MAY,May %d Pass,%d 5月パス
+UI_BATTLEPASS_JUN,June %d Pass,%d 6月パス
+UI_BATTLEPASS_JUL,July %d Pass,%d 7月パス
+UI_BATTLEPASS_AUG,August %d Pass,%d 8月パス
+UI_BATTLEPASS_SEP,September %d Pass,%d 9月パス
+UI_BATTLEPASS_OCT,October %d Pass,%d 10月パス
+UI_BATTLEPASS_NOV,November %d Pass,%d 11月パス
+UI_BATTLEPASS_DEC,December %d Pass,%d 12月パス
+UI_BATTLEPASS_MISSION_CONSECUTIVE_LOGIN,Log In for %s Consecutive Days,連続 %s日 ログイン
+UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni\n#iSome rewards are enhanced after reaching level %d.#ni,%s シーズン終了日:\n#b%s#nb (UTC時間)\n今週のポイント上限: #b%d / %d#nb\n#iシーズンミッションで獲得したポイントは週の上限には含まれません。#ni\n#iプレイヤーレベルが%dに到達すると一部の報酬が強化されます。#ni
+UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s シーズン終了日:\n#b%s#nb (UTC時間)\n今週のポイント上限: #b%d / %d#nb\n#iシーズンミッションで獲得したポイントは週の上限には含まれません。#ni
+UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s シーズン終了日:\n#b%s#nb (UTC時間)\n#iプレイヤーレベルが%dに到達すると一部の報酬が強化されます。#ni
+UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s シーズン終了日: #b%s#nb (UTC時間)
+UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),バトルパス終了まで有効: #b%s#nb (サーバー時間)
 UI_REMOTE_SHOP_TITLE,Remote Shop,リモートショップ
 UI_HALLOWEENPASS,Halloween Pass,ハロウィンパス
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,スロットを追加
@@ -3589,7 +3589,7 @@ UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?,�
 UI_FWC_PASS_2026,2026 FWC Championship Pass,FWC 2026 チャンピオンシップパス
 UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,2026 クリスマスパス
 UI_NEWYEARPASS_2027,2027 New Year Pass,2027 新年パス
-UI_WINTER_GROWTH_PASS,Winter Growth Pass,Winter Growth Pass
+UI_WINTER_GROWTH_PASS,Winter Growth Pass,ウィンター育成パス
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today,本日の報酬：%d / %d 受け取り済み
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass,2026 PvP記念パス
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026.",このアイテムは、2026年10月29日のメンテナンス後に削除されます。
@@ -3612,7 +3612,7 @@ UI_MINIGAMES_WAITING,Waiting for the server...,サーバーの応答を待って
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),デイリーランキング集計中 (残り%s)
 UI_MINIGAMES_NONE,No minigame event is running right now.,現在開催中のミニゲームイベントはありません。
 UI_LEFTORRIGHT_TITLE,Left or Right,レフト・オア・ライト
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,先頭のアイバットの色に合わせて、左か右を選ぼう！\n正解：+10ポイント、不正解：ミス！残り時間-2秒。\n20コンボ達成でフィーバー突入！10秒間、獲得ポイントが2倍になります。\n報酬は毎日午前0時(サーバー時間)に配布されます。ベストスコアが100以上のプレイヤーのみが報酬ランキングの対象となります。\nゲーム内に表示される上位%は、その日の全参加者を対象に算出されます。
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,先頭のアイバットの色に合わせて、左か右を選ぼう！\n- 正解：+10ポイント\n- 不正解：ミス！残り時間-2秒\n20コンボ達成でフィーバー突入！10秒間、獲得ポイントが2倍になります。\nゲーム内に表示される上位%は、その日の全参加者を対象に算出されます。
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,本日の残りプレイ回数：%d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,本日のベストスコア：%d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,参加可能レベル：%d以上
@@ -3620,27 +3620,27 @@ UI_LEFTORRIGHT_RANKING,Ranking,ランキング
 UI_LEFTORRIGHT_SCORE,Score: %d,スコア：%d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
 UI_LEFTORRIGHT_COMBO,Combo: %d,コンボ：%d
-UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
+UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),得点2倍 (残り%d秒)
 UI_LEFTORRIGHT_OOPS,OOPS!,ミス！
-UI_LEFTORRIGHT_GO,Start!!,スタート！！
+UI_LEFTORRIGHT_GO,Start!!,スタート！
 UI_LEFTORRIGHT_WAITING,Waiting for the server...,サーバーの応答を待っています...
 UI_LEFTORRIGHT_TIMEOVER,Time over!,タイムアップ！
 UI_LEFTORRIGHT_FAILED,The play could not start.,ゲームを開始できませんでした。
-UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),自分の順位：%d位 (上位%d%%)
-UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,自分の順位：-
+UI_LEFTORRIGHT_RESULT_RANK,My Ranking: %d (Top %d%%),順位：%d位 (上位%d%%)
+UI_LEFTORRIGHT_RESULT_RANK_NONE,My Ranking: -,順位：-
 UI_LEFTORRIGHT_RESULT_BEST,My Best Score: %d,ベストスコア：%d
 UI_LEFTORRIGHT_CLOSE,Close,閉じる
 UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,レフト・オア・ライト ランキング
 UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最終更新：%s
 UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,本日はまだ参加者がいません。
-UI_LEFTORRIGHT_TIME_TITLE,Time:,残り時間：
-UI_LEFTORRIGHT_FEVER_TITLE,FEVER,フィーバー
+UI_LEFTORRIGHT_TIME_TITLE,Time:,時間：
+UI_LEFTORRIGHT_FEVER_TITLE,FEVER,フィーバータイム！
 UI_LEFTORRIGHT_RESULT_TITLE,Result,結果
 UI_LEFTORRIGHT_RESULT_POINTS,%d points,%dポイント
-UI_LEFTORRIGHT_COL_MYRANK,My Rank,自分の順位
+UI_LEFTORRIGHT_COL_MYRANK,My Rank,自分
 UI_LEFTORRIGHT_COL_RANK,Rank,順位
 UI_LEFTORRIGHT_COL_NAME,Character,キャラクター
-UI_LEFTORRIGHT_COL_SCORE,Score (%),スコア (%)
+UI_LEFTORRIGHT_COL_SCORE,Score (%),スコア (上位%)
 UI_LEFTORRIGHT_SCORE_PERCENT,%d (%d%%),%d (%d%%)
 UI_TOOLTIP_GUILDCONTRIB,Guild Contribution: %d,ギルド貢献度：%d
 UI_16UPDATE_PASS,1.6 Update Pass,1.6アップデートパス
