@@ -3612,7 +3612,7 @@ UI_MINIGAMES_WAITING,Waiting for the server...,正在等待伺服器回應…
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),正在結算每日排名 (剩餘 %s)
 UI_MINIGAMES_NONE,No minigame event is running right now.,目前沒有舉行中的小遊戲活動。
 UI_LEFTORRIGHT_TITLE,Left or Right,左或右
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,選擇與最前方獨眼蝙蝠顏色相符的一側！\n答對：+10 分。答錯：出現哎呀並扣 2 秒。\n連續答對 20 次將進入 10 秒的狂熱時間，得分加倍。\n獎勵於每日午夜發放。獎勵排名僅計入最高分達 100 分以上的玩家。\n遊戲中顯示的前 % 名次則計入當日所有玩家。
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,選擇與最前方獨眼蝙蝠顏色相符的一側！\n答對：+10 分。答錯：出現哎呀並扣 2 秒。\n連續答對 20 次將進入 10 秒的狂熱時間，得分加倍。\n遊戲中顯示的前 % 名次則計入當日所有玩家。
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,今日剩餘次數：%d / %d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,我的今日最高分：%d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,最低等級：%d
