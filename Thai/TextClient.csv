@@ -888,7 +888,7 @@ TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s รีเซ็ท�
 TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,คุณมาถึง %s ระดับ %d!
 TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,You reached the %s bonus grade %d+%d!
 TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,ไม่มี Battle Pass ที่ใช้งานอยู่อีกต่อไป
-TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the Extended %s!,ขอขอบคุณที่ซื้อส่วนขยาย %s!
+TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,ขอขอบคุณที่ซื้อส่วนขยาย %s!
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,ซื้อส่วนขยาย %s เพื่อรับรางวัลมากขึ้น!
 TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,เฉพาะตัวละครที่มีเลเวล 80 หรือน้อยกว่าเท่านั้นที่สามารถใช้กับ Lv80 Guild Siege นี้ได้
 TEXTCLIENT_GUILDCOMBAT60_MAXLEVEL,Only characters who did not complete the second class change can apply to this Lv60 Guild Siege.,เฉพาะตัวละครที่ไม่ได้เปลี่ยนคลาสที่สองเท่านั้นที่สามารถนำไปใช้กับ Guild Siege Lv60 นี้ได้
@@ -1392,6 +1392,7 @@ TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,The couple skill %s h
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,You already have the %s skill active.
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,You do not have enough points.
 TEXTCLIENT_COUPLE_SKILL_NOPARTY,You must be in the same party to use this skill.,You must be in the same party to use this skill.
+TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,You cannot use a couple skill while you or your partner is dead.
 TEXTCLIENT_COUPLE_REPLACE_RING,This will replace your current couple ring. Are you sure you would like to send this request to your partner?,This will replace your current couple ring. Are you sure you would like to send this request to your partner?
 TEXTCLIENT_COUPLE_NEW_RING,Your ring has been replaced!,Your ring has been replaced!
 TEXTCLIENT_COUPLE_SAME_RING,You are already using this ring.,You are already using this ring.

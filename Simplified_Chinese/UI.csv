@@ -2096,6 +2096,7 @@ UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / 
 UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s 结束时间：#b%s#nb（UTC 时间）\n每周积分上限：#b%d / %d#nb\n#i赛季任务获得的积分不计入每周上限。#ni
 UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 结束时间：#b%s#nb（UTC 时间）\n#i达到 %d 级后，部分奖励将获得强化。#ni
 UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s 结束时间：#b%s#nb（UTC 时间）
+UI_BATTLEPASS_BUFF_ENDTIME,Lasts until the pass ends: #b%s#nb (Server Time),Lasts until the pass ends: #b%s#nb (Server Time)
 UI_REMOTE_SHOP_TITLE,Remote Shop,远程商店
 UI_HALLOWEENPASS,Halloween Pass,万圣节通行证
 UI_PURCHASE_BANK_EXTRA_BAG,Purchase Extra Bag,购买扩容
@@ -3588,6 +3589,7 @@ UI_WAVEDEFENSE_STATUS_LEAVE_CONFIRM,Are you sure you want to leave the match?,�
 UI_FWC_PASS_2026,2026 FWC Championship Pass,2026 FWC锦标赛通行证
 UI_CHRISTMAS_PASS_2026,2026 Christmas Pass,2026圣诞通行证
 UI_NEWYEARPASS_2027,2027 New Year Pass,2027新年通行证
+UI_WINTER_GROWTH_PASS,Winter Growth Pass,Winter Growth Pass
 UI_WAVEDEFENSE_CLEARREWARD_DAILYLIMIT,Daily reward: %d / %d claimed today,每日奖励: %d / 今日已领取 %d 
 UI_2026_PVP_COMMEMORATIVE_PASS,2026 PvP Commemorative Pass,2026 PvP 纪念通行证
 UI_ITEM_REMOVE_261029,"This item will be removed after the maintenance on October 29, 2026.",此物品将于 2026年10月29日 维护后移除。
@@ -3610,7 +3612,7 @@ UI_MINIGAMES_WAITING,Waiting for the server...,请稍后...
 UI_MINIGAMES_LOCKED,Daily ranking settlement in progress (%s left),每日排名结算中（还剩%s）
 UI_MINIGAMES_NONE,No minigame event is running right now.,目前没有开放中的小游戏活动。
 UI_LEFTORRIGHT_TITLE,Left or Right,左还是右？
-UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nRewards are given every day at midnight. The reward ranking counts only players with a best score of 100 or more.\nThe Top % shown in the game counts all players of the day.,"选择与为首的独眼蝠颜色相同的一侧！\n答对:+10分\n答错:记作""OOPS!"" 并扣2秒\n连对20题:进入10秒狂暴(FEVER)，期间得分翻倍。\n每日零点结算并发放奖励。排行榜仅统计当日最高分达到100分及以上的玩家。\n游戏内显示的前X%，以当日全部玩家为基数计算。"
+UI_LEFTORRIGHT_DESC,Pick the side matching the color of the front Aibatt!\nCorrect: +10 points. Wrong: OOPS and -2 seconds.\n20 correct answers in a row start a 10 second Fever with double points.\nThe Top % shown in the game counts all players of the day.,"选择与为首的独眼蝠颜色相同的一侧！\n答对:+10分\n答错:记作""OOPS!"" 并扣2秒\n连对20题:进入10秒狂暴(FEVER)，期间得分翻倍。\n每日零点结算并发放奖励。排行榜仅统计当日最高分达到100分及以上的玩家。\n游戏内显示的前X%，以当日全部玩家为基数计算。"
 UI_LEFTORRIGHT_PLAYS_LEFT,Plays left today: %d / %d,剩余次数：%d/%d
 UI_LEFTORRIGHT_BEST_SCORE,My best score today: %d,我的纪录(今日): %d
 UI_LEFTORRIGHT_MIN_LEVEL,Minimum level: %d,最低等级: %d
