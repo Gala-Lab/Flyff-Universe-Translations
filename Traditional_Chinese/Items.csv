@@ -561,10 +561,10 @@ PROPITEM_TXT_001122,Weeshian Helmet,維慈安帽子
 PROPITEM_TXT_001124,Weeshian Suit,維慈安衣
 PROPITEM_TXT_001126,Weeshian Gauntlets,維慈安手套
 PROPITEM_TXT_001128,Weeshian Boots,維慈安靴子
-PROPITEM_TXT_001130,Ectro Helmet,艾斯特龍帽子
-PROPITEM_TXT_001132,Ectro Suit,艾斯特龍衣
-PROPITEM_TXT_001134,Ectro Gauntlets,艾斯特龍手套
-PROPITEM_TXT_001136,Ectro Boots,艾斯特龍靴子
+PROPITEM_TXT_001130,Ectro Helmet,艾特龍帽子
+PROPITEM_TXT_001132,Ectro Suit,艾特龍衣
+PROPITEM_TXT_001134,Ectro Gauntlets,艾特龍手套
+PROPITEM_TXT_001136,Ectro Boots,艾特龍靴子
 PROPITEM_TXT_001138,Extro Helmet,艾斯特龍帽子
 PROPITEM_TXT_001140,Extro Suit,艾斯特龍衣
 PROPITEM_TXT_001142,Extro Gauntlets,艾斯特龍手套
@@ -1865,7 +1865,7 @@ PROPITEM_TXT_003730,Shamerel Staff,杉梅爾法杖
 PROPITEM_TXT_003732,Yakadain Knuckle,雅卡達因拳套
 PROPITEM_TXT_003734,Wooden Shield,木盾
 PROPITEM_TXT_003736,Green Shield,高級木盾
-PROPITEM_TXT_003738,Buckler,巴克圓盾
+PROPITEM_TXT_003738,Buckler,小圓盾
 PROPITEM_TXT_003740,Round Shield,勞德圓盾
 PROPITEM_TXT_003742,Guard Shield,賈德金盾
 PROPITEM_TXT_003744,Sentinel Shield,帝諾金盾
@@ -1924,7 +1924,7 @@ PROPITEM_TXT_003846,Sword of Silverwing,銀翅膀之劍
 PROPITEM_TXT_003848,Elemental Axe,元素斧
 PROPITEM_TXT_003850,Masquerpet Cutter,魔物切斷器
 PROPITEM_TXT_003852,Steel Knuckle,鋼鐵拳套
-PROPITEM_TXT_003854,Fist of Revenge,報應之拳
+PROPITEM_TXT_003854,Fist of Revenge,復仇之拳
 PROPITEM_TXT_003856,Toy of Iblis,伊普里司的玩具
 PROPITEM_TXT_003858,Wheel of Wheelem,暴氣溜刃
 PROPITEM_TXT_003860,Pulley of Clockworks,時空毀滅者的玩具
@@ -2274,25 +2274,25 @@ PROPITEM_TXT_004278,Erons,艾磷斯
 PROPITEM_TXT_004280,Krasec,石花
 PROPITEM_TXT_004282,Guru,鈷礫
 PROPITEM_TXT_004284,Torch Card,蠟燭卡片
-PROPITEM_TXT_004285,Fire Upgrade: +1 to +5,使裝備附有火元素：+1~+5 可使用
+PROPITEM_TXT_004285,Fire Upgrade: +1 to +5,火元素精煉：+1~+5
 PROPITEM_TXT_004286,Flame Card,火焰卡片
-PROPITEM_TXT_004287,Fire Element Upgrade: +6 to +10,使裝備附有火元素：+6~+10 可使用
+PROPITEM_TXT_004287,Fire Element Upgrade: +6 to +10,火元素精煉：+6~+10
 PROPITEM_TXT_004288,Lake Card,湖泊卡片
-PROPITEM_TXT_004289,Water Upgrade: +1 to +5,使裝備附有水元素：+1~+5 可使用
+PROPITEM_TXT_004289,Water Upgrade: +1 to +5,水元素精煉：+1~+5
 PROPITEM_TXT_004290,River Card,河流卡片
-PROPITEM_TXT_004291,Water Element Upgrade: +6 to +10,使裝備附有水元素：+6~+10 可使用
+PROPITEM_TXT_004291,Water Element Upgrade: +6 to +10,水元素精煉：+6~+10
 PROPITEM_TXT_004292,Voltage Card,伏特卡片
-PROPITEM_TXT_004293,Electric Upgrade: +1 to +5,使裝備附有雷元素：+1~+5 可使用
+PROPITEM_TXT_004293,Electric Upgrade: +1 to +5,雷元素精煉：+1~+5
 PROPITEM_TXT_004294,Generator Card,閃電卡片
-PROPITEM_TXT_004295,Electric Element Upgrade: +6 to +10,使裝備附有雷元素：+6~+10 可使用
+PROPITEM_TXT_004295,Electric Element Upgrade: +6 to +10,雷元素精煉：+6~+10
 PROPITEM_TXT_004296,Stone Card,碎石卡片
-PROPITEM_TXT_004297,Earth Upgrade: +1 to +5,使裝備附有地元素：+1~+5 可使用
+PROPITEM_TXT_004297,Earth Upgrade: +1 to +5,地元素精煉：+1~+5
 PROPITEM_TXT_004298,Desert Card,沙漠卡片
-PROPITEM_TXT_004299,Earth Element Upgrade: +6 to +10,使裝備附有地元素：+6~+10 可使用
+PROPITEM_TXT_004299,Earth Element Upgrade: +6 to +10,地元素精煉：+6~+10
 PROPITEM_TXT_004300,Gale Card,強風卡片
-PROPITEM_TXT_004301,Wind Upgrade: +1 to +5,使裝備附有風元素：+1~+5 可使用
+PROPITEM_TXT_004301,Wind Upgrade: +1 to +5,風元素精煉：+1~+5
 PROPITEM_TXT_004302,Cyclone Card,颶風卡片
-PROPITEM_TXT_004303,Wind Element Upgrade: +6 to +10,使裝備附有風元素：+6~+10 可使用
+PROPITEM_TXT_004303,Wind Element Upgrade: +6 to +10,風元素精煉：+6~+10
 PROPITEM_TXT_004304,Power Dice 4,能量骰子 (D)
 PROPITEM_TXT_004305,General Upgrade: +1 to +5,能量骰子 4 點，用於裝備精煉：+1~+5 可使用
 PROPITEM_TXT_004306,Power Dice 6,能量骰子 (C)
@@ -2633,11 +2633,11 @@ PROPITEM_TXT_004711,x2 FP Recovery per Second for 15 Min.,活力的每秒恢復�
 PROPITEM_TXT_004712,Cheer,鼓勵
 PROPITEM_TXT_004713,+5% Exp. for 10 Minutes. Legend has it that it also works as a good luck charm!,經驗值 +5%，持續 10 分鐘。傳說它也是個能帶來好運的護身符！
 PROPITEM_TXT_004714,Scroll of Amplification ES,經驗值加成卷軸 ES
-PROPITEM_TXT_004715,x1.5 Exp. for 1 hour. This buff is not stackable.,經驗值加成 x1.5 倍，持續 1 小時。此效果不可疊加。
+PROPITEM_TXT_004715,x1.5 Exp. for 1 hour. This buff is not stackable.,經驗值 x1.5，持續 1 小時。此效果不可疊加。
 PROPITEM_TXT_004716,Scroll of Amplification EM,經驗值加成卷軸 EM
-PROPITEM_TXT_004717,x2 Exp. for 1 hour. This buff is not stackable.,經驗值加成 x2 倍，持續 1 小時。此效果不可疊加。
+PROPITEM_TXT_004717,x2 Exp. for 1 hour. This buff is not stackable.,經驗值 x2，持續 1 小時。此效果不可疊加。
 PROPITEM_TXT_004718,Scroll of Amplification DR,掉落率加成卷軸 DR
-PROPITEM_TXT_004719,x2 Item Drop Rate for 1 hour. This buff is not stackable.,掉落率加成 x2 倍，持續 1 小時。此效果不可疊加。
+PROPITEM_TXT_004719,x2 Item Drop Rate for 1 hour. This buff is not stackable.,掉落率 x2，持續 1 小時。此效果不可疊加。
 PROPITEM_TXT_004720,Def-Upcut Stone,防禦之石
 PROPITEM_TXT_004721,Adds 20% Defense for 1 hour.,防禦力增加 20%，持續 1 小時。
 PROPITEM_TXT_004724,Sincerity of Pumpkin,南瓜的心意
@@ -2649,7 +2649,7 @@ PROPITEM_TXT_004729,Allows you to instantly access your bank account.,讓你可�
 PROPITEM_TXT_004730,Scroll of Custody,保管卷軸
 PROPITEM_TXT_004731,Summon Banker for 3 Min.,召喚銀行員 3 分鐘。
 PROPITEM_TXT_004732,Blessing of Party Leader,團長的祝福
-PROPITEM_TXT_004733,x2 Party Exp. for 2 hours (Only Party Leader can use),劇團的經驗值 x2 倍，持續 2 小時 (僅限團長使用)
+PROPITEM_TXT_004733,x2 Party Exp. for 2 hours (Only Party Leader can use),劇團經驗值 x2，持續 2 小時 (僅限團長使用)
 PROPITEM_TXT_004734,Friendship (A),召喚晶球 (A)
 PROPITEM_TXT_004735,Summon a player to you (Casting Time: 30 sec). This item only works on characters on the same channel.,召喚一名玩家到你身邊 (施法時間：30 秒)。此物品僅對同一頻道的角色有效。
 PROPITEM_TXT_004736,Friendship (B),召喚晶球 (B)
@@ -2663,12 +2663,12 @@ PROPITEM_TXT_004743,Change the sex of items levels 1-60 (Does not work on Costum
 PROPITEM_TXT_004744,Item Transy (B),物品變性卷軸 (B)
 PROPITEM_TXT_004745,Change the sex of items levels 61 and above. (Does not work on Costume Items),轉換 61 級以上物品的使用性別。(不適用於時裝道具)
 PROPITEM_TXT_004746,[20] Scroll of Amplification ES,[20] 經驗值加成卷軸 ES
-PROPITEM_TXT_004747,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 3 times for a total of x2.5 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 3 次，總計經驗值加成 x2.5 倍。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
+PROPITEM_TXT_004747,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 3 times for a total of x2.5 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值增加 50% (x1.5)，持續 1 小時。此物品可疊加 3 次，總計經驗值 x2.5。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
 PROPITEM_TXT_004748,[40] Scroll of Amplification ES,[40] 經驗值加成卷軸 ES
 PROPITEM_TXT_004750,[60] Scroll of Amplification ES,[60] 經驗值加成卷軸 ES
-PROPITEM_TXT_004751,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 2 times for a total of x2 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品可疊加 2 次，總計經驗值加成 x2 倍。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
+PROPITEM_TXT_004751,Increases Exp gain by 50% (x1.5) for 1h. This item can be stacked 2 times for a total of x2 Exp. Cannot be used at the same time as a basic Scroll of Amplification ES. The buff is removed once reaching the maximum level to use it.,經驗值增加 50% (x1.5)，持續 1 小時。此物品可疊加 2 次，總計經驗值 x2。無法與基礎經驗值加成卷軸 ES 同時使用。一旦達到使用的最高等級，該效果就會被移除。
 PROPITEM_TXT_004752,[80] Scroll of Amplification ES,[80] 經驗值加成卷軸 ES
-PROPITEM_TXT_004753,Increases Exp gain by 50% (x1.5) for 1h. This item is not stackable.,經驗值加成提升 50% (x1.5)，持續 1 小時。此物品不可疊加。
+PROPITEM_TXT_004753,Increases Exp gain by 50% (x1.5) for 1h. This item is not stackable.,經驗值增加 50% (x1.5)，持續 1 小時。此物品不可疊加。
 PROPITEM_TXT_004754,[120] Scroll of Amplification ES,[120] 經驗值加成卷軸 ES
 PROPITEM_TXT_004772,Ball of Crown (5),小丑的神秘晶球 (5)
 PROPITEM_TXT_004773,Summons Lv.5 monsters,可以召喚 5 級怪物的神秘晶球
@@ -2832,7 +2832,7 @@ PROPITEM_TXT_004932,Garbageton,風化石
 PROPITEM_TXT_004933,Quest item that drops from Garbagespider.,[戰利品] 從清道夫機械收集的垃圾中變形而成的石頭，這種石頭必須經過長久的時間才會形成，因此非常的稀有珍貴。從清道夫機械掉落。
 PROPITEM_TXT_004934,Eronior,風化結晶
 PROPITEM_TXT_004935,Quest item that drops from Crane Machinery.,[戰利品] 這種寶石是經過了長久的時間所結晶出來的石頭。從工程機械掉落。
-PROPITEM_TXT_004938,Sycale,藍光鱗片
+PROPITEM_TXT_004938,Sycale,綠鱗片
 PROPITEM_TXT_004939,Quest item that drops from Syliaca.,[戰利品] 從獅頭魚掉落。
 PROPITEM_TXT_004940,Mong Tear,水寶石
 PROPITEM_TXT_004941,Quest item that drops from Greemong.,[戰利品] 從史萊膿掉落。
@@ -2846,7 +2846,7 @@ PROPITEM_TXT_004948,Zem Mark,魔陣碎片
 PROPITEM_TXT_004949,Quest item that drops from Risem.,[戰利品] 可召喚石妖的魔法陣碎頁，因為頁面不完整，所以無法實際用來召喚石妖。從石妖掉落。
 PROPITEM_TXT_004950,Bucring,火神的鼻環
 PROPITEM_TXT_004951,Quest item that drops from Bucrow.,[戰利品] 赤焰巴斯克最喜歡掛在鼻子上的巨型鼻環。從赤焰巴斯克掉落。
-PROPITEM_TXT_004952,Scoptooth,紅蠍尖牙
+PROPITEM_TXT_004952,Scoptooth,血紅蠍尖牙
 PROPITEM_TXT_004953,Quest item that drops from Scorpicon.,[戰利品] 大鐮刀狀的血紅蠍成蟲尖牙。從血紅蠍成蟲掉落。
 PROPITEM_TXT_004954,Trangoggle,電工兵眼鏡
 PROPITEM_TXT_004955,Quest item that drops from Trangfoma.,[戰利品] 從電工兵掉落。
@@ -2949,10 +2949,10 @@ PROPITEM_TXT_005094,Cloak 20,披風 20
 PROPITEM_TXT_005096,School Event Gift,學校活動禮物盒
 PROPITEM_TXT_005098,Gaia Cloak,綠意披風
 PROPITEM_TXT_005100,Space Samurai Cloak,太空武士披風
-PROPITEM_TXT_005102,Dragon Cloak of the Initiate,創始者的龍披風
-PROPITEM_TXT_005103,The Initiate's Dragon Cloak increases all base stats by +5 and HP Max by +100. The Seal of the Dragon is prominently displayed.,創始者的龍披風提供全能力值 +5 和最大生命 +100。龍印顯現在披風上。
-PROPITEM_TXT_005104,Dragon Cloak of the Spellweaver,行家的龍披風
-PROPITEM_TXT_005105,The Spellweaver's Dragon Cloak increases all base stats by +6 and HP Max by +200. The Seal of the Dragon is prominently displayed.,行家的龍披風提供全能力值 +6 和最大生命 +200。龍印顯現在披風上。
+PROPITEM_TXT_005102,Dragon Cloak of the Initiate,入門者的龍披風
+PROPITEM_TXT_005103,The Initiate's Dragon Cloak increases all base stats by +5 and HP Max by +100. The Seal of the Dragon is prominently displayed.,入門者的龍披風提供全能力值 +5 和最大生命 +100。龍印顯現在披風上。
+PROPITEM_TXT_005104,Dragon Cloak of the Spellweaver,織法者的龍披風
+PROPITEM_TXT_005105,The Spellweaver's Dragon Cloak increases all base stats by +6 and HP Max by +200. The Seal of the Dragon is prominently displayed.,織法者的龍披風提供全能力值 +6 和最大生命 +200。龍印顯現在披風上。
 PROPITEM_TXT_005106,Dragon Cloak of the Master,大師的龍披風
 PROPITEM_TXT_005107,The Master's Dragon Cloak increases all base stats by +7 and HP Max by +300. The Seal of the Dragon is prominently displayed.,大師的龍披風提供全能力值 +7 和最大生命 +300。龍印顯現在披風上。
 PROPITEM_TXT_005108,Dragon Cloak of the Hero,英雄的龍披風
@@ -3188,9 +3188,9 @@ PROPITEM_TXT_005632,Red Socks,聖誕襪
 PROPITEM_TXT_005633,Red socks that Santa lost,聖誕老人遺失的紅襪子
 PROPITEM_TXT_005635,,最高速度：34 km/h
 PROPITEM_TXT_005636,Cup of Lsis,伊黎斯的杯子
-PROPITEM_TXT_005638,Disposable Rudolph Sled,布魯狼雪橇 (一次體驗)
+PROPITEM_TXT_005638,Disposable Rudolph Sled,麋鹿雪橇 (一次體驗)
 PROPITEM_TXT_005639,This board will be gone after you use it one time. Make sure you get where you are going!,使用一次後，此板將消失。請確保你到達你要去的地方！
-PROPITEM_TXT_005640,Rudolph Sled,布魯狼雪橇
+PROPITEM_TXT_005640,Rudolph Sled,麋鹿雪橇
 PROPITEM_TXT_005641,Spread the Christmas spirit with this sled!,用這輛雪橇散播聖誕精神吧！
 PROPITEM_TXT_005642,Sword Board,飛刀
 PROPITEM_TXT_005643,This flying board is shaped like a sword!,馭劍飛行板！
@@ -3561,31 +3561,31 @@ PROPITEM_TXT_006350,Witch School Suit (F),見習巫師衣 (女)
 PROPITEM_TXT_006351,Witch School suit for Female characters,女角色使用的見習巫師衣
 PROPITEM_TXT_006352,Witch School Shoes (F),見習巫師鞋 (女)
 PROPITEM_TXT_006353,Witch School shoes for Female characters,女角色使用的見習巫師鞋
-PROPITEM_TXT_006474,Mob Weapon: Doridoma,多魯
+PROPITEM_TXT_006474,Mob Weapon: Doridoma,怪物武器：多魯
 PROPITEM_TXT_006475,Mob Weapon: Poison Sting,怪物武器：中毒
-PROPITEM_TXT_006522,Mob Weapon: Fefern,蜥蜴草
-PROPITEM_TXT_006523,Mob Weapon: Rooting,根鬚束縛
-PROPITEM_TXT_006570,Mob Weapon: AoE,群體攻擊
-PROPITEM_TXT_006571,Mob Weapon: Stun Group,群體暈眩
-PROPITEM_TXT_006572,Mob Weapon: Stun Lv3,暈眩 Lv3
-PROPITEM_TXT_006642,Mob Weapon: Bleeding,流血
-PROPITEM_TXT_006643,Mob Weapon: Bleeding Lv 2,流血 Lv 2
-PROPITEM_TXT_006666,Mob Weapon: Stun,暈眩
-PROPITEM_TXT_006714,Mob Weapon: Basque,巴斯克
-PROPITEM_TXT_006738,Mob Weapon: Prankster,小丑實習生
-PROPITEM_TXT_006786,Mob Weapon: Card Puppet,發條娃娃
-PROPITEM_TXT_006834,Mob Weapon: Steam Walker,蒸氣機械
-PROPITEM_TXT_006858,Mob Weapon: Melee,近距離
-PROPITEM_TXT_006859,Mob Weapon: Range,遠距離
-PROPITEM_TXT_006882,Mob Weapon: Clockworks,時空毀滅者
-PROPITEM_TXT_006883,Mob Weapon: Bolstered,光盾加持
-PROPITEM_TXT_008672,Mob Weapon: Meteonyker,地炎飛龍
+PROPITEM_TXT_006522,Mob Weapon: Fefern,怪物武器：蜥蜴草
+PROPITEM_TXT_006523,Mob Weapon: Rooting,怪物武器：根鬚束縛
+PROPITEM_TXT_006570,Mob Weapon: AoE,怪物武器：群體攻擊
+PROPITEM_TXT_006571,Mob Weapon: Stun Group,怪物武器：群體暈眩
+PROPITEM_TXT_006572,Mob Weapon: Stun Lv3,怪物武器：暈眩 Lv3
+PROPITEM_TXT_006642,Mob Weapon: Bleeding,怪物武器：流血
+PROPITEM_TXT_006643,Mob Weapon: Bleeding Lv 2,怪物武器：流血 Lv 2
+PROPITEM_TXT_006666,Mob Weapon: Stun,怪物武器：暈眩
+PROPITEM_TXT_006714,Mob Weapon: Basque,怪物武器：巴斯克
+PROPITEM_TXT_006738,Mob Weapon: Prankster,怪物武器：小丑實習生
+PROPITEM_TXT_006786,Mob Weapon: Card Puppet,怪物武器：發條娃娃
+PROPITEM_TXT_006834,Mob Weapon: Steam Walker,怪物武器：蒸氣機械
+PROPITEM_TXT_006858,Mob Weapon: Melee,怪物武器：近距離
+PROPITEM_TXT_006859,Mob Weapon: Range,怪物武器：遠距離
+PROPITEM_TXT_006882,Mob Weapon: Clockworks,怪物武器：時空毀滅者
+PROPITEM_TXT_006883,Mob Weapon: Bolstered,怪物武器：光盾加持
+PROPITEM_TXT_008672,Mob Weapon: Meteonyker,怪物武器：地炎飛龍
 PROPITEM_TXT_006890,Bruce (M),李小龍套裝 (男)
 PROPITEM_TXT_006891,Bruce set for Male characters,男角色使用的李小龍套裝
 PROPITEM_TXT_006892,Chapao (F),旗袍套裝 (女)
 PROPITEM_TXT_006893,Chapao set for Female characters,女角色使用的旗袍套裝
-PROPITEM_TXT_006894,Bunny (F),性感兔女郎套裝 (女)
-PROPITEM_TXT_006895,Bunny set for Female characters,女角色使用的性感兔女郎套裝
+PROPITEM_TXT_006894,Bunny (F),可愛兔套裝 (女)
+PROPITEM_TXT_006895,Bunny set for Female characters,女角色使用的可愛兔套裝
 PROPITEM_TXT_006896,Cats (M),貓套裝 (男)
 PROPITEM_TXT_006897,Cats set for Male characters,男角色使用的貓套裝
 PROPITEM_TXT_006898,Cats (F),可愛貓套裝 (女)
@@ -4069,8 +4069,8 @@ PROPITEM_TXT_007460,Ellsis Gauntlets,恩立席斯手套
 PROPITEM_TXT_007462,Ellsis Boots,恩立席斯靴子
 PROPITEM_TXT_007464,Rubbed Copy of the Iblis Revelation,伊普里司啟示錄拓本
 PROPITEM_TXT_007465,"Quest Item: A rubbed copy of the Iblis Revelation, depicting the end of the world.",[任務道具] 伊普里司記錄的有關瑪德利賈世界的預言書拓本。
-PROPITEM_TXT_007466,Pattern of Iblis Guardian,地穴赤焰鳳凰的紋樣
-PROPITEM_TXT_007467,Quest Item: A special pattern protected by the Iblis Guardian.,[任務道具] 由地穴赤焰鳳凰守護的特殊紋樣。
+PROPITEM_TXT_007466,Pattern of Iblis Guardian,神殿赤焰鳳凰的紋樣
+PROPITEM_TXT_007467,Quest Item: A special pattern protected by the Iblis Guardian.,[任務道具] 由神殿赤焰鳳凰守護的特殊紋樣。
 PROPITEM_TXT_007468,Ex Scroll of Amplification ES (A),特殊經驗值加成卷軸 ES (A)
 PROPITEM_TXT_007470,Scroll of Blessing (Event),祝福卷軸 (活動)
 PROPITEM_TXT_007471,Prevents the loss of Exp. through death,防止死亡時損失經驗值
@@ -4115,7 +4115,7 @@ PROPITEM_TXT_007541,A Polar Bear that follows its master around and picks up dro
 PROPITEM_TXT_007544,Rice Cake,年糕
 PROPITEM_TXT_007545,The more of these you collect. The better the kind of bead you will get.,收集得越多，就能換到越好的晶球。
 PROPITEM_TXT_007546,Merahook,變種蝙蝠指甲
-PROPITEM_TXT_007548,Nerkymane,野熊指甲
+PROPITEM_TXT_007548,Nerkymane,野熊鬃毛
 PROPITEM_TXT_007549,Bearnerky's Mane. Quest item that drops from Bearnerky.,[戰利品] 獨眼野熊的鬃毛。從獨眼野熊掉落。
 PROPITEM_TXT_007550,Rincruet,麻普調味桶
 PROPITEM_TXT_007551,Muffrin's Spice Shaker. Quest item that drops from Muffrin.,[戰利品] 廚師麻普的調味桶。從麻普掉落。
@@ -4400,7 +4400,7 @@ PROPITEM_TXT_007837,Snowman set for Female characters. Lasts 7 Days,女角色使
 PROPITEM_TXT_007838,Female Snowman Set (30 Days),雪人套裝 (30 天) (女)
 PROPITEM_TXT_007839,Snowman set for Female characters. Lasts 30 Days,女角色使用的雪人套裝，持續 30 天
 PROPITEM_TXT_007840,Scroll of Amplification ES(Event),經驗值加成卷軸 ES (活動)
-PROPITEM_TXT_007841,Exp. x1.5,經驗值加成 x1.5 倍
+PROPITEM_TXT_007841,Exp. x1.5,經驗值 x1.5
 PROPITEM_TXT_007842,Male Hanbok Set (7 Days),韓國傳統套裝 (7 天) (男)
 PROPITEM_TXT_007843,Traditional Korean Hanbok set (Lasts 7 days),男角色使用的韓國傳統套裝，持續 7 天
 PROPITEM_TXT_007844,Female Hanbok Set (7 days),韓國傳統套裝 (7 天) (女)
@@ -4506,7 +4506,7 @@ PROPITEM_TXT_008780,Baby Turtle,可愛烏龜
 PROPITEM_TXT_008781,Cute Turtle that follows its owner around and picks up dropped items.,可愛烏龜會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_008820,Baby Chicken,可愛小雞
 PROPITEM_TXT_008821,Cute Chicken that follows its owner around and picks up dropped items.,可愛小雞會跟隨主人並撿起掉落的物品。
-PROPITEM_TXT_008822,Baby Cow,可愛哞哞
+PROPITEM_TXT_008822,Baby Cow,可愛乳牛
 PROPITEM_TXT_008823,Cute Cow that follows its owner around and picks up dropped items.,可愛乳牛會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_008824,Baby Beagle,可愛獵犬
 PROPITEM_TXT_008825,Cute Beagle that follows its owner around and picks up dropped items.,可愛獵犬會跟隨主人並撿起掉落的物品。
@@ -4571,7 +4571,7 @@ PROPITEM_TXT_011116,Tiny Tanuki,勇猛的卡頓
 PROPITEM_TXT_011117,Tiny Tanuki follows his master around and picks up dropped items.,小狸貓會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_011224,Johnny Four-Wheels,大搜取機
 PROPITEM_TXT_011225,"After escaping from a military compound, Johnny Four-Wheels became self aware and now he needs your help to find more INPUT. He also picks up dropped items!",從軍事設施逃出後，大搜取機產生了自我意識，現在需要你幫忙尋找更多輸入資料。他也會撿起掉落的物品！
-PROPITEM_TXT_011636,Mini Santa,聖誕老人
+PROPITEM_TXT_011636,Mini Santa,迷你聖誕老人
 PROPITEM_TXT_011637,Collecting goodies is much faster than relying on those elves to make everything!,收集好東西比靠那些精靈把一切都做出來快多了！
 PROPITEM_TXT_011638,Mini Snowman,冬季雪人
 PROPITEM_TXT_011639,How does he pick up loot so fast with no arms…,他沒有手臂，怎麼能這麼快撿起戰利品……
@@ -4605,8 +4605,8 @@ PROPITEM_TXT_013254,Bone Golem,巫毒傀儡娃
 PROPITEM_TXT_013255,"A Golem created from the Bones of the damned, and held together by the Voodoo spells of Laveau. This Golem is bound to an eternity of servitude and will forever stand by your side and pick up the loot of your victims.",一個由被詛咒者的骨頭創造的傀儡，由拉維烏的巫毒咒語維持。這個傀儡被束縛在永恆的奴役中，將永遠站在你身邊，撿起你受害者的戰利品。
 PROPITEM_TXT_013502,Jack Frost,雪人
 PROPITEM_TXT_013503,Your Meat Salad won't spoil when this frosty little guy is in charge of your loot.,當這個冷酷的小傢伙掌管你的戰利品時，你的肉沙拉不會變質。
-PROPITEM_TXT_013504,Mr. Grinchie,聖誕精靈
-PROPITEM_TXT_013505,"The three words that best describe Mr. Grinchie are as follows: 'STINK, STANK, STUNK!'. He's a three decker sauerkraut and toadstool sandwich… with arsenic sauce!",最能形容聖誕精靈的三個詞就是：「臭、臭、臭！」他就像三層酸菜毒菇三明治……還淋上砒霜醬！
+PROPITEM_TXT_013504,Mr. Grinchie,格林奇先生
+PROPITEM_TXT_013505,"The three words that best describe Mr. Grinchie are as follows: 'STINK, STANK, STUNK!'. He's a three decker sauerkraut and toadstool sandwich… with arsenic sauce!",最能形容格林奇先生的三個詞就是：「臭、臭、臭！」他就像三層酸菜毒菇三明治……還淋上砒霜醬！
 PROPITEM_TXT_013536,Rudolph,魯道夫
 PROPITEM_TXT_013537,"Then one foggy Christmas Eve, Santa came to say: ""Rudolph with your nose so bright, won't you give me buffs tonight?"".",某個霧濛濛的聖誕夜，聖誕老人走過來說：「魯道夫，你的鼻子這麼亮，今晚能給我增益效果嗎？」
 PROPITEM_TXT_013668,Observing Producer Kim Cage,觀察製片人金
@@ -4617,14 +4617,14 @@ PROPITEM_TXT_013786,Usagi,兔兔精靈
 PROPITEM_TXT_013787,Usagi believes in good fortune and follows her master around picking up dropped items.,兔兔相信好運，會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_014264,X900 EvilTron,邪惡機械兔
 PROPITEM_TXT_014265,"This soulless, robotic, demon pet will follow it's master around picking up dropped items.",這隻沒有靈魂的機器惡魔寵物會跟隨主人並撿起掉落的物品。
-PROPITEM_TXT_014280,Mister Grizz,泰迪熊
-PROPITEM_TXT_014281,Mister Grizz follows his master around and picks up dropped items.,泰迪熊會跟隨主人並撿起掉落的物品。
+PROPITEM_TXT_014280,Mister Grizz,灰熊先生
+PROPITEM_TXT_014281,Mister Grizz follows his master around and picks up dropped items.,灰熊先生會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_014672,Lil' Potato,小薯仔
 PROPITEM_TXT_014673,Lil' Potato follows his owner around and picks up dropped items.,小薯仔會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_014850,Friendly Baby Kargo,可愛卡勒古先生
 PROPITEM_TXT_014851,An friendly Baby Kargo Pet that picks up dropped items for his master.,友好的卡勒古先生寶寶寵物，為主人撿起掉落的物品。
-PROPITEM_TXT_015074,Charming Babushka Doll,瑪特羅斯奇
-PROPITEM_TXT_015075,"Typically, Babushka dolls (Or Matryoshka Dolls) consist of a set of finely crafted wooden dolls placed inside of each other. You might say, they're full of themselves!",巴布希卡娃娃 (或俄羅斯套娃) 通常是一組精緻木偶，一個套在另一個裡面。可以說，它們滿滿都是自己！
+PROPITEM_TXT_015074,Charming Babushka Doll,可愛俄羅斯娃娃
+PROPITEM_TXT_015075,"Typically, Babushka dolls (Or Matryoshka Dolls) consist of a set of finely crafted wooden dolls placed inside of each other. You might say, they're full of themselves!",俄羅斯娃娃 (或俄羅斯套娃) 通常是一組精緻木偶，一個套在另一個裡面。可以說，它們滿滿都是自己！
 PROPITEM_TXT_015979,Cute Baby Cat,傲嬌貓咪
 PROPITEM_TXT_015980,Cute Baby Cat that follows his master around and picks up dropped items.,傲嬌貓咪會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_016077,Little Muran,嬌羞貓咪
@@ -4645,7 +4645,7 @@ PROPITEM_TXT_020405,Black Bulldog Pet,墨黑牛頭犬
 PROPITEM_TXT_020406,"A cute, black bulldog that follows its master around and picks up dropped items.",可愛的黑色牛頭犬會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_020407,Red Dragon Pet,赤焰小龍
 PROPITEM_TXT_020408,"A cute, red dragon that follows its master around and picks up dropped items.",可愛的赤焰小龍會跟隨主人並撿起掉落的物品。
-PROPITEM_TXT_020633,Blue Snowman Pet,冰藍雪人
+PROPITEM_TXT_020633,Blue Snowman Pet,藍色雪人
 PROPITEM_TXT_009276,Hera Hoverbike (Black),飛行歐兜麥 (黑色)
 PROPITEM_TXT_009448,Clock Bike (Orange),時空彗星號 (橙色)
 PROPITEM_TXT_009449,Out of Clockworks comes this high end premium bike.,時空毀滅者出品的高級坐騎。
@@ -4670,7 +4670,7 @@ PROPITEM_TXT_011036,Elegant White Wings,翱翔之翼 (白色)
 PROPITEM_TXT_011037,These Elegant White Wings grant the bearer graceful flight throughout Madrigal.,這些優雅的白色翅膀讓攜帶者優雅地飛過瑪德利賈。
 PROPITEM_TXT_011038,Elegant Black Wings,翱翔之翼 (黑色)
 PROPITEM_TXT_011039,These Elegant Black Wings grant the bearer graceful flight throughout Madrigal.,這些優雅的黑色翅膀讓攜帶者優雅地飛過瑪德利賈。
-PROPITEM_TXT_011054,Angelic Wings,天使之翼
+PROPITEM_TXT_011054,Angelic Wings,天使羽翼
 PROPITEM_TXT_011055,"Illustrating beauty and brilliance, these are truly the Wings of an Angel.",帶著美麗和光彩的天使之翼。
 PROPITEM_TXT_011056,Gray Wings of the Divine Prophet,預言者之翼
 PROPITEM_TXT_011057,"The Wings of the Divine Prophet are the ultimate display of grace, radiance, and authority.",預言者之翼是優雅、光輝和權威的終極展現。
@@ -4694,10 +4694,10 @@ PROPITEM_TXT_008863,,最高速度：47 km/h
 PROPITEM_TXT_008782,Hera Hoverbike S,飛行歐兜麥 S
 PROPITEM_TXT_008783,"Don't let the girlie colors fool you, this thing can move!",別讓少女色迷惑了你，這東西跑得可快了！
 PROPITEM_TXT_008791,,最高速度：56 km/h
-PROPITEM_TXT_008794,Disposable Rudolph Sled S,布魯狼雪橇 S (一次體驗)
+PROPITEM_TXT_008794,Disposable Rudolph Sled S,麋鹿雪橇 S (一次體驗)
 PROPITEM_TXT_008795,This board will be gone after you use it one time. Make sure you get where you are going!,使用一次後，此板將消失。請確保你到達你要去的地方！
-PROPITEM_TXT_008796,Speedy Rudolph Sled,急速布魯狼雪橇
-PROPITEM_TXT_008797,A slightly faster version of the basic Rudolph Sled.,比基本款布魯狼雪橇稍快的版本。
+PROPITEM_TXT_008796,Speedy Rudolph Sled,急速麋鹿雪橇
+PROPITEM_TXT_008797,A slightly faster version of the basic Rudolph Sled.,比基本款麋鹿雪橇稍快的版本。
 PROPITEM_TXT_008800,Dragon Stick S,龍頭掃帚 S
 PROPITEM_TXT_008801,A flying Broom Stick that is shaped like a Dragon.,龍形的飛天掃帚。
 PROPITEM_TXT_011188,Angel's Wings (White),天使之翼 (白色)
@@ -4746,7 +4746,7 @@ PROPITEM_TXT_016818,,最高速度：66 km/h
 PROPITEM_TXT_017855,Cute Wooden Horse S,可愛木馬 S
 PROPITEM_TXT_017856,A mysterious Wooden Horse that can move very fast.,飛行速度快的神秘木馬。
 PROPITEM_TXT_017879,Meteonyker's Wings,地炎飛龍的翅膀
-PROPITEM_TXT_018995,PlayPark XP Angelic Wings,PlayPark XP 天使之翼
+PROPITEM_TXT_018995,PlayPark XP Angelic Wings,PlayPark XP 天使羽翼
 PROPITEM_TXT_018997,Red Butterfly Wings,紅蝴蝶翅膀
 PROPITEM_TXT_019757,Blue Bike,藍色自行車
 PROPITEM_TXT_019758,,最高速度：55 km/h
@@ -5305,7 +5305,7 @@ PROPITEM_TXT_010954,Cyber Punk Gloves (F),街頭大師手套 (女)
 PROPITEM_TXT_010769,Traditional Native American Gloves for Female Characters.,女角色使用的傳統美洲原住民手套。
 PROPITEM_TXT_009904,Traditional Philippines Gloves (F),菲律賓傳統手套 (女)
 PROPITEM_TXT_014509,A tacky blue cap worthy of the coolest occasions.,一頂俗氣又適合最酷場合的藍色帽子。
-PROPITEM_TXT_012998,Ghastly Ghoul Gloves (M),殭屍手套 (男)
+PROPITEM_TXT_012998,Ghastly Ghoul Gloves (M),食屍鬼手套 (男)
 PROPITEM_TXT_015670,The Gloves of the fabled Almighty Dragon King Set. Wearing all 4 pieces will grant you amazing bonuses! Don the mask and or cloak for even more powa!,傳說中的破壞的龍王套裝的手套。穿戴全部 4 件可獲得驚人的加成！戴上面具和/或披風可獲得更強大的力量！
 PROPITEM_TXT_011929,The Chi Gloves for female characters. Channel your Chi and POWER UP!,女角色使用的性感旗袍手套。引導你的氣並強化力量！
 PROPITEM_TXT_009977,Traditional Chile Suit for female characters.,女角色使用的智利服裝。
@@ -5433,7 +5433,7 @@ PROPITEM_TXT_010766,Traditional Native American Outfit (F),傳統美洲原住民
 PROPITEM_TXT_018751,Emerald Boots (F),翡翠靴子 (女)
 PROPITEM_TXT_018749,Emerald Gloves (F),翡翠手套 (女)
 PROPITEM_TXT_020348,Purple Gothic Suit for Male Characters.,男角色使用的紫色哥德服裝。
-PROPITEM_TXT_013006,Ghastly Ghoul Clothes (F),殭屍服裝 (女)
+PROPITEM_TXT_013006,Ghastly Ghoul Clothes (F),食屍鬼服裝 (女)
 PROPITEM_TXT_009894,Traditional Philippines Gloves (M),菲律賓傳統手套 (男)
 PROPITEM_TXT_009730,Blue Polka Dots Bikini (F),藍色圓點比基尼 (女)
 PROPITEM_TXT_017124,Upgraded samurai Gloves for male.,男角色使用的升級版武士手套。
@@ -5441,7 +5441,7 @@ PROPITEM_TXT_009753,Baseball Gloves for female characters,女角色使用的棒�
 PROPITEM_TXT_010736,Big Bad Wolf Suit (M),大灰狼衣 (男)
 PROPITEM_TXT_009979,Traditional Chile Hand for female characters.,女角色使用的智利手套。
 PROPITEM_TXT_018927,Dark Princess Cloak (F),闇黑公主披風 (女)
-PROPITEM_TXT_013010,Ghastly Ghoul Shoes (F),殭屍鞋 (女)
+PROPITEM_TXT_013010,Ghastly Ghoul Shoes (F),食屍鬼鞋 (女)
 PROPITEM_TXT_012907,"When the sun goes down at sunset, it will take a part of your life with it.",當太陽落山時，它會帶走你生命的一部分。
 PROPITEM_TXT_020499,Blue Santa Hat (F),藍色聖誕帽 (女)
 PROPITEM_TXT_009891,Traditional Philippines Hat for male characters.,男角色使用的菲律賓傳統髮飾。
@@ -5590,7 +5590,7 @@ PROPITEM_TXT_009764,Kung Fu Feet (M),功夫鞋 (男)
 PROPITEM_TXT_010226,Star Sign Cloak (Aries),星座披風 (牡羊座)
 PROPITEM_TXT_010980,Skipper Cap (M),船長帽 (男)
 PROPITEM_TXT_010210,Panda Gloves (M),團團熊貓手套 (男)
-PROPITEM_TXT_012996,Ghastly Ghoul Clothes (M),殭屍服裝 (男)
+PROPITEM_TXT_012996,Ghastly Ghoul Clothes (M),食屍鬼服裝 (男)
 PROPITEM_TXT_014432,Steam Punk Shoes (M),蒸氣龐克鞋子 (男)
 PROPITEM_TXT_009800,Cloak of Venezuela,委內瑞拉披風
 PROPITEM_TXT_010714,Red Cherry Blossom Geta (F),紅櫻花木屐 (女)
@@ -5625,7 +5625,7 @@ PROPITEM_TXT_020351,Purple Gothic Shoes (M),紫色哥德鞋子 (男)
 PROPITEM_TXT_017056,Santa's Suit (colored version),聖誕老人服裝 (彩色版)
 PROPITEM_TXT_015667,Suit of the Almighty Dragon King (F),破壞的龍王服裝 (女)
 PROPITEM_TXT_009874,Traditional Thailand Gloves (M),泰式典雅膚色手套 (男)
-PROPITEM_TXT_013004,Ghastly Ghoul Hat (F),殭屍帽 (女)
+PROPITEM_TXT_013004,Ghastly Ghoul Hat (F),食屍鬼帽 (女)
 PROPITEM_TXT_015166,Amphibian Warrior Hat (F),OMG 勇者面具 (女)
 PROPITEM_TXT_018677,Azurite Noble Suit (M),貴族衣服 (男)
 PROPITEM_TXT_017085,Luxurious Ski Suit (M),奢華滑雪服裝 (男)
@@ -5889,7 +5889,7 @@ PROPITEM_TXT_009770,Kung Fu Suit (F),功夫服 (女)
 PROPITEM_TXT_010409,"A Gothic Hat for male characters. 'Darkness, pain, and sorrow'.",男角色使用的哥德帽。「黑暗、痛苦與悲傷」。
 PROPITEM_TXT_018727,Regal Suit (F),帝王衣服 (女)
 PROPITEM_TXT_011986,Leprechaun Gloves (M),小妖精手套 (男)
-PROPITEM_TXT_013008,Ghastly Ghoul Gloves (F),殭屍手套 (女)
+PROPITEM_TXT_013008,Ghastly Ghoul Gloves (F),食屍鬼手套 (女)
 PROPITEM_TXT_009726,Orange Sandal (F),橙色涼鞋 (女)
 PROPITEM_TXT_009978,Traditional Chile Hand (F),智利手套 (女)
 PROPITEM_TXT_012636,Chameleon Cloak (7 days),變色龍披風 (7 天)
@@ -5981,7 +5981,7 @@ PROPITEM_TXT_011969,Alice Hair for female characters.,女角色使用的愛麗�
 PROPITEM_TXT_013497,Celebrate the Holiday Spirit in style. Perhaps you'll get a kiss from the one you love!,時髦地歡慶佳節吧。說不定你會得到心愛之人的一個吻！
 PROPITEM_TXT_020608,Blue Snowboarder Gloves for Female Characters.,女角色使用的藍色單板滑雪手套。
 PROPITEM_TXT_017989,Giraffe Hat (F),長頸鹿帽 (女)
-PROPITEM_TXT_013000,Ghastly Ghoul Shoes (M),殭屍鞋 (男)
+PROPITEM_TXT_013000,Ghastly Ghoul Shoes (M),食屍鬼鞋 (男)
 PROPITEM_TXT_008722,Red Beachwear (M),紅色海灘裝 (男)
 PROPITEM_TXT_011959,The Mad Hatter's Hat for male characters. One size fits all!,男角色使用的瘋帽客帽子。尺寸人人適用！
 PROPITEM_TXT_010444,Spacesuit Shoes (F),宇宙服鞋子 (女)
@@ -6012,7 +6012,7 @@ PROPITEM_TXT_017097,Cat Mask,貓咪面具
 PROPITEM_TXT_016870,Vampire suit for Male characters,男角色使用的吸血鬼衣服
 PROPITEM_TXT_011043,This Cloak has a full length depiction of the flag of Vietnam on it.,這件披風上有完整的越南國旗圖案。
 PROPITEM_TXT_018929,Regal Cloak (F),帝王披風 (女)
-PROPITEM_TXT_012994,Ghastly Ghoul Hat (M),殭屍帽 (男)
+PROPITEM_TXT_012994,Ghastly Ghoul Hat (M),食屍鬼帽 (男)
 PROPITEM_TXT_011294,Rays and Clouds Cloak,星雲披風
 PROPITEM_TXT_020367,Neo Hip Hop Suit (M),新潮嘻哈服裝 (男)
 PROPITEM_TXT_017134,Sexy samurai shoes for female.,女角色使用的性感武士鞋。
@@ -6085,8 +6085,8 @@ PROPITEM_TXT_015875,Blue Balloon 6h,藍色氣球 (6 小時)
 PROPITEM_TXT_015876,Beautiful Blue Balloons that increase your defense by +100. Lasts for 6 hours.,防禦力 +100 的漂亮藍色氣球，持續 6 小時。
 PROPITEM_TXT_015877,Yellow Balloon 6h,黃色氣球 (6 小時)
 PROPITEM_TXT_015878,Pretty Yellow Balloons that increase your health by +150. Lasts for 6 hours.,生命 +150 的漂亮黃色氣球，持續 6 小時。
-PROPITEM_TXT_008176,Rock-Paper-Scissors Coupon,猜拳使用券
-PROPITEM_TXT_008177,A coupon that can be exchanged for a single game of Rock-Paper-Scissors.,可玩猜拳遊戲一次的遊戲券。
+PROPITEM_TXT_008176,Rock-Paper-Scissors Coupon,剪刀石頭布使用券
+PROPITEM_TXT_008177,A coupon that can be exchanged for a single game of Rock-Paper-Scissors.,可玩剪刀石頭布遊戲一次的遊戲券。
 PROPITEM_TXT_008100,Mosquito,蚊子
 PROPITEM_TXT_014200,Torch of Raon,里昂的火炬
 PROPITEM_TXT_014201,"When activated, allows you to view the map of all dungeons for 1 day.",可讀取所有副本地圖的特殊火炬，持續 1 天。
@@ -6341,8 +6341,8 @@ PROPITEM_TXT_100088,Server Shout,伺服器大聲公
 PROPITEM_TXT_100089,This item allows you to shout a single message across all channels. You don't need to be level 20 to use it.,可讓你傳送一則訊息到所有頻道。你無需達到 20 級即可使用它。
 PROPITEM_TXT_100090,Channel Shout,頻道大聲公
 PROPITEM_TXT_100091,This item allows you to shout a single message across the whole channel. You don't need to be level 20 to use it.,可讓你傳送一則訊息到整個頻道。你無需達到 20 級即可使用它。
-PROPITEM_TXT_100092,Mob Weapon: Critical Knockback Hit,致命擊退攻擊
-PROPITEM_TXT_100093,Mob Weapon: Flame Geyser,炎柱噴發
+PROPITEM_TXT_100092,Mob Weapon: Critical Knockback Hit,怪物武器：致命擊退攻擊
+PROPITEM_TXT_100093,Mob Weapon: Flame Geyser,怪物武器：炎柱噴發
 PROPITEM_TXT_100094,Scroll of Bonus,武具喚醒卷軸
 PROPITEM_TXT_100095,This scroll gives a random bonus to your weapon or shield. If the item already has a bonus it will be overwritten.,此卷軸會給予你的武器或盾牌一個隨機的加成，如果物品已經有加成了，將會被覆蓋掉。
 PROPITEM_TXT_100096,Scroll of Weapon Bonus,武器喚醒卷軸
@@ -6398,15 +6398,15 @@ PROPITEM_TXT_100109,Exp Lock (15 days),經驗值鎖定卷軸 (15 天)
 PROPITEM_TXT_100110,Provides unlimited Exp Lock gauge for 15 days.,15 天內可無限使用經驗值鎖定計量表。
 PROPITEM_TXT_100111,Letter of Recommendation (Flying),飛行推薦信
 PROPITEM_TXT_100112,A handwritten letter written by Tina. Take this to Dior.,蒂娜所寫的親筆信，轉交給寶雅吧。
-PROPITEM_TXT_100113,Eagle Cloak of the Initiate,見習生之雄鷹披風
-PROPITEM_TXT_100114,The Initiate's Eagle Cloak increases all base stats by +5 and HP Max by +100. The Seal of the Eagle is prominently displayed.,全能力值 +5 和最大生命 +100 的見習生之雄鷹披風，老鷹的樣式將顯現在披風上。
-PROPITEM_TXT_100115,Eagle Cloak of the Spellweaver,行家之雄鷹披風
-PROPITEM_TXT_100116,The Spellweaver's Eagle Cloak increases all base stats by +6 and HP Max by +200. The Seal of the Eagle is prominently displayed.,全能力值 +6 和最大生命 +200 的行家之雄鷹披風，老鷹的樣式將顯現在披風上。
-PROPITEM_TXT_100117,Eagle Cloak of the Master,專家之雄鷹披風
-PROPITEM_TXT_100118,The Master's Eagle Cloak increases all base stats by +7 and HP Max by +300. The Seal of the Eagle is prominently displayed.,全能力值 +7 和最大生命 +300 的專家之雄鷹披風，老鷹的樣式將顯現在披風上。
-PROPITEM_TXT_100119,Eagle Cloak of the Hero,英雄之雄鷹披風
-PROPITEM_TXT_100120,The Hero's Eagle Cloak increases all base stats by +8 and HP Max by +400. The Seal of the Eagle is prominently displayed.,全能力值 +8 和最大生命 +400 的英雄之雄鷹披風，老鷹的樣式將顯現在披風上。
-PROPITEM_TXT_014730,Syliaca Fillet,獅頭魚菲力
+PROPITEM_TXT_100113,Eagle Cloak of the Initiate,入門者的雄鷹披風
+PROPITEM_TXT_100114,The Initiate's Eagle Cloak increases all base stats by +5 and HP Max by +100. The Seal of the Eagle is prominently displayed.,入門者的雄鷹披風提供全能力值 +5 和最大生命 +100。鷹印顯現在披風上。
+PROPITEM_TXT_100115,Eagle Cloak of the Spellweaver,織法者的雄鷹披風
+PROPITEM_TXT_100116,The Spellweaver's Eagle Cloak increases all base stats by +6 and HP Max by +200. The Seal of the Eagle is prominently displayed.,織法者的雄鷹披風提供全能力值 +6 和最大生命 +200。鷹印顯現在披風上。
+PROPITEM_TXT_100117,Eagle Cloak of the Master,大師的雄鷹披風
+PROPITEM_TXT_100118,The Master's Eagle Cloak increases all base stats by +7 and HP Max by +300. The Seal of the Eagle is prominently displayed.,大師的雄鷹披風提供全能力值 +7 和最大生命 +300。鷹印顯現在披風上。
+PROPITEM_TXT_100119,Eagle Cloak of the Hero,英雄的雄鷹披風
+PROPITEM_TXT_100120,The Hero's Eagle Cloak increases all base stats by +8 and HP Max by +400. The Seal of the Eagle is prominently displayed.,英雄的雄鷹披風提供全能力值 +8 和最大生命 +400。鷹印顯現在披風上。
+PROPITEM_TXT_014730,Syliaca Fillet,獅頭魚肉片
 PROPITEM_TXT_014732,Greemong Jelly,史萊膿果凍
 PROPITEM_TXT_014734,Boo Petal,兩棲毒花的花瓣
 PROPITEM_TXT_014736,Pink Roach Queen Sap,粉紅毒花女王的樹液
@@ -6507,7 +6507,7 @@ PROPITEM_TXT_100135,Power Dice 10 Piece,能量骰子 (A) 碎片
 PROPITEM_TXT_100136,Gather 10 of these to get a Power Dice 10 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (A) 吧。
 PROPITEM_TXT_100137,Power Dice 12 Piece,能量骰子 (S) 碎片
 PROPITEM_TXT_100138,Gather 10 of these to get a Power Dice 12 from Peach.,收集 10 個碎片到波奇那兌換能量骰子 (S) 吧。
-PROPITEM_TXT_013190,Mob Weapon: Zombie,殭屍
+PROPITEM_TXT_013190,Mob Weapon: Zombie,怪物武器：殭屍
 PROPITEM_TXT_100139,Secret Drop Boost,隱藏的掉落提升
 PROPITEM_TXT_100140,You just found a secret Drop boost! Enjoy it!,你發現了隱藏的掉落提升！享受它吧！
 PROPITEM_TXT_010532,The Seeds of Love,愛的種子
@@ -6822,7 +6822,7 @@ PROPITEM_TXT_005044,Fortrin Mask,暴氣面具
 PROPITEM_TXT_100367,Mocomochi Lucky Box (Event),摩可摩奇幸運箱 (活動)
 PROPITEM_TXT_100368,A reward found on a Mocomochi! Open it before the end of the event period.,在摩可摩奇上發現的獎勵！活動結束前開啟。
 PROPITEM_TXT_100369,Limited Penya Box,限量金幣箱
-PROPITEM_TXT_100370,A Gacha Box containing Premium Consumables! The last player to open it receives a Shower Costume Box. All items are Soul-Linked.,內含高級消耗品的轉蛋箱！最後一個打開它的玩家會收到一個淋浴服裝箱。所有物品皆為角色綁定。
+PROPITEM_TXT_100370,A Gacha Box containing Premium Consumables! The last player to open it receives a Shower Costume Box. All items are Soul-Linked.,內含高級消耗品的轉蛋箱！最後一個打開它的玩家會收到一個淋浴時裝箱。所有物品皆為角色綁定。
 PROPITEM_TXT_011024,Shower Set (M),淋浴套裝 (男)
 PROPITEM_TXT_011025,Complete Shower Set for male characters.,男角色使用的完整淋浴套裝。
 PROPITEM_TXT_011034,Shower Set (F),淋浴套裝 (女)
@@ -7178,7 +7178,7 @@ PROPITEM_TXT_100689,White Alien Octopus,月白外星章魚
 PROPITEM_TXT_100690,Green Alien Octopus,翠綠外星章魚
 PROPITEM_TXT_100691,Black Alien Octopus,黑墨外星章魚
 PROPITEM_TXT_100692,A cute Alien Octopus that follows its master around and picks up dropped items,可愛的外星章魚會跟隨主人並撿起掉落的物品
-PROPITEM_TXT_100693,International Guild Costume Box,國際公會服裝箱
+PROPITEM_TXT_100693,International Guild Costume Box,國際公會時裝箱
 PROPITEM_TXT_100694,Box only for the International Guild. Select which item you want to receive!,國際公會專用箱。選擇你想獲得的物品！
 PROPITEM_TXT_100695,International Guild Suit (F),國際公會服裝 (女)
 PROPITEM_TXT_100696,International Guild Suit (M),國際公會服裝 (男)
@@ -7517,7 +7517,7 @@ PROPITEM_TXT_100952,Quest item that drops from Augu.,[戰利品] 從奧古掉落
 PROPITEM_TXT_100953,Green Crystal,綠水晶
 PROPITEM_TXT_100954,Quest item that drops from Ghosts of the Forgotten.,[戰利品] 從被遺忘幽靈掉落。
 PROPITEM_TXT_100955,Blue Crystal,藍水晶
-PROPITEM_TXT_100956,Quest item that drops from Mammoth.,巨獸掉落的任務物品。
+PROPITEM_TXT_100956,Quest item that drops from Mammoth.,[戰利品] 從猛獁象掉落。
 PROPITEM_TXT_100957,Blinkwing of Azria,阿茲里亞傳送翅膀
 PROPITEM_TXT_100958,Teleport to Azria,可以傳送到阿茲里亞的翅膀
 PROPITEM_TXT_100959,Pet Transmute,寵物外觀轉換
@@ -7525,7 +7525,7 @@ PROPITEM_TXT_100960,This item will give a new random appearance to your pet. The
 PROPITEM_TXT_100961,Cyclops X Life Gem,獨眼巨人 X 生命寶石
 PROPITEM_TXT_102038,Tooth of Leyena,血狼之牙
 PROPITEM_TXT_102039,A tooth of hungry monsters. Take it to Chonjang in town!!,飢餓怪物的牙齒。把它帶到城裡的鍾江！！
-PROPITEM_TXT_008902,Red Chips,紅籌碼
+PROPITEM_TXT_008902,Red Chips,紅色籌碼
 PROPITEM_TXT_008903,Old Guild Siege reward. Used to buy items from Waforu.,舊公會戰獎勵，用於從瓦普勒購買物品。
 PROPITEM_TXT_009208,Obsidian Cruentus Armor Set (M),黑曜克魯恩特斯防具套裝 (男)
 PROPITEM_TXT_009209,Level 120 PvP Knight Set.,120 級 PvP 騎士套裝。
@@ -7577,8 +7577,8 @@ PROPITEM_TXT_022517,Beach Ball,沙灘球
 PROPITEM_TXT_022518,Who wants to play?,誰想玩？
 PROPITEM_TXT_022519,Parasol,陽傘
 PROPITEM_TXT_022520,Can't forget this when at the beach!,在海灘時不能忘記這個！
-PROPITEM_TXT_100966,Swimwear Costume Box,泳裝服裝箱
-PROPITEM_TXT_100967,Beachwear Costume Box,海灘裝服裝箱
+PROPITEM_TXT_100966,Swimwear Costume Box,泳裝時裝箱
+PROPITEM_TXT_100967,Beachwear Costume Box,海灘裝時裝箱
 PROPITEM_TXT_100968,Red Beachwear Set (M),紅色海灘裝套裝 (男)
 PROPITEM_TXT_100969,Contains Red Beachwear and Red Summer Sneakers for Male characters.,內含男角色使用的紅色海灘裝和紅色夏季運動鞋。
 PROPITEM_TXT_100970,Orange Beachwear Set (F),橙色海灘裝套裝 (女)
@@ -7587,10 +7587,10 @@ PROPITEM_TXT_100972,Beach Box A,沙灘箱 A
 PROPITEM_TXT_100973,Beach Box B,沙灘箱 B
 PROPITEM_TXT_100974,Superior Beach Box A,高級沙灘箱 A
 PROPITEM_TXT_100975,Superior Beach Box B,高級沙灘箱 B
-PROPITEM_TXT_100976,There is a chance to get a time-limited soul-linked Beachwear Costume Box.,有機會獲得限時角色綁定海灘裝服裝箱。
-PROPITEM_TXT_100977,There is a chance to get a time-limited soul-linked Swimwear Costume Box.,有機會獲得限時角色綁定泳裝服裝箱。
-PROPITEM_TXT_100978,There is a chance to get a Scroll of SProtect or a Beachwear Costume Box.,有機會獲得精煉防爆卷軸或海灘裝服裝箱。
-PROPITEM_TXT_100979,There is a chance to get a Scroll of SProtect or a Swimwear Costume Box.,有機會獲得精煉防爆卷軸或泳裝服裝箱。
+PROPITEM_TXT_100976,There is a chance to get a time-limited soul-linked Beachwear Costume Box.,有機會獲得限時角色綁定海灘裝時裝箱。
+PROPITEM_TXT_100977,There is a chance to get a time-limited soul-linked Swimwear Costume Box.,有機會獲得限時角色綁定泳裝時裝箱。
+PROPITEM_TXT_100978,There is a chance to get a Scroll of SProtect or a Beachwear Costume Box.,有機會獲得精煉防爆卷軸或海灘裝時裝箱。
+PROPITEM_TXT_100979,There is a chance to get a Scroll of SProtect or a Swimwear Costume Box.,有機會獲得精煉防爆卷軸或泳裝時裝箱。
 PROPITEM_TXT_100980,Baby Shark Costume Lucky Box,鯊鯊寶寶服裝幸運箱
 PROPITEM_TXT_100981,This box contains a Baby Shark Costume Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的鯊鯊寶寶時裝套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_100982,Baby Shark 10% Green Set,鯊鯊寶寶 10% 綠色套裝
@@ -8106,7 +8106,7 @@ PROPITEM_TXT_101467,Menhera Kei Green Patch,病嬌系綠色飾品
 PROPITEM_TXT_101468,Menhera Kei Yellow Patch,病嬌系黃色飾品
 PROPITEM_TXT_101469,Menhera Kei Black Patch,病嬌系黑色飾品
 PROPITEM_TXT_101470,Menhera Kei White Patch,病嬌系白色飾品
-PROPITEM_TXT_101471,"Exchange 10 mosquitoes and 50,000 Penya for a Rock-Paper-Scissors coupon to the Mayor of Flarine.","拿 10 隻蚊子和 50,000 金幣，即可向布拉里斯市長兌換一張猜拳使用券。"
+PROPITEM_TXT_101471,"Exchange 10 mosquitoes and 50,000 Penya for a Rock-Paper-Scissors coupon to the Mayor of Flarine.","拿 10 隻蚊子和 50,000 金幣，即可向布拉里斯市長兌換一張剪刀石頭布使用券。"
 PROPITEM_TXT_101472,Low Star Sign Cloak (Aries),低階星座披風 (牡羊座)
 PROPITEM_TXT_101473,Low Star Sign Cloak (Taurus),低階星座披風 (金牛座)
 PROPITEM_TXT_101474,Low Star Sign Cloak (Gemini),低階星座披風 (雙子座)
@@ -8124,25 +8124,25 @@ PROPITEM_TXT_101485,Star Sign Cloak Box,星座披風箱
 PROPITEM_TXT_101486,Select which Star Sign Cloak (All Stats +5) you want to receive!,選擇你想獲得的星座披風 (全能力值 +5)！
 PROPITEM_TXT_101487,Low Star Sign Cloak Box,低階星座披風箱
 PROPITEM_TXT_101488,Select which Low Star Sign Cloak (All Stats +3) you want to receive!,選擇你想獲得的低階星座披風 (全能力值 +3)！
-PROPITEM_TXT_101489,RPS Consumable Lucky Box,猜拳消耗品幸運箱
+PROPITEM_TXT_101489,RPS Consumable Lucky Box,剪刀石頭布消耗品幸運箱
 PROPITEM_TXT_101490,This box contains a random consumable.,此箱子內含一個隨機消耗品。
-PROPITEM_TXT_101491,Upgraded RPS Consumable Lucky Box,猜拳高級消耗品幸運箱
+PROPITEM_TXT_101491,Upgraded RPS Consumable Lucky Box,剪刀石頭布高級消耗品幸運箱
 PROPITEM_TXT_101492,This box contains a random premium consumable.,此箱子內含一個隨機高級消耗品。
-PROPITEM_TXT_101493,RPS Reward Box Lv 2,猜拳消耗品獎勵箱 Lv 2
-PROPITEM_TXT_101494,This box contains many rewards including a Upgraded RPS Consumable Lucky Box.,此箱子內含許多獎勵，有猜拳高級消耗品幸運箱。
-PROPITEM_TXT_101495,RPS Reward Box Lv 3,猜拳消耗品獎勵箱 Lv 3
+PROPITEM_TXT_101493,RPS Reward Box Lv 2,剪刀石頭布獎勵箱 Lv 2
+PROPITEM_TXT_101494,This box contains many rewards including a Upgraded RPS Consumable Lucky Box.,此箱子內含許多獎勵，有剪刀石頭布高級消耗品幸運箱。
+PROPITEM_TXT_101495,RPS Reward Box Lv 3,剪刀石頭布獎勵箱 Lv 3
 PROPITEM_TXT_101496,This box contains many rewards including a Vital Drink X or Refresher Hold and Upcut Stone.,此箱子內含許多獎勵，有無限活力多或無限魔力多和力量之石。
-PROPITEM_TXT_101498,RPS Reward Box Lv 4,猜拳消耗品獎勵箱 Lv 4
+PROPITEM_TXT_101498,RPS Reward Box Lv 4,剪刀石頭布獎勵箱 Lv 4
 PROPITEM_TXT_101499,"This box contains many rewards including a Scroll of Sprint, a Scroll of Amplification ES and a Activition.",此箱子內含許多獎勵，有一個疾走卷軸、一個經驗值加成卷軸 ES 和無限技能卷軸。
-PROPITEM_TXT_101500,RPS Reward Box Lv 5,猜拳消耗品獎勵箱 Lv 5
+PROPITEM_TXT_101500,RPS Reward Box Lv 5,剪刀石頭布獎勵箱 Lv 5
 PROPITEM_TXT_101501,This box contains many rewards including Scrolls of AProtect.,此箱子內含許多獎勵，有飾品防爆卷軸。
-PROPITEM_TXT_101502,RPS Reward Box Lv 6,猜拳消耗品獎勵箱 Lv 6
+PROPITEM_TXT_101502,RPS Reward Box Lv 6,剪刀石頭布獎勵箱 Lv 6
 PROPITEM_TXT_101503,This box contains many rewards including Scrolls of SProtect.,此箱子內含許多獎勵，有精煉防爆卷軸。
-PROPITEM_TXT_101504,RPS Reward Box Lv 7,猜拳消耗品獎勵箱 Lv 7
+PROPITEM_TXT_101504,RPS Reward Box Lv 7,剪刀石頭布獎勵箱 Lv 7
 PROPITEM_TXT_101505,This box contains many rewards including Limited Packages 300.,此箱子內含許多獎勵，有限量禮包 300。
-PROPITEM_TXT_101506,RPS Reward Box Lv 8,猜拳消耗品獎勵箱 Lv 8
+PROPITEM_TXT_101506,RPS Reward Box Lv 8,剪刀石頭布獎勵箱 Lv 8
 PROPITEM_TXT_101507,This box contains many rewards including a Low Star Sign Cloak Box.,此箱子內含許多獎勵，有一個低階星座披風箱。
-PROPITEM_TXT_101508,RPS Reward Box Lv 9,猜拳消耗品獎勵箱 Lv 9
+PROPITEM_TXT_101508,RPS Reward Box Lv 9,剪刀石頭布獎勵箱 Lv 9
 PROPITEM_TXT_101509,This box contains many rewards including a Star Sign Cloak Box.,此箱子內含許多獎勵，有一個星座披風箱。
 PROPITEM_TXT_010396,Chef Set (M),料理師套裝 (男)
 PROPITEM_TXT_010397,Box that contains Chef Set (M),內含料理師套裝 (男) 的箱子
@@ -8158,7 +8158,7 @@ PROPITEM_TXT_101512,Potion Box,藥水盒
 PROPITEM_TXT_101513,Select which Potion or Elixir you want to receive!,選擇你想獲得的藥水或藥劑！
 PROPITEM_TXT_101514,Flask Box,強效藥水箱
 PROPITEM_TXT_101515,Select which Flask you want to receive!,選擇你想獲得的強效藥水！
-PROPITEM_TXT_101516,Scroll of Transmutation,蛻變卷軸
+PROPITEM_TXT_101516,Scroll of Transmutation,外觀轉換卷軸
 PROPITEM_TXT_101517,This scroll permanently destroys an item and adds its appearance to your wardrobe.,此卷軸會永久破壞一件物品並將其外觀添加到你的衣櫥中。
 PROPITEM_TXT_015523,Revert Transmutation Scroll,外觀復原卷軸
 PROPITEM_TXT_015524,A mystical scroll that will undo the effects of an Item Transmutation. Click on this scroll and use it on a transmuted item to return it to its original look.,一個神秘的卷軸，可以解除物品外觀轉換的效果。點選此卷軸並用於已轉換外觀的物品，即可恢復原始外觀。
@@ -8265,8 +8265,8 @@ PROPITEM_TXT_101617,Baby Wild Rabbit,小野兔
 PROPITEM_TXT_101618,Cute Wild Rabbit that follows its owner around and picks up dropped items.,可愛的小野兔會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_101619,Puppy,小狗
 PROPITEM_TXT_101620,A cute Puppy that follows its master around and picks up dropped items.,可愛的小狗會跟隨主人並撿起掉落的物品。
-PROPITEM_TXT_013002,Ghastly Ghoul Set (M),殭屍套裝 (男)
-PROPITEM_TXT_013012,Ghastly Ghoul Set (F),殭屍套裝 (女)
+PROPITEM_TXT_013002,Ghastly Ghoul Set (M),食屍鬼套裝 (男)
+PROPITEM_TXT_013012,Ghastly Ghoul Set (F),食屍鬼套裝 (女)
 PROPITEM_TXT_016863,Vampire Set (M),吸血鬼套裝 (男)
 PROPITEM_TXT_016864,Vampire set for Male characters,男角色使用的吸血鬼套裝
 PROPITEM_TXT_016865,Vampire Set (F),吸血鬼套裝 (女)
@@ -8367,14 +8367,14 @@ PROPITEM_TXT_101711,Pink Hot Chocolate Kitty,粉色熱巧克力小貓
 PROPITEM_TXT_101712,Purple Hot Chocolate Kitty,紫色熱巧克力小貓
 PROPITEM_TXT_101713,Black Hot Chocolate Kitty,黑色熱巧克力小貓
 PROPITEM_TXT_101714,Grey Hot Chocolate Kitty,灰色熱巧克力小貓
-PROPITEM_TXT_101715,Halloween Costume Box,萬聖節服裝箱
-PROPITEM_TXT_101716,"Select if you want to receive a Skeleton Set, Ghastly Ghoul Set, Mummy Set or Vampire Set!",選擇你想獲得的骷髏套裝、殭屍套裝、木乃伊套裝或吸血鬼套裝！
+PROPITEM_TXT_101715,Halloween Costume Box,萬聖節時裝箱
+PROPITEM_TXT_101716,"Select if you want to receive a Skeleton Set, Ghastly Ghoul Set, Mummy Set or Vampire Set!",選擇你想獲得的骷髏套裝、食屍鬼套裝、木乃伊套裝或吸血鬼套裝！
 PROPITEM_TXT_101717,Halloween Consumable Package,萬聖節消耗品禮包
 PROPITEM_TXT_101718,"A package containing 20 Upcut Stone, 20 Potion Box, 20 Flask Box, 20 Vital Drink X or Refresher Hold and 10 Bull Hamstern. All items are also linked.",禮包內含 20x 力量之石、20x 藥水盒、20x 強效藥水箱、20x 無限活力多或無限魔力多與 10x 飛鼠肉。所有物品皆為綁定。
 PROPITEM_TXT_101719,Halloween Smelting Scroll Package A,萬聖節精煉卷軸禮包 A
-PROPITEM_TXT_101720,"A package containing 25 Scroll of SProtect, 25 Scroll of Weapon Bonus and a Halloween Costume Box (choose Skeleton Set or Ghastly Ghoul Set or Mummy Set or Vampire Set). All items are also linked.",禮包內含 25x 精煉防爆卷軸、25x 武器喚醒卷軸與一個萬聖節服裝箱 (選擇骷髏套裝或殭屍套裝或木乃伊套裝或吸血鬼套裝)。所有物品皆為綁定。
+PROPITEM_TXT_101720,"A package containing 25 Scroll of SProtect, 25 Scroll of Weapon Bonus and a Halloween Costume Box (choose Skeleton Set or Ghastly Ghoul Set or Mummy Set or Vampire Set). All items are also linked.",禮包內含 25x 精煉防爆卷軸、25x 武器喚醒卷軸與一個萬聖節時裝箱 (選擇骷髏套裝或食屍鬼套裝或木乃伊套裝或吸血鬼套裝)。所有物品皆為綁定。
 PROPITEM_TXT_101721,Halloween Smelting Scroll Package B,萬聖節精煉卷軸禮包 B
-PROPITEM_TXT_101722,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Halloween Costume Box (choose Skeleton Set or Ghastly Ghoul Set or Mummy Set or Vampire Set). All items are also linked.",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個萬聖節服裝箱 (選擇骷髏套裝或殭屍套裝或木乃伊套裝或吸血鬼套裝)。所有物品皆為綁定。
+PROPITEM_TXT_101722,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Halloween Costume Box (choose Skeleton Set or Ghastly Ghoul Set or Mummy Set or Vampire Set). All items are also linked.",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個萬聖節時裝箱 (選擇骷髏套裝或食屍鬼套裝或木乃伊套裝或吸血鬼套裝)。所有物品皆為綁定。
 PROPITEM_TXT_101723,Halloween ES Scroll Package,萬聖節經驗值加成卷軸 ES 禮包
 PROPITEM_TXT_101724,"A package containing 15 Scroll of Amplification ES, 15 Upcut Stone, 15 Vital Drink X or Refresher Hold and 20 Scroll of Return Town. All items are also linked.",禮包內含 15x 經驗值加成卷軸 ES、15x 力量之石、15x 無限活力多或無限魔力多與 20x 回城卷軸。所有物品皆為綁定。
 PROPITEM_TXT_101725,Halloween Newcomer ES Scroll Package,萬聖節新人經驗值加成卷軸 ES 禮包
@@ -8400,7 +8400,7 @@ PROPITEM_TXT_008459,Mummy shoes for Female characters. All the pieces were broug
 PROPITEM_TXT_008460,Mummy Set (F),木乃伊套裝 (女)
 PROPITEM_TXT_008461,Mummy costume set for Female characters. All the pieces were brought from Egypt.,女角色使用的木乃伊套裝，所有部件都來自埃及。
 PROPITEM_TXT_101727,Low Scroll of Amplification ES,低階經驗值加成卷軸 ES
-PROPITEM_TXT_101728,x1.25 Exp. for 1 hour. This buff is not stackable.,經驗值加成 x1.25 倍，持續 1 小時。此效果不可疊加。
+PROPITEM_TXT_101728,x1.25 Exp. for 1 hour. This buff is not stackable.,經驗值 x1.25，持續 1 小時。此效果不可疊加。
 PROPITEM_TXT_101729,Frog Set,青蛙套裝
 PROPITEM_TXT_101730,Lamb Set,喀什米爾羊毛套裝
 PROPITEM_TXT_101731,Bull's and Milk Cow Set,公牛和乳牛套裝
@@ -8442,7 +8442,7 @@ PROPITEM_TXT_101765,Clockworks Big Sword,時空毀滅者巨劍
 PROPITEM_TXT_101766,Clockworks Big Axe,時空毀滅者大斧
 PROPITEM_TXT_101767,Clockworks Weapon Skin Box,時空毀滅者武器外觀箱
 PROPITEM_TXT_101768,Select which Clockworks weapon or shield skin you want to receive!,選擇你想獲得的時空毀滅者武器或盾牌外觀！
-PROPITEM_TXT_101769,藐视全服 Guild Costume Box,藐視全服公會服裝箱
+PROPITEM_TXT_101769,藐视全服 Guild Costume Box,藐視全服公會時裝箱
 PROPITEM_TXT_101770,Box only for the 藐视全服 Guild. Select which item you want to receive!,藐視全服公會專用箱。選擇你想獲得的物品！
 PROPITEM_TXT_101771,藐视全服 Guild Suit (F),藐視全服公會服裝 (女)
 PROPITEM_TXT_101772,藐视全服 Guild Suit (M),藐視全服公會服裝 (男)
@@ -8470,12 +8470,12 @@ PROPITEM_TXT_101793,Clockworks Servant Set,時空毀滅者僕人套裝
 PROPITEM_TXT_101794,Clockworks Servant Glass,時空毀滅者僕人眼鏡
 PROPITEM_TXT_101795,Clockworks Servant glass. Are you really serving the Clockworks?,時空毀滅者僕人眼鏡，你真的在服侍時空毀滅者嗎？
 PROPITEM_TXT_101798,Clockworks Servant Cloak,時空毀滅者僕人披風
-PROPITEM_TXT_101799,Violet Halloween Puppet,紫夜萬聖木偶
-PROPITEM_TXT_101800,Orange Halloween Puppet,南瓜萬聖木偶
-PROPITEM_TXT_101801,Beige Halloween Puppet,奶霜萬聖木偶
-PROPITEM_TXT_101802,Pink Halloween Puppet,粉糖萬聖木偶
-PROPITEM_TXT_101803,Grey Halloween Puppet,霧灰萬聖木偶
-PROPITEM_TXT_101804,White Halloween Puppet,幽白萬聖木偶
+PROPITEM_TXT_101799,Violet Halloween Puppet,紫羅蘭色萬聖節木偶
+PROPITEM_TXT_101800,Orange Halloween Puppet,橙色萬聖節木偶
+PROPITEM_TXT_101801,Beige Halloween Puppet,米色萬聖節木偶
+PROPITEM_TXT_101802,Pink Halloween Puppet,粉色萬聖節木偶
+PROPITEM_TXT_101803,Grey Halloween Puppet,灰色萬聖節木偶
+PROPITEM_TXT_101804,White Halloween Puppet,白色萬聖節木偶
 PROPITEM_TXT_101805,A cute Halloween Puppet that follows its master around and picks up dropped items.,可愛的萬聖節木偶會跟隨主人並撿起掉落的物品。
 PROPITEM_TXT_101806,Halloween Bat Costume Lucky Box,萬聖節蝙蝠服裝幸運箱
 PROPITEM_TXT_101807,This box contains a Halloween Bat Costume Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的萬聖節蝙蝠時裝套裝。開啟幸運箱後可選擇性別。
@@ -8686,16 +8686,16 @@ PROPITEM_TXT_102016,Soccer Gold Box,足球金箱
 PROPITEM_TXT_102017,Soccer Silver Box,足球銀箱
 PROPITEM_TXT_102018,Soccer Bronze Box,足球銅箱
 PROPITEM_TXT_102019,This box contains many rewards for the soccer event participants!,此箱子內含許多給足球活動參與者的獎勵！
-PROPITEM_TXT_102020,Soccer Costume Box,足球服裝箱
+PROPITEM_TXT_102020,Soccer Costume Box,足球時裝箱
 PROPITEM_TXT_102021,"Select if you want to receive a Red, Blue or White Soccer Set!",選擇你想獲得的紅色、藍色或白色足球套裝！
 PROPITEM_TXT_102036,Turkey Buff Box,火雞加成箱
 PROPITEM_TXT_102037,"Select if you want to receive 10 of Red, Green, Blue or Yellow Turkey! Each item provides +50% Exp and a +30 Stat for 1 hour. Does not stack with Scroll of Amplification ES, Elixir nor Flask.",選擇你想獲得的 10 個紅色、綠色、藍色或黃色火雞！每個提供經驗值 +50% 和能力值 +30，持續 1 小時。無法與經驗值加成卷軸 ES、藥水或強效藥水疊加。
 PROPITEM_TXT_102022,Thanksgiving ES Scroll Package,感恩節經驗值加成卷軸 ES 禮包
 PROPITEM_TXT_102023,"A package containing 15 Upcut Stone, 15 Vital Drink X or Refresher Hold, 20 Scroll of Return and a Turkey Buff Box. All items are also linked.",禮包內含 15x 力量之石、15x 無限活力多或無限魔力多、20x 回程卷軸與一個火雞加成箱。所有物品皆為綁定。
 PROPITEM_TXT_102024,Thanksgiving Smelting Scroll Package A,感恩節精煉卷軸禮包 A
-PROPITEM_TXT_102025,"A package containing 25 Scroll of SProtect, 25 Scroll of Weapon Bonus and a Soccer Costume Box. All items are also linked.",禮包內含 25x 精煉防爆卷軸、25x 武器喚醒卷軸與一個足球服裝箱。所有物品皆為綁定。
+PROPITEM_TXT_102025,"A package containing 25 Scroll of SProtect, 25 Scroll of Weapon Bonus and a Soccer Costume Box. All items are also linked.",禮包內含 25x 精煉防爆卷軸、25x 武器喚醒卷軸與一個足球時裝箱。所有物品皆為綁定。
 PROPITEM_TXT_102026,Thanksgiving Smelting Scroll Package B,感恩節精煉卷軸禮包 B
-PROPITEM_TXT_102027,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Soccer Costume Box. All items are also linked.",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個足球服裝箱。所有物品皆為綁定。
+PROPITEM_TXT_102027,"A package containing 25 Scroll of GProtect, 45 Scroll of AProtect and a Soccer Costume Box. All items are also linked.",禮包內含 25x 穿洞防爆卷軸、45x 飾品防爆卷軸與一個足球時裝箱。所有物品皆為綁定。
 PROPITEM_TXT_102028,Red Turkey,紅火雞
 PROPITEM_TXT_102029,"This roasted turkey provides +50% Exp and +30 STR for 1 hour. Does not stack with Scroll of Amplification ES, Elixir of the Tiger nor Flask of the Tiger.",這隻烤火雞提供經驗值 +50% 和力量 +30，持續 1 小時。無法與經驗值加成卷軸 ES、力量藥水或強效力量藥水疊加。
 PROPITEM_TXT_102030,Green Turkey,綠火雞
@@ -8862,18 +8862,18 @@ PROPITEM_TXT_102253,Volt Card (D),電壓卡片 (D)
 PROPITEM_TXT_102254,Gives +0.4% Skill Damage when applied to a pierced weapon or shield.,鑲嵌於已穿洞的武器或盾牌時，技能傷害 +0.4%。
 PROPITEM_TXT_009632,Cat Bell,貓鈴鐺
 PROPITEM_TXT_009633,Quest item that drops from Catsy's,[戰利品] 從凱西貓掉落
-PROPITEM_TXT_009634,Harpy Feather,神鷹羽毛
-PROPITEM_TXT_009635,Quest item that drops from Harpy's,神鷹掉落的任務物品
+PROPITEM_TXT_009634,Harpy Feather,鷹身女妖羽毛
+PROPITEM_TXT_009635,Quest item that drops from Harpy's,[戰利品] 從鷹身女妖掉落
 PROPITEM_TXT_009636,Gullah Mud,原野之靈泥土
 PROPITEM_TXT_009637,Quest item that drops from Gullah's,[戰利品] 從原野之靈掉落
 PROPITEM_TXT_009638,Snake Tongue,蛇舌
-PROPITEM_TXT_009639,Quest item that drops from Abraxas,飛蛾掉落的任務物品
+PROPITEM_TXT_009639,Quest item that drops from Abraxas,[戰利品] 從阿布拉克薩斯掉落
 PROPITEM_TXT_009640,Hague Nail,女巫指甲
 PROPITEM_TXT_009641,Quest item that drops from Hague's,[戰利品] 從女巫掉落
 PROPITEM_TXT_009642,Tengu Bill,天狗的鳥喙
 PROPITEM_TXT_009643,Quest item that drops from Tengu's.,[戰利品] 從天狗掉落。
-PROPITEM_TXT_009644,Horn of Asterius,羊首獅身的角
-PROPITEM_TXT_009645,Quest item that drops from Asterius,羊首獅身掉落的任務物品
+PROPITEM_TXT_009644,Horn of Asterius,阿斯特里歐斯的角
+PROPITEM_TXT_009645,Quest item that drops from Asterius,[戰利品] 從阿斯特里歐斯掉落
 PROPITEM_TXT_009646,Magic Bead,魔力晶球
 PROPITEM_TXT_009647,Quest item that drops from Dantalian,[戰利品] 從泰坦利安掉落
 PROPITEM_TXT_009648,Strange Ivory,奇怪象牙
@@ -8889,7 +8889,7 @@ PROPITEM_TXT_102176,Christmas Cookie,聖誕餅乾
 PROPITEM_TXT_102177,Santa's baker made it especially for him.,聖誕老人的麵包師特別為他做的。
 PROPITEM_TXT_102178,Christmas Gacha Box,聖誕轉蛋箱
 PROPITEM_TXT_102179,A reward found during Christmas Event!,在聖誕節活動中找到的獎勵！
-PROPITEM_TXT_102180,Christmas Costume Box,聖誕服裝箱
+PROPITEM_TXT_102180,Christmas Costume Box,聖誕時裝箱
 PROPITEM_TXT_102181,Giant Thief Santa Reward Box (Rank S),聖誕小偷獎勵箱 (S 級)
 PROPITEM_TXT_102182,Giant Thief Santa Reward Box (Rank A),聖誕小偷獎勵箱 (A 級)
 PROPITEM_TXT_102183,Giant Thief Santa Reward Box (Rank B),聖誕小偷獎勵箱 (B 級)
@@ -8916,7 +8916,7 @@ PROPITEM_TXT_102222,Rudolph Shield,麋鹿盾
 PROPITEM_TXT_102223,Rudolph Weapon Skin Box,麋鹿武器外觀箱
 PROPITEM_TXT_102224,Select which Rudolph weapon or shield skin you want to receive!,選擇你想獲得的麋鹿武器或盾牌外觀！
 PROPITEM_TXT_102259,十年故清欢 Guild Cloak,十年故清歡公會披風
-PROPITEM_TXT_102260,Glory Guild Costume Box,榮耀公會服裝箱
+PROPITEM_TXT_102260,Glory Guild Costume Box,榮耀公會時裝箱
 PROPITEM_TXT_102261,Box only for the Glory Guild. Select which item you want to receive!,榮耀公會專用箱。選擇你想獲得的物品！
 PROPITEM_TXT_102262,Glory Guild Suit (F),榮耀公會服裝 (女)
 PROPITEM_TXT_102263,Glory Guild Suit (M),榮耀公會服裝 (男)
@@ -9158,7 +9158,7 @@ PROPITEM_TXT_200280,The Winter Wizard 2% White Set for female characters.,女角
 PROPITEM_TXT_200281,Winter Wizard Lucky Box,冬季巫師幸運箱
 PROPITEM_TXT_200282,This box contains a Winter Wizard Set with Speed bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的冬季巫師套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_200283,Extra Bag (30 days) (Event),背包擴充 (30 天) (活動)
-PROPITEM_TXT_200284,Rabbit Costume Box,兔兔服裝箱
+PROPITEM_TXT_200284,Rabbit Costume Box,兔兔時裝箱
 PROPITEM_TXT_200287,Rabbit Set (M),兔兔套裝 (男)
 PROPITEM_TXT_200288,Rabbit Set for male characters.,男角色使用的兔兔套裝。
 PROPITEM_TXT_200289,Rabbit Set (F),兔兔套裝 (女)
@@ -9218,8 +9218,8 @@ PROPITEM_TXT_400342,Lightning Rod,避雷針
 PROPITEM_TXT_400343,Quest Item: A lightning rod that can draw away small amounts of lightning from an area.,[任務道具] 一根避雷針，可以從一個區域帶走少量閃電。
 PROPITEM_TXT_400344,Supercharged Lightning Rod,增壓避雷針
 PROPITEM_TXT_400345,Quest Item: A supercharged lightning rod that can draw away massive amounts of lightning from an area.,[任務道具] 一個增壓避雷針，可以從一個區域吸引大量閃電。
-PROPITEM_TXT_400346,Heart of Red Otem,紅歐騰之心
-PROPITEM_TXT_400347,Quest Item: The heart of a Red Otem from deep inside the Iblis dungeon.,[任務道具] 來自伊普里司神殿深處的紅歐騰的心臟。
+PROPITEM_TXT_400346,Heart of Red Otem,紅堆堆樂之心
+PROPITEM_TXT_400347,Quest Item: The heart of a Red Otem from deep inside the Iblis dungeon.,[任務道具] 來自伊普里司神殿深處的紅堆堆樂的心臟。
 PROPITEM_TXT_400348,Clothing Scrap,衣物碎片
 PROPITEM_TXT_400349,Quest Item: The remaining clothing of adventurers lost inside the Rhisis Catacombs.,[任務道具] 遺失在黎席斯墓窟中的冒險者剩餘的衣服。
 PROPITEM_TXT_400350,Broken Shield,破盾
@@ -9253,11 +9253,11 @@ PROPITEM_TXT_400377,Skeleton General Head,冥骸將軍頭
 PROPITEM_TXT_400378,Old Rut Pipe,舊根獸管
 PROPITEM_TXT_400379,Cache of Bubble,巴布樂的儲藏
 PROPITEM_TXT_400380,Quest Item: An ancient cache in the shape of a bubble. It is said to contain great power.,[任務道具] 一個泡泡狀的古老寶藏。據說蘊含著強大的力量。
-PROPITEM_TXT_400381,Elemental Def-Upcut Stone Box,元素防禦石箱
+PROPITEM_TXT_400381,Elemental Def-Upcut Stone Box,元素防禦石自選箱
 PROPITEM_TXT_400382,Select which elemental def-upcut stone you want!,選擇你想要的元素防禦石！
 PROPITEM_TXT_400383,Syliaca DNA,獅頭魚 DNA
 PROPITEM_TXT_400384,Quest Item: Syliaca DNA used to better understand the disaster in the Cave of Envy.,[任務道具] 獅頭魚 DNA，用於更了解嫉妒洞窟中的災難。
-PROPITEM_TXT_400385,Elemental Upcut Stone Box,元素攻擊石箱
+PROPITEM_TXT_400385,Elemental Upcut Stone Box,元素攻擊石自選箱
 PROPITEM_TXT_400386,Select which elemental upcut stone you want!,選擇你想要的元素攻擊石！
 PROPITEM_TXT_400387,Echo of Herness,赫涅斯的迴聲
 PROPITEM_TXT_400388,Quest Item: An echo of an ancient god. You can still feel power emanating from this relic.,[任務道具] 古神的迴聲。你仍然可以感受到這件遺物散發出的力量。
@@ -10669,9 +10669,9 @@ PROPITEM_TXT_300043,You can exchange these pieces to FWC Jewelry at [FWC Manager
 PROPITEM_TXT_300045,Magic Power Statted Glasses (Black),魔法力量數值眼鏡 (黑色)
 PROPITEM_TXT_300046,Attack Statted Glasses (Black),攻擊數值眼鏡 (黑色)
 PROPITEM_TXT_300047,Defense Statted Glasses (Black),防禦數值眼鏡 (黑色)
-PROPITEM_TXT_300048,Healing Statted Glasses (Black),治療數值眼鏡 (黑色)
+PROPITEM_TXT_300048,Healing Statted Glasses (Black),治癒數值眼鏡 (黑色)
 PROPITEM_TXT_300049,Defense Statted Hipster Glasses (Black),防禦數值流行終結者太陽眼鏡 (黑色)
-PROPITEM_TXT_300050,Healing Statted Hipster Glasses (Black),治療數值流行終結者太陽眼鏡 (黑色)
+PROPITEM_TXT_300050,Healing Statted Hipster Glasses (Black),治癒數值流行終結者太陽眼鏡 (黑色)
 PROPITEM_TXT_300051,Statted Hipster Glasses (Black) (7 Days),附屬性流行終結者太陽眼鏡 (黑色) (7 天)
 PROPITEM_TXT_300052,Select which Statted Hipster Glasses (Black) you would like to receive (7 Days)!,選擇你想獲得的附屬性流行終結者太陽眼鏡 (黑色) (7 天)！
 PROPITEM_TXT_300053,Statted Cat Mask (7 Days),附屬性貓咪面具 (7 天)
@@ -10681,11 +10681,11 @@ PROPITEM_TXT_300056,Select which Statted Fox Mask you would like to receive (7 D
 PROPITEM_TXT_300057,Magic Power Statted Cat Mask,魔法力量數值貓咪面具
 PROPITEM_TXT_300058,Attack Statted Cat Mask,攻擊數值貓咪面具
 PROPITEM_TXT_300059,Defense Statted Cat Mask,防禦數值貓咪面具
-PROPITEM_TXT_300060,Healing Statted Cat Mask,治療數值貓咪面具
+PROPITEM_TXT_300060,Healing Statted Cat Mask,治癒數值貓咪面具
 PROPITEM_TXT_300061,Magic Power Statted Fox Mask,魔法力量數值狐狸面具
 PROPITEM_TXT_300062,Attack Statted Fox Mask,攻擊數值狐狸面具
 PROPITEM_TXT_300063,Defense Statted Fox Mask,防禦數值狐狸面具
-PROPITEM_TXT_300064,Healing Statted Fox Mask,治療數值狐狸面具
+PROPITEM_TXT_300064,Healing Statted Fox Mask,治癒數值狐狸面具
 PROPITEM_TXT_300065,Bloodthirsty Iren Wings,嗜血刀尾蚊之翼
 PROPITEM_TXT_300066,Adorned Bloodthirsty Iren Wings,裝飾的嗜血刀尾蚊之翼
 PROPITEM_TXT_300067,Corrupted Bloodthirsty Iren Wings,腐化的嗜血刀尾蚊之翼
@@ -11307,12 +11307,12 @@ PROPITEM_TXT_009398,Hip-Hop Set (M),嘻哈套裝 (男)
 PROPITEM_TXT_009399,Hip-Hop Set for Male characters,男角色使用的嘻哈套裝
 PROPITEM_TXT_321524,Blank Wings,空白的翅膀
 PROPITEM_TXT_121471,Red Mosquito,紅蚊子
-PROPITEM_TXT_121472,Red Rock-Paper-Scissors Coupon,紅色猜拳使用券
-PROPITEM_TXT_121473,2023 RPS Reward Box Lv 5,2023 猜拳活動獎勵箱 Lv 5
-PROPITEM_TXT_121474,2023 RPS Reward Box Lv 6,2023 猜拳活動獎勵箱 Lv 6
-PROPITEM_TXT_121475,2023 RPS Reward Box Lv 7,2023 猜拳活動獎勵箱 Lv 7
-PROPITEM_TXT_121476,2023 RPS Reward Box Lv 8,2023 猜拳活動獎勵箱 Lv 8
-PROPITEM_TXT_121477,2023 RPS Reward Box Lv 9,2023 猜拳活動獎勵箱 Lv 9
+PROPITEM_TXT_121472,Red Rock-Paper-Scissors Coupon,紅色剪刀石頭布使用券
+PROPITEM_TXT_121473,2023 RPS Reward Box Lv 5,2023 剪刀石頭布獎勵箱 Lv 5
+PROPITEM_TXT_121474,2023 RPS Reward Box Lv 6,2023 剪刀石頭布獎勵箱 Lv 6
+PROPITEM_TXT_121475,2023 RPS Reward Box Lv 7,2023 剪刀石頭布獎勵箱 Lv 7
+PROPITEM_TXT_121476,2023 RPS Reward Box Lv 8,2023 剪刀石頭布獎勵箱 Lv 8
+PROPITEM_TXT_121477,2023 RPS Reward Box Lv 9,2023 剪刀石頭布獎勵箱 Lv 9
 PROPITEM_TXT_121478,Rescue Certificate,救援證書
 PROPITEM_TXT_121479,You can obtain it after rescuing Leo. You can exchange it at the NPC Noah in the town for other rewards.,拯救里奧後即可獲得。可以在城鎮 NPC 諾亞處兌換其他獎勵。
 PROPITEM_TXT_121481,This purchase gives you more rewards during the Starter Pass season,此次購買可讓你在新手通行證賽季獲得更多獎勵
@@ -11619,8 +11619,8 @@ PROPITEM_TXT_122761,White Spy Set,白色情報員套裝
 PROPITEM_TXT_121762,Spy Set,情報員套裝
 PROPITEM_TXT_121763,Giraffe Set,長頸鹿套裝
 PROPITEM_TXT_121764,Steam Punk Set,蒸氣龐克套裝
-PROPITEM_TXT_121765,Lucky RPS Reward Box,幸運猜拳獎勵箱
-PROPITEM_TXT_121766,This box is a reward by Lucky RPS event.,這個箱子是幸運猜拳活動的獎勵。
+PROPITEM_TXT_121765,Lucky RPS Reward Box,幸運剪刀石頭布獎勵箱
+PROPITEM_TXT_121766,This box is a reward by Lucky RPS event.,這個箱子是幸運剪刀石頭布活動的獎勵。
 PROPITEM_TXT_121767,Light Prince Crown,光明王子皇冠
 PROPITEM_TXT_121768,Light Prince Suit,光明王子上衣
 PROPITEM_TXT_121769,Light Prince Gloves,光明王子手套
@@ -11737,13 +11737,13 @@ PROPITEM_TXT_400006,W-Token,W 代幣
 PROPITEM_TXT_400007,Exchange this token at [Token Merchant] Andrew for a Connect Random Box or a G-Token providing Guild Buffs!,在 [代幣商人] 安德魯處用此代幣兌換連接隨機箱或提供公會增益的 G 代幣！
 PROPITEM_TXT_400008,G-Token,G 代幣
 PROPITEM_TXT_400009,Donate this token to your Guild and unlock Guild Buffs!,將此代幣捐給你的公會並解鎖公會增益！
-PROPITEM_TXT_121900,Red Costume Box (Suit),紅色服裝箱 (上衣)
+PROPITEM_TXT_121900,Red Costume Box (Suit),紅色時裝箱 (上衣)
 PROPITEM_TXT_121901,"Box that gives you better rewards as you upgrade.\nWhen you reach max level, you can get a limited costume (Suit).",當你升級時，箱子會給你更好的獎勵。\n當你達到最高等級時，你可以獲得限定服裝 (上衣)。
-PROPITEM_TXT_121902,Yellow Costume Box (Hat),黃色服裝箱 (帽子)
+PROPITEM_TXT_121902,Yellow Costume Box (Hat),黃色時裝箱 (帽子)
 PROPITEM_TXT_121903,"Box that gives you better rewards as you upgrade.\nWhen you reach max level, you can get a limited costume (Hat).",當你升級時，箱子會給你更好的獎勵。\n當你達到最高等級時，你可以獲得限定服裝 (帽子)。
-PROPITEM_TXT_121904,Blue Costume Box (Gloves),藍色服裝箱 (手套)
+PROPITEM_TXT_121904,Blue Costume Box (Gloves),藍色時裝箱 (手套)
 PROPITEM_TXT_121905,"Box that gives you better rewards as you upgrade.\nWhen you reach max level, you can get a limited costume (Gloves).",當你升級時，箱子會給你更好的獎勵。\n當你達到最高等級時，你可以獲得限定服裝 (手套)。
-PROPITEM_TXT_121906,Green Costume Box (Shoes),綠色服裝箱 (鞋子)
+PROPITEM_TXT_121906,Green Costume Box (Shoes),綠色時裝箱 (鞋子)
 PROPITEM_TXT_121907,"Box that gives you better rewards as you upgrade.\nWhen you reach max level, you can get a limited costume (Shoes).",當你升級時，箱子會給你更好的獎勵。\n當你達到最高等級時，你可以獲得限定服裝 (鞋子)。
 PROPITEM_TXT_121908,Black Wedding Suit Select Box,黑色禮服服裝選擇箱
 PROPITEM_TXT_121909,Black Wedding Hat Select Box,黑色禮服帽子選擇箱
@@ -13221,9 +13221,9 @@ PROPITEM_TXT_722124,Glitch Pop Black Glasses,故障流行黑色眼鏡
 PROPITEM_TXT_722125,Glitch Pop Costume Lucky Box,故障流行服裝幸運箱
 PROPITEM_TXT_722126,This box contains a Glitch Pop Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的故障流行套裝。開啟幸運箱後可選擇性別。
 PROPITEM_TXT_722127,Rudolph's Growth Package,麋鹿成長禮包
-PROPITEM_TXT_722128,"A package containing 10x Scroll of Amplification ES, 10x Grilled Eel and 1x Rudolph Costume Box. All items are also linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 蒲燒鰻魚與 1x 麋鹿時裝盒。所有物品皆為綁定。
+PROPITEM_TXT_722128,"A package containing 10x Scroll of Amplification ES, 10x Grilled Eel and 1x Rudolph Costume Box. All items are also linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 蒲燒鰻魚與 1x 麋鹿時裝箱。所有物品皆為綁定。
 PROPITEM_TXT_722129,Santa Supply Box,聖誕老人補給箱
-PROPITEM_TXT_722130,"A package containing 1x Extra Bag (30 Days), 1x Common Bank 15, 5x Power Scroll, 10x Upcut Stone, 10x Def-Upcut Stone and 1x Santa Costume Box. All items are also linked.",禮包內含 1x 背包擴充 (30 天)、1x 共用銀行 (15 天)、5x 力量卷軸、10x 力量之石、10x 防禦之石與 1x 聖誕時裝盒。所有物品皆為綁定。
+PROPITEM_TXT_722130,"A package containing 1x Extra Bag (30 Days), 1x Common Bank 15, 5x Power Scroll, 10x Upcut Stone, 10x Def-Upcut Stone and 1x Santa Costume Box. All items are also linked.",禮包內含 1x 背包擴充 (30 天)、1x 共用銀行 (15 天)、5x 力量卷軸、10x 力量之石、10x 防禦之石與 1x 聖誕時裝箱。所有物品皆為綁定。
 PROPITEM_TXT_722131,Christmas Sleigh Package,聖誕雪橇禮包
 PROPITEM_TXT_722132,A package 1x Christmas Flying Select Box and 1x Nitro Booster (7 Days). All items are also linked.,禮包內含 1x 聖誕節飛行選擇箱與 1x 硝基推進器 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_722133,2023 Special Lucky Box,2023 特別幸運箱
@@ -13716,7 +13716,7 @@ PROPITEM_TXT_522296,Darkon Big Box 4 Single Pack,得肯大箱子 4
 PROPITEM_TXT_522297,Darkon Big Box 5 Single Pack,得肯大箱子 5
 PROPITEM_TXT_522298,Darkon Barrel 1 Single Pack,得肯木桶 1
 PROPITEM_TXT_522299,Darkon Barrel 2 Single Pack,得肯木桶 2
-PROPITEM_TXT_522300,Darkon Ground Window Single Pack,得肯地窗
+PROPITEM_TXT_522300,Darkon Ground Window Single Pack,得肯地面窗戶
 PROPITEM_TXT_522301,Darkon Light 1 Single Pack,得肯路燈 1
 PROPITEM_TXT_522302,Darkon Light 2 Single Pack,得肯路燈 2
 PROPITEM_TXT_522303,Darkon Light 3 Single Pack,得肯路燈 3
@@ -14069,7 +14069,7 @@ PROPITEM_TXT_722456,Cove Wall Single Pack,海灣牆面
 PROPITEM_TXT_722457,Coral Island Wall Single Pack,珊瑚島牆面
 PROPITEM_TXT_722458,Forsaken Wall Single Pack,深淵之塔牆面
 PROPITEM_TXT_722459,Secret Wall Single Pack,秘境牆面
-PROPITEM_TXT_722460,Colosseum Wall Single Pack,鬥獸競技場牆面
+PROPITEM_TXT_722460,Colosseum Wall Single Pack,鬥獸場牆面
 PROPITEM_TXT_722461,Darkon Light Wall Single Pack,得肯淺色牆面
 PROPITEM_TXT_722462,Darkon Wooden Wall Single Pack,得肯木質牆面
 PROPITEM_TXT_722463,Darkon Metal Wall Single Pack,得肯金屬牆面
@@ -14119,7 +14119,7 @@ PROPITEM_TXT_722506,Darkon Metal Grid Lattice Floor Single Pack,得肯金屬格�
 PROPITEM_TXT_722507,Darkon Metal Plain Floor Single Pack,得肯金屬素面地板
 PROPITEM_TXT_722508,Forged Floor Single Pack,鍛造地板
 PROPITEM_TXT_722509,Industrial Floor Single Pack,工業風地板
-PROPITEM_TXT_722510,Colosseum Floor Single Pack,鬥獸競技場地板
+PROPITEM_TXT_722510,Colosseum Floor Single Pack,鬥獸場地板
 PROPITEM_TXT_722511,Dungeon Floor Single Pack,地牢地板
 PROPITEM_TXT_722512,Bright Wooden Floor Single Pack,亮木色地板
 PROPITEM_TXT_722513,Honey Wooden Floor Single Pack,蜜木色地板
@@ -14174,7 +14174,7 @@ PROPITEM_TXT_722561,Darkon Metal Grid Lattice Ceiling Single Pack,得肯金屬�
 PROPITEM_TXT_722562,Darkon Metal Plain Ceiling Single Pack,得肯金屬素面天花板
 PROPITEM_TXT_722563,Forged Ceiling Single Pack,鍛造天花板
 PROPITEM_TXT_722564,Industrial Ceiling Single Pack,工業風天花板
-PROPITEM_TXT_722565,Colosseum Ceiling Single Pack,鬥獸競技場天花板
+PROPITEM_TXT_722565,Colosseum Ceiling Single Pack,鬥獸場天花板
 PROPITEM_TXT_722566,Dungeon Ceiling Single Pack,地牢天花板
 PROPITEM_TXT_722567,Bright Wooden Ceiling Single Pack,亮木色天花板
 PROPITEM_TXT_722568,Honey Wooden Ceiling Single Pack,蜜木色天花板
@@ -19001,11 +19001,11 @@ PROPITEM_TXT_134616,DEX +40 Ring,敏捷 +40 的戒指
 PROPITEM_TXT_134617,Dexion +5,神形戒指 +5
 PROPITEM_TXT_134618,DEX +50 Ring,敏捷 +50 的戒指
 PROPITEM_TXT_134620,Master's Silver Ring,匠師銀戒指
-PROPITEM_TXT_134621,Handcrafted Gold Ring,手工金戒指
+PROPITEM_TXT_134621,Handcrafted Gold Ring,精工金戒指
 PROPITEM_TXT_134622,Master's Gold Ring,匠師金戒指
-PROPITEM_TXT_134623,Handcrafted Platinum Ring,手工白金戒指
+PROPITEM_TXT_134623,Handcrafted Platinum Ring,精工白金戒指
 PROPITEM_TXT_134624,Master's Platinum Ring,匠師白金戒指
-PROPITEM_TXT_134625,Handcrafted Diamond Ring,手工鑽石戒指
+PROPITEM_TXT_134625,Handcrafted Diamond Ring,精工鑽石戒指
 PROPITEM_TXT_134626,Master's Diamond Ring,匠師鑽石戒指
 PROPITEM_TXT_134627,Cooking Egg,料理蛋
 PROPITEM_TXT_134628,These eggs are used for cooking.,這些蛋可用於料理。
@@ -19524,9 +19524,9 @@ PROPITEM_TXT_726457,Turkeylicious White Gloves for Female characters,女角色�
 PROPITEM_TXT_726198,Blood Donation Drive,捐血活動禮包
 PROPITEM_TXT_726199,"A package containing 1x Heart Breaker's Weapon Skin Box, 5x Scroll of Amplification ES, 2x Extra Bag (30 Days), 5x Flask of the Tiger, 5x Flask of the Rabbit, 5x Flask of the Fox, 5x Flask of the Lion and 1x Baby Lawolf (7 Days). All items are also linked.",禮包內含 1x 心碎武器外觀箱、5x 經驗值加成卷軸 ES、2x 背包擴充 (30 天)、5x 強效力量藥水、5x 強效敏捷藥水、5x 強效智力藥水、5x 強效體力藥水與 1x 可愛布魯狼 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_726200,PXP 2024 Early Bird,PXP 2024 早鳥獎勵
-PROPITEM_TXT_726201,"A package containing 1x Ice Crown Weapons, 1x Rudolph Costume Box, 10x Scroll of Amplification ES, 2x Extra Bag (30 Days), 10x Flask of the Tiger, 10x Flask of the Rabbit, 10x Flask of the Fox and 10x Flask of the Lion. All items are also linked.",禮包內含 1x 冰冠武器外觀箱、1x 麋鹿時裝盒、10x 經驗值加成卷軸 ES、2x 背包擴充 (30 天)、10x 強效力量藥水、10x 強效敏捷藥水、10x 強效智力藥水與 10x 強效體力藥水。所有物品皆為綁定。
+PROPITEM_TXT_726201,"A package containing 1x Ice Crown Weapons, 1x Rudolph Costume Box, 10x Scroll of Amplification ES, 2x Extra Bag (30 Days), 10x Flask of the Tiger, 10x Flask of the Rabbit, 10x Flask of the Fox and 10x Flask of the Lion. All items are also linked.",禮包內含 1x 冰冠武器外觀箱、1x 麋鹿時裝箱、10x 經驗值加成卷軸 ES、2x 背包擴充 (30 天)、10x 強效力量藥水、10x 強效敏捷藥水、10x 強效智力藥水與 10x 強效體力藥水。所有物品皆為綁定。
 PROPITEM_TXT_726202,PXP 2024 Door Prize,PXP 2024 到場禮
-PROPITEM_TXT_726203,"A package containing 1x Rudolph Costume Box, 5x Scroll of Amplification ES, 2x Extra Bag (30 Days), 5x Flask of the Tiger, 5x Flask of the Rabbit, 5x Flask of the Fox, 5x Flask of the Lion and 1x Baby Lawolf (7 Days). All items are also linked.",禮包內含 1x 麋鹿時裝盒、5x 經驗值加成卷軸 ES、2x 背包擴充 (30 天)、5x 強效力量藥水、5x 強效敏捷藥水、5x 強效智力藥水、5x 強效體力藥水與 1x 可愛布魯狼 (7 天)。所有物品皆為綁定。
+PROPITEM_TXT_726203,"A package containing 1x Rudolph Costume Box, 5x Scroll of Amplification ES, 2x Extra Bag (30 Days), 5x Flask of the Tiger, 5x Flask of the Rabbit, 5x Flask of the Fox, 5x Flask of the Lion and 1x Baby Lawolf (7 Days). All items are also linked.",禮包內含 1x 麋鹿時裝箱、5x 經驗值加成卷軸 ES、2x 背包擴充 (30 天)、5x 強效力量藥水、5x 強效敏捷藥水、5x 強效智力藥水、5x 強效體力藥水與 1x 可愛布魯狼 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_826187,Extended Emotes,擴充表情動作包
 PROPITEM_TXT_826188,"This package contains 9 emotes for your character: Meditation, Flip Jump 1, Lift O/X/Rock/Paper/Scissors, and Dance 10/11.",此禮包內含角色可用的 9 種表情動作：冥想、翻跳 1、舉起 O/X/石頭/布/剪刀，以及舞蹈 10/11。
 PROPITEM_TXT_826189,Meditation Emote,冥想表情動作
@@ -21560,8 +21560,8 @@ PROPITEM_TXT_828029,Green 2025 Cyberpunk Bike,綠色 2025 電馭叛客自行車
 PROPITEM_TXT_828030,Ride into the future with electrifying energy! A cybernetic masterpiece on two wheels! Maximum Speed: 64 km/h.,帶著電光般的能量馳向未來！兩輪上的賽博傑作！最高速度：64 km/h。
 PROPITEM_TXT_828031,Blue 2025 Cyberpunk Bike,藍色 2025 電馭叛客自行車
 PROPITEM_TXT_828032,"Glide through the city like a digital ghost! Sleek, swift, and undeniably futuristic! Maximum Speed: 64 km/h.",像數位幽靈一樣滑過城市！時尚、敏捷、無可否認的未來感！最高速度：64 km/h。
-PROPITEM_TXT_828033,Charming Babushka Doll Pack,瑪特羅斯奇禮包
-PROPITEM_TXT_828034,"A package containing 1x Scroll of Pickup Boost (15 Days), 1x Charming Babushka Doll and 1x Scroll of Pickup Range (15 Days). All items are also linked.",禮包內含 1x 拾取加速卷軸 (15 天)、1x 瑪特羅斯奇與 1x 自動拾取範圍卷軸 (15 天)。所有物品皆為綁定。
+PROPITEM_TXT_828033,Charming Babushka Doll Pack,可愛俄羅斯娃娃禮包
+PROPITEM_TXT_828034,"A package containing 1x Scroll of Pickup Boost (15 Days), 1x Charming Babushka Doll and 1x Scroll of Pickup Range (15 Days). All items are also linked.",禮包內含 1x 拾取加速卷軸 (15 天)、1x 可愛俄羅斯娃娃與 1x 自動拾取範圍卷軸 (15 天)。所有物品皆為綁定。
 PROPITEM_TXT_828035,15 Days Party Scroll Package,15 天劇團卷軸禮包
 PROPITEM_TXT_828036,A package containing 1x Scroll of Party EXP (15 Days) and 1x Scroll of Party Skill (15 Days). All items are also linked.,禮包內含 1x 劇團經驗值卷軸 (15 天) 與 1x 劇團技能卷軸 (15 天)。所有物品皆為綁定。
 PROPITEM_TXT_828037,Mizu Yukata Set,大和傳說套裝
@@ -23121,120 +23121,120 @@ PROPITEM_TXT_901277,Harlequin Blaze Bumper Car Turquoise,丑角烈焰綠松石�
 PROPITEM_TXT_901278,Harlequin Blaze Bumper Car Neon,丑角烈焰霓虹色碰碰車
 PROPITEM_TXT_901279,Harlequin Blaze Bumper Car Black,丑角烈焰黑色碰碰車
 PROPITEM_TXT_901280,"Spin, crash and dazzle the crowd in a riot of color with the Harlequin Blaze bumper car ! Maximum Speed: 64 km/h.",駕駛丑角烈焰碰碰車在繽紛色彩中旋轉、碰撞，成為全場焦點！最高速度：64 km/h。
-PROPITEM_TXT_901281,Summer Kickflip 10% Red Set,夏日踢板 10% 紅色套裝
-PROPITEM_TXT_901282,Summer Kickflip Red Skateboard,夏日踢板紅色滑板
-PROPITEM_TXT_901283,Summer Kickflip Red Heart Glasses,夏日踢板紅色心形眼鏡
-PROPITEM_TXT_901284,Summer Kickflip Red Hat (M),夏日踢板紅色帽子 (男)
-PROPITEM_TXT_901285,Summer Kickflip Red Suit (M),夏日踢板紅色服裝 (男)
-PROPITEM_TXT_901286,Summer Kickflip Red Shoes (M),夏日踢板紅色鞋子 (男)
-PROPITEM_TXT_901287,Summer Kickflip 10% Red Set (M),夏日踢板 10% 紅色套裝 (男)
-PROPITEM_TXT_901288,The Summer Kickflip 10% Red Set for male characters.,男角色使用的夏日踢板 10% 紅色套裝。
-PROPITEM_TXT_901289,Summer Kickflip Red Hat (F),夏日踢板紅色帽子 (女)
-PROPITEM_TXT_901290,Summer Kickflip Red Suit (F),夏日踢板紅色服裝 (女)
-PROPITEM_TXT_901291,Summer Kickflip Red Shoes (F),夏日踢板紅色鞋子 (女)
-PROPITEM_TXT_901292,Summer Kickflip 10% Red Set (F),夏日踢板 10% 紅色套裝 (女)
-PROPITEM_TXT_901293,The Summer Kickflip 10% Red Set for female characters.,女角色使用的夏日踢板 10% 紅色套裝。
-PROPITEM_TXT_901294,Summer Kickflip 10% Green Set,夏日踢板 10% 綠色套裝
-PROPITEM_TXT_901295,Summer Kickflip Green Skateboard,夏日踢板綠色滑板
-PROPITEM_TXT_901296,Summer Kickflip Green Heart Glasses,夏日踢板綠色心形眼鏡
-PROPITEM_TXT_901297,Summer Kickflip Green Hat (M),夏日踢板綠色帽子 (男)
-PROPITEM_TXT_901298,Summer Kickflip Green Suit (M),夏日踢板綠色服裝 (男)
-PROPITEM_TXT_901299,Summer Kickflip Green Shoes (M),夏日踢板綠色鞋子 (男)
-PROPITEM_TXT_901300,Summer Kickflip 10% Green Set (M),夏日踢板 10% 綠色套裝 (男)
-PROPITEM_TXT_901301,The Summer Kickflip 10% Green Set for male characters.,男角色使用的夏日踢板 10% 綠色套裝。
-PROPITEM_TXT_901302,Summer Kickflip Green Hat (F),夏日踢板綠色帽子 (女)
-PROPITEM_TXT_901303,Summer Kickflip Green Suit (F),夏日踢板綠色服裝 (女)
-PROPITEM_TXT_901304,Summer Kickflip Green Shoes (F),夏日踢板綠色鞋子 (女)
-PROPITEM_TXT_901305,Summer Kickflip 10% Green Set (F),夏日踢板 10% 綠色套裝 (女)
-PROPITEM_TXT_901306,The Summer Kickflip 10% Green Set for female characters.,女角色使用的夏日踢板 10% 綠色套裝。
-PROPITEM_TXT_901307,Summer Kickflip 8% Blue Set,夏日踢板 8% 藍色套裝
-PROPITEM_TXT_901308,Summer Kickflip Blue Skateboard,夏日踢板藍色滑板
-PROPITEM_TXT_901309,Summer Kickflip Blue Heart Glasses,夏日踢板藍色心形眼鏡
-PROPITEM_TXT_901310,Summer Kickflip Blue Hat (M),夏日踢板藍色帽子 (男)
-PROPITEM_TXT_901311,Summer Kickflip Blue Suit (M),夏日踢板藍色服裝 (男)
-PROPITEM_TXT_901312,Summer Kickflip Blue Shoes (M),夏日踢板藍色鞋子 (男)
-PROPITEM_TXT_901313,Summer Kickflip 8% Blue Set (M),夏日踢板 8% 藍色套裝 (男)
-PROPITEM_TXT_901314,The Summer Kickflip 8% Blue Set for male characters.,男角色使用的夏日踢板 8% 藍色套裝。
-PROPITEM_TXT_901315,Summer Kickflip Blue Hat (F),夏日踢板藍色帽子 (女)
-PROPITEM_TXT_901316,Summer Kickflip Blue Suit (F),夏日踢板藍色服裝 (女)
-PROPITEM_TXT_901317,Summer Kickflip Blue Shoes (F),夏日踢板藍色鞋子 (女)
-PROPITEM_TXT_901318,Summer Kickflip 8% Blue Set (F),夏日踢板 8% 藍色套裝 (女)
-PROPITEM_TXT_901319,The Summer Kickflip 8% Blue Set for female characters.,女角色使用的夏日踢板 8% 藍色套裝。
-PROPITEM_TXT_901320,Summer Kickflip 8% Purple Set,夏日踢板 8% 紫色套裝
-PROPITEM_TXT_901321,Summer Kickflip Purple Skateboard,夏日踢板紫色滑板
-PROPITEM_TXT_901322,Summer Kickflip Purple Heart Glasses,夏日踢板紫色心形眼鏡
-PROPITEM_TXT_901323,Summer Kickflip Purple Hat (M),夏日踢板紫色帽子 (男)
-PROPITEM_TXT_901324,Summer Kickflip Purple Suit (M),夏日踢板紫色服裝 (男)
-PROPITEM_TXT_901325,Summer Kickflip Purple Shoes (M),夏日踢板紫色鞋子 (男)
-PROPITEM_TXT_901326,Summer Kickflip 8% Purple Set (M),夏日踢板 8% 紫色套裝 (男)
-PROPITEM_TXT_901327,The Summer Kickflip 8% Purple Set for male characters.,男角色使用的夏日踢板 8% 紫色套裝。
-PROPITEM_TXT_901328,Summer Kickflip Purple Hat (F),夏日踢板紫色帽子 (女)
-PROPITEM_TXT_901329,Summer Kickflip Purple Suit (F),夏日踢板紫色服裝 (女)
-PROPITEM_TXT_901330,Summer Kickflip Purple Shoes (F),夏日踢板紫色鞋子 (女)
-PROPITEM_TXT_901331,Summer Kickflip 8% Purple Set (F),夏日踢板 8% 紫色套裝 (女)
-PROPITEM_TXT_901332,The Summer Kickflip 8% Purple Set for female characters.,女角色使用的夏日踢板 8% 紫色套裝。
-PROPITEM_TXT_901333,Summer Kickflip 6% Turquoise Set,夏日踢板 6% 綠松石色套裝
-PROPITEM_TXT_901334,Summer Kickflip Turquoise Skateboard,夏日踢板綠松石色滑板
-PROPITEM_TXT_901335,Summer Kickflip Turquoise Heart Glasses,夏日踢板綠松石色心形眼鏡
-PROPITEM_TXT_901336,Summer Kickflip Turquoise Hat (M),夏日踢板綠松石色帽子 (男)
-PROPITEM_TXT_901337,Summer Kickflip Turquoise Suit (M),夏日踢板綠松石色服裝 (男)
-PROPITEM_TXT_901338,Summer Kickflip Turquoise Shoes (M),夏日踢板綠松石色鞋子 (男)
-PROPITEM_TXT_901339,Summer Kickflip 6% Turquoise Set (M),夏日踢板 6% 綠松石色套裝 (男)
-PROPITEM_TXT_901340,The Summer Kickflip 6% Turquoise Set for male characters.,男角色使用的夏日踢板 6% 綠松石色套裝。
-PROPITEM_TXT_901341,Summer Kickflip Turquoise Hat (F),夏日踢板綠松石色帽子 (女)
-PROPITEM_TXT_901342,Summer Kickflip Turquoise Suit (F),夏日踢板綠松石色服裝 (女)
-PROPITEM_TXT_901343,Summer Kickflip Turquoise Shoes (F),夏日踢板綠松石色鞋子 (女)
-PROPITEM_TXT_901344,Summer Kickflip 6% Turquoise Set (F),夏日踢板 6% 綠松石色套裝 (女)
-PROPITEM_TXT_901345,The Summer Kickflip 6% Turquoise Set for female characters.,女角色使用的夏日踢板 6% 綠松石色套裝。
-PROPITEM_TXT_901346,Summer Kickflip 4% Pink Set,夏日踢板 4% 粉色套裝
-PROPITEM_TXT_901347,Summer Kickflip Pink Skateboard,夏日踢板粉色滑板
-PROPITEM_TXT_901348,Summer Kickflip Pink Heart Glasses,夏日踢板粉色心形眼鏡
-PROPITEM_TXT_901349,Summer Kickflip Pink Hat (M),夏日踢板粉色帽子 (男)
-PROPITEM_TXT_901350,Summer Kickflip Pink Suit (M),夏日踢板粉色服裝 (男)
-PROPITEM_TXT_901351,Summer Kickflip Pink Shoes (M),夏日踢板粉色鞋子 (男)
-PROPITEM_TXT_901352,Summer Kickflip 4% Pink Set (M),夏日踢板 4% 粉色套裝 (男)
-PROPITEM_TXT_901353,The Summer Kickflip 4% Pink Set for male characters.,男角色使用的夏日踢板 4% 粉色套裝。
-PROPITEM_TXT_901354,Summer Kickflip Pink Hat (F),夏日踢板粉色帽子 (女)
-PROPITEM_TXT_901355,Summer Kickflip Pink Suit (F),夏日踢板粉色服裝 (女)
-PROPITEM_TXT_901356,Summer Kickflip Pink Shoes (F),夏日踢板粉色鞋子 (女)
-PROPITEM_TXT_901357,Summer Kickflip 4% Pink Set (F),夏日踢板 4% 粉色套裝 (女)
-PROPITEM_TXT_901358,The Summer Kickflip 4% Pink Set for female characters.,女角色使用的夏日踢板 4% 粉色套裝。
-PROPITEM_TXT_901359,Summer Kickflip 2% Black Set,夏日踢板 2% 黑色套裝
-PROPITEM_TXT_901360,Summer Kickflip Black Skateboard,夏日踢板黑色滑板
-PROPITEM_TXT_901361,Summer Kickflip Black Heart Glasses,夏日踢板黑色心形眼鏡
-PROPITEM_TXT_901362,Summer Kickflip Black Hat (M),夏日踢板黑色帽子 (男)
-PROPITEM_TXT_901363,Summer Kickflip Black Suit (M),夏日踢板黑色服裝 (男)
-PROPITEM_TXT_901364,Summer Kickflip Black Shoes (M),夏日踢板黑色鞋子 (男)
-PROPITEM_TXT_901365,Summer Kickflip 2% Black Set (M),夏日踢板 2% 黑色套裝 (男)
-PROPITEM_TXT_901366,The Summer Kickflip 2% Black Set for male characters.,男角色使用的夏日踢板 2% 黑色套裝。
-PROPITEM_TXT_901367,Summer Kickflip Black Hat (F),夏日踢板黑色帽子 (女)
-PROPITEM_TXT_901368,Summer Kickflip Black Suit (F),夏日踢板黑色服裝 (女)
-PROPITEM_TXT_901369,Summer Kickflip Black Shoes (F),夏日踢板黑色鞋子 (女)
-PROPITEM_TXT_901370,Summer Kickflip 2% Black Set (F),夏日踢板 2% 黑色套裝 (女)
-PROPITEM_TXT_901371,The Summer Kickflip 2% Black Set for female characters.,女角色使用的夏日踢板 2% 黑色套裝。
-PROPITEM_TXT_901372,Summer Kickflip 2% White Set,夏日踢板 2% 白色套裝
-PROPITEM_TXT_901373,Summer Kickflip White Skateboard,夏日踢板白色滑板
-PROPITEM_TXT_901374,Summer Kickflip White Heart Glasses,夏日踢板白色心形眼鏡
-PROPITEM_TXT_901375,Summer Kickflip White Hat (M),夏日踢板白色帽子 (男)
-PROPITEM_TXT_901376,Summer Kickflip White Suit (M),夏日踢板白色服裝 (男)
-PROPITEM_TXT_901377,Summer Kickflip White Shoes (M),夏日踢板白色鞋子 (男)
-PROPITEM_TXT_901378,Summer Kickflip 2% White Set (M),夏日踢板 2% 白色套裝 (男)
-PROPITEM_TXT_901379,The Summer Kickflip 2% White Set for male characters.,男角色使用的夏日踢板 2% 白色套裝。
-PROPITEM_TXT_901380,Summer Kickflip White Hat (F),夏日踢板白色帽子 (女)
-PROPITEM_TXT_901381,Summer Kickflip White Suit (F),夏日踢板白色服裝 (女)
-PROPITEM_TXT_901382,Summer Kickflip White Shoes (F),夏日踢板白色鞋子 (女)
-PROPITEM_TXT_901383,Summer Kickflip 2% White Set (F),夏日踢板 2% 白色套裝 (女)
-PROPITEM_TXT_901384,The Summer Kickflip 2% White Set for female characters.,女角色使用的夏日踢板 2% 白色套裝。
-PROPITEM_TXT_901385,Summer Kickflip Costume Lucky Box,夏日踢板服裝幸運箱
-PROPITEM_TXT_901386,This box contains a Summer Kickflip Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的夏日踢板套裝。開啟幸運箱後可選擇性別。
-PROPITEM_TXT_901388,Summer Kickflip Skateboard Red,夏日踢板紅色滑板
-PROPITEM_TXT_901389,Summer Kickflip Skateboard Green,夏日踢板綠色滑板
-PROPITEM_TXT_901390,Summer Kickflip Skateboard Blue,夏日踢板藍色滑板
-PROPITEM_TXT_901391,Summer Kickflip Skateboard Purple,夏日踢板紫色滑板
-PROPITEM_TXT_901392,Summer Kickflip Skateboard Turquoise,夏日踢板綠松石色滑板
-PROPITEM_TXT_901393,Summer Kickflip Skateboard Pink,夏日踢板粉色滑板
-PROPITEM_TXT_901394,Summer Kickflip Skateboard Black,夏日踢板黑色滑板
-PROPITEM_TXT_901395,Summer Kickflip Skateboard White,夏日踢板白色滑板
+PROPITEM_TXT_901281,Summer Kickflip 10% Red Set,夏日尖翻 10% 紅色套裝
+PROPITEM_TXT_901282,Summer Kickflip Red Skateboard,夏日尖翻紅色滑板
+PROPITEM_TXT_901283,Summer Kickflip Red Heart Glasses,夏日尖翻紅色心形眼鏡
+PROPITEM_TXT_901284,Summer Kickflip Red Hat (M),夏日尖翻紅色帽子 (男)
+PROPITEM_TXT_901285,Summer Kickflip Red Suit (M),夏日尖翻紅色服裝 (男)
+PROPITEM_TXT_901286,Summer Kickflip Red Shoes (M),夏日尖翻紅色鞋子 (男)
+PROPITEM_TXT_901287,Summer Kickflip 10% Red Set (M),夏日尖翻 10% 紅色套裝 (男)
+PROPITEM_TXT_901288,The Summer Kickflip 10% Red Set for male characters.,男角色使用的夏日尖翻 10% 紅色套裝。
+PROPITEM_TXT_901289,Summer Kickflip Red Hat (F),夏日尖翻紅色帽子 (女)
+PROPITEM_TXT_901290,Summer Kickflip Red Suit (F),夏日尖翻紅色服裝 (女)
+PROPITEM_TXT_901291,Summer Kickflip Red Shoes (F),夏日尖翻紅色鞋子 (女)
+PROPITEM_TXT_901292,Summer Kickflip 10% Red Set (F),夏日尖翻 10% 紅色套裝 (女)
+PROPITEM_TXT_901293,The Summer Kickflip 10% Red Set for female characters.,女角色使用的夏日尖翻 10% 紅色套裝。
+PROPITEM_TXT_901294,Summer Kickflip 10% Green Set,夏日尖翻 10% 綠色套裝
+PROPITEM_TXT_901295,Summer Kickflip Green Skateboard,夏日尖翻綠色滑板
+PROPITEM_TXT_901296,Summer Kickflip Green Heart Glasses,夏日尖翻綠色心形眼鏡
+PROPITEM_TXT_901297,Summer Kickflip Green Hat (M),夏日尖翻綠色帽子 (男)
+PROPITEM_TXT_901298,Summer Kickflip Green Suit (M),夏日尖翻綠色服裝 (男)
+PROPITEM_TXT_901299,Summer Kickflip Green Shoes (M),夏日尖翻綠色鞋子 (男)
+PROPITEM_TXT_901300,Summer Kickflip 10% Green Set (M),夏日尖翻 10% 綠色套裝 (男)
+PROPITEM_TXT_901301,The Summer Kickflip 10% Green Set for male characters.,男角色使用的夏日尖翻 10% 綠色套裝。
+PROPITEM_TXT_901302,Summer Kickflip Green Hat (F),夏日尖翻綠色帽子 (女)
+PROPITEM_TXT_901303,Summer Kickflip Green Suit (F),夏日尖翻綠色服裝 (女)
+PROPITEM_TXT_901304,Summer Kickflip Green Shoes (F),夏日尖翻綠色鞋子 (女)
+PROPITEM_TXT_901305,Summer Kickflip 10% Green Set (F),夏日尖翻 10% 綠色套裝 (女)
+PROPITEM_TXT_901306,The Summer Kickflip 10% Green Set for female characters.,女角色使用的夏日尖翻 10% 綠色套裝。
+PROPITEM_TXT_901307,Summer Kickflip 8% Blue Set,夏日尖翻 8% 藍色套裝
+PROPITEM_TXT_901308,Summer Kickflip Blue Skateboard,夏日尖翻藍色滑板
+PROPITEM_TXT_901309,Summer Kickflip Blue Heart Glasses,夏日尖翻藍色心形眼鏡
+PROPITEM_TXT_901310,Summer Kickflip Blue Hat (M),夏日尖翻藍色帽子 (男)
+PROPITEM_TXT_901311,Summer Kickflip Blue Suit (M),夏日尖翻藍色服裝 (男)
+PROPITEM_TXT_901312,Summer Kickflip Blue Shoes (M),夏日尖翻藍色鞋子 (男)
+PROPITEM_TXT_901313,Summer Kickflip 8% Blue Set (M),夏日尖翻 8% 藍色套裝 (男)
+PROPITEM_TXT_901314,The Summer Kickflip 8% Blue Set for male characters.,男角色使用的夏日尖翻 8% 藍色套裝。
+PROPITEM_TXT_901315,Summer Kickflip Blue Hat (F),夏日尖翻藍色帽子 (女)
+PROPITEM_TXT_901316,Summer Kickflip Blue Suit (F),夏日尖翻藍色服裝 (女)
+PROPITEM_TXT_901317,Summer Kickflip Blue Shoes (F),夏日尖翻藍色鞋子 (女)
+PROPITEM_TXT_901318,Summer Kickflip 8% Blue Set (F),夏日尖翻 8% 藍色套裝 (女)
+PROPITEM_TXT_901319,The Summer Kickflip 8% Blue Set for female characters.,女角色使用的夏日尖翻 8% 藍色套裝。
+PROPITEM_TXT_901320,Summer Kickflip 8% Purple Set,夏日尖翻 8% 紫色套裝
+PROPITEM_TXT_901321,Summer Kickflip Purple Skateboard,夏日尖翻紫色滑板
+PROPITEM_TXT_901322,Summer Kickflip Purple Heart Glasses,夏日尖翻紫色心形眼鏡
+PROPITEM_TXT_901323,Summer Kickflip Purple Hat (M),夏日尖翻紫色帽子 (男)
+PROPITEM_TXT_901324,Summer Kickflip Purple Suit (M),夏日尖翻紫色服裝 (男)
+PROPITEM_TXT_901325,Summer Kickflip Purple Shoes (M),夏日尖翻紫色鞋子 (男)
+PROPITEM_TXT_901326,Summer Kickflip 8% Purple Set (M),夏日尖翻 8% 紫色套裝 (男)
+PROPITEM_TXT_901327,The Summer Kickflip 8% Purple Set for male characters.,男角色使用的夏日尖翻 8% 紫色套裝。
+PROPITEM_TXT_901328,Summer Kickflip Purple Hat (F),夏日尖翻紫色帽子 (女)
+PROPITEM_TXT_901329,Summer Kickflip Purple Suit (F),夏日尖翻紫色服裝 (女)
+PROPITEM_TXT_901330,Summer Kickflip Purple Shoes (F),夏日尖翻紫色鞋子 (女)
+PROPITEM_TXT_901331,Summer Kickflip 8% Purple Set (F),夏日尖翻 8% 紫色套裝 (女)
+PROPITEM_TXT_901332,The Summer Kickflip 8% Purple Set for female characters.,女角色使用的夏日尖翻 8% 紫色套裝。
+PROPITEM_TXT_901333,Summer Kickflip 6% Turquoise Set,夏日尖翻 6% 綠松石色套裝
+PROPITEM_TXT_901334,Summer Kickflip Turquoise Skateboard,夏日尖翻綠松石色滑板
+PROPITEM_TXT_901335,Summer Kickflip Turquoise Heart Glasses,夏日尖翻綠松石色心形眼鏡
+PROPITEM_TXT_901336,Summer Kickflip Turquoise Hat (M),夏日尖翻綠松石色帽子 (男)
+PROPITEM_TXT_901337,Summer Kickflip Turquoise Suit (M),夏日尖翻綠松石色服裝 (男)
+PROPITEM_TXT_901338,Summer Kickflip Turquoise Shoes (M),夏日尖翻綠松石色鞋子 (男)
+PROPITEM_TXT_901339,Summer Kickflip 6% Turquoise Set (M),夏日尖翻 6% 綠松石色套裝 (男)
+PROPITEM_TXT_901340,The Summer Kickflip 6% Turquoise Set for male characters.,男角色使用的夏日尖翻 6% 綠松石色套裝。
+PROPITEM_TXT_901341,Summer Kickflip Turquoise Hat (F),夏日尖翻綠松石色帽子 (女)
+PROPITEM_TXT_901342,Summer Kickflip Turquoise Suit (F),夏日尖翻綠松石色服裝 (女)
+PROPITEM_TXT_901343,Summer Kickflip Turquoise Shoes (F),夏日尖翻綠松石色鞋子 (女)
+PROPITEM_TXT_901344,Summer Kickflip 6% Turquoise Set (F),夏日尖翻 6% 綠松石色套裝 (女)
+PROPITEM_TXT_901345,The Summer Kickflip 6% Turquoise Set for female characters.,女角色使用的夏日尖翻 6% 綠松石色套裝。
+PROPITEM_TXT_901346,Summer Kickflip 4% Pink Set,夏日尖翻 4% 粉色套裝
+PROPITEM_TXT_901347,Summer Kickflip Pink Skateboard,夏日尖翻粉色滑板
+PROPITEM_TXT_901348,Summer Kickflip Pink Heart Glasses,夏日尖翻粉色心形眼鏡
+PROPITEM_TXT_901349,Summer Kickflip Pink Hat (M),夏日尖翻粉色帽子 (男)
+PROPITEM_TXT_901350,Summer Kickflip Pink Suit (M),夏日尖翻粉色服裝 (男)
+PROPITEM_TXT_901351,Summer Kickflip Pink Shoes (M),夏日尖翻粉色鞋子 (男)
+PROPITEM_TXT_901352,Summer Kickflip 4% Pink Set (M),夏日尖翻 4% 粉色套裝 (男)
+PROPITEM_TXT_901353,The Summer Kickflip 4% Pink Set for male characters.,男角色使用的夏日尖翻 4% 粉色套裝。
+PROPITEM_TXT_901354,Summer Kickflip Pink Hat (F),夏日尖翻粉色帽子 (女)
+PROPITEM_TXT_901355,Summer Kickflip Pink Suit (F),夏日尖翻粉色服裝 (女)
+PROPITEM_TXT_901356,Summer Kickflip Pink Shoes (F),夏日尖翻粉色鞋子 (女)
+PROPITEM_TXT_901357,Summer Kickflip 4% Pink Set (F),夏日尖翻 4% 粉色套裝 (女)
+PROPITEM_TXT_901358,The Summer Kickflip 4% Pink Set for female characters.,女角色使用的夏日尖翻 4% 粉色套裝。
+PROPITEM_TXT_901359,Summer Kickflip 2% Black Set,夏日尖翻 2% 黑色套裝
+PROPITEM_TXT_901360,Summer Kickflip Black Skateboard,夏日尖翻黑色滑板
+PROPITEM_TXT_901361,Summer Kickflip Black Heart Glasses,夏日尖翻黑色心形眼鏡
+PROPITEM_TXT_901362,Summer Kickflip Black Hat (M),夏日尖翻黑色帽子 (男)
+PROPITEM_TXT_901363,Summer Kickflip Black Suit (M),夏日尖翻黑色服裝 (男)
+PROPITEM_TXT_901364,Summer Kickflip Black Shoes (M),夏日尖翻黑色鞋子 (男)
+PROPITEM_TXT_901365,Summer Kickflip 2% Black Set (M),夏日尖翻 2% 黑色套裝 (男)
+PROPITEM_TXT_901366,The Summer Kickflip 2% Black Set for male characters.,男角色使用的夏日尖翻 2% 黑色套裝。
+PROPITEM_TXT_901367,Summer Kickflip Black Hat (F),夏日尖翻黑色帽子 (女)
+PROPITEM_TXT_901368,Summer Kickflip Black Suit (F),夏日尖翻黑色服裝 (女)
+PROPITEM_TXT_901369,Summer Kickflip Black Shoes (F),夏日尖翻黑色鞋子 (女)
+PROPITEM_TXT_901370,Summer Kickflip 2% Black Set (F),夏日尖翻 2% 黑色套裝 (女)
+PROPITEM_TXT_901371,The Summer Kickflip 2% Black Set for female characters.,女角色使用的夏日尖翻 2% 黑色套裝。
+PROPITEM_TXT_901372,Summer Kickflip 2% White Set,夏日尖翻 2% 白色套裝
+PROPITEM_TXT_901373,Summer Kickflip White Skateboard,夏日尖翻白色滑板
+PROPITEM_TXT_901374,Summer Kickflip White Heart Glasses,夏日尖翻白色心形眼鏡
+PROPITEM_TXT_901375,Summer Kickflip White Hat (M),夏日尖翻白色帽子 (男)
+PROPITEM_TXT_901376,Summer Kickflip White Suit (M),夏日尖翻白色服裝 (男)
+PROPITEM_TXT_901377,Summer Kickflip White Shoes (M),夏日尖翻白色鞋子 (男)
+PROPITEM_TXT_901378,Summer Kickflip 2% White Set (M),夏日尖翻 2% 白色套裝 (男)
+PROPITEM_TXT_901379,The Summer Kickflip 2% White Set for male characters.,男角色使用的夏日尖翻 2% 白色套裝。
+PROPITEM_TXT_901380,Summer Kickflip White Hat (F),夏日尖翻白色帽子 (女)
+PROPITEM_TXT_901381,Summer Kickflip White Suit (F),夏日尖翻白色服裝 (女)
+PROPITEM_TXT_901382,Summer Kickflip White Shoes (F),夏日尖翻白色鞋子 (女)
+PROPITEM_TXT_901383,Summer Kickflip 2% White Set (F),夏日尖翻 2% 白色套裝 (女)
+PROPITEM_TXT_901384,The Summer Kickflip 2% White Set for female characters.,女角色使用的夏日尖翻 2% 白色套裝。
+PROPITEM_TXT_901385,Summer Kickflip Costume Lucky Box,夏日尖翻服裝幸運箱
+PROPITEM_TXT_901386,This box contains a Summer Kickflip Set with Speed Bonus. You can select your gender after opening the Lucky Box.,此箱子內含附帶速度加成的夏日尖翻套裝。開啟幸運箱後可選擇性別。
+PROPITEM_TXT_901388,Summer Kickflip Skateboard Red,夏日尖翻紅色滑板
+PROPITEM_TXT_901389,Summer Kickflip Skateboard Green,夏日尖翻綠色滑板
+PROPITEM_TXT_901390,Summer Kickflip Skateboard Blue,夏日尖翻藍色滑板
+PROPITEM_TXT_901391,Summer Kickflip Skateboard Purple,夏日尖翻紫色滑板
+PROPITEM_TXT_901392,Summer Kickflip Skateboard Turquoise,夏日尖翻綠松石色滑板
+PROPITEM_TXT_901393,Summer Kickflip Skateboard Pink,夏日尖翻粉色滑板
+PROPITEM_TXT_901394,Summer Kickflip Skateboard Black,夏日尖翻黑色滑板
+PROPITEM_TXT_901395,Summer Kickflip Skateboard White,夏日尖翻白色滑板
 PROPITEM_TXT_901396,"Catch the breeze and ride the heat! From the streets of Flaris to those of Darkon, this board offers smooth tricks and cooler vibes. Maximum Speed: 64 km/h.",迎著微風、乘著熱浪出發！從布拉里斯街頭一路滑到得肯，這塊滑板都能讓你使出流暢特技、保持最潮風格。最高速度：64 km/h。
 PROPITEM_TXT_901397,Fantasy Costume Select Box 1,奇幻風時裝選擇箱 1
 PROPITEM_TXT_901398,Select your favorite look from our Fantasy Costume collection.,從奇幻風時裝系列中挑選你最喜歡的造型。
@@ -24142,7 +24142,7 @@ PROPITEM_TXT_155109,HP/MP Statted Ankou's Mask,生命/魔力數值安庫面具
 PROPITEM_TXT_155110,Magic Power Statted Ankou's Mask,魔法力量數值安庫面具
 PROPITEM_TXT_155111,Attack Statted Ankou's Mask,攻擊數值安庫面具
 PROPITEM_TXT_155112,Defense Statted Ankou's Mask,防禦數值安庫面具
-PROPITEM_TXT_155113,Healing Statted Ankou's Mask,治療數值安庫面具
+PROPITEM_TXT_155113,Healing Statted Ankou's Mask,治癒數值安庫面具
 PROPITEM_TXT_155114,Statted Ankou's Mask Select Box,附屬性安庫面具選擇箱
 PROPITEM_TXT_155115,Select which statted mask you want!,選擇你想要的附屬性面具！
 PROPITEM_TXT_750000,Lower Scroll of Jewel Conversion,低等寶石轉換卷軸
@@ -25103,7 +25103,7 @@ PROPITEM_TXT_902300,"A package containing 5x Scroll of Amplification ES, 5x Scro
 PROPITEM_TXT_902301,Winter Elf's Exp Boost Package,冬季精靈的經驗提升禮包
 PROPITEM_TXT_902302,"A package containing 5x New Amplification ES Scroll Select Box, 5x Grilled Eel, 5x Vital Drink X or Refresher Hold and 5x Potion Box. All items are also linked.",禮包內含 5x 新版經驗值加成卷軸 ES 選擇箱、5x 蒲燒鰻魚、5x 無限活力多或無限魔力多與 5x 藥水盒。所有物品皆為綁定。
 PROPITEM_TXT_902303,Flyfful Christmas Package,Flyff 歡樂聖誕禮包
-PROPITEM_TXT_902304,"A package containing 3x Christmas Cookie, 1x Christmas Costume Box, 1x Christmas Flying Select Box and 1x Nitro Booster (7 Days). All items are also linked.",禮包內含 3x 聖誕餅乾、1x 聖誕服裝箱、1x 聖誕節飛行選擇箱與 1x 硝基推進器 (7 天)。所有物品皆為綁定。
+PROPITEM_TXT_902304,"A package containing 3x Christmas Cookie, 1x Christmas Costume Box, 1x Christmas Flying Select Box and 1x Nitro Booster (7 Days). All items are also linked.",禮包內含 3x 聖誕餅乾、1x 聖誕時裝箱、1x 聖誕節飛行選擇箱與 1x 硝基推進器 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_902305,Christmas Gingy Pet Select Box,聖誕薑餅寵物選擇箱
 PROPITEM_TXT_902306,This box holds all Gingy you could wish for. Pick your favorite color !,這個盒子裡裝滿了你想要的所有薑餅。選擇你最喜歡的顏色！
 PROPITEM_TXT_902307,Candy Select Box,糖果選擇箱
@@ -25413,7 +25413,7 @@ PROPITEM_TXT_902546,Junior Banana Hero Pet Select Box,小香蕉勇士寵物選�
 PROPITEM_TXT_902547,Choose your favorite color for your Junior Banana Hero!,為你的小香蕉勇士選擇最喜歡的顏色！
 PROPITEM_TXT_902548,Cacti Pet Select Box,仙人掌寵物選擇箱
 PROPITEM_TXT_902549,Choose your favorite color for your Cacti!,為你的仙人掌選擇你最喜歡的顏色！
-PROPITEM_TXT_902550,"A tiny, frosty companion who never melts! With its cozy blue scarf and stylish top hat, this Blue Snowman Pet brings a cool breeze and a warm smile to every adventure.",一位小巧又冰涼的夥伴，永不融化！戴著溫暖藍圍巾與時尚高帽，這隻冰藍雪人會在每次冒險中帶來清爽微風與暖心笑容。
+PROPITEM_TXT_902550,"A tiny, frosty companion who never melts! With its cozy blue scarf and stylish top hat, this Blue Snowman Pet brings a cool breeze and a warm smile to every adventure.",一位小巧又冰涼的夥伴，永不融化！戴著溫暖藍圍巾與時尚高帽，這隻藍色雪人會在每次冒險中帶來清爽微風與暖心笑容。
 PROPITEM_TXT_902551,NVIDIA GeForce Gamers Day Door Prize,NVIDIA GeForce 平台玩家日活動到場禮
 PROPITEM_TXT_902552,"A package containing 10x Scroll of Amplification ES, 10x Upcut Stone, 5x Power Scroll, 20x Flask Box, 20x Potion Box, 1x Extra Bag (30 days) and 1x Feed Bag (7 day). All items are also linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 力量之石、5x 力量卷軸、20x 強效藥水箱、20x 藥水盒、1x 背包擴充 (30 天) 與 1x 飼料包 (7 天)。所有物品皆為綁定。
 PROPITEM_TXT_902553,Onmyoji 2026 10% Cyan Set,2026 陰陽師 10% 青色套裝
@@ -25550,9 +25550,9 @@ PROPITEM_TXT_902677,Love Potion Box,愛情藥水盒
 PROPITEM_TXT_902678,"A package containing 5x Potion of Blind Love, 5x Perfume of Heart fluttering, 5x Eye of Sincere Heart and 5x Dew of Transparent Affection. All items are also linked.",禮包內含 5x 盲目愛情藥水、5x 心動香氛、5x 誠心之眼與 5x 透明情意的露珠。所有物品皆為綁定。
 PROPITEM_TXT_902679,Lunar Exp Power Package,過年經驗強化禮包
 PROPITEM_TXT_902680,"A package containing 3x [20~160] Amplification ES Scroll Select Box, 3x Power Scroll, 3x Potion Box and 3x Flask Box. All items are also linked.",禮包內含 3x [20~160] 經驗值加成卷軸 ES 選擇箱、3x 力量卷軸、3x 藥水盒與 3x 強效藥水箱。所有物品皆為綁定。
-PROPITEM_TXT_902681,Lunar Hanbok Costume Box (M),過年韓服時裝盒 (男)
+PROPITEM_TXT_902681,Lunar Hanbok Costume Box (M),過年韓服時裝箱 (男)
 PROPITEM_TXT_902682,A package containing 1x Hanbok (M) and 5x Hot Ddukguk.,禮包內含 1x 韓國傳統套裝 (男) 與 5x 熱騰騰的年糕湯。
-PROPITEM_TXT_902683,Lunar Hanbok Costume Box (F),過年韓服時裝盒 (女)
+PROPITEM_TXT_902683,Lunar Hanbok Costume Box (F),過年韓服時裝箱 (女)
 PROPITEM_TXT_902684,A package containing 1x Hanbok (F) and 5x Hot Ddukguk.,禮包內含 1x 韓國傳統套裝 (女) 與 5x 熱騰騰的年糕湯。
 PROPITEM_TXT_902685,Valentine's Ultimate Package,情人節究極禮包
 PROPITEM_TXT_902686,"A package containing 5x Scroll of Ultimate Bonus Select Box, 3x Scroll of Weapon Bonus(Job) Select box and 5x Chocolate Select Box. All items are also linked.",禮包內含 5x 究極賦能卷軸選擇箱、3x 武器喚醒卷軸 (職業) 選擇箱與 5x 巧克力選擇箱。所有物品皆為綁定。
@@ -26089,7 +26089,7 @@ PROPITEM_TXT_903213,Lovable Chocolatier Green Book,可愛巧克力師綠色魔�
 PROPITEM_TXT_903214,Lovable Chocolatier Green Weapon Set,可愛巧克力師綠色武器套組
 PROPITEM_TXT_903215,Select which Lovable Chocolatier Green Weapon you want to receive!,選擇你想獲得的可愛巧克力師綠色武器！
 PROPITEM_TXT_903216,Lovable Chocolatier Magenta Sword,可愛巧克力師洋紅色劍
-PROPITEM_TXT_903217,Lovable Chocolatier Magenta Axe,可愛巧克力師洋紅斧頭
+PROPITEM_TXT_903217,Lovable Chocolatier Magenta Axe,可愛巧克力師洋紅色斧頭
 PROPITEM_TXT_903218,Lovable Chocolatier Magenta Big Sword,可愛巧克力師洋紅色巨劍
 PROPITEM_TXT_903219,Lovable Chocolatier Magenta Big Axe,可愛巧克力師洋紅色大斧
 PROPITEM_TXT_903220,Lovable Chocolatier Magenta Stick,可愛巧克力師洋紅色法棒
@@ -27913,7 +27913,7 @@ PROPITEM_TXT_904873,Anniversary 2024 White Bag,2024 週年紀念白色包包
 PROPITEM_TXT_904874,Anniversary 2024 White Eye Patch,2024 週年紀念白色眼罩
 PROPITEM_TXT_904875,Japanese Uniform Select Box,日式制服選擇箱
 PROPITEM_TXT_904876,Select which set you want to receive!,選擇你想獲得的套裝！
-PROPITEM_TXT_904877,Summer Kickflip Costume Select Box,夏日踢板服裝選擇箱
+PROPITEM_TXT_904877,Summer Kickflip Costume Select Box,夏日尖翻服裝選擇箱
 PROPITEM_TXT_904878,Select which set you want to receive!,選擇你想獲得的套裝！
 PROPITEM_TXT_904879,AI Yukata Select Box,人工智慧浴衣選擇箱
 PROPITEM_TXT_904880,Select which set you want to receive!,選擇你想獲得的套裝！
@@ -27939,15 +27939,15 @@ PROPITEM_TXT_904899,Japanese Uniform Purple Set,日式制服紫色套裝
 PROPITEM_TXT_904900,Japanese Uniform Orange Set,日式制服橙色套裝
 PROPITEM_TXT_904901,Japanese Uniform White Set,日式制服白色套裝
 PROPITEM_TXT_904902,Japanese Uniform Light Set,日式制服淺色套裝
-PROPITEM_TXT_904903,Summer Kickflip Red Set,夏日踢板紅色套裝
+PROPITEM_TXT_904903,Summer Kickflip Red Set,夏日尖翻紅色套裝
 PROPITEM_TXT_904904,Select which Gender you want to receive!,選擇你想獲得的性別！
-PROPITEM_TXT_904905,Summer Kickflip Green Set,夏日踢板綠色套裝
-PROPITEM_TXT_904906,Summer Kickflip Blue Set,夏日踢板藍色套裝
-PROPITEM_TXT_904907,Summer Kickflip Purple Set,夏日踢板紫色套裝
-PROPITEM_TXT_904908,Summer Kickflip Turquoise Set,夏日踢板綠松石色套裝
-PROPITEM_TXT_904909,Summer Kickflip Pink Set,夏日踢板粉色套裝
-PROPITEM_TXT_904910,Summer Kickflip Black Set,夏日踢板黑色套裝
-PROPITEM_TXT_904911,Summer Kickflip White Set,夏日踢板白色套裝
+PROPITEM_TXT_904905,Summer Kickflip Green Set,夏日尖翻綠色套裝
+PROPITEM_TXT_904906,Summer Kickflip Blue Set,夏日尖翻藍色套裝
+PROPITEM_TXT_904907,Summer Kickflip Purple Set,夏日尖翻紫色套裝
+PROPITEM_TXT_904908,Summer Kickflip Turquoise Set,夏日尖翻綠松石色套裝
+PROPITEM_TXT_904909,Summer Kickflip Pink Set,夏日尖翻粉色套裝
+PROPITEM_TXT_904910,Summer Kickflip Black Set,夏日尖翻黑色套裝
+PROPITEM_TXT_904911,Summer Kickflip White Set,夏日尖翻白色套裝
 PROPITEM_TXT_904912,AI Yukata Pink Set,人工智慧浴衣粉色套裝
 PROPITEM_TXT_904913,AI Yukata Light Set,人工智慧浴衣淺色套裝
 PROPITEM_TXT_904914,AI Yukata Dark Set,人工智慧浴衣深色套裝
@@ -28027,38 +28027,38 @@ PROPITEM_TXT_904987,Japanese Uniform Light Set (M),日式制服淺色套裝 (男
 PROPITEM_TXT_904988,The Japanese Uniform Light Set for male characters.,男角色使用的日式制服淺色套裝。
 PROPITEM_TXT_904989,Japanese Uniform Light Set (F),日式制服淺色套裝 (女)
 PROPITEM_TXT_904990,The Japanese Uniform Light Set for female characters.,女角色使用的日式制服淺色套裝。
-PROPITEM_TXT_904991,Summer Kickflip Red Set (M),夏日踢板紅色套裝 (男)
-PROPITEM_TXT_904992,The Summer Kickflip Red Set for male characters.,男角色使用的夏日踢板紅色套裝。
-PROPITEM_TXT_904993,Summer Kickflip Red Set (F),夏日踢板紅色套裝 (女)
-PROPITEM_TXT_904994,The Summer Kickflip Red Set for female characters.,女角色使用的夏日踢板紅色套裝。
-PROPITEM_TXT_904995,Summer Kickflip Green Set (M),夏日踢板綠色套裝 (男)
-PROPITEM_TXT_904996,The Summer Kickflip Green Set for male characters.,男角色使用的夏日踢板綠色套裝。
-PROPITEM_TXT_904997,Summer Kickflip Green Set (F),夏日踢板綠色套裝 (女)
-PROPITEM_TXT_904998,The Summer Kickflip Green Set for female characters.,女角色使用的夏日踢板綠色套裝。
-PROPITEM_TXT_904999,Summer Kickflip Blue Set (M),夏日踢板藍色套裝 (男)
-PROPITEM_TXT_905000,The Summer Kickflip Blue Set for male characters.,男角色使用的夏日踢板藍色套裝。
-PROPITEM_TXT_905001,Summer Kickflip Blue Set (F),夏日踢板藍色套裝 (女)
-PROPITEM_TXT_905002,The Summer Kickflip Blue Set for female characters.,女角色使用的夏日踢板藍色套裝。
-PROPITEM_TXT_905003,Summer Kickflip Purple Set (M),夏日踢板紫色套裝 (男)
-PROPITEM_TXT_905004,The Summer Kickflip Purple Set for male characters.,男角色使用的夏日踢板紫色套裝。
-PROPITEM_TXT_905005,Summer Kickflip Purple Set (F),夏日踢板紫色套裝 (女)
-PROPITEM_TXT_905006,The Summer Kickflip Purple Set for female characters.,女角色使用的夏日踢板紫色套裝。
-PROPITEM_TXT_905007,Summer Kickflip Turquoise Set (M),夏日踢板綠松石色套裝 (男)
-PROPITEM_TXT_905008,The Summer Kickflip Turquoise Set for male characters.,男角色使用的夏日踢板綠松石色套裝。
-PROPITEM_TXT_905009,Summer Kickflip Turquoise Set (F),夏日踢板綠松石色套裝 (女)
-PROPITEM_TXT_905010,The Summer Kickflip Turquoise Set for female characters.,女角色使用的夏日踢板綠松石色套裝。
-PROPITEM_TXT_905011,Summer Kickflip Pink Set (M),夏日踢板粉色套裝 (男)
-PROPITEM_TXT_905012,The Summer Kickflip Pink Set for male characters.,男角色使用的夏日踢板粉色套裝。
-PROPITEM_TXT_905013,Summer Kickflip Pink Set (F),夏日踢板粉色套裝 (女)
-PROPITEM_TXT_905014,The Summer Kickflip Pink Set for female characters.,女角色使用的夏日踢板粉色套裝。
-PROPITEM_TXT_905015,Summer Kickflip Black Set (M),夏日踢板黑色套裝 (男)
-PROPITEM_TXT_905016,The Summer Kickflip Black Set for male characters.,男角色使用的夏日踢板黑色套裝。
-PROPITEM_TXT_905017,Summer Kickflip Black Set (F),夏日踢板黑色套裝 (女)
-PROPITEM_TXT_905018,The Summer Kickflip Black Set for female characters.,女角色使用的夏日踢板黑色套裝。
-PROPITEM_TXT_905019,Summer Kickflip White Set (M),夏日踢板白色套裝 (男)
-PROPITEM_TXT_905020,The Summer Kickflip White Set for male characters.,男角色使用的夏日踢板白色套裝。
-PROPITEM_TXT_905021,Summer Kickflip White Set (F),夏日踢板白色套裝 (女)
-PROPITEM_TXT_905022,The Summer Kickflip White Set for female characters.,女角色使用的夏日踢板白色套裝。
+PROPITEM_TXT_904991,Summer Kickflip Red Set (M),夏日尖翻紅色套裝 (男)
+PROPITEM_TXT_904992,The Summer Kickflip Red Set for male characters.,男角色使用的夏日尖翻紅色套裝。
+PROPITEM_TXT_904993,Summer Kickflip Red Set (F),夏日尖翻紅色套裝 (女)
+PROPITEM_TXT_904994,The Summer Kickflip Red Set for female characters.,女角色使用的夏日尖翻紅色套裝。
+PROPITEM_TXT_904995,Summer Kickflip Green Set (M),夏日尖翻綠色套裝 (男)
+PROPITEM_TXT_904996,The Summer Kickflip Green Set for male characters.,男角色使用的夏日尖翻綠色套裝。
+PROPITEM_TXT_904997,Summer Kickflip Green Set (F),夏日尖翻綠色套裝 (女)
+PROPITEM_TXT_904998,The Summer Kickflip Green Set for female characters.,女角色使用的夏日尖翻綠色套裝。
+PROPITEM_TXT_904999,Summer Kickflip Blue Set (M),夏日尖翻藍色套裝 (男)
+PROPITEM_TXT_905000,The Summer Kickflip Blue Set for male characters.,男角色使用的夏日尖翻藍色套裝。
+PROPITEM_TXT_905001,Summer Kickflip Blue Set (F),夏日尖翻藍色套裝 (女)
+PROPITEM_TXT_905002,The Summer Kickflip Blue Set for female characters.,女角色使用的夏日尖翻藍色套裝。
+PROPITEM_TXT_905003,Summer Kickflip Purple Set (M),夏日尖翻紫色套裝 (男)
+PROPITEM_TXT_905004,The Summer Kickflip Purple Set for male characters.,男角色使用的夏日尖翻紫色套裝。
+PROPITEM_TXT_905005,Summer Kickflip Purple Set (F),夏日尖翻紫色套裝 (女)
+PROPITEM_TXT_905006,The Summer Kickflip Purple Set for female characters.,女角色使用的夏日尖翻紫色套裝。
+PROPITEM_TXT_905007,Summer Kickflip Turquoise Set (M),夏日尖翻綠松石色套裝 (男)
+PROPITEM_TXT_905008,The Summer Kickflip Turquoise Set for male characters.,男角色使用的夏日尖翻綠松石色套裝。
+PROPITEM_TXT_905009,Summer Kickflip Turquoise Set (F),夏日尖翻綠松石色套裝 (女)
+PROPITEM_TXT_905010,The Summer Kickflip Turquoise Set for female characters.,女角色使用的夏日尖翻綠松石色套裝。
+PROPITEM_TXT_905011,Summer Kickflip Pink Set (M),夏日尖翻粉色套裝 (男)
+PROPITEM_TXT_905012,The Summer Kickflip Pink Set for male characters.,男角色使用的夏日尖翻粉色套裝。
+PROPITEM_TXT_905013,Summer Kickflip Pink Set (F),夏日尖翻粉色套裝 (女)
+PROPITEM_TXT_905014,The Summer Kickflip Pink Set for female characters.,女角色使用的夏日尖翻粉色套裝。
+PROPITEM_TXT_905015,Summer Kickflip Black Set (M),夏日尖翻黑色套裝 (男)
+PROPITEM_TXT_905016,The Summer Kickflip Black Set for male characters.,男角色使用的夏日尖翻黑色套裝。
+PROPITEM_TXT_905017,Summer Kickflip Black Set (F),夏日尖翻黑色套裝 (女)
+PROPITEM_TXT_905018,The Summer Kickflip Black Set for female characters.,女角色使用的夏日尖翻黑色套裝。
+PROPITEM_TXT_905019,Summer Kickflip White Set (M),夏日尖翻白色套裝 (男)
+PROPITEM_TXT_905020,The Summer Kickflip White Set for male characters.,男角色使用的夏日尖翻白色套裝。
+PROPITEM_TXT_905021,Summer Kickflip White Set (F),夏日尖翻白色套裝 (女)
+PROPITEM_TXT_905022,The Summer Kickflip White Set for female characters.,女角色使用的夏日尖翻白色套裝。
 PROPITEM_TXT_905023,AI Yukata Pink Set (M),人工智慧浴衣粉色套裝 (男)
 PROPITEM_TXT_905024,The AI Yukata Pink Set for male characters.,男角色使用的人工智慧浴衣粉色套裝。
 PROPITEM_TXT_905025,AI Yukata Pink Set (F),人工智慧浴衣粉色套裝 (女)
@@ -28737,70 +28737,70 @@ PROPITEM_TXT_905697,Steampunk Wizard Black Eye patch,蒸氣龐克巫師黑色眼
 PROPITEM_TXT_905698,Steampunk Wizard Black Hat (F),蒸氣龐克巫師黑色帽子 (女)
 PROPITEM_TXT_905699,Steampunk Wizard Black Suit (F),蒸氣龐克巫師黑色服裝 (女)
 PROPITEM_TXT_905700,Steampunk Wizard Black Shoes (F),蒸氣龐克巫師黑色鞋子 (女)
-PROPITEM_TXT_905701,Summer Kickflip Red Hat (M),夏日踢板紅色帽子 (男)
-PROPITEM_TXT_905702,Summer Kickflip Red Suit (M),夏日踢板紅色服裝 (男)
-PROPITEM_TXT_905703,Summer Kickflip Red Shoes (M),夏日踢板紅色鞋子 (男)
-PROPITEM_TXT_905704,Summer Kickflip Red Skateboard,夏日踢板紅色滑板
-PROPITEM_TXT_905705,Summer Kickflip Red Heart Glasses,夏日踢板紅色心形眼鏡
-PROPITEM_TXT_905706,Summer Kickflip Red Hat (F),夏日踢板紅色帽子 (女)
-PROPITEM_TXT_905707,Summer Kickflip Red Suit (F),夏日踢板紅色服裝 (女)
-PROPITEM_TXT_905708,Summer Kickflip Red Shoes (F),夏日踢板紅色鞋子 (女)
-PROPITEM_TXT_905709,Summer Kickflip Green Hat (M),夏日踢板綠色帽子 (男)
-PROPITEM_TXT_905710,Summer Kickflip Green Suit (M),夏日踢板綠色服裝 (男)
-PROPITEM_TXT_905711,Summer Kickflip Green Shoes (M),夏日踢板綠色鞋子 (男)
-PROPITEM_TXT_905712,Summer Kickflip Green Skateboard,夏日踢板綠色滑板
-PROPITEM_TXT_905713,Summer Kickflip Green Heart Glasses,夏日踢板綠色心形眼鏡
-PROPITEM_TXT_905714,Summer Kickflip Green Hat (F),夏日踢板綠色帽子 (女)
-PROPITEM_TXT_905715,Summer Kickflip Green Suit (F),夏日踢板綠色服裝 (女)
-PROPITEM_TXT_905716,Summer Kickflip Green Shoes (F),夏日踢板綠色鞋子 (女)
-PROPITEM_TXT_905717,Summer Kickflip Blue Hat (M),夏日踢板藍色帽子 (男)
-PROPITEM_TXT_905718,Summer Kickflip Blue Suit (M),夏日踢板藍色服裝 (男)
-PROPITEM_TXT_905719,Summer Kickflip Blue Shoes (M),夏日踢板藍色鞋子 (男)
-PROPITEM_TXT_905720,Summer Kickflip Blue Skateboard,夏日踢板藍色滑板
-PROPITEM_TXT_905721,Summer Kickflip Blue Heart Glasses,夏日踢板藍色心形眼鏡
-PROPITEM_TXT_905722,Summer Kickflip Blue Hat (F),夏日踢板藍色帽子 (女)
-PROPITEM_TXT_905723,Summer Kickflip Blue Suit (F),夏日踢板藍色服裝 (女)
-PROPITEM_TXT_905724,Summer Kickflip Blue Shoes (F),夏日踢板藍色鞋子 (女)
-PROPITEM_TXT_905725,Summer Kickflip Purple Hat (M),夏日踢板紫色帽子 (男)
-PROPITEM_TXT_905726,Summer Kickflip Purple Suit (M),夏日踢板紫色服裝 (男)
-PROPITEM_TXT_905727,Summer Kickflip Purple Shoes (M),夏日踢板紫色鞋子 (男)
-PROPITEM_TXT_905728,Summer Kickflip Purple Skateboard,夏日踢板紫色滑板
-PROPITEM_TXT_905729,Summer Kickflip Purple Heart Glasses,夏日踢板紫色心形眼鏡
-PROPITEM_TXT_905730,Summer Kickflip Purple Hat (F),夏日踢板紫色帽子 (女)
-PROPITEM_TXT_905731,Summer Kickflip Purple Suit (F),夏日踢板紫色服裝 (女)
-PROPITEM_TXT_905732,Summer Kickflip Purple Shoes (F),夏日踢板紫色鞋子 (女)
-PROPITEM_TXT_905733,Summer Kickflip Turquoise Hat (M),夏日踢板綠松石色帽子 (男)
-PROPITEM_TXT_905734,Summer Kickflip Turquoise Suit (M),夏日踢板綠松石色服裝 (男)
-PROPITEM_TXT_905735,Summer Kickflip Turquoise Shoes (M),夏日踢板綠松石色鞋子 (男)
-PROPITEM_TXT_905736,Summer Kickflip Turquoise Skateboard,夏日踢板綠松石色滑板
-PROPITEM_TXT_905737,Summer Kickflip Turquoise Heart Glasses,夏日踢板綠松石色心形眼鏡
-PROPITEM_TXT_905738,Summer Kickflip Turquoise Hat (F),夏日踢板綠松石色帽子 (女)
-PROPITEM_TXT_905739,Summer Kickflip Turquoise Suit (F),夏日踢板綠松石色服裝 (女)
-PROPITEM_TXT_905740,Summer Kickflip Turquoise Shoes (F),夏日踢板綠松石色鞋子 (女)
-PROPITEM_TXT_905741,Summer Kickflip Pink Hat (M),夏日踢板粉色帽子 (男)
-PROPITEM_TXT_905742,Summer Kickflip Pink Suit (M),夏日踢板粉色服裝 (男)
-PROPITEM_TXT_905743,Summer Kickflip Pink Shoes (M),夏日踢板粉色鞋子 (男)
-PROPITEM_TXT_905744,Summer Kickflip Pink Skateboard,夏日踢板粉色滑板
-PROPITEM_TXT_905745,Summer Kickflip Pink Heart Glasses,夏日踢板粉色心形眼鏡
-PROPITEM_TXT_905746,Summer Kickflip Pink Hat (F),夏日踢板粉色帽子 (女)
-PROPITEM_TXT_905747,Summer Kickflip Pink Suit (F),夏日踢板粉色服裝 (女)
-PROPITEM_TXT_905748,Summer Kickflip Pink Shoes (F),夏日踢板粉色鞋子 (女)
-PROPITEM_TXT_905749,Summer Kickflip Black Hat (M),夏日踢板黑色帽子 (男)
-PROPITEM_TXT_905750,Summer Kickflip Black Suit (M),夏日踢板黑色服裝 (男)
-PROPITEM_TXT_905751,Summer Kickflip Black Shoes (M),夏日踢板黑色鞋子 (男)
-PROPITEM_TXT_905752,Summer Kickflip Black Skateboard,夏日踢板黑色滑板
-PROPITEM_TXT_905753,Summer Kickflip Black Heart Glasses,夏日踢板黑色心形眼鏡
-PROPITEM_TXT_905754,Summer Kickflip Black Hat (F),夏日踢板黑色帽子 (女)
-PROPITEM_TXT_905755,Summer Kickflip Black Suit (F),夏日踢板黑色服裝 (女)
-PROPITEM_TXT_905756,Summer Kickflip Black Shoes (F),夏日踢板黑色鞋子 (女)
-PROPITEM_TXT_905757,Summer Kickflip White Hat (M),夏日踢板白色帽子 (男)
-PROPITEM_TXT_905758,Summer Kickflip White Suit (M),夏日踢板白色服裝 (男)
-PROPITEM_TXT_905759,Summer Kickflip White Shoes (M),夏日踢板白色鞋子 (男)
-PROPITEM_TXT_905760,Summer Kickflip White Skateboard,夏日踢板白色滑板
-PROPITEM_TXT_905761,Summer Kickflip White Heart Glasses,夏日踢板白色心形眼鏡
-PROPITEM_TXT_905762,Summer Kickflip White Hat (F),夏日踢板白色帽子 (女)
-PROPITEM_TXT_905763,Summer Kickflip White Suit (F),夏日踢板白色服裝 (女)
-PROPITEM_TXT_905764,Summer Kickflip White Shoes (F),夏日踢板白色鞋子 (女)
+PROPITEM_TXT_905701,Summer Kickflip Red Hat (M),夏日尖翻紅色帽子 (男)
+PROPITEM_TXT_905702,Summer Kickflip Red Suit (M),夏日尖翻紅色服裝 (男)
+PROPITEM_TXT_905703,Summer Kickflip Red Shoes (M),夏日尖翻紅色鞋子 (男)
+PROPITEM_TXT_905704,Summer Kickflip Red Skateboard,夏日尖翻紅色滑板
+PROPITEM_TXT_905705,Summer Kickflip Red Heart Glasses,夏日尖翻紅色心形眼鏡
+PROPITEM_TXT_905706,Summer Kickflip Red Hat (F),夏日尖翻紅色帽子 (女)
+PROPITEM_TXT_905707,Summer Kickflip Red Suit (F),夏日尖翻紅色服裝 (女)
+PROPITEM_TXT_905708,Summer Kickflip Red Shoes (F),夏日尖翻紅色鞋子 (女)
+PROPITEM_TXT_905709,Summer Kickflip Green Hat (M),夏日尖翻綠色帽子 (男)
+PROPITEM_TXT_905710,Summer Kickflip Green Suit (M),夏日尖翻綠色服裝 (男)
+PROPITEM_TXT_905711,Summer Kickflip Green Shoes (M),夏日尖翻綠色鞋子 (男)
+PROPITEM_TXT_905712,Summer Kickflip Green Skateboard,夏日尖翻綠色滑板
+PROPITEM_TXT_905713,Summer Kickflip Green Heart Glasses,夏日尖翻綠色心形眼鏡
+PROPITEM_TXT_905714,Summer Kickflip Green Hat (F),夏日尖翻綠色帽子 (女)
+PROPITEM_TXT_905715,Summer Kickflip Green Suit (F),夏日尖翻綠色服裝 (女)
+PROPITEM_TXT_905716,Summer Kickflip Green Shoes (F),夏日尖翻綠色鞋子 (女)
+PROPITEM_TXT_905717,Summer Kickflip Blue Hat (M),夏日尖翻藍色帽子 (男)
+PROPITEM_TXT_905718,Summer Kickflip Blue Suit (M),夏日尖翻藍色服裝 (男)
+PROPITEM_TXT_905719,Summer Kickflip Blue Shoes (M),夏日尖翻藍色鞋子 (男)
+PROPITEM_TXT_905720,Summer Kickflip Blue Skateboard,夏日尖翻藍色滑板
+PROPITEM_TXT_905721,Summer Kickflip Blue Heart Glasses,夏日尖翻藍色心形眼鏡
+PROPITEM_TXT_905722,Summer Kickflip Blue Hat (F),夏日尖翻藍色帽子 (女)
+PROPITEM_TXT_905723,Summer Kickflip Blue Suit (F),夏日尖翻藍色服裝 (女)
+PROPITEM_TXT_905724,Summer Kickflip Blue Shoes (F),夏日尖翻藍色鞋子 (女)
+PROPITEM_TXT_905725,Summer Kickflip Purple Hat (M),夏日尖翻紫色帽子 (男)
+PROPITEM_TXT_905726,Summer Kickflip Purple Suit (M),夏日尖翻紫色服裝 (男)
+PROPITEM_TXT_905727,Summer Kickflip Purple Shoes (M),夏日尖翻紫色鞋子 (男)
+PROPITEM_TXT_905728,Summer Kickflip Purple Skateboard,夏日尖翻紫色滑板
+PROPITEM_TXT_905729,Summer Kickflip Purple Heart Glasses,夏日尖翻紫色心形眼鏡
+PROPITEM_TXT_905730,Summer Kickflip Purple Hat (F),夏日尖翻紫色帽子 (女)
+PROPITEM_TXT_905731,Summer Kickflip Purple Suit (F),夏日尖翻紫色服裝 (女)
+PROPITEM_TXT_905732,Summer Kickflip Purple Shoes (F),夏日尖翻紫色鞋子 (女)
+PROPITEM_TXT_905733,Summer Kickflip Turquoise Hat (M),夏日尖翻綠松石色帽子 (男)
+PROPITEM_TXT_905734,Summer Kickflip Turquoise Suit (M),夏日尖翻綠松石色服裝 (男)
+PROPITEM_TXT_905735,Summer Kickflip Turquoise Shoes (M),夏日尖翻綠松石色鞋子 (男)
+PROPITEM_TXT_905736,Summer Kickflip Turquoise Skateboard,夏日尖翻綠松石色滑板
+PROPITEM_TXT_905737,Summer Kickflip Turquoise Heart Glasses,夏日尖翻綠松石色心形眼鏡
+PROPITEM_TXT_905738,Summer Kickflip Turquoise Hat (F),夏日尖翻綠松石色帽子 (女)
+PROPITEM_TXT_905739,Summer Kickflip Turquoise Suit (F),夏日尖翻綠松石色服裝 (女)
+PROPITEM_TXT_905740,Summer Kickflip Turquoise Shoes (F),夏日尖翻綠松石色鞋子 (女)
+PROPITEM_TXT_905741,Summer Kickflip Pink Hat (M),夏日尖翻粉色帽子 (男)
+PROPITEM_TXT_905742,Summer Kickflip Pink Suit (M),夏日尖翻粉色服裝 (男)
+PROPITEM_TXT_905743,Summer Kickflip Pink Shoes (M),夏日尖翻粉色鞋子 (男)
+PROPITEM_TXT_905744,Summer Kickflip Pink Skateboard,夏日尖翻粉色滑板
+PROPITEM_TXT_905745,Summer Kickflip Pink Heart Glasses,夏日尖翻粉色心形眼鏡
+PROPITEM_TXT_905746,Summer Kickflip Pink Hat (F),夏日尖翻粉色帽子 (女)
+PROPITEM_TXT_905747,Summer Kickflip Pink Suit (F),夏日尖翻粉色服裝 (女)
+PROPITEM_TXT_905748,Summer Kickflip Pink Shoes (F),夏日尖翻粉色鞋子 (女)
+PROPITEM_TXT_905749,Summer Kickflip Black Hat (M),夏日尖翻黑色帽子 (男)
+PROPITEM_TXT_905750,Summer Kickflip Black Suit (M),夏日尖翻黑色服裝 (男)
+PROPITEM_TXT_905751,Summer Kickflip Black Shoes (M),夏日尖翻黑色鞋子 (男)
+PROPITEM_TXT_905752,Summer Kickflip Black Skateboard,夏日尖翻黑色滑板
+PROPITEM_TXT_905753,Summer Kickflip Black Heart Glasses,夏日尖翻黑色心形眼鏡
+PROPITEM_TXT_905754,Summer Kickflip Black Hat (F),夏日尖翻黑色帽子 (女)
+PROPITEM_TXT_905755,Summer Kickflip Black Suit (F),夏日尖翻黑色服裝 (女)
+PROPITEM_TXT_905756,Summer Kickflip Black Shoes (F),夏日尖翻黑色鞋子 (女)
+PROPITEM_TXT_905757,Summer Kickflip White Hat (M),夏日尖翻白色帽子 (男)
+PROPITEM_TXT_905758,Summer Kickflip White Suit (M),夏日尖翻白色服裝 (男)
+PROPITEM_TXT_905759,Summer Kickflip White Shoes (M),夏日尖翻白色鞋子 (男)
+PROPITEM_TXT_905760,Summer Kickflip White Skateboard,夏日尖翻白色滑板
+PROPITEM_TXT_905761,Summer Kickflip White Heart Glasses,夏日尖翻白色心形眼鏡
+PROPITEM_TXT_905762,Summer Kickflip White Hat (F),夏日尖翻白色帽子 (女)
+PROPITEM_TXT_905763,Summer Kickflip White Suit (F),夏日尖翻白色服裝 (女)
+PROPITEM_TXT_905764,Summer Kickflip White Shoes (F),夏日尖翻白色鞋子 (女)
 PROPITEM_TXT_905765,Guild Pride Costume Select Box 1,公會榮耀服裝選擇箱 1
 PROPITEM_TXT_905766,Select your favorite fashion !,選擇你最喜愛的造型！
 PROPITEM_TXT_905767,Guild Pride Costume Select Box 2,公會榮耀服裝選擇箱 2
@@ -29239,7 +29239,7 @@ PROPITEM_TXT_913752,1 Day Kebaras 2 Ticket,卡巴拉斯 2 入場券 (1 天)
 PROPITEM_TXT_913753,You have unlimited access to Kebaras 2 area for 1 day after activating this Ticket. Kebaras contains monsters from level 140 to 200.,啟用此入場券後，可在 1 天內無限次進入卡巴拉斯 2 區域。卡巴拉斯棲息著 140 至 200 級的怪物。
 PROPITEM_TXT_913754,Kalgas Chip 2,卡爾加斯籌碼 2
 PROPITEM_TXT_913755,Exchange this Kalgas chip to Waforu for wonderful rewards!,將此卡爾加斯籌碼交給瓦普勒，即可兌換豐厚獎勵！
-PROPITEM_TXT_913756,Red Chips 2,紅籌碼 2
+PROPITEM_TXT_913756,Red Chips 2,紅色籌碼 2
 PROPITEM_TXT_913757,Guild Siege reward. Used to buy items from Waforu.,公會戰獎勵，用於從瓦普勒購買物品。
 PROPITEM_TXT_913758,Purple Spirit Shard,紫色靈魂碎片
 PROPITEM_TXT_913759,That's strange... It seems to be a fragment of Drifter's soul.,真奇怪……看起來像是流浪者的靈魂碎片。
@@ -29401,7 +29401,7 @@ PROPITEM_TXT_1902626,Kebaras Set,卡巴拉斯套裝
 PROPITEM_TXT_1902627,A package containing Gold Soldier Tangz hair and Snow King Khan Cloak.,禮包內含金色唐茲士兵髮飾與雪之百獸王‧可汗披風。
 PROPITEM_TXT_1902628,1.5.5 Update Power-up Package,1.5.5 更新強化禮包
 PROPITEM_TXT_1902629,"A package containing 5x Scroll of Element Change, 5x Scroll of Resurrection, 5x Grilled Eel, 5x Power Scroll, 5x Upcut Stone and 5x Def-Upcut Stone. All items are also linked.",禮包內含 5x 元素轉換卷軸、5x 復活卷軸、5x 蒲燒鰻魚、5x 力量卷軸、5x 力量之石與 5x 防禦之石。所有物品皆為綁定。
-PROPITEM_TXT_1902630,1.5.5 Update Hunting Expedition Package,1.5.5 更新狩獵遠征禮包
+PROPITEM_TXT_1902630,1.5.5 Update Hunting Expedition Package,1.5.5 更新狩獵探險禮包
 PROPITEM_TXT_1902631,"A package containing 10x Scroll of Food Shop, 10x Def-Upcut Stone, 20x Potion Box, 20x Flask Box and 4x Power Scroll. All items are also linked.",禮包內含 10x 餐飲店卷軸、10x 防禦之石、20x 藥水盒、20x 強效藥水箱與 4x 力量卷軸。所有物品皆為綁定。
 PROPITEM_TXT_1902632,1.5.5 Update Hunter's Inventory,1.5.5 更新獵人補給箱
 PROPITEM_TXT_1902633,"A package containing 10x Scroll of Amplification ES, 10x Upcut Stone, 10x Vital Drink X or Refresher Hold and 10x Scroll of Return Town. All items are also linked.",禮包內含 10x 經驗值加成卷軸 ES、10x 力量之石、10x 無限活力多或無限魔力多與 10x 回城卷軸。所有物品皆為綁定。
@@ -30094,7 +30094,7 @@ PROPITEM_TXT_1903209,Violet Medumet Cage,邪惡美杜梅
 PROPITEM_TXT_1903210,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903211,Violet Yetti Cage,邪惡喵喵
 PROPITEM_TXT_1903212,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
-PROPITEM_TXT_1903213,Violet Mammoth Cage,邪惡巨獸
+PROPITEM_TXT_1903213,Violet Mammoth Cage,邪惡猛獁象
 PROPITEM_TXT_1903214,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
 PROPITEM_TXT_1903215,Violet Ghost of the Forgotten Monarch Cage,邪惡被遺忘君主幽靈
 PROPITEM_TXT_1903216,A rare violet creature from Azria.,來自阿茲里亞的稀有紫羅蘭色生物。
@@ -30104,7 +30104,7 @@ PROPITEM_TXT_1903219,Giant Medumet Cage,巨型美杜梅
 PROPITEM_TXT_1903220,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
 PROPITEM_TXT_1903221,Mad Yetti Cage,生氣喵喵
 PROPITEM_TXT_1903222,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
-PROPITEM_TXT_1903223,Lord Mammoth Cage,巨獸領主
+PROPITEM_TXT_1903223,Lord Mammoth Cage,猛獁象領主
 PROPITEM_TXT_1903224,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
 PROPITEM_TXT_1903225,Ghost of the Forgotten Lord Cage,被遺忘的領主幽靈
 PROPITEM_TXT_1903226,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
@@ -30114,7 +30114,7 @@ PROPITEM_TXT_1903229,Captain Medumet Cage,美杜梅頭目
 PROPITEM_TXT_1903230,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
 PROPITEM_TXT_1903231,Dark Yetti Cage,暗黑喵喵
 PROPITEM_TXT_1903232,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
-PROPITEM_TXT_1903233,Ancient Mammoth Cage,遠古巨獸
+PROPITEM_TXT_1903233,Ancient Mammoth Cage,遠古猛獁象
 PROPITEM_TXT_1903234,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
 PROPITEM_TXT_1903235,Ghost of the Forgotten Emperor Cage,被遺忘的皇帝幽靈
 PROPITEM_TXT_1903236,A formidable creature from Azria. Uncommon sighting!,來自阿茲里亞的強大生物，相當少見！
@@ -30124,8 +30124,8 @@ PROPITEM_TXT_1903239,Medumet Cage,美杜梅
 PROPITEM_TXT_1903240,A Medumet commonly found in Azria.,常見於阿茲里亞的美杜梅。
 PROPITEM_TXT_1903241,Mutant Yetti Cage,變異喵喵
 PROPITEM_TXT_1903242,A Mutant Yetti commonly found in Azria.,常見於阿茲里亞的變異喵喵。
-PROPITEM_TXT_1903243,Mammoth Cage,巨獸
-PROPITEM_TXT_1903244,A Mammoth commonly found in Azria.,常見於阿茲里亞的巨獸。
+PROPITEM_TXT_1903243,Mammoth Cage,猛獁象
+PROPITEM_TXT_1903244,A Mammoth commonly found in Azria.,常見於阿茲里亞的猛獁象。
 PROPITEM_TXT_1903245,Ghost of the Forgotten Prince Cage,被遺忘的王子幽靈
 PROPITEM_TXT_1903246,A Ghost of the Forgotten Prince commonly found in Azria.,常見於阿茲里亞的被遺忘的王子幽靈。
 PROPITEM_TXT_1903247,Mutant Augu Cage,變異奧古
@@ -32684,12 +32684,12 @@ PROPITEM_TXT_1910002,Primal Warlord Caveman Chief Cage,原始戰將‧穴居人�
 PROPITEM_TXT_1910003,A Primal Warlord Caveman Chief appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的原始戰將‧穴居人酋長外觀。
 PROPITEM_TXT_1910004,Giant Catsy Cage,巨型凱西貓
 PROPITEM_TXT_1910005,A Giant Catsy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型凱西貓外觀。
-PROPITEM_TXT_1910006,Giant Harpy Cage,巨型神鷹
-PROPITEM_TXT_1910007,A Giant Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型神鷹外觀。
+PROPITEM_TXT_1910006,Giant Harpy Cage,巨型鷹身女妖
+PROPITEM_TXT_1910007,A Giant Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型鷹身女妖外觀。
 PROPITEM_TXT_1910008,Giant Gullah Cage,巨型原野之靈
 PROPITEM_TXT_1910009,A Giant Gullah appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型原野之靈外觀。
-PROPITEM_TXT_1910010,Giant Abraxas Cage,巨型飛蛾
-PROPITEM_TXT_1910011,A Giant Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型飛蛾外觀。
+PROPITEM_TXT_1910010,Giant Abraxas Cage,巨型阿布拉克薩斯
+PROPITEM_TXT_1910011,A Giant Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型阿布拉克薩斯外觀。
 PROPITEM_TXT_1910012,Caveman Chief Cage,穴居人酋長
 PROPITEM_TXT_1910013,A Caveman Chief appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的穴居人酋長外觀。
 PROPITEM_TXT_1910014,Krrr Cage,咕咕噥噥
@@ -32700,12 +32700,12 @@ PROPITEM_TXT_1910018,Nightmist Empress Cage,夜霧女皇
 PROPITEM_TXT_1910019,A Nightmist Empress appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的夜霧女皇外觀。
 PROPITEM_TXT_1910020,Captain Catsy Cage,凱西貓頭目
 PROPITEM_TXT_1910021,A Captain Catsy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的凱西貓頭目外觀。
-PROPITEM_TXT_1910022,Captain Harpy Cage,神鷹頭目
-PROPITEM_TXT_1910023,A Captain Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的神鷹頭目外觀。
+PROPITEM_TXT_1910022,Captain Harpy Cage,鷹身女妖頭目
+PROPITEM_TXT_1910023,A Captain Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的鷹身女妖頭目外觀。
 PROPITEM_TXT_1910024,Captain Gullah Cage,原野之靈頭目
 PROPITEM_TXT_1910025,A Captain Gullah appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的原野之靈頭目外觀。
-PROPITEM_TXT_1910026,Captain Abraxas Cage,飛蛾頭目
-PROPITEM_TXT_1910027,A Captain Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的飛蛾頭目外觀。
+PROPITEM_TXT_1910026,Captain Abraxas Cage,阿布拉克薩斯頭目
+PROPITEM_TXT_1910027,A Captain Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的阿布拉克薩斯頭目外觀。
 PROPITEM_TXT_1910028,Giant Chimeradon Cage,巨型變種蝙蝠俠
 PROPITEM_TXT_1910029,A Giant Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的巨型變種蝙蝠俠外觀。
 PROPITEM_TXT_1910030,General Chimeradon Cage,變種蝙蝠王
@@ -32714,12 +32714,12 @@ PROPITEM_TXT_1910032,Violet Chimeradon Cage,邪惡變種蝙蝠俠
 PROPITEM_TXT_1910033,A Violet Chimeradon appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的邪惡變種蝙蝠俠外觀。
 PROPITEM_TXT_1910034,Catsy Cage,凱西貓
 PROPITEM_TXT_1910035,A Catsy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的凱西貓外觀。
-PROPITEM_TXT_1910036,Harpy Cage,神鷹
-PROPITEM_TXT_1910037,A Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的神鷹外觀。
+PROPITEM_TXT_1910036,Harpy Cage,鷹身女妖
+PROPITEM_TXT_1910037,A Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的鷹身女妖外觀。
 PROPITEM_TXT_1910038,Gullah Cage,原野之靈
 PROPITEM_TXT_1910039,A Gullah appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的原野之靈外觀。
-PROPITEM_TXT_1910040,Abraxas Cage,飛蛾
-PROPITEM_TXT_1910041,A Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的飛蛾外觀。
+PROPITEM_TXT_1910040,Abraxas Cage,阿布拉克薩斯
+PROPITEM_TXT_1910041,A Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的阿布拉克薩斯外觀。
 PROPITEM_TXT_1910042,Radioactive Long Legs Cage,放射性長腿蛛
 PROPITEM_TXT_1910043,A Radioactive Long Legs appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的放射性長腿蛛外觀。
 PROPITEM_TXT_1910044,Cavern Larva Cage,洞穴幼蟲
@@ -32734,12 +32734,12 @@ PROPITEM_TXT_1910052,Hazardous Green Trillipy Cage,凶惡綠色毒甲蜈蚣
 PROPITEM_TXT_1910053,A Hazardous Green Trillipy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的凶惡綠色毒甲蜈蚣外觀。
 PROPITEM_TXT_1910054,Small Catsy Cage,凱西貓部下
 PROPITEM_TXT_1910055,A Small Catsy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的凱西貓部下外觀。
-PROPITEM_TXT_1910056,Small Harpy Cage,神鷹部下
-PROPITEM_TXT_1910057,A Small Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的神鷹部下外觀。
+PROPITEM_TXT_1910056,Small Harpy Cage,鷹身女妖部下
+PROPITEM_TXT_1910057,A Small Harpy appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的鷹身女妖部下外觀。
 PROPITEM_TXT_1910058,Small Gullah Cage,原野之靈部下
 PROPITEM_TXT_1910059,A Small Gullah appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的原野之靈部下外觀。
-PROPITEM_TXT_1910060,Small Abraxas Cage,飛蛾部下
-PROPITEM_TXT_1910061,A Small Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的飛蛾部下外觀。
+PROPITEM_TXT_1910060,Small Abraxas Cage,阿布拉克薩斯部下
+PROPITEM_TXT_1910061,A Small Abraxas appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的阿布拉克薩斯部下外觀。
 PROPITEM_TXT_1910062,Pink Roach Cage,粉紅毒花
 PROPITEM_TXT_1910063,A Pink Roach appearance obtainable from the Primal Pet Transmute.,可從原始寵物外觀轉換獲得的粉紅毒花外觀。
 PROPITEM_TXT_1910064,Blue Roach Cage,藍毒花
@@ -32764,8 +32764,8 @@ PROPITEM_TXT_1910082,Giant Hague Cage,巨型女巫
 PROPITEM_TXT_1910083,A Giant Hague appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的巨型女巫外觀。
 PROPITEM_TXT_1910084,Giant Tengu Cage,巨型天狗
 PROPITEM_TXT_1910085,A Giant Tengu appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的巨型天狗外觀。
-PROPITEM_TXT_1910086,Giant Asterius Cage,巨型羊首獅身
-PROPITEM_TXT_1910087,A Giant Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的巨型羊首獅身外觀。
+PROPITEM_TXT_1910086,Giant Asterius Cage,巨型阿斯特里歐斯
+PROPITEM_TXT_1910087,A Giant Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的巨型阿斯特里歐斯外觀。
 PROPITEM_TXT_1910088,Giant Dantalian Cage,巨型泰坦利安
 PROPITEM_TXT_1910089,A Giant Dantalian appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的巨型泰坦利安外觀。
 PROPITEM_TXT_1910090,Enraged Gorilla Cage,狂怒大猩猩
@@ -32784,8 +32784,8 @@ PROPITEM_TXT_1910102,Captain Hague Cage,女巫頭目
 PROPITEM_TXT_1910103,A Captain Hague appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的女巫頭目外觀。
 PROPITEM_TXT_1910104,Captain Tengu Cage,天狗頭目
 PROPITEM_TXT_1910105,A Captain Tengu appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的天狗頭目外觀。
-PROPITEM_TXT_1910106,Captain Asterius Cage,羊首獅身頭目
-PROPITEM_TXT_1910107,A Captain Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的羊首獅身頭目外觀。
+PROPITEM_TXT_1910106,Captain Asterius Cage,阿斯特里歐斯頭目
+PROPITEM_TXT_1910107,A Captain Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的阿斯特里歐斯頭目外觀。
 PROPITEM_TXT_1910108,Captain Dantalian Cage,泰坦利安頭目
 PROPITEM_TXT_1910109,A Captain Dantalian appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的泰坦利安頭目外觀。
 PROPITEM_TXT_1910110,Giant Turtle Cage,巨龜
@@ -32806,8 +32806,8 @@ PROPITEM_TXT_1910124,Hague Cage,女巫
 PROPITEM_TXT_1910125,A Hague appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的女巫外觀。
 PROPITEM_TXT_1910126,Tengu Cage,天狗
 PROPITEM_TXT_1910127,A Tengu appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的天狗外觀。
-PROPITEM_TXT_1910128,Asterius Cage,羊首獅身
-PROPITEM_TXT_1910129,A Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的羊首獅身外觀。
+PROPITEM_TXT_1910128,Asterius Cage,阿斯特里歐斯
+PROPITEM_TXT_1910129,A Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的阿斯特里歐斯外觀。
 PROPITEM_TXT_1910130,Dantalian Cage,泰坦利安
 PROPITEM_TXT_1910131,A Dantalian appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的泰坦利安外觀。
 PROPITEM_TXT_1910132,Grunt Gorilla Cage,大猩猩嘍囉
@@ -32824,8 +32824,8 @@ PROPITEM_TXT_1910142,Small Hague Cage,女巫部下
 PROPITEM_TXT_1910143,A Small Hague appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的女巫部下外觀。
 PROPITEM_TXT_1910144,Small Tengu Cage,天狗部下
 PROPITEM_TXT_1910145,A Small Tengu appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的天狗部下外觀。
-PROPITEM_TXT_1910146,Small Asterius Cage,羊首獅身部下
-PROPITEM_TXT_1910147,A Small Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的羊首獅身部下外觀。
+PROPITEM_TXT_1910146,Small Asterius Cage,阿斯特里歐斯部下
+PROPITEM_TXT_1910147,A Small Asterius appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的阿斯特里歐斯部下外觀。
 PROPITEM_TXT_1910148,Small Dantalian Cage,泰坦利安部下
 PROPITEM_TXT_1910149,A Small Dantalian appearance obtainable from the Abyssal Pet Transmute.,可從深淵寵物外觀轉換獲得的泰坦利安部下外觀。
 PROPITEM_TXT_1910150,Ancient Pet Transmute,遠古寵物外觀轉換
@@ -32874,8 +32874,8 @@ PROPITEM_TXT_1910192,Shadowirs Cage,影咒者
 PROPITEM_TXT_1910193,A Shadowirs appearance obtainable from the Ancient Pet Transmute.,可從遠古寵物外觀轉換獲得的影咒者外觀。
 PROPITEM_TXT_1910194,Skelmaw Cage,噬骨者
 PROPITEM_TXT_1910195,A Skelmaw appearance obtainable from the Ancient Pet Transmute.,可從遠古寵物外觀轉換獲得的噬骨者外觀。
-PROPITEM_TXT_1910196,Saphyryan Hound Cage,沙伐靈獵犬
-PROPITEM_TXT_1910197,A Saphyryan Hound appearance obtainable from the Ancient Pet Transmute.,可從遠古寵物外觀轉換獲得的沙伐靈獵犬外觀。
+PROPITEM_TXT_1910196,Saphyryan Hound Cage,冰原獵犬
+PROPITEM_TXT_1910197,A Saphyryan Hound appearance obtainable from the Ancient Pet Transmute.,可從遠古寵物外觀轉換獲得的冰原獵犬外觀。
 PROPITEM_TXT_1910198,Skeletal Militant Cage,冥骸戰兵
 PROPITEM_TXT_1910199,A Skeletal Militant appearance obtainable from the Ancient Pet Transmute.,可從遠古寵物外觀轉換獲得的冥骸戰兵外觀。
 PROPITEM_TXT_1910200,Frozen Hare Guard Cage,冰凍野兔守衛
@@ -33798,7 +33798,7 @@ PROPITEM_TXT_1911114,"Select one of the following: 10x Scroll of PProtect, 12x S
 PROPITEM_TXT_1911115,BEST Christmas EVER Select Box,史上最棒聖誕節選擇箱
 PROPITEM_TXT_1911116,"Select one of the following: 1x 2026 Christmas Snowman Sleigh Red, 1x 2026 Christmas Snowman Sleigh Green or 1x 2026 Christmas Snowman Sleigh White. All items are Soul-Linked.",從下列物品中選擇一項：1x 2026 聖誕紅色雪人雪橇、1x 2026 聖誕綠色雪人雪橇或 1x 2026 聖誕白色雪人雪橇。所有物品皆為角色綁定。
 PROPITEM_TXT_1911117,Community Milestone Christmas Reward Box,社群里程碑聖誕獎勵箱
-PROPITEM_TXT_1911118,"A package containing 5x [Event] Crab Meat, 5x Red Chips 2 and 10x Gold Pill. All items are Soul-Linked.",禮包內含 5x [活動] 蟹肉、5x 紅籌碼 2 與 10x 金閃閃藥丸。所有物品皆為角色綁定。
+PROPITEM_TXT_1911118,"A package containing 5x [Event] Crab Meat, 5x Red Chips 2 and 10x Gold Pill. All items are Soul-Linked.",禮包內含 5x [活動] 蟹肉、5x 紅色籌碼 2 與 10x 金閃閃藥丸。所有物品皆為角色綁定。
 PROPITEM_TXT_1911119,St Morning Rock 10 Single Pack,聖音特岩石 10
 PROPITEM_TXT_1911120,Green Moo Warrior,綠色哞哞戰士
 PROPITEM_TXT_1911121,"A stubborn little cow with a sleepy stare and a golden bell, always ready to charge after your loot!",一隻睡眼惺忪、戴著金色鈴鐺的固執小牛，隨時準備衝去為你撿取掉落物！

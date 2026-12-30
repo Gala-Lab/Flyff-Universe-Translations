@@ -164,7 +164,7 @@ UI_OPTION_SIEGE_CAPTION,Guild Siege Captions,公會戰字幕
 UI_OPTION_DISABLE_PANG,Disable Tutorial Pang,取消教學胖胖
 UI_OPTION_COUPLE,Couple Proposals,情侶邀請
 UI_INSTANTMSG_TITLE,Message,訊息
-UI_MESSAGE_SEND,Send,傳送
+UI_MESSAGE_SEND,Send,送出
 UI_SHOP_TITLE,Shop,商店
 UI_SHOP_ITEMSLIST,Item List,物品清單
 UI_TOOLTIP_PRICE,Price: %s,價格：%s
@@ -332,7 +332,7 @@ UI_FRIEND_CONFIRM,Confirm Friend Request,好友申請確認
 UI_FRIEND_INVITEQUESTION,%s wants to add you as a friend. Accept the request?,%s 對你提出新增好友的請求，你同意請求嗎？
 UI_MESSENGER_ONLINE,Online,上線
 UI_MESSENGER_OFFLINE,Offline,離線
-UI_MESSENGER_ABSENT,AFK,離開
+UI_MESSENGER_ABSENT,AFK,暫離
 UI_MESSENGER_HARDPLAY,Addict Mode,練等中
 UI_MESSENGER_REST,Resting / Vending,掛網中
 UI_MESSENGER_EAT,Eating,吃飯中
@@ -376,7 +376,7 @@ UI_POSTSEND_TO,Recipient,收件人
 UI_POSTSEND_TITLE,Title,標題
 UI_POSTSEND_GOLD,Penya,金幣
 UI_POSTSEND_PRICE,Mailing Fee: %d Penya,郵寄費用：%d 金幣
-UI_POSTSEND_SEND,Send,傳送
+UI_POSTSEND_SEND,Send,送出
 UI_ITEMSLOT_TITLE,Confirm Item Selection,物品確認
 UI_ITEMSLOT_QUESTION,How many items?,多少物品？
 UI_ITEMSLOT_COUNT,Count:,數量：
@@ -525,14 +525,14 @@ UI_GUILDMERIT_QUESTITEMS,Quest Items,捐獻戰利品
 UI_GUILDMERIT_PENYA,Penya,金幣
 UI_GUILDCOMBATBOARD_TITLE,Guild Siege Information,公會戰資訊
 UI_GUILDBANKLOG_TITLE,Guild Bank Log,公會銀行記錄
-UI_GUILDBANKLOG_ADDITEM,Item Deposits,新增物品
-UI_GUILDBANKLOG_REMOVEITEM,Item Withdrawals,移除物品
-UI_GUILDBANKLOG_ADDGOLD,Penya Deposits,金幣進帳
-UI_GUILDBANKLOG_REMOVEGOLD,Penya Withdrawals,支出金幣
-UI_GUILDBANKLOG_ADDITEM_FORMAT,Add,新增
-UI_GUILDBANKLOG_REMOVEITEM_FORMAT,Remove,移除
-UI_GUILDBANKLOG_ADDGOLD_FORMAT,Deposit Penya,金幣進帳
-UI_GUILDBANKLOG_REMOVEGOLD_FORMAT,Withdraw Penya,支出金幣
+UI_GUILDBANKLOG_ADDITEM,Item Deposits,存入物品
+UI_GUILDBANKLOG_REMOVEITEM,Item Withdrawals,取出物品
+UI_GUILDBANKLOG_ADDGOLD,Penya Deposits,存入金幣
+UI_GUILDBANKLOG_REMOVEGOLD,Penya Withdrawals,取出金幣
+UI_GUILDBANKLOG_ADDITEM_FORMAT,Add,存入
+UI_GUILDBANKLOG_REMOVEITEM_FORMAT,Remove,取出
+UI_GUILDBANKLOG_ADDGOLD_FORMAT,Deposit Penya,存入金幣
+UI_GUILDBANKLOG_REMOVEGOLD_FORMAT,Withdraw Penya,取出金幣
 UI_MOVEPENYA_TITLE,Transfer Penya,轉移金幣
 UI_MOVEPENYA_QUESTION,How much would you like to transfer?,請問要轉移多少金幣？
 UI_MOVEPENYA_INPUT,Penya:,金幣：
@@ -657,7 +657,7 @@ UI_PERSONAL_SHOP_CHAT_MESSAGE,Message,訊息
 UI_PERSONAL_SHOP_CHAT_INPUT,Input,輸入
 UI_PERSONAL_SHOP_CHAT_DIALOG,Chat,聊天
 UI_PERSONAL_SHOP_CHAT_INFO,Activity,動態
-UI_PERSONAL_SHOP_CHAT_SEND,Send,傳送
+UI_PERSONAL_SHOP_CHAT_SEND,Send,送出
 UI_PERSONAL_SHOP_JOIN,%s has entered the shop.,%s 剛剛進入了。
 UI_PERSONAL_SHOP_LEAVE,%s has left the shop.,%s 離開了。
 UI_PERSONAL_SHOP_SALE,%s has purchased %s (%d) for %lld Penya.,角色：%s 已購買 %s (%d)，花費了 %lld 金幣。
@@ -927,7 +927,7 @@ UI_GUILDCOMBAT_STATE_REFRESH,Refresh,更新
 UI_GUILDCOMBAT_STATE_REFRESH_TIP,Refresh the current application status,更新目前的公會戰申請狀態
 UI_GUILDCOMBAT_STATE_LIST_TIP,Shows all applicants and their bid ranks,顯示所有申請公會及其競標排名
 UI_GUILDCOMBAT_CANCEL_TITLE,Cancel Guild Siege Application,取消申請公會戰
-UI_GUILDCOMBAT_CANCEL_MSG,Withdraw your application for the Guild Siege?,撤回你公會戰的申請？
+UI_GUILDCOMBAT_CANCEL_MSG,Withdraw your application for the Guild Siege?,要撤回你的公會戰申請嗎？
 UI_GUILDCOMBAT_SELECT_TITLE,Guild Siege Lineup,公會戰名單
 UI_GUILDCOMBAT_SELECT_CONNECTED,Online Guild Members,線上的公會成員
 UI_GUILDCOMBAT_SELECT_ENTRANT,Lineup,名單
@@ -1156,7 +1156,7 @@ UI_REPORT_TITLE,Report,檢舉
 UI_REPORT_PLAYER_LABEL,Player,玩家
 UI_REPORT_REASON_LABEL,Reason,原因
 UI_REPORT_MESSAGE_LABEL,Message,訊息
-UI_REPORT_SEND,Send,傳送
+UI_REPORT_SEND,Send,送出
 UI_REPORT_REASON0,Botting,使用機器人程式
 UI_REPORT_REASON1,Real money transfer,現金交易
 UI_REPORT_REASON2,Cheating / hacking,作弊/駭客行為
@@ -1232,7 +1232,7 @@ UI_UPGRADESAFE_TARGET_PIERCING,Piercing Goal,目標穿洞等級
 UI_UPGRADESAFE_TARGET,Upgrade Goal,目標精煉等級
 UI_UPGRADESAFE_CURRENT_PIERCING,~Piercings~,~穿洞精煉~
 UI_UPGRADESAFE_CURRENT,~Current Value~,~目前數值~
-UI_SEARCHGROUP_MODE_NO,Not Listed,沒有搜尋到
+UI_SEARCHGROUP_MODE_NO,Not Listed,不公開
 UI_SEARCHGROUP_MODE_CONFIRM,Requires Leader Approval,團長允許
 UI_SEARCHGROUP_MODE_FREE,Open to Anyone,自由加入
 UI_SEARCHGROUP_MODE_TEAMFINDER,Team Finder,隊伍搜尋
@@ -1296,7 +1296,7 @@ UI_WORLD_PARTY,Party x%d,劇團 x%d
 UI_WORLD_BUFF,Buff x%d,增益 x%d
 UI_QUESTGOAL_MOBILE,Quest,任務
 UI_INPUT_NUMBER,Input a number,輸入數字
-UI_SKILL_CLOSED,Closed,關閉
+UI_SKILL_CLOSED,Closed,未開放
 UI_SKILL_POINT_COST,Point Cost,點數花費
 UI_SKILL_ADD_COMBO,Add to Combo,加入到連續技能
 UI_SKILL_COMBO,Combo Bar,連續技能欄
@@ -1440,8 +1440,8 @@ UI_LEVELDOWN_CANCEL_TITLE,Remove Level Reduction,移除裝備降等效果
 UI_MSGBOX_CONFIRM,Confirm,確認
 UI_CHANGECHAR_TITLE,Change Character,變更角色
 UI_CHANGECHAR_MSG,Select character and channel:,選擇角色和頻道：
-UI_CHARINFO_EXPRATE,EXP Rate,經驗值加成
-UI_CHARINFO_EXPRATE_TIP,Your personal EXP rate. Does not include server and event rates.,你個人的經驗值加成，不包含伺服器和活動經驗值加成。
+UI_CHARINFO_EXPRATE,EXP Rate,經驗值倍率
+UI_CHARINFO_EXPRATE_TIP,Your personal EXP rate. Does not include server and event rates.,你個人的經驗值倍率，不包含伺服器和活動的倍率。
 UI_TOOLTIP_ITEM_BINDING,Binding,綁定
 UI_TOOLTIP_ITEM_BINDING_DESC,This material makes the target item Soul-Bound.,該材料會使目標物品被綁定。
 UI_BINDING_NOTICE,#cffff0000This will bind the item to your character. You can undo this with a Scroll of Unbinding.#nc,#cffff0000這項操作將物品綁定到你的角色，你可以使用解除綁定卷軸來解除物品綁定。#nc
@@ -1461,7 +1461,7 @@ UI_EXPSTOP_BTN,Lock EXP,鎖定經驗值
 UI_EXPSTOP_BTN_TIP,Stop gaining EXP from monsters you kill. You will still gain EXP from quests.,無法從怪物身上獲得經驗值，但可以從任務獲得經驗值。
 UI_EXPSTOP_RELOAD_TITLE,Recharge EXP Lock,重載經驗值鎖定
 UI_EXPSTOP_RELOAD_MSG,Each charge prevents EXP gain from one monster kill. Cost per charge: #b%d Penya#nb. How many charges do you want to reload?,你可以停止獲得經驗值，每殺死一隻怪物需要花費 #b%d 金幣#nb，你想要擊殺多少隻怪物且不會獲得經驗值？
-UI_EXPSTOP_RELOAD_LABEL,Charges:,怪物：
+UI_EXPSTOP_RELOAD_LABEL,Charges:,數量：
 UI_EXPSTOP_RELOAD_CONFIRM,Pay %s Penya to reload the EXP Lock gauge?,你想要支付 %s 金幣來重載經驗值鎖定計量表嗎？
 UI_ARENA_RANKING_TITLE,Arena Ranking,競技場排名
 UI_ARENA_RANKING_NAME,Name,名稱
@@ -1474,7 +1474,7 @@ UI_ARENA_RANKING_DIFF,Difference,差異
 UI_ARENA_RANKING_PERFECT,Perfect,完美
 UI_ARENA_RANKING_LASTUPDATE,Last update:,上次更新：
 UI_ARENA_RANKING_RANK,Your rank:,你的排名：
-UI_ARENA_RANKING_NORANK,not ranked,無排名
+UI_ARENA_RANKING_NORANK,not ranked,未上榜
 UI_ARENA_REWARD_TITLE,Arena Rewards,競技場獎勵
 UI_ARENA_REWARD_DESCHDR,Description,說明
 UI_ARENA_REWARD_DESC,"Defeat other players in the arena to climb the rankings.\nEach week, the top players earn rewards and the rankings reset.",在競技場中與其他玩家戰鬥並獲勝以提升排名。\n每週都會重置排名，排名前段的玩家將獲得獎勵。
@@ -1515,7 +1515,7 @@ UI_TRANSMUTE_TITLE,Item Transmutation,物品外觀轉換
 UI_TRANSMUTE_DESTROY,"By transmuting this item, it will become account-linked. You can undo the transmutation by using a Revert Transmutation Scroll on it. Do you want to continue?",將此物品進行外觀轉換後，它將與帳號綁定。你可以對它使用外觀復原卷軸來復原外觀。你要繼續嗎？
 UI_TRANSMUTE_PRIMARY,Item to Transmute,要外觀轉換的物品
 UI_TRANSMUTE_HEADER,You have #b%d#nb items in your wardrobe.,你有 #b%d#nb 件衣櫥物品。
-UI_TRANSMUTE_INFO,Add items to your wardrobe by using \na #bScroll of Transmutation#nb on an item.,對物品使用#b蛻變卷軸#nb，\n即可將物品加入你的衣櫥。
+UI_TRANSMUTE_INFO,Add items to your wardrobe by using \na #bScroll of Transmutation#nb on an item.,對物品使用#b外觀轉換卷軸#nb，\n即可將物品加入你的衣櫥。
 UI_TRANSMUTE_OUTPUT,Result,結果
 UI_TRANSMUTE_PRIMARY_TIP,Insert an item to transmute.,放置要外觀轉換的物品。
 UI_TRANSMUTE_SACRIFICE_TIP,Place an item to sacrifice for the appearance.,放入要消耗的物品以取得其外觀。
@@ -1621,7 +1621,7 @@ UI_GUILDCOMBAT80_CANCEL_TITLE,Cancel Lv.80 GS Application,Lv.80 公會戰 - 取�
 UI_GUILDCOMBAT80_CANCEL_MSG,Withdraw your application for the Lv.80 Guild Siege?,要撤回你的 Lv.80 公會戰申請嗎？
 UI_GUILDCOMBAT80_JOIN_MSG,Enter the Lv.80 Guild Siege Arena now?,你想要進入 Lv.80 公會戰嗎？
 UI_GUILDCOMBAT60_CANCEL_TITLE,Cancel Lv.60 GS Application,Lv.60 公會戰 - 取消申請
-UI_GUILDCOMBAT60_CANCEL_MSG,Withdraw your application for the Lv.60 Guild Siege?,你想要退出 Lv.60 公會戰嗎？
+UI_GUILDCOMBAT60_CANCEL_MSG,Withdraw your application for the Lv.60 Guild Siege?,要撤回你的 Lv.60 公會戰申請嗎？
 UI_GUILDCOMBAT60_JOIN_MSG,Enter the Lv.60 Guild Siege Arena now?,你想要進入 Lv.60 公會戰嗎？
 UI_GUILDCOMBATBOARD_TITLE1,Lv.80 Guild Siege Information,Lv.80 公會戰資訊
 UI_GUILDCOMBATBOARD_TITLE2,Lv.60 Guild Siege Information,Lv.60 公會戰資訊
@@ -1639,7 +1639,7 @@ UI_GUILDCOMBAT_STATE_TITLE2,Lv.60 Guild Siege Application Status,Lv.60 公會戰
 UI_GUILDCOMBAT_SELECT_TITLE1,Lv.80 Guild Siege Lineup,Lv.80 公會戰名單
 UI_GUILDCOMBAT_SELECT_TITLE2,Lv.60 Guild Siege Lineup,Lv.60 公會戰名單
 UI_GUILDCOMBAT_RESULT_TITLE1,Lv.80 Guild Siege Results,Lv.80 公會戰結果
-UI_GUILDCOMBAT_RESULT_TITLE2,Lv.60 Guild Siege Results,Lv.60 公會戰和成員排名
+UI_GUILDCOMBAT_RESULT_TITLE2,Lv.60 Guild Siege Results,Lv.60 公會戰結果
 UI_GUILDCOMBAT_RANKING_TITLE1,Lv.80 Guild Siege Player Rankings,Lv.80 公會戰成員排名
 UI_GUILDCOMBAT_RANKING_TITLE2,Lv.60 Guild Siege Player Rankings,Lv.60 公會戰成員排名
 UI_GUILDCOMBAT_OFFER_PRESENT3,Blue Chips\n- Winning Guild: 40 x number of participating guilds\n- Second Guild: 30 x number of participating guilds\n- Third Guild: 20 x number of participating guilds\n- Fourth Guild: 10 x number of participating guilds\n- Fifth Guild: 6 x number of participating guilds,藍色籌碼\n- 獲勝公會：40 x 參加公會數\n- 第二名公會：30 x 參加公會數\n- 第三名公會：20 x 參加公會數\n- 第四名公會：10 x 參加公會數\n- 第五名公會：6 x 參加公會數
@@ -2014,10 +2014,10 @@ UI_QUEST_REWARDSTEP_ITEM,%s(%d),%s (%d)
 UI_QUEST_KILLSTEP_COND,Defeat monsters (%d/%d),擊殺怪物 (%d/%d)
 UI_PVPCONTEST_TELEPORT_AUTOCLOSE,You have %d seconds to join.,你有 %d 秒可以加入。
 UI_PVPCONTEST_RANKING_DAILY,Today's Matches,今日比賽
-UI_PVPCONTEST_RANKING_PRELIMINARY,Preliminary,初賽
+UI_PVPCONTEST_RANKING_PRELIMINARY,Preliminary,預賽
 UI_PVPCONTEST_RANKING_BACKUP,Back-up,備用
 UI_PVPCONTEST_RANKING_FINALS,Finals,決賽
-UI_PVPCONTEST_RANKING_DESC,"This contains all the ranking data for the current FWC PvP Contest.\nIf only one guild has showed up in the preliminary's ranking, then that means it had no opponent!\n#b#uClick on a guild to see the participating players stats.#nu#nb",此處列出目前 FWC PvP 比賽的所有排名資料。\n若初賽排名中只有一個公會，表示該公會沒有對手！\n#b#u點選公會即可查看參賽玩家的統計資料。#nu#nb
+UI_PVPCONTEST_RANKING_DESC,"This contains all the ranking data for the current FWC PvP Contest.\nIf only one guild has showed up in the preliminary's ranking, then that means it had no opponent!\n#b#uClick on a guild to see the participating players stats.#nu#nb",此處列出目前 FWC PvP 比賽的所有排名資料。\n若預賽排名中只有一個公會，表示該公會沒有對手！\n#b#u點選公會即可查看參賽玩家的統計資料。#nu#nb
 UI_PVPCONTEST_RANKING_TITLE,FWC PvP Contest Ranking,FWC PvP 比賽排名
 UI_PVPCONTEST_RANKING_RANKING,Ranking,排名
 UI_PVPCONTEST_RANKING_RANK,Rank,排名
@@ -2070,10 +2070,10 @@ UI_TOOLTIP_DST_SPEED_ALL,Attack & Casting Speed,攻擊和施法速度
 UI_GUILDBUFF_MEMBER,Member,成員
 UI_GUILDBUFF_NONE,There is no donation yet. ,還沒有捐獻。
 UI_TOOLTIP_BUYREQLV,Purchase requirement is level %d or higher,購買要求為 %d 級或更高
-UI_COSTUME_BOX_ITEM,Costume Box,時裝盒
+UI_COSTUME_BOX_ITEM,Costume Box,時裝箱
 UI_COSTUME_BOX_MATERIAL,Repair Hammer,修理錘
 UI_COSTUME_BOX_UPGRADE_PROB,Success: #b%s#nb,成功：#b%s#nb
-UI_COSTUME_BOX_DECREASED,The Costume Box Upgrade Level has decreased,時裝盒升級等級已降低
+UI_COSTUME_BOX_DECREASED,The Costume Box Upgrade Level has decreased,時裝箱升級等級已降低
 UI_MATERIAL_COUNT,%s x%d,%s x%d
 UI_PURCHASE_LIMIT,Purchase Limit: %d / %d,購買限制：%d / %d
 UI_FITTINGROOM_BG,Background,背景
@@ -2092,7 +2092,7 @@ UI_BATTLEPASS_OCT,October %d Pass,%d 十月通行證
 UI_BATTLEPASS_NOV,November %d Pass,%d 十一月通行證
 UI_BATTLEPASS_DEC,December %d Pass,%d 十二月通行證
 UI_BATTLEPASS_MISSION_CONSECUTIVE_LOGIN,Log In for %s Consecutive Days,連續登入 %s 天
-UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束於：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni\n#i達到 %d 級後，部分獎勵將會提升。#ni
+UI_BATTLEPASS_INFO6,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束時間：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni\n#i達到 %d 級後，部分獎勵將會提升。#ni
 UI_BATTLEPASS_INFO7,%s ends at: #b%s#nb (UTC Time)\nWeekly points limit: #b%d / %d#nb\n#iPoints earned from Season missions are not counted toward the weekly limit.#ni,%s 結束時間：#b%s#nb (UTC 時間)\n每週積分上限：#b%d / %d#nb\n#i賽季任務獲得的積分不計入每週積分上限。#ni
 UI_BATTLEPASS_INFO8,%s ends at: #b%s#nb (UTC Time)\n#iSome rewards are enhanced after reaching level %d.#ni,%s 結束時間：#b%s#nb (UTC 時間)\n#i達到 %d 級後，部分獎勵將會提升。#ni
 UI_BATTLEPASS_INFO9,%s ends at: #b%s#nb (UTC Time),%s 結束時間：#b%s#nb (UTC 時間)
@@ -2106,7 +2106,7 @@ UI_RAINBOWRACE_ITEMS,Rainbow Items,彩虹競賽物品
 UI_RAINBOWRACE_ITEMS_INFO,Fly through items throughout the race to use them against others!,在比賽過程中收集各種物品，並用它們來對抗其他玩家！
 UI_RAINBOWRACE_POINTS,Rank %d / %d (%d points),排名 %d / %d (%d 分)
 UI_RAINBOWRACE_FARWARNING,You've received a speed penalty for leaving the track - return now or you'll be disqualified!,因為你駛離賽道而被處以降速懲罰 - 請立即返回賽道，否則將被取消比賽資格！
-UI_RAINBOWRACE_SPEEDMULTI,Current speed multiplier: %d,目前速度倍增器：%d
+UI_RAINBOWRACE_SPEEDMULTI,Current speed multiplier: %d,目前速度倍率：%d
 UI_RAINBOWRACE_APP_TITLE,Rainbow Race Application,彩虹競賽報名
 UI_RAINBOWRACE_APP_CONFIRM,Registering costs %lld Penya. Continue?,報名費用為 %lld 金幣。要繼續嗎？
 UI_RAINBOWRACE_APP_CURRENT,Registered Applicants: %d,目前報名人數：%d
@@ -2271,7 +2271,7 @@ UI_ACHIEVEMENTS_PLAYTIME_PURCHASEBTN,Purchase Playtime Coupon,購買遊玩時間
 UI_ACHIEVEMENTS_CONNECTION_PURCHASEBTN,Purchase Login Coupon,購買登入券
 UI_STATBOARD_TITLE,Statboard,統計板
 UI_STATBOARD_RAW,Raw Stats,原始統計
-UI_STATBOARD_GRAPHS,Graphs,圖形
+UI_STATBOARD_GRAPHS,Graphs,圖表
 UI_STATBOARD_RANK,Rank,排名
 UI_STATBOARD_TIME,Time,時間
 UI_STATBOARD_ITEMS,Items,物品
@@ -2541,7 +2541,7 @@ UI_SEARCHSHOP_PLAYERNAME,Player Name,玩家名稱
 UI_PVPCONTEST_MANUALMATCH_TITLE,PvP Manual Match,PvP 手動比賽
 UI_PVPCONTEST_MANUALMATCH_PLAYERNAME,Name,名稱
 UI_PVPCONTEST_MANUALMATCH_INVITE1,Invite to Team 1,邀請加入隊伍 1
-UI_PVPCONTEST_MANUALMATCH_INVITE2,Invite to Team 2,邀請加入團隊 2
+UI_PVPCONTEST_MANUALMATCH_INVITE2,Invite to Team 2,邀請加入隊伍 2
 UI_PVPCONTEST_MANUALMATCH_INVITE3,Invite to Spectators,邀請成為觀眾
 UI_PVPCONTEST_MANUALMATCH_START,Start Match,開始比賽
 UI_PVPCONTEST_MANUALMATCH_TEAM1,Team 1,隊伍 1
@@ -2553,7 +2553,7 @@ UI_MATOURNAMENT_RANKING_POINTS_TOOLTIP,Points,積分
 UI_MATOURNAMENT_RANKING_RANK,Rank,排名
 UI_MATOURNAMENT_RANKING_TEAMNAME,Team Name,隊伍名稱
 UI_MATOURNAMENT_RANKING_BACKUP_POINTS_TOOLTIP,Lives,生命數
-UI_MATOURNAMENT_TYPE_PRELIMINARY,Preliminary,初賽
+UI_MATOURNAMENT_TYPE_PRELIMINARY,Preliminary,預賽
 UI_MATOURNAMENT_TYPE_BACKUP,Backup Match,備用比賽
 UI_MATOURNAMENT_TYPE_FINAL16,Round of 16,16 強
 UI_MATOURNAMENT_TYPE_QUATERFINAL,Quarter Final,八強賽
@@ -2571,7 +2571,7 @@ UI_MATOURNAMENT_DAILY_RESULT_RESULT,Result: %s,結果：%s
 UI_MATOURNAMENT_CALENDAR_TODAY,(Today),(今天)
 UI_MATOURNAMENT_WEEK_RESULT_NONE,NONE,無
 UI_MATOURNAMENT_WEEK_RESULT_REGISTRATION,REG,報名
-UI_MATOURNAMENT_WEEK_RESULT_PRELIMINARY,PRE,初賽
+UI_MATOURNAMENT_WEEK_RESULT_PRELIMINARY,PRE,預賽
 UI_MATOURNAMENT_WEEK_RESULT_FINAL16,FINAL 16,16 強
 UI_MATOURNAMENT_WEEK_RESULT_QUATERFINAL,FINAL 8,8 強
 UI_MATOURNAMENT_TITLE,Madrigal Tournament Registration Board,瑪德利賈錦標賽報名板
@@ -2594,7 +2594,7 @@ UI_MATOURNAMENT_RANKING_RANKING,Top 50 Ranking,前 50 名排名
 UI_MATOURNAMENT_RANKING_FINALTOURNAMENT,Final Tournament,最終錦標賽
 UI_MATOURNAMENT_RANKING_BACKUP,Backup Match,備用比賽
 UI_MATOURNAMENT_RANKING_CALENDAR,Schedule,賽程
-UI_MATOURNAMENT_RANKING_DESC,"This contains all the ranking data for the current Madrigal Tournament.\nIf only one team has showed up in the preliminary's ranking, then that means it had no opponent!",此處顯示本屆瑪德利賈錦標賽的所有排名資料。\n若初賽排名中僅有一支隊伍出現，表示該隊伍當時沒有對手！
+UI_MATOURNAMENT_RANKING_DESC,"This contains all the ranking data for the current Madrigal Tournament.\nIf only one team has showed up in the preliminary's ranking, then that means it had no opponent!",此處顯示本屆瑪德利賈錦標賽的所有排名資料。\n若預賽排名中僅有一支隊伍出現，表示該隊伍當時沒有對手！
 UI_MATOURNAMENT_REWARD_RANK,Rank,排名
 UI_MATOURNAMENT_REWARD_REWARD,Reward,獎勵
 UI_MATOURNAMENT_REWARD_GRADE_QUARTERFINAL,Quarter Finals,八強
@@ -2912,7 +2912,7 @@ UI_EVENT_JAN2024_NAME,Spring Point Exchange,春季點數兌換
 UI_JAN2024_POINT_NAME,Spring Points,春季點數
 UI_POINTS,%d Pts,%d 點
 UI_QUEST_ATTEMPT_GATHERING,"Gather Resources (Herbs, Logs, Ore, Berries) #cffc32f07#b%d/%d#nb#nc",採集資源 (藥草、木材、礦石、莓果) #cffc32f07#b%d/%d#nb#nc
-UI_STANDBY,Standby,準備
+UI_STANDBY,Standby,待命
 UI_DEAD,Dead,死亡
 UI_NOW_SPECTATING,Spectating %s,觀戰中：%s
 UI_EASTER_EGG_MISSION,Gather Easter Eggs,收集復活節彩蛋
@@ -3291,7 +3291,7 @@ UI_GUILDICON,Guild Icon,公會徽章
 UI_GUILDNAME,Guild Name,公會名稱
 UI_TOTALBETAMOUNT,Total Bet Amount,全部賭注
 UI_MYBET,My Bet,我的賭注
-UI_ACTION,Action,動作
+UI_ACTION,Action,操作
 UI_BTN_ADDBET,Add Bet,增加賭注
 UI_TITLE_ADDBET,Add Bet,增加賭注
 UI_DESC_ADDBET,"* Minimum Bet : 50 coins\n* Once confirmed, the bet cannot be withdrawn or modified.  ",* 最低賭注額：50 枚硬幣\n* 一旦確認，賭注將無法撤回或修改。

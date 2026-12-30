@@ -4,11 +4,11 @@ UI_EVENT_ACCESSORYUPGRADE,Accessory Upgrading!,飾品精煉！
 UI_EVENT_WEAPONPIERCING,Weapon Piercing!,武器穿洞！
 UI_EVENT_PARTYEXPBOOST,Party EXP Boost!,劇團的經驗值提升！
 UI_EVENT_GOLDENAIBATT,Find the Golden Aibatt!,尋找黃金獨眼蝙蝠！
-UI_EVENT_GOLDENAIBATT_DESC,Kill the Golden Aibatt in dungeons and get drop bonuses!,在副本中擊殺黃金獨眼蝙蝠，獲得更高的掉寶率！
+UI_EVENT_GOLDENAIBATT_DESC,Kill the Golden Aibatt in dungeons and get drop bonuses!,在副本中擊殺黃金獨眼蝙蝠，獲得更高的掉落率！
 UI_EVENT_NIGHTBOOST,Night Boost!,夜間提升！
-UI_EVENT_NIGHTBOOST_DESC,+30% EXP when it's night in-game!,遊戲中夜間經驗值加成 +30%！
-UI_EVENT_NIGHTBOOST_NIGHT,It's night! x1.3 EXP!,夜幕降臨了！經驗值加成 x1.3 倍！
-UI_EVENT_NIGHTBOOST_DAY,"The sun is up, x1.3 EXP has ended...",太陽出來了，經驗值加成 x1.3 倍結束了…
+UI_EVENT_NIGHTBOOST_DESC,+30% EXP when it's night in-game!,遊戲中夜間經驗值 +30%！
+UI_EVENT_NIGHTBOOST_NIGHT,It's night! x1.3 EXP!,夜幕降臨了！經驗值 x1.3！
+UI_EVENT_NIGHTBOOST_DAY,"The sun is up, x1.3 EXP has ended...",太陽出來了，經驗值 x1.3 結束了…
 UI_EVENT_EASTER,Easter Event,復活節活動
 UI_EVENT_EASTER_DESC,Complete Eggcellent's Meadow to get Pink Easter Eggs!,完成彩蛋草甸即可獲得粉色復活節彩蛋！
 UI_EVENT_SPRING,Spring Event!,春天活動！
@@ -21,7 +21,7 @@ UI_EVENT_DUNGEONCOINS_DESC,Spend fewer Dungeon Coins when taking on missions or 
 UI_EVENT_ANNIVERSARY,1st Anniversary!,一週年！
 UI_EVENT_ANNIVERSARY_DESC,Flyff Universe is turning 1! A huge thank you to all of our players who made this milestone possible!,Flyff Universe 一週年囉！非常感謝所有玩家，是你們讓這里程碑成為可能！
 UI_EVENT_ANNIVERSARY_ATTENDANCE,1st Anniversary Playtime Event,一週年遊戲時間活動
-UI_EVENT_ANNIVERSARY_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可領取獎勵！
+UI_EVENT_ANNIVERSARY_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每天登入 40 分鐘即可獲得獎勵！
 UI_EVENT_FWC,Flyff World Championship,Flyff 世界錦標賽
 UI_EVENT_FWC_LEVELREACH,FWC Level Reach,FWC 等級達成
 UI_EVENT_FWC_LEVELREACH_DESC,Reach new levels during the event period and receive rewards! Only on the Flyff World Championship server!,活動期間達到新等級並獲得獎勵！僅限 Flyff 世界錦標賽伺服器！
@@ -35,13 +35,13 @@ UI_EVENT_DROPBOOST,Drop Boost!,物品掉落率提升！
 UI_EVENT_SUITPIERCING,Suit Piercing!,衣服穿洞！
 UI_EVENT_MUSICFESTIVAL,Flyff Music Festival!,Flyff 音樂祭！
 UI_EVENT_MUSICFESTIVAL_DESC,Collect Music Notes and Music Score Scrolls from monsters and exchange them with Bach.,從怪物身上收集音符和樂譜卷軸並與 NPC 巴赫交換。
-UI_EVENT_EXPBOOST_DESC_30,+30% Experience!,經驗值加成 +30%！
+UI_EVENT_EXPBOOST_DESC_30,+30% Experience!,經驗值 +30%！
 UI_EVENT_PARTYEXPBOOST_DESC_30,+30% Party Experience!,劇團的經驗值 +30%！
 UI_EVENT_SECRETBOOST,Secret Boost!,秘密提升！
 UI_EVENT_RESCUE,Rescue Private Leo!,營救列兵里奧！
 UI_EVENT_STONERAIN,Stone Rain!,石雨！
 UI_EVENT_STONERAIN_DESC,Monsters drop upgrade stone pieces!,怪物掉落精煉石碎片！
-UI_EVENT_LUCKYRPS,Lucky RPS Event,幸運猜拳活動
+UI_EVENT_LUCKYRPS,Lucky RPS Event,幸運剪刀石頭布活動
 UI_EVENT_SERVICEMIGRATION,September Connect,九月連線
 UI_EVENT_SURVEY,Player Survey! Aim for special rewards!,玩家調查！爭取特別獎勵！
 UI_EVENT_SURVEY_DESC,Visit https://linktr.ee/flyffuniverse,點此了解詳情：https://linktr.ee/flyffuniverse
@@ -52,8 +52,8 @@ UI_EVENT_TRICKORTREAT,Trick or Treat,不給糖就搗蛋
 UI_EVENT_HALLOWEEN_WORLDBOSS,Halloween World Bosses,萬聖節世界魔王
 UI_EVENT_CATCHTHETHIEFSANTA,Catch the Thief Santa,抓住聖誕小偷
 UI_EVENT_NEWYEAR,New Year,新年
-UI_EVENT_BOSSDROPBOOST,Boss Drop Boost!,首領掉寶率提升！
-UI_EVENT_BOSSDROPBOOST_DESC_20,Dungeon Boss Drop Rate +20%!,副本首領掉寶率 +20%！
+UI_EVENT_BOSSDROPBOOST,Boss Drop Boost!,首領掉落率提升！
+UI_EVENT_BOSSDROPBOOST_DESC_20,Dungeon Boss Drop Rate +20%!,副本首領掉落率 +20%！
 UI_EVENT_WEATHERBOOST,Weather Boost!,天氣提升！
 UI_EVENT_13SURVEY,1.3 Update Survey! Aim for special rewards!,1.3 更新調查！爭取特別獎勵！
 UI_EVENT_ATTACK_OF_THE_SNOW_CLONES,Attack of the Snow Clones,克隆雪人的攻擊
@@ -72,11 +72,11 @@ UI_EVENT_ANNIVERSARY2,2nd Anniversary!,二週年！
 UI_EVENT_ANNIVERSARY2_DESC,Flyff Universe is turning 2! A huge thank you to all of our players who made this milestone possible!,Flyff Universe 二週年囉！非常感謝所有玩家，是你們讓這里程碑成為可能！
 UI_EVENT_ANNIVERSARY2_CAKE,Cake,蛋糕
 UI_EVENT_COUPLE_RING_OF_LEGEND,Couple Ring from the Legend,傳奇的情侶戒指
-UI_EVENT_EXPBOOST_DESC_100,Experience x2!,經驗值加成 x2 倍！
-UI_EVENT_DROPBOOST_DESC_100,Drop Chance x2!,物品掉落率 x2 倍！
+UI_EVENT_EXPBOOST_DESC_100,Experience x2!,經驗值 x2！
+UI_EVENT_DROPBOOST_DESC_100,Drop Chance x2!,物品掉落率 x2！
 UI_EVENT_INSTANCE_DUNGEON_COOLDOWN,Instance Dungeon Cooldown,副本冷卻時間
 UI_EVENT_UPGRADEBOOST,Upgrade Boost!,精煉提升！
-UI_EVENT_UPGRADEBOOST_DESC_100,Upgrade Chance x2!,精煉機率 x2 倍！
+UI_EVENT_UPGRADEBOOST_DESC_100,Upgrade Chance x2!,精煉機率 x2！
 UI_EVENT_2024_VACANCE,2024 Vacance Event,2024 假期活動
 UI_EVENT_2024_VACANCE_DESC,Obtain EXP and event items in the dungeon to earn a permanent costume!,在副本中獲取經驗值和活動物品，即可獲得永久時裝！
 UI_EVENT_ROLL_DICE,Roll your Lucky Dice!,投擲你的幸運骰子吧！
