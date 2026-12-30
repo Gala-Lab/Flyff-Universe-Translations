@@ -1392,7 +1392,7 @@ TEXTCLIENT_COUPLE_SKILL,The couple skill %s has been used.,已使用情侶技能
 TEXTCLIENT_COUPLE_SKILL_INUSE,You already have the %s skill active.,你正在使用情侶技能：%s。
 TEXTCLIENT_COUPLE_SKILL_NOPOINTS,You do not have enough points.,你沒有足夠的情侶點數。
 TEXTCLIENT_COUPLE_SKILL_NOPARTY,You must be in the same party to use this skill.,你必須和情侶在相同劇團中才能使用此技能。
-TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,You cannot use a couple skill while you or your partner is dead.
+TEXTCLIENT_COUPLE_SKILL_DEAD,You cannot use a couple skill while you or your partner is dead.,你或你的情侶死亡時，無法使用情侶技能。
 TEXTCLIENT_COUPLE_REPLACE_RING,This will replace your current couple ring. Are you sure you would like to send this request to your partner?,這將替換你目前的情侶戒指。你確定要將此請求送給你的情侶嗎？
 TEXTCLIENT_COUPLE_NEW_RING,Your ring has been replaced!,你的情侶戒指已更換！
 TEXTCLIENT_COUPLE_SAME_RING,You are already using this ring.,你已經在使用相同的戒指了。
