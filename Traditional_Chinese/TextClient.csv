@@ -27,7 +27,7 @@ TEXTCLIENT_EXIT,Do you want to exit the program?,你要離開遊戲程式嗎？
 TEXTCLIENT_DISCONNECTED,Disconnected from the server.,已與伺服器中斷連線。
 TEXTCLIENT_CREATIONDISABLED,Character creation is disabled on this server.,無法在此伺服器建立角色。
 TEXTCLIENT_MAPHIDDEN,There seems to be an evil force clouding your vision of the area.,似乎有一股邪惡力量蒙蔽了你對這區域的視線。
-TEXTCLIENT_ITEM_DESC,Description:,描述：
+TEXTCLIENT_ITEM_DESC,Description:,說明：
 TEXTCLIENT_INVALIDCHARACTERS,This name contains unauthorized characters.,此名稱包含未經許可的文字或符號。
 TEXTCLIENT_INVALIDNAME,This name contains unauthorized words.,此名稱包含未經許可的字詞。
 TEXTCLIENT_IPBANNED,Your public internet address has been banned. Contact the administrator for more informations.,你的公共網路 IP 位址已被封鎖，請聯絡管理員以了解更多資訊。
@@ -342,7 +342,7 @@ TEXTCLIENT_BOSS_KRRR_MSG3,Go to Hell!,我要讓你們下地獄！
 TEXTCLIENT_SKILLLEVELLIMIT,Set %s' skill level: 1 ~ %d.,%s 技能只能設定為 1~%d 級。
 TEXTCLIENT_REQ_DARK,You are not in Dark Illusion mode.,不是幻影術的施展狀態。
 TEXTCLIENT_NEVERKILLSTOP,You cannot use the skill.,你無法使用技能。
-TEXTCLIENT_NOTELEMWEAPON,Unable to use equipped item. Item needs an elemental upgrade first.,因為裝備的物品沒有元素，所以無法使用。
+TEXTCLIENT_NOTELEMWEAPON,Unable to use equipped item. Item needs an elemental upgrade first.,無法使用已裝備的物品。物品需要先進行元素精煉。
 TEXTCLIENT_DONOTUSEBUFF,Cannot use the skill at this time.,目前已有較高等級的技能，無法使用此等級的技能。
 TEXTCLIENT_NEEDSKILLITEM,You must equip either Arrows or the appropriate Poster or Vial to use this skill.,你必須裝備箭矢或相應的符咒或藥瓶才能使用此技能。
 TEXTCLIENT_SKILLWAITTIME,Please wait.,請稍候。
@@ -414,8 +414,8 @@ TEXTCLIENT_COLLECT_EQUIP,You need to equip a collector.,你需要裝備一個採
 TEXTCLIENT_COLLECT_TARGET,"Cannot collect, no dead catcher monster targeted.",無法採集，沒有鎖定死亡的礦獸怪物目標。
 TEXTCLIENT_COLLECT_EMPTY,Insufficient supplements.,此怪物資源已經被採集完畢了。
 TEXTCLIENT_COLLECT_ERROROTHER,Unable to collect resource from a monster killed by another player.,你無法從其他玩家擊殺的怪物身上採集資源。
-TEXTCLIENT_HARVEST_EQUIP,You need to equip harvesting gloves.,你需要裝備收成手套。
-TEXTCLIENT_HARVEST_RECEIVE,You have harvested %s x%d.,你已收成 %s x%d。
+TEXTCLIENT_HARVEST_EQUIP,You need to equip harvesting gloves.,你需要裝備採集手套。
+TEXTCLIENT_HARVEST_RECEIVE,You have harvested %s x%d.,你已採集 %s x%d。
 TEXTCLIENT_HARVEST_CARRIER,A harvest carrier has been revealed! Kill it to gain its extra berries.,出現一隻莓果運送者！擊殺牠即可獲得額外的莓果。
 TEXTCLIENT_HARVEST_COOLDOWN,"You cannot currently open it, try again in a few seconds.",你目前無法打開，請稍後再試。
 TEXTCLIENT_NOTREADY_USESHOP,Please try again after taking off the head item,請先把裝備在頭部的裝備卸下後再使用
@@ -772,7 +772,7 @@ TEXTCLIENT_ERROR_SNATCH,No Penya to steal from this target.,該目標沒有金�
 TEXTCLIENT_ERROR_ITEM_ACCESSLEVEL,You don't have the required access to use this item.,你沒有使用此物品所需的權限。
 TEXTCLIENT_ERROR_CATCHERPRIORITY,You can only kill and collect one Catcher at a time.,你一次只能殺死和採集一隻礦獸。
 TEXTCLIENT_MAX_COLLECTOR_LEVEL,Collector can be upgraded up to +5.,採集器最多只能精煉到 +5。
-TEXTCLIENT_MAX_HARVEST_LEVEL,Harvesting gloves can only be upgraded up to +5.,收成手套最多只能精煉到 +5。
+TEXTCLIENT_MAX_HARVEST_LEVEL,Harvesting gloves can only be upgraded up to +5.,採集手套最多只能精煉到 +5。
 TEXTCLIENT_CAN_JOIN_GUILD,You can already join a guild.,你已經可以加入公會了。
 TEXTCLIENT_CAN_REJOIN_GUILD,You can join a guild now.,你現在可以加入公會了。
 TEXTCLIENT_NEED_PET,You must summon a pet first.,你必須先召喚一隻寵物。
@@ -1483,8 +1483,8 @@ TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_1,There are currently no races available t
 TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_2,You are not a registered player.,你不是已報名的玩家。
 TEXTCLIENT_RAINBOWRACE_TELEPORT_ERROR_3,You cannot enter on the current channel.,你無法在目前頻道進入。
 TEXTCLIENT_MAIL_ITEM_PRODUCT_OVER,Product %s cannot be stored in the inventory or the bank if it exceeds %d items.,若產品 %s 超過 %d 個，則無法存放於背包或銀行中。
-TEXTCLIENT_HARVEST_NOTREADY,You can't harvest this now.,你目前無法採收此物件。
-TEXTCLIENT_HARVEST_NORIGHTS,You can't harvest this here.,你無法在這裡採收。
+TEXTCLIENT_HARVEST_NOTREADY,You can't harvest this now.,你目前無法採集此物件。
+TEXTCLIENT_HARVEST_NORIGHTS,You can't harvest this here.,你無法在這裡採集。
 TEXTCLIENT_MOTION_REQQUEST,You must complete the quest %s to use this emote.,你必須完成任務：%s 才能使用此動作。
 TEXTCLIENT_USEITEM_PVP,You cannot use this item in a PvP setting.,你無法在 PvP 狀態下使用此物品。
 TEXTCLIENT_MOTION_ACTIVE,You can now use the emote %s!,你現在可以使用動作：%s！
@@ -1493,10 +1493,10 @@ TEXTCLIENT_BLESSING_NOREMOVEFREE,You can't remove a Blessing of the Demon!,你�
 TEXTCLIENT_BATTLEPASS_REQUIRED2,This feature is only available with the Extended Flyff Pass.,此功能僅限擁有 Flyff 擴充通行證的玩家使用。
 TEXTCLIENT_SEARCHSHOP_TPLIMIT,You already used all your daily teleports.,你已經用完每日的傳送次數了。
 TEXTCLIENT_SEARCHSHOP_CHANNEL,You cannot teleport to this shop because it is on a different channel.,你無法傳送到這家商店，因為它位於不同的頻道。
-TEXTCLIENT_HARVEST_COUNT,Harvests %d/%d,採收次數 %d/%d
-TEXTCLIENT_HARVEST_COUNT_INFINITE,Infinite harvests,無限次採收
+TEXTCLIENT_HARVEST_COUNT,Harvests %d/%d,採集次數 %d/%d
+TEXTCLIENT_HARVEST_COUNT_INFINITE,Infinite harvests,無限次採集
 TEXTCLIENT_PET_REROLL_TIER_SAME,The same level was rolled. No scrolls were consumed.,隨機結果相同，未消耗任何卷軸。
-TEXTCLIENT_PET_REROLL_TIER_SUCCESS,The selected tier has been rerolled to a %d.,選擇的階級已重新隨機更改為 %d。
+TEXTCLIENT_PET_REROLL_TIER_SUCCESS,The selected tier has been rerolled to a %d.,選擇的階級已重新抽取為 %d。
 TEXTCLIENT_STATUE_BP,"Legendary fighters, imbued with the spirit of war.",傳奇鬥士，承載著戰爭之魂。
 TEXTCLIENT_STATUE_RM,"Mystical leaders, channeling Rhisis' powers to command and protect their allies.",神秘領袖，引導黎席斯之力來統御並守護盟友。
 TEXTCLIENT_STATUE_JESTER,"Cunning tricksters, weaving illusions and chaos.",狡黠的詭術師，編織著幻象與混亂。
