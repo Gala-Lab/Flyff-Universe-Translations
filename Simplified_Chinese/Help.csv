@@ -1,5 +1,5 @@
 ﻿Key,English,Simplified_Chinese
-CLIENT_HELP_INC_000000,Basic Operations,基本操作\n感谢开服汉化组成员:(如果ID被抢注会在下次更新后更正)\n胡图的图\nNO.777\nINT80\nAARONVV\nEureka\nAlive\n南丁格尔\n小牛猫\n林克\n可乐松松\n晨梦初醒\n花前月下\n七的意志\n
+CLIENT_HELP_INC_000000,Basic Operations,基本操作
 CLIENT_HELP_INC_000001,This section will continue were the Info-Pang left off. You can expect a more in-depth explanation of the game mechanics and some unique features.,胖胖下线后这项功能仍会保留，你还可以收到后续的保留功能和教程。
 CLIENT_HELP_INC_000002,If you read through this section and you still have questions you should visit the Official Website and Forums. These can be found at $WEBSITE$,如果你通读本节后仍有疑问，请你访问官方网站以及论坛。网址为$WEBSITE$。
 CLIENT_HELP_INC_000003,Mouse,鼠标控制
@@ -202,7 +202,7 @@ CLIENT_HELP_INC_000200,Over Cutter,摘星斩
 CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,施展全身的力量将敌人击向天空，当然不能保证每次都成功。此技能需放在疾风突刺后面，作为一套连招的结尾。这个技能在人物等级达到10级且疾风突刺等级达到3级时才能使用。
 CLIENT_HELP_INC_000202,Mercenary,战士
 CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",战士更喜欢近距离战斗。这个职业的特征主要是更多的力量和能够承受攻击的强壮身体。
-CLIENT_HELP_INC_000204,"Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight.","Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight."
+CLIENT_HELP_INC_000204,"Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight.",强大而坚定，战士兼具内在与身体的力量。战士将转职为刀锋战士或骑士。
 CLIENT_HELP_INC_000205,PH2,阶段 2
 CLIENT_HELP_INC_000206,"Strikes the enemy two times, in rapid succession. This skill is available at Level 15 and can be used with any Axe or Sword.",起始技能，利用身体的反作用力，瞬间连续攻击对方两次。
 CLIENT_HELP_INC_000207,PH3,阶段 3
@@ -212,13 +212,13 @@ CLIENT_HELP_INC_000210,"A spinning, finishing move. This skill is available at L
 CLIENT_HELP_INC_000211,Special Hit,怒焰回旋
 CLIENT_HELP_INC_000212,A single powerful strike. This skill is available at Level 30 to Players who have at least 8 Skill Points in Blindside and can be used with any Axe or Sword.,单一的强力打击。这个技能在30级时对在毁灭狂气中至少有8个技能点的玩家有效，可用于任何斧头或剑。
 CLIENT_HELP_INC_000213,PH5,阶段 5
-CLIENT_HELP_INC_000214,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.
+CLIENT_HELP_INC_000214,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.,吸取敌人的生命。此技能需要角色达到20级，且逆手回旋至少3级，并装备剑或斧。
 CLIENT_HELP_INC_000215,Reflex Hit,爆裂怒击
-CLIENT_HELP_INC_000216,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.
+CLIENT_HELP_INC_000216,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.,该技能会吸收一次攻击，并将其释放回敌人身上。此技能需要角色达到25级，且血之光辉至少8级，并装备剑或斧。
 CLIENT_HELP_INC_000217,Guillotine,气刃冲击
-CLIENT_HELP_INC_000218,This attack begins from a short distance and then launches the player at the enemy in a fiery burst. This skill is available at Level 30 to Players who have at least 10 Skill Points in Reflex Hit and can be used with any Axe or Sword.,This attack begins from a short distance and then launches the player at the enemy in a fiery burst. This skill is available at Level 30 to Players who have at least 10 Skill Points in Reflex Hit and can be used with any Axe or Sword.
+CLIENT_HELP_INC_000218,This attack begins from a short distance and then launches the player at the enemy in a fiery burst. This skill is available at Level 30 to Players who have at least 10 Skill Points in Reflex Hit and can be used with any Axe or Sword.,从近距离发起攻击，在烈焰爆发中冲向敌人。此技能需要角色达到30级，且爆裂怒击至少10级，并装备剑或斧。
 CLIENT_HELP_INC_000219,Protection,铜墙铁壁
-CLIENT_HELP_INC_000220,Increases the defense of a Shield against melee attacks. This skill is available at Level 15 and requires a shield.,Increases the defense of a Shield against melee attacks. This skill is available at Level 15 and requires a shield.
+CLIENT_HELP_INC_000220,Increases the defense of a Shield against melee attacks. This skill is available at Level 15 and requires a shield.,增加盾牌对近战攻击的防御。此技能需要角色达到15级，并装备盾牌。
 CLIENT_HELP_INC_000221,Pan Barrier,坚壳守护
 CLIENT_HELP_INC_000222,Increases the defense of a Shield against ranged attacks. This skill is available at Level 18 to Players who have at least 3 Skill Points in Protection and requires a shield.,增加盾牌对远程攻击的防御。这个技能在18级时在铜墙铁壁中至少有3个技能点的玩家可用，并且需要一个盾牌。
 CLIENT_HELP_INC_000223,Sneaker,纠缠天网
@@ -269,7 +269,7 @@ CLIENT_HELP_INC_000267,A carefully aimed shot that has a chance to deal double d
 CLIENT_HELP_INC_000268,Arrow Rain,箭雨
 CLIENT_HELP_INC_000269,A rain of arrows that will fall on all enemies in a wide circle around your target. This skill is available at Level 50 to Players who have at least 5 Skill Points in Aimed Shot and can be used with any Bow.,一场箭雨将落在你的目标周围一个圈范围内的所有敌人身上。这个技能在50级时在精准射击中拥有至少5个技能点的玩家可用，需要装备弓。
 CLIENT_HELP_INC_000270,Assist,圣职者
-CLIENT_HELP_INC_000271,"The Assist is the priest or medic of Flyff. The two primary builds for this job are a Full Support healer or a Buff Warrior. Both have the same skills to chose from. Where the Healer will need a partner to level, the Warrior can self-buff and fight alone.",圣职者是飞飞里的牧师或者医生。这个职业的主要两个构造是全面辅助治疗或作为加buff战士。两者都有相同的技能可供选择。当辅助治疗者需要一个伙伴升级时，你可以给自己加buff并独自战斗。
+CLIENT_HELP_INC_000271,"The Assist is the priest or medic of Flyff. The two primary builds for this job are a Full Support healer or a Buff Warrior. Both have the same skills to chose from. Where the Healer will need a partner to level, the Warrior can self-buff and fight alone.",圣职者是飞飞里的牧师或者医生。这个职业主要有两种培养方向：全辅助治疗型和增益战斗型。两者都有相同的技能可供选择。治疗型需要同伴一起升级，而战斗型可以给自己施加增益并独自战斗。
 CLIENT_HELP_INC_000272,The Assist may chose from Ringmaster or Billposter when the times comes to progress into a second Job.,在进行第二次转职的时候，圣职者可以选择守护使者或暴力技师。
 CLIENT_HELP_INC_000273,Heal,治疗术
 CLIENT_HELP_INC_000274,"Primary healing spell, which recovers a portion of the target's HP. This skill is available at Level 15 and can be used with any Stick.",初级治疗法术，可以恢复目标的一部分HP。这个技能在15级时可用，需要装备魔棒。
@@ -280,27 +280,27 @@ CLIENT_HELP_INC_000278,"Revives a dead Player, but only grants a portion of thei
 CLIENT_HELP_INC_000279,Circle Healing,光芒圣歌
 CLIENT_HELP_INC_000280,Heals Party Members within a specified range of yourself. This skill is available at Level 25 to Players who have at least 4 Skill Points in Resurrection and can be used with any Stick.,在自己指定的范围内治愈队友。该技能在25级适用于在复活中至少有4个技能点的玩家，需要装备魔棒使用。
 CLIENT_HELP_INC_000281,Prevention,神之庇护
-CLIENT_HELP_INC_000282,This spell will automatically recover all of your HP if you drop below 10% HP. This skill is available at Level 30 to Players who have at least 4 Skill Points in Circle Healing and can be used with any Stick.,This spell will automatically recover all of your HP if you drop below 10% HP. This skill is available at Level 30 to Players who have at least 4 Skill Points in Circle Healing and can be used with any Stick.
+CLIENT_HELP_INC_000282,This spell will automatically recover all of your HP if you drop below 10% HP. This skill is available at Level 30 to Players who have at least 4 Skill Points in Circle Healing and can be used with any Stick.,当你的HP低于10%时，该法术会自动恢复你的全部HP。此技能需要角色达到30级，且光芒圣歌至少4级，并装备魔棒。
 CLIENT_HELP_INC_000283,Quick Step,天马行空
 CLIENT_HELP_INC_000284,"Increases the target’s walking speed. The higher the level, the faster the target walks. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.",提高目标的移动速度。技能等级越高，目标走得越快。该技能在20级适用于至少有3个治疗技能点的玩家，需要装备魔棒使用。
 CLIENT_HELP_INC_000285,Haste,高效术
 CLIENT_HELP_INC_000286,Increases the attack speed of a target Player. This skill is available at Level 25 to Players who have at least 3 Skill Points in Quick Step and can be used with any Stick.,提高目标玩家的攻击速度。该技能在25级适用于在快步中至少拥有3个技能点的玩家，需要装备魔棒使用。
 CLIENT_HELP_INC_000287,Cat's Reflex,躲避术
-CLIENT_HELP_INC_000288,Increases the Evasion rate of a target Player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Haste and can be used with any Stick.,Increases the Evasion rate of a target Player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Haste and can be used with any Stick.
+CLIENT_HELP_INC_000288,Increases the Evasion rate of a target Player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Haste and can be used with any Stick.,提升目标玩家的闪避率。此技能需要角色达到30级，且高效术至少4级，并装备魔棒。
 CLIENT_HELP_INC_000289,Cannon Ball,敏捷术
-CLIENT_HELP_INC_000290,Increases the DEX of a target Player. This skill is available at Level 35 to Players who have at least 4 Skill Points in Cat's Reflex and can be used with any Stick.,Increases the DEX of a target Player. This skill is available at Level 35 to Players who have at least 4 Skill Points in Cat's Reflex and can be used with any Stick.
+CLIENT_HELP_INC_000290,Increases the DEX of a target Player. This skill is available at Level 35 to Players who have at least 4 Skill Points in Cat's Reflex and can be used with any Stick.,增加目标玩家的敏捷。此技能需要角色达到35级，且躲避术至少4级，并装备魔棒。
 CLIENT_HELP_INC_000291,Mental Sign,智力术
-CLIENT_HELP_INC_000292,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.
+CLIENT_HELP_INC_000292,Increases the INT of a target Player. This skill is available at Level 18 to Players who have at least 3 Skill Points in Heal and can be used with any Stick.,增加目标玩家的智力。此技能需要角色达到18级，且治疗术至少3级，并装备魔棒。
 CLIENT_HELP_INC_000293,Heap Up,强身术
 CLIENT_HELP_INC_000294,Increases the STA of a target Player. This skill is available at Level 20 to Players who have at least 4 Skill Points in Mental Sign and can be used with any Stick.,借助魔棒上产生的圣光，暂时提高施法对象的体质，需要装备魔棒。
 CLIENT_HELP_INC_000295,Beef Up,力量术
 CLIENT_HELP_INC_000296,Increases the STR of a target Player. This skill is available at Level 25 to Players who have at least 4 Skill Points in Heap Up and can be used with any Stick.,借助魔棒上产生的圣光，暂时提高施法对象的力量，需要装备魔棒。
 CLIENT_HELP_INC_000297,Accuracy,命中术
-CLIENT_HELP_INC_000298,Increases the accuracy of a target player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Beef Up and can be used with any Stick.,Increases the accuracy of a target player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Beef Up and can be used with any Stick.
+CLIENT_HELP_INC_000298,Increases the accuracy of a target player. This skill is available at Level 30 to Players who have at least 4 Skill Points in Beef Up and can be used with any Stick.,提升目标玩家的命中率。此技能需要角色达到30级，且力量术至少4级，并装备魔棒。
 CLIENT_HELP_INC_000299,Temping Hole,圣光破
 CLIENT_HELP_INC_000300,"A powerful, straight punch that strikes the enemy with a concentrated attack. This skill is available at Level 20 to Players who have at least 3 Skill Points in Heal and can be used with any Knuckle.",将微量的圣光之力聚集在拳套并配合自身高速挥拳的冲击之后将所有能量释放于一点，可以对目标敌人造成很大的伤害，需要装备拳套。
 CLIENT_HELP_INC_000301,Stone Hand,昏厥术
-CLIENT_HELP_INC_000302,Physical attacks gain the chance to stun the target. This skill is available at Level 25 to Players who have at least 4 Skill Points in Temping Hole and can be used with any Knuckle.,Physical attacks gain the chance to stun the target. This skill is available at Level 25 to Players who have at least 4 Skill Points in Temping Hole and can be used with any Knuckle.
+CLIENT_HELP_INC_000302,Physical attacks gain the chance to stun the target. This skill is available at Level 25 to Players who have at least 4 Skill Points in Temping Hole and can be used with any Knuckle.,物理攻击有几率使目标眩晕。此技能需要角色达到25级，且圣光破至少4级，并装备拳套。
 CLIENT_HELP_INC_000303,Burst Crack,圣光大地
 CLIENT_HELP_INC_000304,Smashes the ground and inflicts damage to enemies within the surrounding area. This skill is available at Level 28 to Players who have at least 4 Skill Points in Stone Hand and can be used with any Knuckle.,将大量的圣光之力聚集在拳套并配合自身挥拳的高速冲击将所有能量释放于地面，随着圣光之力在地面的蔓延，可以对施法者周围的所有敌人造成很大的伤害。该技能适用于 28 级且昏厥术4级的玩家，可以与任何拳套一起使用。
 CLIENT_HELP_INC_000305,Power Fist,神光破
@@ -317,7 +317,7 @@ CLIENT_HELP_INC_000315,Inflicts intermediate fire damage to the target with a la
 CLIENT_HELP_INC_000316,Fire Strike,灼烈幻火
 CLIENT_HELP_INC_000317,Damages an enemy with a fire ball. The enemy loses health for a limited time afterwards. This skill is available at Level 30 to Players who have at least 7 Skill Points in Flame Geyser and can be used with any Wand or Staff.,对目标发动巨大的灼热火球，并在短时间内降低生命。该技能适用于在30级时且地狱火花至少7级的玩家，可以与任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000318,Swordwind,螺旋烈风
-CLIENT_HELP_INC_000319,A violent wind that attacks a target from a short distance. This skill is available at Level 20 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,A violent wind that attacks a target from a short distance. This skill is available at Level 20 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.
+CLIENT_HELP_INC_000319,A violent wind that attacks a target from a short distance. This skill is available at Level 20 to Players who have at least 5 Skill Points in Mental Strike and can be used with any Wand or Staff.,从近距离攻击目标的狂风。此技能需要角色达到20级，且灵波狂想至少5级，并装备魔杖或法杖。
 CLIENT_HELP_INC_000320,Strongwind,龙卷飓风
 CLIENT_HELP_INC_000321,A tornado of wind that deals damage to the target as well as pushing them back. This skill is available at Level 25 to Players who have at least 5 Skill Points in Swordwind and can be used with any Wand or Staff.,对目标造成伤害并将其击退的龙卷风。该技能适用于在25级时且螺旋烈风至少为5级的玩家，可以与任何魔杖或法杖一起使用。
 CLIENT_HELP_INC_000322,Wind Cutter,风之利刃
@@ -369,7 +369,7 @@ CLIENT_HELP_INC_000367,Uses both swords to attack all of the enemies around the 
 CLIENT_HELP_INC_000368,Spring Attack,战斧连击
 CLIENT_HELP_INC_000369,Strike at multiple enemies times. This skill is available at Level 60 to Players who have at least 3 Skill Points in Axe Mastery and can be used with two one handed axes.,挥舞手中的斧头向对方发动多次连击，造成高于普通攻击的伤害。该技能适用于在60级时且斧术领悟至少为3级的玩家，可以与任何两把单手斧一起使用。
 CLIENT_HELP_INC_000370,Hawk Attack,夜幕降临
-CLIENT_HELP_INC_000371,"Jumps, striking the enemy with both weapons. Deals massive damage and possibly blinds the enemy for a short period of time. This skill is available at Level 65 to Players who have at least 5 Skill Points in Silent Strike and can be used with two one handed axes.","Jumps, striking the enemy with both weapons. Deals massive damage and possibly blinds the enemy for a short period of time. This skill is available at Level 65 to Players who have at least 5 Skill Points in Silent Strike and can be used with two one handed axes."
+CLIENT_HELP_INC_000371,"Jumps, striking the enemy with both weapons. Deals massive damage and possibly blinds the enemy for a short period of time. This skill is available at Level 65 to Players who have at least 5 Skill Points in Silent Strike and can be used with two one handed axes.",跃起并用双武器打击敌人，造成巨大伤害，并可能短时间内致盲敌人。此技能需要角色达到65级，且极速突刺至少5级，并装备两把单手斧。
 CLIENT_HELP_INC_000372,Armor Penetrate,避实就虚
 CLIENT_HELP_INC_000373,A melee skill which ignores 50% of target's defense rating. This skill is available at Level 62 and can be used with a one handed Sword or Axe.,攻击目标弱点，降低其50%的防御能力。该技能适用于在62级时的玩家，可以与任何单手剑或斧一起使用。
 CLIENT_HELP_INC_000374,Berserk,狂暴
@@ -516,7 +516,7 @@ CLIENT_HELP_INC_000514,Name,昵称
 CLIENT_HELP_INC_000515,The given name of the avatar/character.,给予角色昵称
 CLIENT_HELP_INC_000516,Job,职业
 CLIENT_HELP_INC_000517,This shows the job/class that the player has chosen for his character.,这展现出玩家可为角色选择的职业。
-CLIENT_HELP_INC_000518,Level,Level
+CLIENT_HELP_INC_000518,Level,等级
 CLIENT_HELP_INC_000519,This increases according to the accumulated experience. You get new Stat Points and Skill Points for every level reached.,通过经验值的增加获得可自由分配的属性点，你可以通过分配属性点来提升能力。
 CLIENT_HELP_INC_000520,placholder 33,占位符 33
 CLIENT_HELP_INC_000521,placholder 34,占位符 34

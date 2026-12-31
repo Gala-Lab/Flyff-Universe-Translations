@@ -50,7 +50,7 @@ TEXTCLIENT_NOTTRANSSELF,You cannot send a PM to yourself.,您不能给自己发�
 TEXTCLIENT_PLAYERNOTEXIST,%s does not exist or is offline.,%s 不存在或不在线。
 TEXTCLIENT_APP_NOTICE,Notice,公告
 TEXTCLIENT_APP_STATUS,Status,状态
-TEXTCLIENT_PLAYERINFORMATION,%s - Lv: %d,%s - Lv: %d
+TEXTCLIENT_PLAYERINFORMATION,%s - Lv: %d,%s - 等级：%d
 TEXTCLIENT_BLINK_LIMIT,You cannot use it during skill motion.,吟唱时无法使用。
 TEXTCLIENT_NOTSIT_BLINK,You cannot use a Blinkwing while sitting.,在休息状态下无法使用回城卷
 TEXTCLIENT_STAND_LIMIT,You can use it when you stand up.,站立时才能使用。
@@ -101,7 +101,7 @@ TEXTCLIENT_YETTRADE,That player is currently busy. Please try again after few mi
 TEXTCLIENT_ITEMNOTUSE_TRADING,You cannot use items while trading.,交易中无法使用物品。
 TEXTCLIENT_REDCHIP,Red Chip,红纸片
 TEXTCLIENT_ERROR_EQUIPTRADE,Please unequip the item before selling it.,在出售前请取消装备该道具。
-TEXTCLIENT_ERROR_NPCBUFFLEVEL,Only level %d~%d character can get buffs.,仅限%d~%d级的玩家可以获得buff。
+TEXTCLIENT_ERROR_NPCBUFFLEVEL,Only level %d~%d character can get buffs.,仅限%d~%d级的玩家可以获得增益。
 TEXTCLIENT_ERROR_NPCBUFFFAIL,You cannot use %s right now.,"该技能使用中,所以无法使用 %s"
 TEXTCLIENT_LEVEL15JOB,Now it's time to choose your job.,现在该去帕里东广场进行第一次职业转职了。
 TEXTCLIENT_CHANGEJOB,Congratulations! You have advanced to the %s job class.,恭喜！你已晋升到 %s。
@@ -766,8 +766,8 @@ TEXTCLIENT_BOSS_METEONYKER_MSG2,You will burn! You will all burn!,这就是地�
 TEXTCLIENT_BOSS_METEONYKER_MSG3,%s! Come closer! Face me! Burn!,%s！靠近我！面对我！燃烧吧！
 TEXTCLIENT_BOSS_METEONYKER_DEVOUR,Your embers are mine! Burn for me!,你的余烬归我了！给我燃烧吧！
 TEXTCLIENT_BOSS_CLONE,You thought I was alone?!,你认为我只有一个人？！
-TEXTCLIENT_BUFF_CANCEL_NO,Cannot remove the Buff now.,现在不能移除这个BUFF。
-TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,这个BUFF已经被移除。
+TEXTCLIENT_BUFF_CANCEL_NO,Cannot remove the Buff now.,现在无法移除这个增益。
+TEXTCLIENT_BUFF_CANCEL,The Buff has been removed.,这个增益已经被移除。
 TEXTCLIENT_ERROR_SNATCH,No Penya to steal from this target.,这个目标没有金币可以被偷取。
 TEXTCLIENT_ERROR_ITEM_ACCESSLEVEL,You don't have the required access to use this item.,你没有足够的权限来使用这个物品。
 TEXTCLIENT_ERROR_CATCHERPRIORITY,You can only kill and collect one Catcher at a time.,你每次只能杀死和采集一只灵兽。
@@ -887,7 +887,7 @@ TEXTCLIENT_BATTLEPASS_GETPOINTS,You received %d %s points.,你获得了 %d点 %s
 TEXTCLIENT_BATTLEPASS_RESET,The %s season has been reset!,%s赛季已重置！
 TEXTCLIENT_BATTLEPASS_NEWRANK,You reached the %s grade %d!,你的%s达到了等级 %d！
 TEXTCLIENT_BATTLEPASS_NEWBONUSRANK,You reached the %s bonus grade %d+%d!,你的%s达到了额外奖励等级 %d+%d！
-TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,没有开放的Flyffyff通行证。
+TEXTCLIENT_BATTLEPASS_ENDED,There is no more active Flyff Pass.,没有开放的战斗通行证。
 TEXTCLIENT_BATTLEPASS_PAID,Thank you for purchasing the %s!,感谢您购买通行证扩展！
 TEXTCLIENT_BATTLEPASS_PURCHASE_PAID,Purchase the Extended %s to receive more rewards!,购买商城在售的扩展通行证以获得更多的奖励!
 TEXTCLIENT_GUILDCOMBAT80_MAXLEVEL,Only characters level 80 or less can apply to this Lv80 Guild Siege.,只有80级或以下级别的角色可以申请本次Lv80公会混战。
@@ -957,7 +957,7 @@ TEXTCLIENT_LOTTERY_NOFREESPINS,You don't have any free spins left!,你没有剩�
 TEXTCLIENT_LOTTERY_FREESPIN,You can now claim your free Lottery Wheel spin!,您现在可以领取免费的抽奖旋转转盘！
 TEXTCLIENT_APP_EVENTPASS,Lunar Pass,春节通行证
 TEXTCLIENT_BATTLEPASS_REWARD,You need to be at least level %d to claim %s rewards!,您至少需要 %d 等级才能领取 %s 奖励！
-TEXTCLIENT_EXCHANGECONSUME_ERROR,You already have one buff of that type active.,你已激活同类型buff。
+TEXTCLIENT_EXCHANGECONSUME_ERROR,You already have one buff of that type active.,你已激活同类型增益。
 TEXTCLIENT_GUILD_NOTFOUND,The guild %s was not found.,无法找到%s公会。
 TEXTCLIENT_GM_WARNING_MISSING,You must provide a reason.,你必须提供一个理由。
 TEXTCLIENT_GM_WARNING,You have received a warning from %s: %s,你收到了一个来自%s: %s的警告
@@ -1068,7 +1068,7 @@ TEXTCLIENT_RPS_MINTARGETLEVEL,Only available to level %d or above.,仅适用于 
 TEXTCLIENT_RPS_PLAYABLE,You can't play Lucky RPS. Check your state.,不能进行猜拳游戏。请检查你的状态。
 TEXTCLIENT_RPS_DAYCHANGE,You do not have the right to acquire the item.,你无权获得该物品。
 TEXTCLIENT_PVPCONTEST_SPECTATE_AUTH,You don't have the required auth to spectate.,您没有观战所需的身份验证。
-TEXTCLIENT_GUILDBUFF_NEW,Your Guild just unlocked Guild Buff Level %d!,您的公会刚刚解锁了公会Buff Level %d!
+TEXTCLIENT_GUILDBUFF_NEW,Your Guild just unlocked Guild Buff Level %d!,你的公会刚刚解锁了公会增益等级 %d！
 TEXTCLIENT_GUILDBUFF_DONATE,%s donated %s #bx%d#nb to the Guild (Total: %d)!,%s 向公会捐赠了 %s #bx%d#nb(总计：%d)！
 TEXTCLIENT_GUILDBUFF_RANKING_MAIL,Congratulations for your rank %d in the First Come First Served ranking!,恭喜你在先到先得的排行榜上获得第 %d 名!
 TEXTCLIENT_PURCHASE_ERROR_LEVEL,You cannot purchase this item because your level is too low. (Req Lev: %d),您的等级太低，无法购买此道具。(需求等级: %d)

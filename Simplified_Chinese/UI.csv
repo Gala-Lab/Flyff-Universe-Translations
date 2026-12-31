@@ -280,7 +280,7 @@ UI_TOOLTIP_HOTKEY,[Hotkey %s],[热键 %s]
 UI_STATUS_HP,HP,HP
 UI_STATUS_FP,FP,FP
 UI_STATUS_MP,MP,MP
-UI_STATUS_EXP,Exp,Exp
+UI_STATUS_EXP,Exp,经验
 UI_HELPTIPS_TITLE,Today's Tips,今日小提示
 UI_HELPTIPS_DOYOUKNOW,Did you know?,你知道吗？
 UI_HELPFAQ_QUESTION,Q.,Q.
@@ -1086,9 +1086,9 @@ UI_TOOLTIP_BASE_HEAL,Base Heal: %d,基础治疗量：%d
 UI_TOOLTIP_BASE_HEAL_MP,Base MP Heal: %d,基础MP回复量：%d
 UI_TOOLTIP_BASE_HEAL_FP,Base FP Heal: %d,基础FP回复量：%d
 UI_TOOLTIP_BASE_TIME,Base Time: %.2d:%.2d.%.3d,基础持续时间：%.2d:%.2d.%.3d
-UI_TOOLTIP_BASE_TIME_PVP,/ %.2d:%.2d (PvP & Giants),/ %.2d:%.2d (PvP&BOSS)
+UI_TOOLTIP_BASE_TIME_PVP,/ %.2d:%.2d (PvP & Giants),/ %.2d:%.2d (PvP&Boss)
 UI_TOOLTIP_PROBABILITY,Probability: %d%%,概率: %d%%
-UI_TOOLTIP_PROBABILITY_PVP,/ %d%% (PvP & Giants),/ %d%% (PvP&BOSS)
+UI_TOOLTIP_PROBABILITY_PVP,/ %d%% (PvP & Giants),/ %d%% (PvP&Boss)
 UI_TOOLTIP_PROBABILITY_FLYBACK,Knockdown Probability: %d%%,击飞概率: %d%%
 UI_TOOLTIP_COOLDOWN,Cooldown: %.2d:%.2d,冷却时间：%.2d:%.2d
 UI_TOOLTIP_COOLDOWN_PVP,/ %.2d:%.2d (PvP),/ %.2d:%.2d (PvP)
@@ -1179,7 +1179,7 @@ UI_ACHIEVEMENTS_DESCRIPTION_TARGETMONSTERS,Monster(s) to kill: %s.,怪物击杀�
 UI_ACHIEVEMENTS_DESCRIPTION_TARGETITEMS,Item(s) to use: %s.,需要使用的物品：%s。
 UI_ACHIEVEMENTS_REWARD,Reward List,奖励一览
 UI_ACHIEVEMENTS_REWARD_TITLE,Title: #b%s#nb,称号：#b%s#nb
-UI_ACHIEVEMENTS_REWARD_LEVEL,Level %d,Level %d
+UI_ACHIEVEMENTS_REWARD_LEVEL,Level %d,等级 %d
 UI_ACHIEVEMENTS_REWARD_CLAIMED,Claimed,已达成
 UI_ACHIEVEMENTS_REWARD_GOLD,Penya:,金币：
 UI_ACHIEVEMENTS_REWARD_ITEM,Item(s): %s,物品：%s
@@ -1312,7 +1312,7 @@ UI_TOOLTIP_DST_DEFMAGIC_RATE,Magic Resistance,魔法抵抗
 UI_TOOLTIP_DST_DEFPHYS_RATE,Physical Resistance,物理抵抗
 UI_TOOLTIP_DST_PVP_DMG,PvP Damage,PvP伤害
 UI_TOOLTIP_DST_PVE_DMG,PvE Damage,PvE伤害
-UI_TOOLTIP_DST_ASAL,Asalraalaikum Damage,Asalraalaikum 伤害
+UI_TOOLTIP_DST_ASAL,Asalraalaikum Damage,背水一击伤害
 UI_TOOLTIP_WALL_LIVES,Number of lives: %d,机会数：%d
 UI_BUFF_REMOVE_TITLE,Cancel Buff,取消增益状态
 UI_BUFF_REMOVE_QUESTION,Remove the buff #b%s#nb? This action cannot be undone.,你是否确定删除增益效果 #b%s#nb? 这一行为不可撤销。
@@ -1533,7 +1533,7 @@ UI_TOOLTIP_DST_BLEED_POISON_RESIST,Bleed & Poison Resistance,流血&中毒抵抗
 UI_COMBATPOWER_RANKING_PRIZE,The top-ranked players of each job will receive exclusive prizes! Check our website for more information.,每个职业排名最高的玩家将获得独家奖励！查看我们的网站了解更多信息。
 UI_GIANTHUNT_RANKING_TITLE,Giant Hunt Ranking,BOSS击杀排名
 UI_GIANTHUNT_RANKING_PRIZE,The top-ranked players will receive exclusive prizes! Check our website for more information.\n\nYour Hunting Points: #b%d#nb,排名最高的玩家将获得独家奖品！ 查看我们的网站了解更多信息。\n\n你的击杀点数：#b%d#nb
-UI_GIANTHUNT_RANKING_POS,(Top %d%%),(Top %d%%)
+UI_GIANTHUNT_RANKING_POS,(Top %d%%),(前 %d%%)
 UI_GIANT_HUNT_POINT,Hunting Points,击杀点数
 UI_PURCHASE_EVENT_DESC,Receive rewards for reaching specific #bfCoins#nb spending goals in the Flyff Shop! Spending and rewards are tracked per character.,在现金商店中花费特定的#bfCoins#nb 金额目标即可获得奖励！数量和奖励按每个角色计算。
 UI_PURCHASE_EVENT_TIME,Event ends:,活动结束时间
@@ -1827,7 +1827,7 @@ UI_TICKETCHANNEL,Layer,层
 UI_TICKETLEAVE,Leave Area,离开地区
 UI_TARGETITEMLEVEL,Required Target Level: %d,所需目标等级：%d
 UI_RECOMMENDEDLEVEL,Recommended Level: %s,建议等级：%s
-UI_RECOMMENDEDLEVEL_STATDOWN,(Stats x%.2f),(Stats x%.2f)
+UI_RECOMMENDEDLEVEL_STATDOWN,(Stats x%.2f),(属性 x%.2f)
 UI_DUNGEON_REQ_ITEM,Required Items:,所需物品：
 UI_DUNGEON_MAX_ENTRY_COUNT,Daily Entries: %d / %d,每日最大入场次数：%d / %d
 UI_DROP_DISTRIBUTE_TITLE,Loot Distribution,掉落分配
@@ -1875,17 +1875,17 @@ UI_EVENTS_COSTUME_COMPLETED,Completed,完成
 UI_EVENTS_COSTUME_SCORE,(%d),(%d)
 UI_APP_EVENTS_TIP,Displays the events menu.,显示活动菜单。
 UI_COSTUMECOLLECTION_GRP1,Lucky Costumes,幸运时装
-UI_COSTUMECOLLECTION_GRP1_SET1,Alien Octopus\nCostume Set,Alien Octopus\nCostume Set
-UI_COSTUMECOLLECTION_GRP1_SET2,Rider\nCostume Set,Rider\nCostume Set
-UI_COSTUMECOLLECTION_GRP1_SET3,Baby Shark\nCostume Set,Baby Shark\nCostume Set
+UI_COSTUMECOLLECTION_GRP1_SET1,Alien Octopus\nCostume Set,外星章鱼\n时装套装
+UI_COSTUMECOLLECTION_GRP1_SET2,Rider\nCostume Set,机车\n时装套装
+UI_COSTUMECOLLECTION_GRP1_SET3,Baby Shark\nCostume Set,鲨鱼宝宝\n时装套装
 UI_COSTUMECOLLECTION_GRP2,Existing Costumes,现有时装
-UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13 Power Armor\nCostume Set
-UI_COSTUMECOLLECTION_GRP2_SET2,Space Samurai\nCostume Set,Space Samurai\nCostume Set
-UI_COSTUMECOLLECTION_GRP2_SET3,Casual Hanbok\nCostume Set,Casual Hanbok\nCostume Set
+UI_COSTUMECOLLECTION_GRP2_SET1,FV-13 Power Armor\nCostume Set,FV-13动力装甲\n时装套装
+UI_COSTUMECOLLECTION_GRP2_SET2,Space Samurai\nCostume Set,黑武士\n时装套装
+UI_COSTUMECOLLECTION_GRP2_SET3,Casual Hanbok\nCostume Set,韩式休闲\n时装套装
 UI_COSTUMECOLLECTION_GRP3,Event Costumes,活动时装
-UI_COSTUMECOLLECTION_GRP3_SET1,Spy\nCostume Set\n(7Days),Spy\nCostume Set\n(7Days)
-UI_COSTUMECOLLECTION_GRP3_SET2,Giraffe\nCostume Set\n(7Days),Giraffe\nCostume Set\n(7Days)
-UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),Steam Punk\nCostume Set\n(7Days)
+UI_COSTUMECOLLECTION_GRP3_SET1,Spy\nCostume Set\n(7Days),特工\n时装套装\n(7天)
+UI_COSTUMECOLLECTION_GRP3_SET2,Giraffe\nCostume Set\n(7Days),长颈鹿\n时装套装\n(7天)
+UI_COSTUMECOLLECTION_GRP3_SET3,Steam Punk\nCostume Set\n(7Days),蒸汽朋克\n时装套装\n(7天)
 UI_COSTUMECOLLECTION_PART1,Hat,帽子
 UI_COSTUMECOLLECTION_PART2,Suit,衣服
 UI_COSTUMECOLLECTION_PART3,Gloves,手套
@@ -1983,7 +1983,7 @@ UI_BATTLEPASS_MISSION_JOINPARTY,Join a Party,加入剧团
 UI_BATTLEPASS_MISSION_GETPKCHIP,Obtain PK Chips,获得PK纸片
 UI_BATTLEPASS_MISSION_FLYING,Fly %s km,飞行 %s km
 UI_BATTLEPASS_MISSION_KILLFLYMONSTER,Defeat Aerial Monsters,击杀空中怪物
-UI_BATTLEPASS_MISSION_ACTIVEBEGINNERBUFF,Ask the Buff Pang for Buffs,在[新手指导员]处获取Buff
+UI_BATTLEPASS_MISSION_ACTIVEBEGINNERBUFF,Ask the Buff Pang for Buffs,在[新手指导员]处获取增益
 UI_BATTLEPASS_MISSION_USECOMBOSKILL,Perform %s or More Combos Using the Action Slot,使用连续技能栏一次施展 %s 个或更多技能
 UI_BATTLEPASS_MISSION_ACTIVEEQUIPSET,Wear a Set With a Set Effect,穿戴套装装备并激活套装效果
 UI_BATTLEPASS_MISSION_KALGAS_ASSAULT,Finish a Kalgas Assault Match,完成卡尔加斯突袭
@@ -2025,8 +2025,8 @@ UI_PVPCONTEST_RANKING_GUILDNAME,Guild Name,公会名称
 UI_PVPCONTEST_RANKING_POINTS_TOOLTIP,Points,积分
 UI_PVPCONTEST_RANKING_KILLS_TOOLTIP,Kills,击杀
 UI_PVPCONTEST_RANKING_DEATHS_TOOLTIP,Deaths,死亡
-UI_APP_INFO_PANG_HIDE,You can summon Info-Pang again via Menu > Helper > Info-Pang.,你可以通过「菜单 > 助手 > Info-Pang」再次召唤 Info-Pang。
-UI_APP_INFO_PANG_LIST,You can view this information again if you click Info-Pang > Right Click > Check the List.,您可以通过「Info-Pang > 右键 > 查看列表」来再次查看此信息。
+UI_APP_INFO_PANG_HIDE,You can summon Info-Pang again via Menu > Helper > Info-Pang.,你可以通过菜单 > 助手 > 胖胖再次召唤胖胖。
+UI_APP_INFO_PANG_LIST,You can view this information again if you click Info-Pang > Right Click > Check the List.,你可以通过胖胖 > 右键 > 查看列表来再次查看此信息。
 UI_PVPCONTEST_MATCHLIST_INFO,Here you can select a match and spectate it. #bNote: you will be invisible for participating players and will only be able to communicate with others spectators.#nb,你可以选择一场比赛进行观战。#b注意：你对参赛玩家是隐藏的，且你只能与其他观众交流。#nb
 UI_PVPCONTEST_SPECTATE_INFO,Do you want to spectate that match? You will get teleported in the match arena.,确定观战这场比赛吗？你将被传送至比赛竞技场。
 UI_SERVERTRANSFER_TITLE,Server Transfer,转移服务器
@@ -2276,7 +2276,7 @@ UI_STATBOARD_RANK,Rank,排名
 UI_STATBOARD_TIME,Time,时间
 UI_STATBOARD_ITEMS,Items,物品
 UI_STATBOARD_SPEED,Avg Speed,平均速度
-UI_STATBOARD_HIDDEN,Hidden zero values: %d,Hidden zero values: %d
+UI_STATBOARD_HIDDEN,Hidden zero values: %d,隐藏的零值：%d
 UI_APP_UPGRADABLE_ITEMPACK_TIP,Displays the Upgradable Item Pack Menu.,打开可升级道具菜单。
 UI_UPGRADE_ITEMPACK,Upgrade,精炼
 UI_ITEMPACK_UPGRADE_TITLE,Item Pack Upgrade,道具精炼
@@ -2848,11 +2848,11 @@ UI_RAINBOWRACE_WRONG_CHANNEL_1,The Rainbow Race will begin in %d minutes.\nYou c
 UI_RAINBOWRACE_WRONG_CHANNEL_2,The Rainbow Race will begin in %d minutes.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹竞赛将在 %d 分钟后开始。\n当前频道无法参加彩虹竞赛。\n\n按下确定前往 %s。
 UI_RAINBOWRACE_WRONG_CHANNEL_3,The Rainbow Race has started.\nYou cannot participate in the Rainbow Race in the current channel.\n\nPress OK to move to %s.,彩虹竞赛已经开始。\n当前频道无法参加彩虹竞赛。\n\n按下确定前往 %s。
 UI_RAINBOWRACE_ENTER_CONFIRM,Enter the Rainbow Race now?,现在进入彩虹竞赛吗？
-UI_CREATENPC_TITLE,Create NPC,Create NPC
-UI_CREATENPC_AGRESSIVE,Aggressive,Aggressive
-UI_CREATENPC_NOWNER,No Owner,No Owner
-UI_CREATENPC_NOEXPLOSS,No Exp Loss,No Exp Loss
-UI_CREATEITEM_FLAGS,Flags,Flags
+UI_CREATENPC_TITLE,Create NPC,创建NPC
+UI_CREATENPC_AGRESSIVE,Aggressive,主动攻击
+UI_CREATENPC_NOWNER,No Owner,无主人
+UI_CREATENPC_NOEXPLOSS,No Exp Loss,无经验损失
+UI_CREATEITEM_FLAGS,Flags,标记
 UI_CREATEITEM_TIME,Time (Sec),时间(秒)
 UI_CREATEITEM_CHARGED,Charged,充能
 UI_TOOLTIP_ALCHEMY_SUCCESS_RATE,Alchemy Success Rate,炼金成功率
@@ -2917,7 +2917,7 @@ UI_DEAD,Dead,死亡
 UI_NOW_SPECTATING,Spectating %s,正在观战 %s
 UI_EASTER_EGG_MISSION,Gather Easter Eggs,收集复活节彩蛋
 UI_LIFE_MASTERY_CHROMA_ORE,Rock commonly found throughout the world. Yields Common ores.,遍布世界的常见岩石，可产出普通矿石。
-UI_TARGET_HEALTH,Health: ,Health: 
+UI_TARGET_HEALTH,Health: ,生命值：
 UI_TARGET_PENYA,- Penya: ,- 金币：
 UI_ACHIEVEMENTS_LIFE_TAB,Life,生活
 UI_MENU_REFRESH,Refresh,刷新
@@ -2931,16 +2931,16 @@ UI_MENU_FREEZE,Freeze,冻结
 UI_MENU_UNFREEZE,Unfreeze,解除冻结
 UI_MENU_PARTY,Party,剧团
 UI_MENU_GUILDJOIN,Guild Join,加入公会
-UI_MENU_BAN,Ban,Ban
-UI_MENU_BAN_IP,Ban IP,Ban IP
-UI_MENU_KICK_IP,Kick IP,Kick IP
-UI_MENU_MUTE_SHA,Mute Sha,Mute Sha
-UI_APP_INSPECTION,Inspection,Inspection
+UI_MENU_BAN,Ban,封禁
+UI_MENU_BAN_IP,Ban IP,封禁IP
+UI_MENU_KICK_IP,Kick IP,踢出IP
+UI_MENU_MUTE_SHA,Mute Sha,禁言Sha
+UI_APP_INSPECTION,Inspection,检查
 UI_TARGET_PLAYERS_KILLED,- Players killed: ,- 击杀玩家数：
 UI_TARGET_PK_VALUE,- PK Value : ,- PK值：
 UI_TARGET_PLAYER_ID,- PlayerID: #,- 玩家ID: #
-UI_PUBLISHED_BY,Published by ,Published by 
-UI_ALL_RIGHTS_RESERVED,. All rights reserved.,. All rights reserved.
+UI_PUBLISHED_BY,Published by ,发行商：
+UI_ALL_RIGHTS_RESERVED,. All rights reserved.,。保留所有权利。
 UI_QUEST_DISTANCE_M,m,m
 UI_QUEST_DISTANCE_KM,km,km
 UI_SKILL_MAX,MAX,MAX
@@ -3161,42 +3161,42 @@ UI_WHISPERAGREE,whisperagree,whisperagree
 UI_WHISPERREFUSE,whisperrefuse,whisperrefuse
 UI_MS,ms,毫秒
 UI_FPS,FPS,帧
-UI_DEBUG_2D_OVERLAY,2D overlay,2D overlay
-UI_DEBUG_CURRENT_P,Current player,Current player
-UI_DEBUG_OBJS,Objects,Objects
+UI_DEBUG_2D_OVERLAY,2D overlay,2D叠加层
+UI_DEBUG_CURRENT_P,Current player,当前玩家
+UI_DEBUG_OBJS,Objects,物体
 UI_DEBUG_SHD,Shadows,阴影质量
 UI_DEBUG_TERRAIN,Terrain,地形
 UI_DEBUG_WATER,Water,水
-UI_DEBUG_SKYBOX,Skybox,Skybox
+UI_DEBUG_SKYBOX,Skybox,天空盒
 UI_DEBUG_WEATHER,Weather,天气效果
 UI_DEBUG_FOG,Fog,雾
 UI_DEBUG_LIGHT,Light,光照
-UI_DEBUG_OBJ_CULLING,Object Culling,Object Culling
-UI_DEBUG_BUTT_EXP,Exp,Exp
-UI_DEBUG_MOVER_STATE,Movers states,Movers states
-UI_DEBUG_DYNAMIC_BUFF,Dynamic buffers,Dynamic buffers
-UI_DEBUG_RENDERING_INFO,Rendering Info,Rendering Info
-UI_DEBUG_SHD_MAP_DEBUG,Shadow map debug,Shadow map debug
-UI_DEBUG_SCENE_DEPTH_DEBUG,Scene depth debug,Scene depth debug
-UI_DEBUG_SCENE_REFLECT_DEBUG,Scene reflection debug,Scene reflection debug
-UI_DEBUG_POST_COLOR_DEBUG,Post color debug,Post color debug
+UI_DEBUG_OBJ_CULLING,Object Culling,物体剔除
+UI_DEBUG_BUTT_EXP,Exp,经验
+UI_DEBUG_MOVER_STATE,Movers states,移动对象状态
+UI_DEBUG_DYNAMIC_BUFF,Dynamic buffers,动态缓冲区
+UI_DEBUG_RENDERING_INFO,Rendering Info,渲染信息
+UI_DEBUG_SHD_MAP_DEBUG,Shadow map debug,阴影贴图调试
+UI_DEBUG_SCENE_DEPTH_DEBUG,Scene depth debug,场景深度调试
+UI_DEBUG_SCENE_REFLECT_DEBUG,Scene reflection debug,场景反射调试
+UI_DEBUG_POST_COLOR_DEBUG,Post color debug,后期色彩调试
 UI_TITLE_GAME,Game,游戏
 UI_TITLE_GRAPHICS,Graphics,显示
 UI_TITLE_DEBUG,Debug,bug反馈
-UI_FIXED_HOUR,Fixed hour: ,Fixed hour: 
-UI_TITLE_SHD_DEBUGGING,Shader Debugging,Shader Debugging
-UI_TITLE_SKYBOX,Skybox,Skybox
-UI_TITLE_SSAO_SHD,SSAO Shader,SSAO Shader
-UI_TITLE_VOLUM_LIGHT_SHD,Volum. Light Shader,Volum. Light Shader
-UI_TITLE_BLOOM_SHD,Bloom Shader,Bloom Shader
-UI_TITLE_FLARE_SHD,Flare Shader,Flare Shader
-UI_TITLE_GENERIC_SHD,Generic,Generic
-UI_GENERIC_1,Setting 1,Setting 1
-UI_GENERIC_2,Setting 2,Setting 2
-UI_GENERIC_3,Setting 3,Setting 3
-UI_GENERIC_4,Setting 4,Setting 4
-UI_SBX_TIME,Time,Time
-UI_SBX_LIGHT_OFFSET,Light Offset,Light Offset
+UI_FIXED_HOUR,Fixed hour: ,固定时间：
+UI_TITLE_SHD_DEBUGGING,Shader Debugging,着色器调试
+UI_TITLE_SKYBOX,Skybox,天空盒
+UI_TITLE_SSAO_SHD,SSAO Shader,SSAO着色器
+UI_TITLE_VOLUM_LIGHT_SHD,Volum. Light Shader,体积光着色器
+UI_TITLE_BLOOM_SHD,Bloom Shader,泛光着色器
+UI_TITLE_FLARE_SHD,Flare Shader,光晕着色器
+UI_TITLE_GENERIC_SHD,Generic,通用
+UI_GENERIC_1,Setting 1,设置 1
+UI_GENERIC_2,Setting 2,设置 2
+UI_GENERIC_3,Setting 3,设置 3
+UI_GENERIC_4,Setting 4,设置 4
+UI_SBX_TIME,Time,时间
+UI_SBX_LIGHT_OFFSET,Light Offset,光照偏移
 UI_SSAO_SHD_STR,Strength,强度
 UI_SSAO_SHD_MAX_D,Max Distance,最远
 UI_SSAO_SHD_FALLOFF,Falloff,衰减
@@ -3208,8 +3208,8 @@ UI_BLOOM_SHD_SATUR,Saturation,饱和度
 UI_FLARE_SHD_DISTORTSIZE,Distortion Size,扭曲尺寸
 UI_FLARE_SHD_DISTORTSPEED,Distortion Speed,扭曲速率
 UI_FLARE_SHD_DISTORTSTR,Distortion Strength,扭曲强度
-UI_ATTR_OBJ,Objects: ,Objects: 
-UI_ATTR_LANDSCAPE,Landscapes: ,Landscapes: 
+UI_ATTR_OBJ,Objects: ,物体：
+UI_ATTR_LANDSCAPE,Landscapes: ,地貌：
 UI_ATTR_PING,Ping: ,延迟：
 UI_ATTR_FPS,FPS: ,帧率：
 UI_CCU,CCU,CCU
@@ -3418,12 +3418,12 @@ UI_TOOLTIP_DST_ULTIMATEUPGRADERATE,Ultimate Upgrade Rate,终极精炼成功率
 UI_4TH_ANNIV_ACHIEVEMENT_TITLE,Retrieve the Birthday Banner!,找回生日横幅！
 UI_4TH_ANNIV_ACHIEVEMENT_DESC,"The banner was torn to shreds during a monster attack!\nIf you find the pieces and bring them back, I'll make sure you're rewarded.",旗帜在怪物袭击时被撕得粉碎！\n如果你能把碎片找回来交给我，我一定会好好奖赏。
 UI_ITEM_EXCHANGE_TITLE,Item Exchange,道具转换
-UI_ITEM_EXCHANGE_INFO_2033,"By consuming Penya, you can exchange a specific Banner Fragment alphabet item you own into another fragment based on set probabilities.\nThere is a low chance to obtain a Golden Ticket item, which grants a [4th Anniversary Supply Box A].","消耗金币可以将拥有的特定碎片（字母物品）按概率转换为另一种碎片。\n有小概率可以获得 Golden Ticket , 使用后可获得 [4th Anniversary Supply Box A]."
+UI_ITEM_EXCHANGE_INFO_2033,"By consuming Penya, you can exchange a specific Banner Fragment alphabet item you own into another fragment based on set probabilities.\nThere is a low chance to obtain a Golden Ticket item, which grants a [4th Anniversary Supply Box A].",消耗金币可以将拥有的特定碎片(字母物品)按几率兑换为另一种碎片。\n有小几率可以获得黄金券，使用后可获得 [4周年补给箱 A]。
 UI_4TH_ANNIV_PASS,4th Anniversary Pass,4周年庆通行证
 UI_EVENT_4TH_ANNIV_FIELDBOSS,4th Anniversary Boss Instance Event,4周年庆Boss副本活动
 UI_ACHIEVEMENT_LYCANHUNTING_TITLE,Server Hunting Carnival,服务器狩猎嘉年华
 UI_ACHIEVEMENT_LYCANHUNTING_DESC,Hunt monsters in the Kaillun region during the event to reach the goals for each stage! All players on the server can receive rewards every time a goal is achieved!,活动期间，前往凯伦(Kaillun)地区狩猎怪物，达成各阶段目标吧！每次目标达成，全服玩家均可领取奖励！
-UI_APP_DONATION_TIP,Donate Penya to receive server wide buffs!,捐赠金币，即可获得全服 Buff！
+UI_APP_DONATION_TIP,Donate Penya to receive server wide buffs!,捐赠金币，即可获得全服增益！
 UI_APP_LORD_TIP,Manage lord skills as the lord.,领主技能管理。
 UI_APP_LORD_TARGETNAME,Enter the target's name,输入目标名称
 UI_APP_LORD_INFO,Manage the skills and benefits available to you as the Lord of Madrigal! Press any of the following skills to use them.,管理瑞加大陆领主的技能与奖励！请点击下方任意技能来使用。
@@ -3620,7 +3620,7 @@ UI_LEFTORRIGHT_RANKING,Ranking,排行
 UI_LEFTORRIGHT_SCORE,Score: %d,得分：%d
 UI_LEFTORRIGHT_PLAYS,%d / %d,%d / %d
 UI_LEFTORRIGHT_COMBO,Combo: %d,连击：%d
-UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),FEVER x2 (%d)
+UI_LEFTORRIGHT_FEVER,FEVER x2 (%d),狂暴 x2 (%d)
 UI_LEFTORRIGHT_OOPS,OOPS!,OOPS!
 UI_LEFTORRIGHT_GO,Start!!,开始！！
 UI_LEFTORRIGHT_WAITING,Waiting for the server...,请稍后...
@@ -3634,7 +3634,7 @@ UI_LEFTORRIGHT_RANKING_TITLE,Left or Right Ranking,[左还是右]排行
 UI_LEFTORRIGHT_RANKING_UPDATE,Last update: %s,最近更新：%s
 UI_LEFTORRIGHT_RANKING_EMPTY,No participant yet today.,今日尚无参与者。
 UI_LEFTORRIGHT_TIME_TITLE,Time:,时间：
-UI_LEFTORRIGHT_FEVER_TITLE,FEVER,FEVER
+UI_LEFTORRIGHT_FEVER_TITLE,FEVER,狂暴
 UI_LEFTORRIGHT_RESULT_TITLE,Result,结果
 UI_LEFTORRIGHT_RESULT_POINTS,%d points,%d 分
 UI_LEFTORRIGHT_COL_MYRANK,My Rank,我的排名

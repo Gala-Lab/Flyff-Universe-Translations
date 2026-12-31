@@ -12,8 +12,8 @@ NPC_MOVE,Move,移动
 NPC_FORHONOR,For Honor!,荣誉！
 NPC_FORFUN,For Fun!,乐趣！
 NPC_MEHJUSTBECAUSE,"Meh, just because?",正因为？
-NPC_YES_ENTER,Yes_Enter,Yes_Enter
-NPC_NO_ENTER,No_Enter,No_Enter
+NPC_YES_ENTER,Yes_Enter,是，进入
+NPC_NO_ENTER,No_Enter,否，不进入
 NPC_WHEREAMI,Where am I?,地点？
 NPC_MAKEANAPPOINTMENT,Make an appointment,设置复活点
 NPC_FINALIZESTATSELECTION,Finalize Stat selection,最终站选择点...
@@ -127,8 +127,8 @@ NPC_000134,Rare metals and minerals reside deep within the Dekane Mine.,稀有�
 NPC_000135,You looking for some adventure? Why not discover the mystery of the curse of Darkon? ,没有冒险很无聊吗？为什么不来揭开达肯诅咒的神秘面纱？
 NPC_000136,"Now's not the time for pleasantries, my simple-minded friend. Besides, I know you don't actually care. No one does...",现在不是开玩笑的时候，笨蛋。我看你根本不在乎这事。嗯，没人在乎……
 NPC_000137,"Fine, leave if you want to! I don't need your help, fool! ",你快走，我不需要你的帮助，没人会关心我，我也不会关心任何人！
-NPC_000138,"Have you ever heard the name Neverant? Few know it now, but long ago it was the top-ranking mining guild in Darkon. I used to be a member of that guild.",你听说过Neverant这个名字吗？现在很少有人知道，但在很久以前，它是达肯的顶级矿业公会。我曾经是那个公会的成员。
-NPC_000139,"Today, the Neverant Guild is no more. It's hierarchy was torn apart by a terrible curse that emanated from the mine itself. Ironic, isn't it?",如今，Neverant公会已不复存在。它的等级制度被矿井深处的可怕诅咒撕裂了。很讽刺，不是吗？
+NPC_000138,"Have you ever heard the name Neverant? Few know it now, but long ago it was the top-ranking mining guild in Darkon. I used to be a member of that guild.",你听说过尼弗兰特这个名字吗？现在很少有人知道，但在很久以前，它是达肯的顶级矿业公会。我曾经是那个公会的成员。
+NPC_000139,"Today, the Neverant Guild is no more. It's hierarchy was torn apart by a terrible curse that emanated from the mine itself. Ironic, isn't it?",如今，尼弗兰特公会已不复存在。它的等级制度被矿井深处的可怕诅咒撕裂了。很讽刺，不是吗？
 NPC_000140,Check out the Dekane Mine west of here if you want. I won't step foot near there.,你可以在吊机旁找到达肯矿洞!
 NPC_000141,Chenbing's Shield Shop is open for business! The best finely-crafted nomad shields Penya can buy!,欢迎光临查宾的盾牌小店！
 NPC_000142,"Well, what are you gonna do for me? Hmmm?",你打算怎么帮我？
@@ -273,7 +273,7 @@ NPC_000313,I apologize.. but this heat is just too oppressive. I need to lie dow
 NPC_000314,My name is Nein and refining metal is what I love to do.,我的名字叫内恩，提炼金属是我喜欢做的事情~
 NPC_000315,Good bye. Be careful not to succumb to the oppressive heat.,再见，注意不要屈从于炎热。
 NPC_000316,"Do you have anything to ask at #b#cffff0000Office#nc#nb?Then you should visit me, Olien.",这里是#b#cffff0000城镇管理处#nc#nb，有什么要咨询的吗?那您应该来找我~欧利恩。
-NPC_000317,Is there anything you can do? Oh ho ho!,"有没有您能做的事情,hoho"
+NPC_000317,Is there anything you can do? Oh ho ho!,有没有你能做的事情，喔呵呵！
 NPC_000318,Is there something you want to know? I will probably give you the most simple answer so you may just want to think about it on your own. Okay?,有什么你想知道的吗？我可能只会给你最简单的答案，你需要自己再深入思考，好吗？
 NPC_000319,My name is Olien Hengart. I am in charge of managing the Office here in Darken city.,我是达肯城镇管理员欧利恩。我负责管理达肯城区的办公室。
 NPC_000320,"Farewell, adventurer.",再见，冒险家。
@@ -756,7 +756,7 @@ NPC_000829,"Our love is like a splinter. Unwanted, sharp, and painful!",我目�
 NPC_000830,"We're rehearsing for our play, 'Romao and Juliat'. What do you think about my acting? Do you like it?",我随时都在等着你呢~我是为了你而存在？
 NPC_000831,"Oh, happy dagger! Goodbye Romao!",我随时都在等着你呢~我是为了你而存在！
 NPC_000832,"My window will be open for you, forever.",我随时都在等着你呢~我是为了你而存在。
-NPC_000833,"Romao, I will always love you. Please come back! What about our buffs?!",洛茂，我永远爱你，请回来吧！我们的buff呢？！
+NPC_000833,"Romao, I will always love you. Please come back! What about our buffs?!",罗密欧，我永远爱你，请回来吧！我们的增益呢？！
 NPC_000834,Have at thee! Ha!,真有你的哈！
 NPC_000835,"Our feud runs deep, Romao! You cannot have my sister!",我们的仇恨根深蒂固，洛茂！你不能娶我妹妹！
 NPC_000836,"Parting is such sweet... Erhm, line please?","那女生不适合你,在去找一个更好的吧!"
@@ -857,8 +857,8 @@ NPC_001029,"Once you step foot into the arena circle, you can be attacked by any
 NPC_001030,"Nice to meet you, friend. My name is Deek and I sell various foods, Posters, MP recovery items, and Arrows. Let me know if you need anything.","你好..我是这家杂货店店的老板迪克,这里很多东西你应该能用上"
 NPC_001031,Feel free to visit me again if you need some more supplies for the arena!,来啊……来啊……这里的货品太特价啊！
 NPC_001032,New to Madrigal? Visit your friendly neighborhood Buff Pang!,瑞加大陆的新人？来找你的好伙伴胖胖吧！
-NPC_001033,Hello there! I'm granting buffs to adventurers who haven't completed their second job change yet. Come see me anytime if you ever find yourself in need of a boost to your stats!,你们好！我正在给还没完成二转职业的冒险者提供BUFF。如果你发现你需要提升你的属性，那就来找我吧！
-NPC_001034,"I am a Buff Pang. There are several of us throughout Madrigal and we are here to help adventurers by applying bonuses to their combat statistics. Are you in need of a buff, my friend?",我是新手指导员胖胖。整个瑞加大陆有我们这几个人并且我们在这儿通过奖金用到他们的战斗统计中来帮助冒险者们。你需要BUFF吗，我的朋友？
+NPC_001033,Hello there! I'm granting buffs to adventurers who haven't completed their second job change yet. Come see me anytime if you ever find yourself in need of a boost to your stats!,你们好！我正在给还没完成二转职业的冒险者提供增益。如果你发现你需要提升你的属性，那就来找我吧！
+NPC_001034,"I am a Buff Pang. There are several of us throughout Madrigal and we are here to help adventurers by applying bonuses to their combat statistics. Are you in need of a buff, my friend?",我是新手指导员胖胖。我们遍布瑞加大陆各地，会用增益效果帮助冒险者提升战斗能力。你需要增益吗，我的朋友？
 NPC_001035,Enjoy your stay in Madrigal!,沉浸在有趣又好玩的飞飞世界中吧！
 NPC_001046,"Hey, you two! Stop that bickering, it's pointless! Take it to the arena!",嘿，你们两个！别吵了，这毫无意义！去竞技场比试一下！
 NPC_001047,"In the PvP arena, you can fight other adventurers such as yourself. If you meet unfortunate circumstances, and are slain on the arena floor, you will not incur any death penalties.","PK场是可以让你自由战斗的地方,尽情的挑战看看吧!对了!完成第1次转职后才能进去,有自信的话就去看看吧!"
@@ -939,7 +939,7 @@ NPC_001666,Last lesson.. This is the last..,最后一课……这是最后了…
 NPC_001667,Begone with you! I really need to focus. I can get what I wanted to learn from this very last lesson.,下去！我真的需要集中精力。我可以从这最后一课中学到我想学的东西。
 NPC_001669,"Sury, that's my name. Now please, leave me alone.",叙里，这是我的名字。所以，请让我自己待会。
 NPC_001670,It's hard to get... Inner realization.,这是很难做到的。
-NPC_001671,Hmm.. I can smell.. Ore.. Hey! Did you see a shining Ore?,Hmm...我能闻到...矿石...Hey！你看到闪亮的矿石了吗？ 
+NPC_001671,Hmm.. I can smell.. Ore.. Hey! Did you see a shining Ore?,嗯……我能闻到……矿石……嘿！你看到闪亮的矿石了吗？
 NPC_001672,What? You want what??,什么？你想要什么？
 NPC_001674,"I'm Drico, second son of Nevil. I don't care why you are here, but you should be really careful around here.",我叫德里科，蓝彼的小儿子。我不在乎你为什么来这里，但是，你一定要多加小心。
 NPC_001675,"Go back to where you from, you human!!",哪凉快哪呆着去，愚蠢的人类！
@@ -1073,7 +1073,7 @@ NPC_100126,"We will probably meet again, and I might have more items for you nex
 NPC_100127,"Hi, I am Private Leo. I got separated from my group after entering this dungeon.",你好，我是列奥列兵。进入这个地下城后，我就和队伍失散了。
 NPC_100128,"Thank you for saving me, I owe you one!",谢谢你救了我，我欠你一个人情！
 NPC_100129,Let's get out of here!,咱们快离开这里！
-NPC_400000,Collect some #bW-Token#nb from masquerpets and I will give you nice rewards!,从假面怪身上收集一些 #bW-Token#nb ，我就给你丰厚的奖励！
+NPC_400000,Collect some #bW-Token#nb from masquerpets and I will give you nice rewards!,从怪物身上收集一些#bW-代币#nb，我就给你丰厚的奖励！
 NPC_100130,"Upgrade Costume Boxes with Repair Hammer that drops when you hunt a monster, and get various items!",用猎杀怪物时掉落的修复锤升级时装宝箱，就能获得各种道具！
 NPC_100131,"I'm the guardian of The Wilds, a wild and savage realm. What brings you here?",我是荒野的守护者，这片疆域狂野而蛮荒。你为何而来？
 NPC_100132,Always another group thinking they can conquer 'The Wilds.' Let's see who comes out in one piece this time.,总又有一伙人以为能征服'荒野'。咱们就看看这次谁能完好无损地出去。
