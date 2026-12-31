@@ -1,9 +1,9 @@
 ﻿Key,English,Simplified_Chinese
 PROPSKILL_TXT_000309,,
 PROPSKILL_TXT_000000,Clean Hit,弧月斩
-PROPSKILL_TXT_000001,"A powerful, downward strike.",起始技能，用剑或斧给敌人全力的一击
+PROPSKILL_TXT_000001,"A powerful, downward strike.",起始技能，用剑或斧给敌人全力的一击。
 PROPSKILL_TXT_000002,Flurry,疾风突刺
-PROPSKILL_TXT_000003,A rapid stabbing attack.,循环技能，用剑或斧对敌人进行快速连续突刺
+PROPSKILL_TXT_000003,A rapid stabbing attack.,循环技能，用剑或斧对敌人进行快速连续突刺。
 PROPSKILL_TXT_000004,Over Cutter,摘星斩
 PROPSKILL_TXT_000005,A powerful upward finishing move.,终结技能，聚集浑身力量将敌人击飞并造成较大伤害，当然不是每次都能成功。
 PROPSKILL_TXT_000006,Slash,逆手回旋
@@ -70,7 +70,7 @@ PROPSKILL_TXT_000067,Increases Attack Speed and striking power at the cost of re
 PROPSKILL_TXT_000068,Heal,治疗术
 PROPSKILL_TXT_000069,Recovers the target's HP.,借助魔棒产生微量圣光治疗目标的伤势。
 PROPSKILL_TXT_000070,Temping Hole,圣光破
-PROPSKILL_TXT_000071,A powerful straight punch.,"将圣光之力聚集在拳套,给对方造成伤害。"
+PROPSKILL_TXT_000071,A powerful straight punch.,将圣光之力聚集在拳套，给对方造成伤害。
 PROPSKILL_TXT_000072,Resurrection,神圣之光
 PROPSKILL_TXT_000073,Resurrects a dead player.,向神明祈祷，将死亡的同伴复活。
 PROPSKILL_TXT_000074,Patience,生命之泉
@@ -302,7 +302,7 @@ PROPSKILL_TXT_000306,Steal HP,吸血
 PROPSKILL_TXT_000307,Drains life from an enemy.,吸取对方的生命。
 PROPSKILL_TXT_000308,Swordcross,刺伤
 PROPSKILL_TXT_000310,Poison Sting,中毒
-PROPSKILL_TXT_000313,Damages an enemy over time.,在一段时间内对敌人造成持续伤害
+PROPSKILL_TXT_000313,Damages an enemy over time.,在一段时间内对敌人造成持续伤害。
 PROPSKILL_TXT_000314,Chill of Death,死亡之寒
 PROPSKILL_TXT_000315,"You are chilled, suffering reduced Attack Speed and Casting Speed.",降低攻击速度和增加技能冷却时间
 PROPSKILL_TXT_000319,You fainted.,无法移动的状态
@@ -465,9 +465,9 @@ PROPSKILL_TXT_100116,Kalgas' Dominance,卡尔加斯的统治
 PROPSKILL_TXT_100117,The enemy team has claimed total dominance! Your team cannot damage Kalgas until an artifact is reclaimed.,敌方队伍已取得完全压制！在夺回神器之前，你的队伍无法对卡尔加斯造成伤害。
 PROPSKILL_TXT_100118,2nd Anniversary Guild's Enhancement,二周年公会增益
 PROPSKILL_TXT_100119,Donate 2nd Anniversary Tokens to your guild and upgrade this enhancement's level!,向公会捐赠2周年纪念币，提升本次强化等级！
-PROPSKILL_TXT_100120,Poison (From Weapon),中毒 (来自武器)
+PROPSKILL_TXT_100120,Poison (From Weapon),中毒(来自武器)
 PROPSKILL_TXT_100121,Stun (From Weapon),晕眩 (来自武器)
-PROPSKILL_TXT_100122,Bleeding (From Weapon),流血 (来自武器)
+PROPSKILL_TXT_100122,Bleeding (From Weapon),流血(来自武器)
 PROPSKILL_TXT_100123,Increases FP and MP Restoration by 10% for you and your partner for 10 minutes.,为你和同伴提升10% FP与MP恢复速度，持续10分钟。
 PROPSKILL_TXT_100124,Madrigal Stroll,瑞加漫步
 PROPSKILL_TXT_100125,Increases movement speed by 5% for you and your partner for 10 minutes.,为你和情侣提升5%移动速度，持续10分钟。
@@ -563,7 +563,7 @@ PROPSKILL_TXT_150061,Increased Element,元素强化
 PROPSKILL_TXT_150062,Decreased Element,元素弱化
 PROPSKILL_TXT_150063,Elemental Debuff,元素减益效果
 PROPSKILL_TXT_150064,Laughter of La Croix,Laughter of La Croix
-PROPSKILL_TXT_150065,You can ignore one instance of disable or weaken debuffs,你可以无视一次控制或虚弱类减益效果。
+PROPSKILL_TXT_150065,You can ignore one instance of disable or weaken debuffs,你可以无视一次控制或虚弱类减益效果
 PROPSKILL_TXT_150066,Successful Debuff,减益生效
 PROPSKILL_TXT_150067,Additional Shield,额外护盾
 PROPSKILL_TXT_150069,Chimera's Curse,奇美拉的诅咒
@@ -706,16 +706,16 @@ PROPSKILL_TXT_140066,Pit,陷坑
 PROPSKILL_TXT_140067,You have stepped on a trap.,你踩到了一个陷阱。
 PROPSKILL_TXT_140068,Proficient Traps,陷阱专精
 PROPSKILL_TXT_140069,Crowd Controller,控场大师
-PROPSKILL_TXT_140071,Trap: DoT,陷阱: 持续伤害
+PROPSKILL_TXT_140071,Trap: DoT,陷阱：持续伤害
 PROPSKILL_TXT_140072,Deploy a trap that deals continuous damage.,部署一个陷阱，对范围内的敌人造成持续伤害。
 PROPSKILL_TXT_140073,Proficient Traps,陷阱专精
-PROPSKILL_TXT_140076,Trap: AoE,陷阱: 范围
+PROPSKILL_TXT_140076,Trap: AoE,陷阱：范围
 PROPSKILL_TXT_140077,Deploy a trap that deals damage in the designated area.,在指定区域部署一个陷阱，对范围内的敌人造成伤害。
 PROPSKILL_TXT_140078,Proficient Traps,陷阱专精
 PROPSKILL_TXT_140081,Trap: Binding,陷阱: 致盲
 PROPSKILL_TXT_140082,Deploy a trap that immobilizes the target.,部署一个陷阱，使目标陷入定身状态。
 PROPSKILL_TXT_140083,Skilled Installation,熟练部署
-PROPSKILL_TXT_140086,Trap: Blast,陷阱: 爆裂
+PROPSKILL_TXT_140086,Trap: Blast,陷阱：爆裂
 PROPSKILL_TXT_140087,Deploy a trap that pushes the target away.,部署一个陷阱，将目标击退。
 PROPSKILL_TXT_140088,Proficient Traps,陷阱专精
 PROPSKILL_TXT_140091,Marked Prey,标记猎物
@@ -797,7 +797,7 @@ PROPSKILL_TXT_150216,"Increases Slayer skill damage, block chance, and hit rate.
 PROPSKILL_TXT_150217,Survival Stance,生存姿态
 PROPSKILL_TXT_150218,Enhance your defense shortly after being affected by a disable or immobility type debuff.,受到控制或定身类减益效果影响后，短时间内提升自身防御。
 PROPSKILL_TXT_150219,Blessing of the Wise,贤者祝福
-PROPSKILL_TXT_150220,"Perform a blessing to remove ""disable"" type debuffs on nearby allies.",施放祝福，移除附近友方身上的控制类减益效果。
+PROPSKILL_TXT_150220,"Perform a blessing to remove ""disable"" type debuffs on nearby allies.","施放祝福，移除附近友方身上的""控制类""减益效果。"
 PROPSKILL_TXT_150221,Stun Resistance,眩晕抵抗
 PROPSKILL_TXT_150222,DoT Resistance,持续伤害抵抗
 PROPSKILL_TXT_150223,Area Increase,范围扩大
@@ -878,11 +878,11 @@ PROPSKILL_TXT_150326,Nen-consuming skills may consume only half the required sta
 PROPSKILL_TXT_150327,Mental Unity,念心合一
 PROPSKILL_TXT_150328,Reduces the maximum MP penalty from Nen stacks.,减少念气层数带来的最大 MP 惩罚。
 PROPSKILL_TXT_150329,Clear Reflection,澄澈反射
-PROPSKILL_TXT_150330,"When Nen charge reaches 20, your critical hits will be more lucky, always dealing maximum damage at maximum level.",当念气充能达到 20 时，你的暴击会变得更稳定，在满级时必定造成最大伤害。
+PROPSKILL_TXT_150330,"When Nen charge reaches 20, your critical hits will be more lucky, always dealing maximum damage at maximum level.",当念气充能达到20时，你的暴击会变得更稳定，在满级时必定造成最大伤害。
 PROPSKILL_TXT_150331,Tenacity,韧性
 PROPSKILL_TXT_150332,Debuffs applied on you do not last as long.,自身受到的减益持续时间降低。
 PROPSKILL_TXT_150333,Marked Attack,印记打击
-PROPSKILL_TXT_150334,Normal attacks leave a mark. Hitting the same enemy 5 times deals bonus damage and grants 1 Nen stack.,普通攻击会留下印记。对同一敌人连续命中 5 次时，造成额外伤害并获得 1 层念气。
+PROPSKILL_TXT_150334,Normal attacks leave a mark. Hitting the same enemy 5 times deals bonus damage and grants 1 Nen stack.,普通攻击会留下印记。对同一敌人连续命中5次时，造成额外伤害并获得1层念气。
 PROPSKILL_TXT_150335,Nen Acquisition,念气汲取
 PROPSKILL_TXT_150336,Increases your chance to gain an additional Nen stack when using Concentration.,使用专注技能时，额外获得一层念气的概率提高。
 PROPSKILL_TXT_150337,Toxic Assault,剧毒强袭
@@ -975,7 +975,7 @@ PROPSKILL_TXT_150430,"In addition to poison damage, the cloud may blind targets,
 PROPSKILL_TXT_150431,"If used while invisible, subsequent normal attacks will always be critical hits, and the skill's cooldown will be reduced.",隐身状态下使用时，后续普通攻击必定暴击，且该技能冷却时间缩短。
 PROPSKILL_TXT_150433,Chance to stun when used while invisible.,隐身状态下使用时，有几率造成眩晕。
 PROPSKILL_TXT_150434,"Charge time doubles, but attack increases.",蓄力时间翻倍，但攻击力提升。
-PROPSKILL_TXT_150435,"Maximum charge stacks are reduced to 2, but damage decreases.",最大蓄力层数降至 2 层，但伤害会降低。
+PROPSKILL_TXT_150435,"Maximum charge stacks are reduced to 2, but damage decreases.",最大蓄力层数降至2层，但伤害会降低。
 PROPSKILL_TXT_150437,Hits have a chance to immobilize enemies.,攻击时有几率使敌人进入束缚状态。
 PROPSKILL_TXT_150438,Chance to inflict poison status increases per hit.,每次命中时，施加中毒状态的几率提升。
 PROPSKILL_TXT_150439,"Chain attack duration increases, but the number of attacks rises from 3 to 8. Skill cooldown increases.",连击持续时间延长，攻击次数从 3 次提升至 8 次，但技能冷却时间增加。
@@ -999,7 +999,7 @@ PROPSKILL_TXT_150460,Physical damage increases per Nen stack.,每一层念气都
 PROPSKILL_TXT_150461,Magic damage increases per Nen stack.,每一层念气都会使魔法伤害提升。
 PROPSKILL_TXT_150462,The effect of Aura skills increases per Nen stack.,每一层念气都会提升光环技能的效果。
 PROPSKILL_TXT_150463,Skill damage is increased.,技能伤害提升。
-PROPSKILL_TXT_150464,10 Nen stacks up even when this skill used.,即使使用该技能，念气层数依然可以叠加至 10 层。
+PROPSKILL_TXT_150464,10 Nen stacks up even when this skill used.,即使使用该技能，念气层数依然可以叠加至10层。
 PROPSKILL_TXT_150465,Has a chance to grant additional Nen stacks.,有几率获得额外的念气层数。
 PROPSKILL_TXT_150466,Damage is increased.,伤害提升。
 PROPSKILL_TXT_150467,Gain 1 additional Nen with certain chance when the skill hits.,技能命中时，有几率额外获得 1 个念气（Nen）。
@@ -1043,7 +1043,7 @@ PROPSKILL_TXT_150506,Meaning of Sacrifice,牺牲之真谛
 PROPSKILL_TXT_150507,Greater sacrifice for greater shields.,牺牲越多，护盾越强。
 PROPSKILL_TXT_150508,Sacrifice of Sharing,共担牺牲
 PROPSKILL_TXT_150509,Gain shields yourself as well.,同时自身也会获得护盾。
-PROPSKILL_TXT_150510,Increased MP/FP Recovery,MP/FP 恢复速度提升
+PROPSKILL_TXT_150510,Increased MP/FP Recovery,MP/FP恢复速度提升
 PROPSKILL_TXT_150511,Hammer of Judgement,审判之锤
 PROPSKILL_TXT_150512,"Summon a hammer from the skies, leaving a damaging area behind.",从天而降召唤一柄巨锤，落地后留下一片持续伤害区域。
 PROPSKILL_TXT_150513,Justice Hammer,正义之锤
@@ -1055,19 +1055,19 @@ PROPSKILL_TXT_150518,Nature's Grasp,自然之握
 PROPSKILL_TXT_150519,"Fire a root in front of you, binding the first enemy hit in place. If the enemy bound is affected by Stone Pillar or Swampy Area, they are Petrified, increasing the magic damage they receive and reducing the physical damage they receive, and stunning them.",向前方发射根须，束缚命中的第一个敌人。若被束缚的敌人处于石柱或沼泽区域影响下，则会被石化：受到的魔法伤害提升、受到的物理伤害降低，并被眩晕。
 PROPSKILL_TXT_150520,Stigma I,烙印 I
 PROPSKILL_TXT_150521,Increased Stigma,烙印层数提升
-PROPSKILL_TXT_150522,"Swift piercing attack on a single target in a straight line. Applies a stack of Stigma. If used on a target with 5 Stigma stacks, the attack will piercing all enemies.",对直线上的单个目标发动迅捷穿刺攻击，施加一层烙印。若对拥有 5 层烙印的目标使用，该攻击会贯穿所有敌人。
+PROPSKILL_TXT_150522,"Swift piercing attack on a single target in a straight line. Applies a stack of Stigma. If used on a target with 5 Stigma stacks, the attack will piercing all enemies.",对直线上的单个目标发动迅捷穿刺攻击，施加一层烙印。若对拥有5层烙印的目标使用，该攻击会贯穿所有敌人。
 PROPSKILL_TXT_150523,Stigma II,烙印 II
 PROPSKILL_TXT_150524,Increased Targets,目标数增加
 PROPSKILL_TXT_150525,"Launch a chain of blades towards your target which binds onto them, spinning and attacking enemies around them, then chaining to another nearby target. Has a chance to apply a stack of Stigma. If used on a target with 5 stacks, will steal HP through hits.",向目标发射锁链刀刃，将其束缚，持续旋转攻击周围敌人，随后锁链会连接至附近另一目标。有几率施加一层烙印。若对拥有5 层烙印的目标使用，攻击时会吸取生命值。
 PROPSKILL_TXT_150526,Stigma III,烙印 III
-PROPSKILL_TXT_150527,"Slam down on the target with both of your weapons, dealing damage around them. Applies a stack of Stigma. If used on a target with 5 stacks of Stigma, they will be silenced.",双持武器猛击目标，对其周围造成伤害，并施加一层烙印。若对拥有 5 层烙印的目标使用，会使其沉默。
+PROPSKILL_TXT_150527,"Slam down on the target with both of your weapons, dealing damage around them. Applies a stack of Stigma. If used on a target with 5 stacks of Stigma, they will be silenced.",双持武器猛击目标，对其周围造成伤害，并施加一层烙印。若对拥有5层烙印的目标使用，会使其沉默。
 PROPSKILL_TXT_150528,Petrify,石化
 PROPSKILL_TXT_150529,"You are immobilized, physical damage taken is reduced, while magical damage taken is increased.",你处于定身状态，受到的物理伤害降低，但魔法伤害增加。
 PROPSKILL_TXT_150530,Earthen Fortitude,大地坚韧
 PROPSKILL_TXT_150531,Petrifying an enemy using Entangling Roots will grant you with bonuses.,用纠缠根须将敌人石化，会为你提供增益效果。
 PROPSKILL_TXT_150532,Stigma,烙印
 PROPSKILL_TXT_150533,Reduced Penalty,惩罚降低
-PROPSKILL_TXT_150534,Critical Chance penalty is reduced.,暴击率惩罚降低
+PROPSKILL_TXT_150534,Critical Chance penalty is reduced.,暴击率惩罚降低。
 PROPSKILL_TXT_150535,Full Charge Time Decrease,蓄力时间缩短
 PROPSKILL_TXT_150536,Your movement speed is also increased.,你的移动速度也会提升。
 PROPSKILL_TXT_150537,Enemies hit by the aura have a chance to bleed.,被光环命中的敌人有几率进入流血状态。
@@ -1077,7 +1077,7 @@ PROPSKILL_TXT_150540,Damage reduction when used on a burning target is reduced.,
 PROPSKILL_TXT_150541,"Lock yourself in ice, becoming invulnerable and deal damage to surrounding enemies. You cannot use items or skills while frozen.",将自己封锁在冰块中，进入无敌状态并对周围敌人造成伤害。冰封期间无法使用物品和技能。
 PROPSKILL_TXT_150542,"Freeze your target in a water bubble, stealing health from them.",将目标冻结在水之泡泡中，并对其吸取生命值。
 PROPSKILL_TXT_150543,Stolen health is increased.,吸血量提升。
-PROPSKILL_TXT_150544,"Conjure a gale of wind around yourself, increasing your movement speed and hurting nearby enemies. While in gale, hits have a chance to apply Suffocate stacks. If a target reaches 5 Suffocate stacks, they are stunned, slept, or paralyzed, at random.",在自身周围召唤狂风，提升移动速度并对附近敌人造成伤害。处于狂风状态时，你的攻击有几率施加窒息层数。当目标叠满 5 层窒息 时，会随机陷入眩晕、睡眠或麻痹。
+PROPSKILL_TXT_150544,"Conjure a gale of wind around yourself, increasing your movement speed and hurting nearby enemies. While in gale, hits have a chance to apply Suffocate stacks. If a target reaches 5 Suffocate stacks, they are stunned, slept, or paralyzed, at random.",在自身周围召唤狂风，提升移动速度并对附近敌人造成伤害。处于狂风状态时，你的攻击有几率施加窒息层数。当目标叠满5层窒息时，会随机陷入眩晕、睡眠或麻痹。
 PROPSKILL_TXT_150545,Suffocate stack chance is increased.,窒息层数叠加概率提升。
 PROPSKILL_TXT_150546,"You are suffocating. Once you reach 5 stacks, you will be slept, stunned, or paralyzed at random.",你正处于窒息状态。当堆叠到 5 层 时，会随机进入睡眠、眩晕或麻痹中的一种异常状态。
 PROPSKILL_TXT_150547,"Call upon a ball of lightning towards your target, which will chain to nearby enemies. Has a chance to Shock enemies hit, reducing all elemental resistances by 10%. If the ball hits a shocked target, it will always do maximum damage.",向目标发射一颗闪电球，可在附近敌人之间弹射。有概率对命中的敌人造成触电（Shock）。若命中已触电目标，则必定造成最大伤害。
@@ -1166,7 +1166,7 @@ PROPSKILL_TXT_150629,Increases attack and defense for yourself or one target.,�
 PROPSKILL_TXT_150630,Lord's Love,领主的爱戴
 PROPSKILL_TXT_150631,Increases stats for yourself or one target.,提升自己或一个目标的属性值。
 PROPSKILL_TXT_150632,Lord's Shout,领主的呼吁
-PROPSKILL_TXT_150633,Your shout text is colored in green.,您的喊话文字是绿色的。
+PROPSKILL_TXT_150633,Your shout text is colored in green.,你的喊话文字是绿色的。
 PROPSKILL_TXT_150634,Lord's Anger,领主的愤怒
 PROPSKILL_TXT_150635,,
 PROPSKILL_TXT_150636,Lord's Call,领主的召唤
@@ -1191,7 +1191,7 @@ PROPSKILL_TXT_100169,Shock Impact,感电冲击
 PROPSKILL_TXT_100170,"Struck by a powerful impact, taking additional fixed damage.",受到强力冲击，承受额外固定伤害。
 PROPSKILL_TXT_100171,Bleeding,流血
 PROPSKILL_TXT_100172,Taking continuous damage from bleeding wounds.,因流血伤口受到持续伤害。
-PROPSKILL_TXT_100173,Rampage,​暴走
+PROPSKILL_TXT_100173,Rampage,暴走
 PROPSKILL_TXT_100174,"Enters a rampage state, increasing speed and attack power.",进入暴走状态，提升速度与攻击力。
 PROPSKILL_TXT_100175,Overlap Defense Break,叠加破甲
 PROPSKILL_TXT_100176,Overlap electric effect increases with each hit and lowers defense at full stacks.,叠加电击效果随每次命中增强，并在叠满时降低防御。

@@ -1,11 +1,11 @@
 ﻿Key,English,Simplified_Chinese
 CLIENT_HELP_INC_000000,Basic Operations,基本操作\n感谢开服汉化组成员:(如果ID被抢注会在下次更新后更正)\n胡图的图\nNO.777\nINT80\nAARONVV\nEureka\nAlive\n南丁格尔\n小牛猫\n林克\n可乐松松\n晨梦初醒\n花前月下\n七的意志\n
 CLIENT_HELP_INC_000001,This section will continue were the Info-Pang left off. You can expect a more in-depth explanation of the game mechanics and some unique features.,胖胖下线后这项功能仍会保留，你还可以收到后续的保留功能和教程。
-CLIENT_HELP_INC_000002,If you read through this section and you still have questions you should visit the Official Website and Forums. These can be found at $WEBSITE$,如果您通读本节后仍有疑问，请您访问官方网站以及论坛。网址为$WEBSITE$。
+CLIENT_HELP_INC_000002,If you read through this section and you still have questions you should visit the Official Website and Forums. These can be found at $WEBSITE$,如果你通读本节后仍有疑问，请你访问官方网站以及论坛。网址为$WEBSITE$。
 CLIENT_HELP_INC_000003,Mouse,鼠标控制
 CLIENT_HELP_INC_000004,"Your mouse will be used constantly throughout game play. Left Clicking your mouse will be used most commonly for movement, targeting, and selecting menu options. The Right Click will be used predominately for controlling the camera and accessing the NPC Menu when a NPC is targeted. All of these features will be covered in the Help Menu.",您将在整个游戏中持续使用鼠标。左键单击鼠标最常用于移动、定位和选择菜单选项。右键单击将主要用于控制视角以及访问NPC菜单。所有这些功能都包含在“帮助”菜单中。
 CLIENT_HELP_INC_000005,Movement,动作
-CLIENT_HELP_INC_000006,"To move using the keyboard, press the “W” Key to go forward, the “A” Key to go left, the “S” Key to go backwards, and the “D” Key to go right. You can also use the Left Click of the Mouse to move.",使用键盘移动时，按 “W” 键前进， “A” 键向左， “S” 键后退， “D” 键向右。你也可以使用鼠标左键来移动。
+CLIENT_HELP_INC_000006,"To move using the keyboard, press the “W” Key to go forward, the “A” Key to go left, the “S” Key to go backwards, and the “D” Key to go right. You can also use the Left Click of the Mouse to move.",使用键盘移动时，按 “W” 键前进，“A” 键向左，“S” 键后退，“D” 键向右。你也可以使用鼠标左键来移动。
 CLIENT_HELP_INC_000007,"To jump, simply press the space bar. You can jump either from a standing position or while moving.",按下空格键使人物跳起。无论站立还是移动状态中都可以跳跃。
 CLIENT_HELP_INC_000008,Camera,相机
 CLIENT_HELP_INC_000009,"You can control the camera view in many different ways. You can even lock the camera into place. To do this access the Start Menu, select Option and then toggle Camera Fix. This will allow you to control the Camera with the A and D keys. This overrides movement controls. If this setup does not feel comfortable to you, you can simply hold down the Right Mouse Button and move the mouse.",游戏里有多种方法可以调整相机视角，视角也可固定。如需调整，在开始菜单→设置中找到镜头。你也可以用按住鼠标右键移动来调整到最合适你的镜头视角。
@@ -38,7 +38,7 @@ CLIENT_HELP_INC_000035,"Ranged attacks are done with Yo-yos, and bows. To engage
 CLIENT_HELP_INC_000036,Magic Attack,魔法攻击
 CLIENT_HELP_INC_000037,Wands have the unique ability to shoot a charged magic attack. Do this by holding down the Right Mouse button after you have selected your target. Release the button to launch your attack.,魔杖具有独特的攻击能力。选定目标，按住按住右键蓄力，松开即可释放攻击，
 CLIENT_HELP_INC_000038,Equipping items,装备物品
-CLIENT_HELP_INC_000039,"To equip an item, open your inventory then double-click the item you want to equip. It will then automatically replace the item you currently have equipped in that slot. Double-click on equipped item to unequip it.",要装备物品，请打开您的背包，然后双击要装备的物品。它会自动替换您当前在相应插槽中装备的物品。双击已装备的物品以脱下装备。
+CLIENT_HELP_INC_000039,"To equip an item, open your inventory then double-click the item you want to equip. It will then automatically replace the item you currently have equipped in that slot. Double-click on equipped item to unequip it.",要装备物品，请打开你的背包，然后双击要装备的物品。它会自动替换你当前在相应插槽中装备的物品。双击已装备的物品以脱下装备。
 CLIENT_HELP_INC_000040,Using Items,使用道具
 CLIENT_HELP_INC_000041,You can use an item by double-clicking it. You can also place items in your Extra Bags by simply opening them and then dragging it over. The item drops to the ground if you place the item outside your inventory.,如果你需要使用物品，可以双击物品按钮。如果将物品拖动至背包外，物品将自动掉落在地面。
 CLIENT_HELP_INC_000042,You can place an item in the quick task bar located at the bottom of your screen. It is possible to use it instantly with the corresponding Hot Key or by clicking with your Mouse. Right click an item to remove the item from the quick slot.,你可以将物品拖动至快捷栏中，用按键和鼠标点击即可触发。右键快捷栏中的物品即可将其移除。
@@ -57,7 +57,7 @@ CLIENT_HELP_INC_000054,Quests,任务
 CLIENT_HELP_INC_000055,"NPC's with a Yellow ""!"" above their heads have a Quest you can complete. Select the NPC and then select New Quest. This will show you all of the available quests and the level required to accept the quest.",当你看到NPC 有黄色的叹号“！” 在他们的头顶上，说明有一个你可以完成的任务。 选择NPC，然后选择 新任务。 这将向您显示所有可用的任务以及接受任务所需的级别。
 CLIENT_HELP_INC_000056,Complete as many quests as you can as they will give you many rewards along with valuable Exp bonuses!,尽可能多的完成任务，因为它们会给你很多奖励以及宝贵的额外经验！
 CLIENT_HELP_INC_000057,Interface,界面
-CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,本节将详细介绍您在玩游戏时将看到和使用的各种菜单。
+CLIENT_HELP_INC_000058,This Section will detail the various Menus you will be seeing and using while you play.,本节将详细介绍你在玩游戏时将看到和使用的各种菜单。
 CLIENT_HELP_INC_000059,Status Menu,状态菜单
 CLIENT_HELP_INC_000060,"Press T to toggle this window. This window shows your character's overall status, including HP (Hit Points), MP (Magic Points), FP (Focus Points), and EXP.",您可以通过按“T”按钮来切换窗口。此窗口会提供您的角色整体状态，包括了您的生命值（HP），魔法值（MP），活力值（FP），经验值（EXP）和 O泡时间（BT）。
 CLIENT_HELP_INC_000061,"Your total HP increases as you increase STA. The more HP you have, the longer you can survive. MP is required for Magician and Assist skills, and your total MP increases as you increase INT. FP is required for Mercenary and Acrobat skills, and your total FP increases as you increase STA.",您的总生命值随着你的体质（STA）增加，您的生命值越多，您存活越久。法力值（MP）是魔导士和圣职者技能所必需的。您所有的法力值会随着你的智力（INT）增加。技力值（FP）是战士近战攻击所必须的，您的总技力值（FP）会随着你的体力值（STA）增加。
@@ -65,9 +65,9 @@ CLIENT_HELP_INC_000062,EXP shows how much experience you need to level up. You g
 CLIENT_HELP_INC_000063,Character Menu,角色菜单
 CLIENT_HELP_INC_000064,"This Menu can be toggled with the H Key. It displays important information about the character. The Base Section displays basic information such as character name, job, level, etc... The Detail Section displays the character status according to the currently used equipment and level, and PVP/PK tracks your PVP information.",可以使用 H 键切换此菜单。它显示有关角色的重要信息。基础部分显示角色姓名、职业、等级等基本信息……详情部分根据当前使用的装备和等级显示角色状态，PVP/PK部分则显示您的PVP信息。
 CLIENT_HELP_INC_000065,"When you gain levels you will be awarded Stat Points. These can be spent on this Menu. Stat Points are gained as you level up, and you can increase your base abilities.",当您获得等级时，您将获得属性点。这些点可以在这个菜单上使用。 属性点数随着您的等级而增加，并且可以增加您的基础能力。
-CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻击力，代表你可以对敌人造成的伤害。 防御，则是你可以从敌人的攻击中吸收多少伤害。暴击率是指你有多少几率进行暴击，而攻击速度表示你的角色攻击的速度。
+CLIENT_HELP_INC_000066,"ATK represents your Attack Power, this is how much damage you can deliver to the enemy. DEF represents your Defense, this is how much damage you can absorb from an enemy's attack. Critical means how much chance you have to make a critical attack, and A. Speed shows how fast your character will attack.",攻击力，代表你可以对敌人造成的伤害。防御，则是你可以从敌人的攻击中吸收多少伤害。暴击率是指你有多少几率进行暴击，而攻击速度表示你的角色攻击的速度。
 CLIENT_HELP_INC_000067,"STR affects the attack power of all melee weapons. STA affects defense, max HP, max FP, and HP/FP restoration. DEX affects attack speed, dodge, blocking, critical chance and bow attack power. INT affects maximum MP, MP restoration, magical spell damage and magic defense.",力量影响所有近战武器的攻击力。 体质影响防御、最大HP、最大FP和HP/FP恢复。 敏捷影响攻击速度、闪避、格挡、暴击率和弓箭攻击力。 智力影响最大 MP、MP 恢复、魔法伤害和防御。
-CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,声望/大师选项卡将显示您获得的所有头衔。选择其中一个头衔，向世界炫耀您的成就！
+CLIENT_HELP_INC_000068,The Fame/Master Tab will display of all the Titles you have earned. Select one of these Titles to show the world what you can accomplish!,声望/大师选项卡将显示你获得的所有头衔。选择其中一个头衔，向世界炫耀你的成就！
 CLIENT_HELP_INC_000069,Chat Menu,聊天菜单
 CLIENT_HELP_INC_000070,"Press Enter to activate this Menu and then you can type in it. Chat, Whisper, Shout, Party and Guild Chats are possible. You can click the System button to view any system messages that have been displayed.",按 Enter 激活此菜单，然后您就可以输入信息。聊天、密语、大喊、剧团和公会聊天都是可用的。您还可以单击系统按钮查看已显示的任何系统消息。
 CLIENT_HELP_INC_000071,"If you want to copy a message and paste it with the Shortcut key then type the message into the chat window, don’t press enter, then drag the balloon mark located on the left side of the chat window to your quick slot.",如果你想复制一条消息并通过快捷键发送它，那么就在聊天窗口中输入消息，不要按回车键，而是将位于聊天窗口左侧的气泡图标拖到你的快捷槽中。
@@ -77,8 +77,8 @@ CLIENT_HELP_INC_000074,"NPC's will appear as purple dots, while other players wi
 CLIENT_HELP_INC_000075,There are a few buttons on the Mini-Map to help you as well. You can zoom the mini-map in and out using the + and - icons. The drop down will allow you to filter what appears on your Mini-Map.,小地图上也有一些按钮可以帮助您。您可以使用 + 和 - 图标放大和缩小小地图。下拉菜单则允许您过滤迷你地图上显示的内容。
 CLIENT_HELP_INC_000076,Skill Menu,技能菜单
 CLIENT_HELP_INC_000077,Toggle this Menu with the K Button. This window displays the skills and skill tree of your character. You can upgrade skills if you have the necessary requirements.,使用 K 按钮切换到此菜单。窗口显示的是角色的技能和技能树。当然，您可以在此升级技能等级。
-CLIENT_HELP_INC_000078,"To use skills, drag the skill to the quick slots in the bottom center of the screen and use F1 - F9. Otherwise, drag the skill in the skill window to the Action Slot on the bottom right of the screen and press C.",要使用技能，请将技能拖到屏幕底部中央的快捷栏中，然后使用 F1 - F9。此外，有些技能则需要拖到屏幕右下角的连续技能栏中，然后按 C。
-CLIENT_HELP_INC_000079,"Skill points are necessary to level up your skill. Skill points are earned as you level up. Click the skill you want to increase and adjust the skill level with +,- button and click Finish.",技能点是提升技能所必需的。技能点随着您的升级而获得。单击要增加的技能并使用 +、- 按钮调整技能等级，然后单击完成。
+CLIENT_HELP_INC_000078,"To use skills, drag the skill to the quick slots in the bottom center of the screen and use F1 - F9. Otherwise, drag the skill in the skill window to the Action Slot on the bottom right of the screen and press C.",要使用技能，请将技能拖到屏幕底部中央的快捷栏中，然后使用 F1 - F9。此外，有些技能则需要拖到屏幕右下角的连续技能栏中，然后按C。
+CLIENT_HELP_INC_000079,"Skill points are necessary to level up your skill. Skill points are earned as you level up. Click the skill you want to increase and adjust the skill level with +,- button and click Finish.",技能点是提升技能所必需的。技能点随着你的升级而获得。单击要增加的技能并使用 +、- 按钮调整技能等级，然后单击完成。
 CLIENT_HELP_INC_000080,Inventory,背包
 CLIENT_HELP_INC_000081,"Your inventory shows you everything you currently have equipped and everything you are carrying. You can store weapons, armor, items, Penya and anything that isn't nailed down inside your inventory. View your inventory by Pressing the I Button.",您的背包会显示您当前配备的所有物品以及您携带的所有物品。您可以存放武器、盔甲、物品、金币 和任何未固定在您的背包中的东西。按 I 键查看您的背包。
 CLIENT_HELP_INC_000082,Messenger Menu,好友菜单
@@ -98,11 +98,11 @@ CLIENT_HELP_INC_000095,This window configures the basic details and options for 
 CLIENT_HELP_INC_000096,Video,影像音效
 CLIENT_HELP_INC_000097,This window is for video settings. If you set the options to their highest settings you may encounter some additional lag. You will also see other settings for various visual elements.,此窗口用于影像设置。如果您将选项设置为最高等级，则可能会遇到一些额外的延迟。您还将看到各种视觉元素的其他设置。
 CLIENT_HELP_INC_000098,Game / Audio,游戏
-CLIENT_HELP_INC_000099,"From this tab you can allow or block Trades, Whispers, Friend Requests, Duel Requests, Party Requests, along with numerous other options. You can also control the audio levels and Battle Music.",在此选项卡中，您可以允许或阻止交易、密语、好友请求、对战请求、剧团请求以及许多其他选项。您还可以控制音乐和音效。
+CLIENT_HELP_INC_000099,"From this tab you can allow or block Trades, Whispers, Friend Requests, Duel Requests, Party Requests, along with numerous other options. You can also control the audio levels and Battle Music.",在此选项卡中，你可以允许或阻止交易、密语、好友请求、对战请求、剧团请求以及许多其他选项。你还可以控制音乐和音效。
 CLIENT_HELP_INC_000100,Helper Tab,助手选项卡
-CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open various help texts. You can find all forms of helpful things in this area.,从开始菜单中选择助手选项卡将打开各种帮助文本。您可以在该窗口找到许多有用的信息。
+CLIENT_HELP_INC_000101,Selecting the Help Tab from the Start Menu will open various help texts. You can find all forms of helpful things in this area.,从开始菜单中选择助手选项卡将打开各种帮助文本。你可以在该窗口找到许多有用的信息。
 CLIENT_HELP_INC_000102,Help,帮助
-CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,此选项为帮助树。这里有许多详细描述的主题，以帮助您更好地了解游戏。
+CLIENT_HELP_INC_000103,This selection includes the Helper Tree you are currently looking at. There are numerous topics here that are described in detail to help give you a better understanding of the game.,此选项为帮助树。这里有许多详细描述的主题，以帮助你更好地了解游戏。
 CLIENT_HELP_INC_000104,Tips,提示
 CLIENT_HELP_INC_000105,This selection contains tips that help with game play and other things that are easily overlooked.,此选项包含那些有助于玩游戏的提示和其他容易被忽视的内容。
 CLIENT_HELP_INC_000106,FAQ,常见问题
@@ -126,9 +126,9 @@ CLIENT_HELP_INC_000123,This refers to the nine slots in the middle of the bottom
 CLIENT_HELP_INC_000124,Action Slot,连续技能栏
 CLIENT_HELP_INC_000125,The Action Slot is located in the lower right corner of the screen.,连续技能栏位于屏幕右下角。
 CLIENT_HELP_INC_000126,What is the Action Slot,什么是连续技能栏
-CLIENT_HELP_INC_000127,The Action Slot allows you to trigger a pre-determined set of skills. You can place skills in the Action Slot from the Skills Menu.,连续技能栏允许您一次性触发一组预先安排好的技能。您可以将技能预先放置在栏中。
+CLIENT_HELP_INC_000127,The Action Slot allows you to trigger a pre-determined set of skills. You can place skills in the Action Slot from the Skills Menu.,连续技能栏允许你一次性触发一组预先安排好的技能。你可以将技能预先放置在栏中。
 CLIENT_HELP_INC_000128,Using the Action Slot,使用连续技能栏
-CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.",你需要先选择施放目标，然后按“C”键即可使用连续技能栏，可以重复进行。
+CLIENT_HELP_INC_000129,"To actually use the Action Slot you will need to select a target and press ""C"". This can be done repeatedly.","你需要先选择施放目标，然后按""C""键即可使用连续技能栏，可以重复进行。"
 CLIENT_HELP_INC_000130,Order of the Action Slot,连续技能栏的施放顺序
 CLIENT_HELP_INC_000131,Skills can be used in a succession as long as you follow the order of the different types of skills. The order is; Step > Circle > Finish. You can only use the action icons if the skills are in order.,放到技能栏中的技能，其顺序有一定要求，一般来说按照升级技能树中的顺序就好，当然，你也可以自行尝试不同技能的组合。
 CLIENT_HELP_INC_000132,Action Slot Cooldown,连续技能栏的冷却
@@ -192,7 +192,7 @@ CLIENT_HELP_INC_000190,Jobs and their Skills,职业和技能
 CLIENT_HELP_INC_000191,This section details the various Jobs in Flyff and all of their corresponding skills. The Skill Menu can be pulled up by pressing the K Key.,本节详细介绍了飞飞世界中各种职业及其对应的所有技能。按K键可以打开技能菜单。
 CLIENT_HELP_INC_000192,Players will receive Skill Points as they Level up their characters.,升级角色时可以获得技能点。
 CLIENT_HELP_INC_000193,These Skill Points can then be assigned to various skills to increase the strength of that particular Skill.,可以将这些技能点分配给各种技能，以增加该特定技能的强度。
-CLIENT_HELP_INC_000194,PH1,阶段1
+CLIENT_HELP_INC_000194,PH1,阶段 1
 CLIENT_HELP_INC_000195,Vagrants are the basic class everyone in Flyff starts with before they decide on their First Job Change. They use physical attacks and use melee weapons like swords and axes.,初心者是飞飞的初始职业，在15级转职前，所有玩家都是初心者，并且使用近战武器进行攻击。
 CLIENT_HELP_INC_000196,Clean Hit,弧月斩
 CLIENT_HELP_INC_000197,"A powerful, downward strike. This skill is available at Level 3 and can be used with any Melee Weapon.",对敌人使出全力一击。这个技能在人物达3级时可用且需要装备近战武器。
@@ -201,17 +201,17 @@ CLIENT_HELP_INC_000199,A rapid stabbing attack that follows a Clean Hit in the A
 CLIENT_HELP_INC_000200,Over Cutter,摘星斩
 CLIENT_HELP_INC_000201,This attack gathers all of the power the vagrant has and unleashes it in a strong upwards finishing blow. Over Cutter completes the combo after Flurry in the Action Slot. This skill is available at Level 10 to Players who have at least 3 Skill Points in Flurry and can be used with any Melee Weapon.,施展全身的力量将敌人击向天空，当然不能保证每次都成功。此技能需放在疾风突刺后面，作为一套连招的结尾。这个技能在人物等级达到10级且疾风突刺等级达到3级时才能使用。
 CLIENT_HELP_INC_000202,Mercenary,战士
-CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",战士更喜欢近距离战斗。 这个职业的特征主要是更多的力量和能够承受攻击的强壮身体。
+CLIENT_HELP_INC_000203,"Mercenaries prefer to partake in close range combat. The main characteristics of this particular class involve physical strength, and a strong body that is able to withstand attacks.",战士更喜欢近距离战斗。这个职业的特征主要是更多的力量和能够承受攻击的强壮身体。
 CLIENT_HELP_INC_000204,"Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight.","Powerful and headstrong, the mercenary has both inner and physical strength. Mercenaries will become either a Blade or a Knight."
-CLIENT_HELP_INC_000205,PH2,阶段2
+CLIENT_HELP_INC_000205,PH2,阶段 2
 CLIENT_HELP_INC_000206,"Strikes the enemy two times, in rapid succession. This skill is available at Level 15 and can be used with any Axe or Sword.",起始技能，利用身体的反作用力，瞬间连续攻击对方两次。
-CLIENT_HELP_INC_000207,PH3,阶段3
+CLIENT_HELP_INC_000207,PH3,阶段 3
 CLIENT_HELP_INC_000208,A continuous spinning attack. This skill is available at Level 18 to Players who have at least 4 Skill Points in Slash and can be used with any Axe or Sword.,连续旋转攻击。该技能适用于在 18 级时且逆手回旋拥有至少 4 个技能点的玩家，需要装备剑或斧。
-CLIENT_HELP_INC_000209,PH4,阶段4
+CLIENT_HELP_INC_000209,PH4,阶段 4
 CLIENT_HELP_INC_000210,"A spinning, finishing move. This skill is available at Level 24 to Players who have at least 6 Skill Points in Keenwheel and can be used with any Axe or Sword.",一个旋转的，收尾动作。该技能适用于在 24 级时且切裂风轮拥有至少 6 个技能点的玩家，可以与任何斧头或剑一起使用。
 CLIENT_HELP_INC_000211,Special Hit,怒焰回旋
 CLIENT_HELP_INC_000212,A single powerful strike. This skill is available at Level 30 to Players who have at least 8 Skill Points in Blindside and can be used with any Axe or Sword.,单一的强力打击。这个技能在30级时对在毁灭狂气中至少有8个技能点的玩家有效，可用于任何斧头或剑。
-CLIENT_HELP_INC_000213,PH5,阶段5
+CLIENT_HELP_INC_000213,PH5,阶段 5
 CLIENT_HELP_INC_000214,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.,Drains life from an enemy. This skill is available at Level 20 to Players who have at least 3 Skill Points in Slash and can be used with any Axe or Sword.
 CLIENT_HELP_INC_000215,Reflex Hit,爆裂怒击
 CLIENT_HELP_INC_000216,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.,This Skill absorbs one attack and releases it back at an enemy. This skill is available at Level 25 to Players who have at least 8 Skill Points in Bloody Strike and can be used with any Axe or Sword.
@@ -307,7 +307,7 @@ CLIENT_HELP_INC_000305,Power Fist,神光破
 CLIENT_HELP_INC_000306,A concentrated powerful strike. This skill is available at Level 35 to Players who have at least 4 Skill Points in Burst Crack and can be used with any Knuckle.,将神灵赐予的圣力集中在拳套上，给予毁天灭地的一击，造成敌人的重创。该技能适用于35级且圣光大地至少4级的玩家，可以与任何拳套一起使用。
 CLIENT_HELP_INC_000307,Magician,魔导士
 CLIENT_HELP_INC_000308,Magicians control powerful elemental magic with the use of wands or staves. Magicians benefit from high intelligence.,魔导士使用魔杖或法杖施展强力的元素魔法。智力越高，魔导士伤害越高。
-CLIENT_HELP_INC_000309,Magicians will be able to advance in their Jobs to become either an Elementor or a Psykeeper.,魔导士可转职为元素使者或精神使者
+CLIENT_HELP_INC_000309,Magicians will be able to advance in their Jobs to become either an Elementor or a Psykeeper.,魔导士可转职为元素使者或精神使者。
 CLIENT_HELP_INC_000310,Mental Strike,灵波狂想
 CLIENT_HELP_INC_000311,Deals non elemental magic damage to the target. Damage dealt varies by the difference of INT between the caster and the target. This skill is available at Level 15 and can be used with any Wand or Staff.,利用人体特有的脑电波影响对方，使施法对象在一定时间内增强无属性精神攻击，伤害取决于玩家的智力。技能需求等级15，装备魔杖或法杖。
 CLIENT_HELP_INC_000312,Flame Ball,炽热焰星
@@ -549,7 +549,7 @@ CLIENT_HELP_INC_000547,This shows the Attack Capacity of a character. The charac
 CLIENT_HELP_INC_000548,Defense,防御力
 CLIENT_HELP_INC_000549,This shows the Defense Capacity of a character. The character’s equipment and supportive skills cast on the character also influences this.,这显示了角色的防御能力。角色的装备和对角色施放的辅助技能也会影响这一点。
 CLIENT_HELP_INC_000550,Critical hit rate,暴击率
-CLIENT_HELP_INC_000551,This means how much chance you have to make a critical hit.,这代表着您通过攻击造成暴击的几率。
+CLIENT_HELP_INC_000551,This means how much chance you have to make a critical hit.,这代表着你通过攻击造成暴击的几率。
 CLIENT_HELP_INC_000552,Attack Speed,攻击速度
 CLIENT_HELP_INC_000553,This shows the Attack Rate of a character when attacking.,这代表了角色攻击时的攻击速度。
 CLIENT_HELP_INC_000554,Resisting power,魔法防御
@@ -557,7 +557,7 @@ CLIENT_HELP_INC_000555,This indicates how much “Reduced/Weakened magical damag
 CLIENT_HELP_INC_000556,Properties,属性
 CLIENT_HELP_INC_000557,There are 5 elemental properties or attributes that exist in FLYFF. Each of these properties has a strength and weakness. A player can achieve the highest possible damage when he uses a weapon which is imbued with the property that is the weakness of his enemy’s property.,在FLYFF中存在着5种元素属性。每种属性都有其优势和劣势。当玩家使用被精炼了克制敌方属性的武器时，他将获得最高可能的伤害。
 CLIENT_HELP_INC_000558,Fire,火
-CLIENT_HELP_INC_000559,Fire A property that is strong against the Wind property but is weak against the Water property.,火属性克制风属性，但是被水属性克制
+CLIENT_HELP_INC_000559,Fire A property that is strong against the Wind property but is weak against the Water property.,火属性克制风属性，但是被水属性克制。
 CLIENT_HELP_INC_000560,Water,水
 CLIENT_HELP_INC_000561,Water. A property that is as strong against the Fire Property but is weak against the Electricity property.,水属性克制火属性，但是雷属性克制水属性。
 CLIENT_HELP_INC_000562,Electricity,雷属性
@@ -569,7 +569,7 @@ CLIENT_HELP_INC_000567,A property that is strong against the Earth Property but 
 CLIENT_HELP_INC_000568,Enchant,附魔
 CLIENT_HELP_INC_000569,"Upgrading means making the item more powerful. Each item can be normally upgraded over 10 levels, and weapons / armor chest pieces can be elementally upgraded over 10 levels. If the upgrade fails, there is no penalty between levels 1 and 3, but from levels 4-10 the item will be lost.",强化意味着使物品更加强大。每件物品通常可以强化10级，而武器/盔甲的胸前部件可以进行10级以上的元素强化。如果强化失败，在1-3级没有任何惩罚，但从4-10级开始，有可能会失去该物品。
 CLIENT_HELP_INC_000570,Attribute Enchant,属性附魔
-CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",你的物品可以通过多种方式获得一个属性修饰符（在物品的名称中可见），赋予它额外的力量、体质、敏捷或智力。
+CLIENT_HELP_INC_000571,"Your item can receive an attribute modifier (visible in the name of the item) through various means, granting it extra STR, STA, DEX and/or INT.",你的物品可以通过多种方式获得一个属性修饰符(在物品的名称中可见)，赋予它额外的力量、体质、敏捷或智力。
 CLIENT_HELP_INC_000572,Fire Upgrade,火属性精炼
 CLIENT_HELP_INC_000573,"When you refine an item with the Fire property, you’ll need a Fire Property Card. When an item is imbued with the Fire Property the item becomes weak to Water but stronger against Wind.",当你精炼一件物品，使之变为火属性时，你需要一张火属性卡。当一个物品被赋予火属性时，该物品将克制风属性，但被水属性克制。
 CLIENT_HELP_INC_000574,Water Upgrade,水属性精炼
@@ -632,7 +632,7 @@ CLIENT_HELP_INC_000630,"After dragging the item into the window, you can set the
 CLIENT_HELP_INC_000631,"Put a name in the Shop Name Window, and press OK. You can start selling items after that.",在商店中输入名称，然后点击OK，就可以开始摆摊啦！
 CLIENT_HELP_INC_000632,Creating a Guild,创建一个公会
 CLIENT_HELP_INC_000633,"There are some basic requirements to creating a Guild. You will need a party of three players all at least level 40, then you have to complete a quest through the Public office NPC Helena in SM. Once finished you and your party members will become a guild.",创建公会需要一些基本条件。你需要一个剧团，人数不少于三人，并且玩家等级至少要达到40级。然后完成在晨光NPC海伦那接取的任务，完成后公会即可创建成功。
-CLIENT_HELP_INC_000634,Raising the Guild Level,提升公会等级。
+CLIENT_HELP_INC_000634,Raising the Guild Level,提升公会等级
 CLIENT_HELP_INC_000635,"Guild Members area able to contribute items and Penya towards raising the guild level. To contribute items, simply press the Support Button inside of the Guild Storage. Raising the Guild Level will open up various options to the Guild to help it grow and distinguish itself.",公会成员可以通过向公会捐赠战利品和金币来提升公会等级。在公会仓库选项中点击捐赠即可上交物品。公会等级提升可以解锁更多的功能以及特色。
 CLIENT_HELP_INC_000636,Joining a Guild,加入一个公会
 CLIENT_HELP_INC_000637,Initially only a Guild Master has the authority to invite Guild members. But a Guild Master can give authority to any Guildie to recruit other members to his Guild.,默认只有会长才可以邀请玩家加入公会。但是会长可以赋予成员职位，令其也拥有权力可以招募成员。
@@ -709,7 +709,7 @@ CLIENT_HELP_INC_100003,"Complete daily, weekly and season missions to receive re
 CLIENT_HELP_INC_100004,Equipment Switch,装备切换
 CLIENT_HELP_INC_100005,"Create equipment presets, allowing you to have your sets, weapons, and accessories readily available. With a simple shortcut, you can effortlessly equip them without any hassle.",创建装备预设。您可以使用快捷方式随时切换套装，武器和首饰。
 CLIENT_HELP_INC_100006,Create ultimate weapon,制作终极武器
-CLIENT_HELP_INC_100007,Kalgas Assault Revival,卡尔加斯突袭-复活
+CLIENT_HELP_INC_100007,Kalgas Assault Revival,卡尔加斯突袭复活
 CLIENT_HELP_INC_100008,"In the Kalgas Assault, each respawn from death takes a certain amount of time and increases with the number of respawns (up to 1 minute).\nSpending Kalgas Coin will make you respawn with no waiting time, and the item can be purchased in Flyff Shop.\nKalgas Silver Coins can only be used once, while Kalgas Gold Coins can be used for unlimited revives.\n*Kalgas Gold Coins require an increased amount each time they are used (up to 20).",卡尔加斯突袭中，死亡复活有等待时间，复活次数越多等待越长（上限 1 分钟）。\n使用卡尔加斯硬币可跳过等待立即复活，道具可在商城购买。\n卡尔加斯银币仅能使用一次，而卡尔加斯金币可用于无限次复活。\n*每次使用卡尔加斯金币时，所需数量会增加（最多 20 个）。
 CLIENT_HELP_INC_100009,Couple Menu,情侣菜单
 CLIENT_HELP_INC_100010,"This window manages your couple. Through this window, you can check information about your couple and utilize functions available with your couple. All functions can be used by any member of the couple. The daily usage limits for ‘Teleport' and 'Cheer' reset every day at 00:00. \n\nIf you click the 'Break up' button, you request a breakup from your partner. If the request is declined or no response is received, you can notify the breakup after a cooldown period. Please be cautious, as when you break up with your partner, the couple ring, anniversary gifts, and all items in the Storage will be deleted, and couple-related functions will be disabled.","此窗口用于管理你的情侣关系。通过该窗口，你可以查看情侣信息并使用情侣专属功能。所有功能均可由情侣双方中的任意一方使用。""传送""和""鼓励""的每日使用次数限制将于每天 00:00 (服务器时间)重置。\n\n若点击""分手""按钮，你将向伴侣提出分手请求。若请求被拒绝或未收到回应，你可以在冷却期后强制解除关系。请谨慎操作：与伴侣分手后，情侣戒指、周年礼物以及储物箱中的所有物品将被删除，且所有情侣相关功能将被禁用。"
@@ -718,11 +718,11 @@ CLIENT_HELP_INC_100012,"This window provides information about your Life Skill a
 CLIENT_HELP_INC_100013,Fishing Menu,钓鱼菜单
 CLIENT_HELP_INC_100014,"If you have a fishing rod and bait, you can fish in any waterside of Madrigal.\nBefore you start fishing, select the bait you want to use from your inventory and register it in the popup, then click the start button to begin fishing.\nOnce you've cast your line, you'll need to wait for a bite.\nWhen the bite comes, you'll play a minigame to catch the fish. Your chances of catching a fish in the mini-game increase as you guess the direction of the fish's progress.\nIf you don't play the minigame within the time limit, the minigame is considered unplayed.\nAt the end of the minigame, you can see if you have or have not caught a fish.\nWhile waiting for a bite, you can skip the minigame by checking Skip minigame, and see how much you've caught so far by tapping the Fishing Status button.","如果你有钓鱼竿和鱼饵，就可以在瑞加大陆的任意水域钓鱼。\n开始钓鱼前，请从背包中选择要使用的鱼饵并在弹出窗口中注册，然后点击开始按钮进行钓鱼。\n抛竿后，你需要等待鱼儿上钩。\n当有鱼上钩时，你将进行一个小游戏来捕捉它。在小游戏中，你猜中鱼儿游动方向的准确率越高，成功钓到鱼的概率就越大。\n如果你未在时限内参与钓鱼小游戏，则该小游戏将被视为未参与。\n小游戏结束后，你可以看到是否成功钓到了鱼。\n在等待上钩期间，你可以勾选""跳过小游戏""来跳过该环节，并通过点击""钓鱼状态""按钮查看目前的钓鱼成果。"
 CLIENT_HELP_INC_100015,Pet Training,召唤兽培养
-CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc","你可以训练背包或房屋中拥有的召唤兽。每位训练师 NPC 的喂食时间和间隔各不相同。\n\n选中你想托付给训练师的召唤兽后， #b双击或拖动到相应位置#nb, 只需按下""完成""按钮即可开始训练。\n\n#cffff0000若你决定更换召唤兽，下一次喂食时间将被重置。#nc"
+CLIENT_HELP_INC_100016,"You can train a Raised Pet that you've got in your inventory or in the house inventory. Each caretaker NPC has different feeding schedules and intervals.\n\nOnce you've selected the Raised Pet you wish to entrust to the Caretaker, #beither by double-clicking or drag-and-drop#nb, simply press the 'Done' button to initiate the Caretaker's training.\n\n#cffff0000If you decide to change the Raised Pet, the next feeding schedule will be reset.#nc",你可以训练背包或房屋中拥有的召唤兽。每位训练师NPC的喂食时间和间隔各不相同。\n\n选中你想托付给训练师的召唤兽后，#b双击或拖动到相应位置#nb，只需按下'完成'按钮即可开始训练。\n\n#cffff0000若你决定更换召唤兽，下一次喂食时间将被重置。#nc
 CLIENT_HELP_INC_100017,Housing Objects,房屋物件
-CLIENT_HELP_INC_100018,Select which decoration model you want to use and click place. Then follow the instructions: \n\n- Left click to place\n- Mouse wheel to rotate\n- Press mouse wheel and mouse left/right to change size.,"选择你想使用的装饰模型并点击""放置""。然后按照以下说明操作：\n\n- 左键点击放置\n- 鼠标滚轮旋转\n- 按下鼠标滚轮并左右移动鼠标以改变大小。"
+CLIENT_HELP_INC_100018,Select which decoration model you want to use and click place. Then follow the instructions: \n\n- Left click to place\n- Mouse wheel to rotate\n- Press mouse wheel and mouse left/right to change size.,选择你想使用的装饰模型并点击放置。然后按照以下说明操作：\n\n- 左键点击放置\n- 鼠标滚轮旋转\n- 按下鼠标滚轮并左右移动鼠标以改变大小。
 CLIENT_HELP_INC_100019,Production,生产制作
-CLIENT_HELP_INC_100020,"You can proceed with production through this window. If you select a recipe from the filters, you will see information about that recipe and can only produce items that match the recipe.\nIf you don't select a recipe, you can try to produce with your own material combinations to discover hidden recipes.\nYou can earn Master’s Chips for random production and for Great Success.\nYou'll get better quality items when you make a Great Success","你可以通过此窗口进行生产。如果从下拉菜单中选择了一个配方，你将看到该配方的信息，且只能生产与该配方匹配的物品。\n如果不选择配方，你可以尝试用自己的材料组合来进行生产，从而发现隐藏配方。\n通过随机生产和达成""大成功""可以获得大师纸片。\n当你达成大成功时，将获得更高质量的物品。"
+CLIENT_HELP_INC_100020,"You can proceed with production through this window. If you select a recipe from the filters, you will see information about that recipe and can only produce items that match the recipe.\nIf you don't select a recipe, you can try to produce with your own material combinations to discover hidden recipes.\nYou can earn Master’s Chips for random production and for Great Success.\nYou'll get better quality items when you make a Great Success",你可以通过此窗口进行生产。如果从下拉菜单中选择了一个配方，你将看到该配方的信息，且只能生产与该配方匹配的物品。\n如果不选择配方，你可以尝试用自己的材料组合来进行生产，从而发现隐藏配方。\n通过随机生产和达成大成功可以获得大师纸片。\n当你达成大成功时，将获得更高质量的物品。
 CLIENT_HELP_INC_100021,Exchange [OLD] Lifestyle Items,[旧] 生活技能道具兑换
 CLIENT_HELP_INC_100022,Exchange retired [OLD] Lifestyle items here for Master's Chip 1. Use the Search filter to show only [OLD] items currently in your inventory.,在此用绝版 [旧] 生活技能物品兑换大师纸片 1。可勾选仅显示当前背包中的 [旧] 物品来筛选。
 CLIENT_HELP_INC_100023,Master's Chip 1 can then be spent in the Master's Chip 1 Material Shop at [Life Master] Livi.,之后，可前往 [生活大师] 莉维的“大师纸片 1 材料商店”消费大师纸片 1。
