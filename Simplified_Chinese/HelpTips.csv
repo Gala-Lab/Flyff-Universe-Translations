@@ -1,18 +1,18 @@
 ﻿Key,English,Simplified_Chinese
-CLIENT_TIP_INC_000000,"To change the camera view, move the mouse or use the arrow keys while holding the right mouse button or the mouse wheel button.",需要移动相机视角，按住滚轮移动或者按住鼠标右键移动。
-CLIENT_TIP_INC_000001,"Press Spacebar to jump while on the ground. While flying, press Spacebar to start or stop moving.",按下[空格键]来跳跃，在飞行中按下[空格键]为起飞/停止
+CLIENT_TIP_INC_000000,"To change the camera view, move the mouse or use the arrow keys while holding the right mouse button or the mouse wheel button.",若要转动视角，请按住鼠标右键或滚轮键，同时移动鼠标或使用方向键。
+CLIENT_TIP_INC_000001,"Press Spacebar to jump while on the ground. While flying, press Spacebar to start or stop moving.",在地面时按[空格键]可跳跃，飞行时按[空格键]可前进/停止。
 CLIENT_TIP_INC_000002,Flying becomes available at level 20 regardless of your class. Flying items can be purchased from the [Station] NPC in each town.,到达20级即可飞行，无职业限制。飞行器可以在各个城市中的航空站NPC处购买。
-CLIENT_TIP_INC_000003,"If you need HP, sit down using the Emotes menu. Resting takes time but saves money.",如果你需要恢复血量，可以在动作按钮中找到[坐下]，这省去了买药钱，但需要花费时间。
-CLIENT_TIP_INC_000004,"If you die, use Lodestar to revive in town. To revive at the place where you died, use a Scroll of Resurrection or have someone cast Resurrection on you.",死亡后通过“生命之塔”复活可以复活在最近的城市。如果你想原地复活，可以使用复活卷轴或者圣职者救你。
-CLIENT_TIP_INC_000005,"Items that restore HP, MP, and FP - such as Food, Refreshers, and Vital Drinks - are most effective up to a certain value. Using them above that value restores less.",恢复血量，魔法值，活力值的补给物品有一个上限，可以在物品中查看恢复最大值。
-CLIENT_TIP_INC_000006,"When you reach level 15, complete your job change quest as soon as possible. Until you do, you cannot gain additional EXP.",当你达到15级的时候，尽快完成你的转职任务，如果你不做任务，你将不能再获得更多经验值。
+CLIENT_TIP_INC_000003,"If you need HP, sit down using the Emotes menu. Resting takes time but saves money.",如果你需要恢复HP，可以使用动作菜单坐下。休息需要花费时间，但可以省钱。
+CLIENT_TIP_INC_000004,"If you die, use Lodestar to revive in town. To revive at the place where you died, use a Scroll of Resurrection or have someone cast Resurrection on you.",死亡后，可通过城镇之星在最近的城镇复活。如果你想原地复活，可以使用复活卷轴，或让其他玩家对你施放神圣之光。
+CLIENT_TIP_INC_000005,"Items that restore HP, MP, and FP - such as Food, Refreshers, and Vital Drinks - are most effective up to a certain value. Using them above that value restores less.",恢复HP、MP和FP的物品，例如食物、魔法药剂和活力饮料，在一定数值内效果最佳。超过该数值后使用，恢复量会减少。
+CLIENT_TIP_INC_000006,"When you reach level 15, complete your job change quest as soon as possible. Until you do, you cannot gain additional EXP.",当你达到15级时，请尽快完成转职任务。在完成之前，你将无法再获得更多经验值。
 CLIENT_TIP_INC_000007,Press ESC to cancel your target.,按[ESC]可解除目标锁定。
 CLIENT_TIP_INC_000008,Troupe means Party.,队伍就是剧团。
-CLIENT_TIP_INC_000009,"To use a skill, open the Skill window (Hotkey: K) and drag the skill icon to the hotkey bar (F1-F10). To use a combo skill, drag the skill icon to the Action Slot (bottom-right of the screen), select a target, and press C.",若要使用技能，请打开技能窗口(热键'K')，并将技能图标拖到屏幕底部(F1~F10)。若要使用组合技能，将技能图标拖到连续技能栏里(屏幕右下角)，选定一个目标并按‘C’键使用组合技能。
-CLIENT_TIP_INC_000010,Clean Hit must be placed first in the Action Slot to use Flurry.,连续技能栏中可以先放起始技能。
-CLIENT_TIP_INC_000011,"To follow a character, click the target and select Follow from the menu. You can also press Z to follow the selected target.",选定目标按住Alt，点击跟随即可跟随目标。
-CLIENT_TIP_INC_000012,"You must be close to a character to open the interaction menu (Guild, Messenger, Follow, etc.). By default, left-click opens the menu. You can enable right-click instead in Options > Game > Right-Click Player Menu.",按住Alt点击目标，可以跟随，私信，邀请玩家等等。
+CLIENT_TIP_INC_000009,"To use a skill, open the Skill window (Hotkey: K) and drag the skill icon to the hotkey bar (F1-F10). To use a combo skill, drag the skill icon to the Action Slot (bottom-right of the screen), select a target, and press C.",若要使用技能，请打开技能窗口(快捷键K)，并将技能图标拖到屏幕底部(F1~F10)。若要使用组合技能，请将技能图标拖到连续技能栏(屏幕右下角)，选定一个目标并按C键。
+CLIENT_TIP_INC_000010,Clean Hit must be placed first in the Action Slot to use Flurry.,必须先把弧月斩放在连续技能栏的第一格，才能使用疾风突刺。
+CLIENT_TIP_INC_000011,"To follow a character, click the target and select Follow from the menu. You can also press Z to follow the selected target.",点击目标，在菜单中选择跟随即可。也可以按Z跟随选定的目标。
+CLIENT_TIP_INC_000012,"You must be close to a character to open the interaction menu (Guild, Messenger, Follow, etc.). By default, left-click opens the menu. You can enable right-click instead in Options > Game > Right-Click Player Menu.",必须靠近玩家，才能打开互动菜单(公会、好友、跟随等)。默认用左键点击打开，也可以在 选项 > 游戏 > 右键打开玩家菜单 中改为右键。
 CLIENT_TIP_INC_000013,Press X to toggle between walking and running.,按X切换走路/跑步。
-CLIENT_TIP_INC_000014,Double-click a monster to attack it. This can be changed to single-click in Options > Game > Single Click to Attack. Basic attacks continue automatically while Auto Attack is enabled (Options > Game > Auto Attack).,双击怪物即可自动攻击，可以在游戏设置中更改。
-CLIENT_TIP_INC_000015,Buying or selling Penya online violates our policies! Doing so puts your account at risk and may result in penalties.,网络其他途径交易金币是违反游戏规则的，买卖金币会使你的帐号处于风险并且也会受到我们的惩罚。
-CLIENT_TIP_INC_000016,Sharing or selling accounts violates our policies. Violations may result in permanent account termination.,共享、赠送或出售账户将会违反我们的政策。任何违反规定的行为都可能导致相关账户的永久封号。
+CLIENT_TIP_INC_000014,Double-click a monster to attack it. This can be changed to single-click in Options > Game > Single Click to Attack. Basic attacks continue automatically while Auto Attack is enabled (Options > Game > Auto Attack).,双击怪物即可攻击，可以在 选项 > 游戏 > 单击攻击 中改为单击。启用自动攻击(选项 > 游戏 > 自动攻击)时，会持续进行普通攻击。
+CLIENT_TIP_INC_000015,Buying or selling Penya online violates our policies! Doing so puts your account at risk and may result in penalties.,在网络上买卖金币会违反我们的政策！这样做会使你的账号面临风险，并可能受到处罚。
+CLIENT_TIP_INC_000016,Sharing or selling accounts violates our policies. Violations may result in permanent account termination.,共享、赠送或出售账号将会违反我们的政策。任何违反规定的行为都可能导致相关账号被永久封禁。

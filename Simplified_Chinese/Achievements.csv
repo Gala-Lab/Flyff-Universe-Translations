@@ -792,7 +792,7 @@ ACHIEVEMENT_USE_BLUEPILL_NAME,Blue Pill,水蓝药丸
 ACHIEVEMENT_USE_BLUEPILL_DESC,"Eat 30,000 Blue Pills.","食用30,000个蓝色药丸。"
 ACHIEVEMENT_USE_BLUEPILL_TITLE,Sleeper,安眠药
 ACHIEVEMENT_USE_REDPILL_NAME,Red Pill,热血药丸
-ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","食用 30,000 个红色药丸。"
+ACHIEVEMENT_USE_REDPILL_DESC,"Eat 30,000 Red Pills.","食用30,000个热血药丸。"
 ACHIEVEMENT_USE_REDPILL_TITLE,Bloody,血流成河
 ACHIEVEMENT_USE_GOLDPILL_NAME,Gold Pill,金闪闪药丸
 ACHIEVEMENT_USE_GOLDPILL_DESC,"Eat 30,000 Gold Pills.","食用30,000个金色药丸。"
@@ -909,7 +909,7 @@ ACHIEVEMENT_DAILY_PLAY_TIME_LVL2,20 min,20分钟
 ACHIEVEMENT_DAILY_PLAY_TIME_LVL3,30 min,30分钟
 ACHIEVEMENT_DAILY_PLAY_TIME_LVL4,40 min,40分钟
 ACHIEVEMENT_CONNECTION_SERIES_NAME,Login Streak,连续登录
-ACHIEVEMENT_CONNECTION_SERIES_DESC,Log in on consecutive days to unlock increasing daily rewards. Missing a day resets the streak. Resets at midnight.,连续登录以获得奖励，0点重置。
+ACHIEVEMENT_CONNECTION_SERIES_DESC,Log in on consecutive days to unlock increasing daily rewards. Missing a day resets the streak. Resets at midnight.,连续登录以解锁逐日递增的奖励。中断一天将重新计算，0点重置。
 ACHIEVEMENT_CONNECTION_SERIES_LVL1,Day 1,第1天
 ACHIEVEMENT_CONNECTION_SERIES_LVL2,Day 2,第2天
 ACHIEVEMENT_CONNECTION_SERIES_LVL3,Day 3,第3天
@@ -949,19 +949,19 @@ ACHIEVEMENT_TOTAL_CONNECTION_LVL10,Day 30,第30天
 ACHIEVEMENT_SKILL_RESURRECTION_NAME,Savior,救世主
 ACHIEVEMENT_SKILL_RESURRECTION_DESC,"Resurrect 1,000 players.","复活1,000位玩家。"
 ACHIEVEMENT_ALPHA_TESTER_NAME,Alpha Tester Reward,Alpha测试奖励
-ACHIEVEMENT_ALPHA_TESTER_DESC,A unique reward for players who participated in the FlyForFun.io Alpha Test in 2019!,2019年参加FlyForFun.io Alpha测试玩家的特殊奖励！
+ACHIEVEMENT_ALPHA_TESTER_DESC,A unique reward for players who participated in the FlyForFun.io Alpha Test in 2019!,2019年参加 FlyForFun.io Alpha 测试的玩家专属奖励！
 ACHIEVEMENT_ALPHA_TESTER_TITLE,Alpha Tester,Alpha测试玩家
 ACHIEVEMENT_BETA_TESTER_NAME,Beta Tester Reward,Beta测试奖励
-ACHIEVEMENT_BETA_TESTER_DESC,A unique reward for players who reached level 40 in Flyff Project M!,Flyff Project M中等级达到40级玩家的特殊奖励！
+ACHIEVEMENT_BETA_TESTER_DESC,A unique reward for players who reached level 40 in Flyff Project M!,在 Flyff Project M 中达到40级的玩家专属奖励！
 ACHIEVEMENT_BETA_TESTER_TITLE,Beta Tester,Beta测试玩家
 ACHIEVEMENT_HATCHING_EGG_NAME,Egg Hatcher,孵化者
 ACHIEVEMENT_HATCHING_EGG_DESC,Hatch 100 eggs.,孵化100个宠物蛋。
 ACHIEVEMENT_HATCHING_EGG_TITLE,Master Hatcher,孵化专家
 ACHIEVEMENT_FLYFFIPEDIA_NAME,Flyffipedia Creator,Flyffipedia创建者
-ACHIEVEMENT_FLYFFIPEDIA_DESC,A unique reward for the player who created Flyffipedia. Thanks Swaight!,对创建Flyffipedia的玩家独特奖励。感谢Swaight!
+ACHIEVEMENT_FLYFFIPEDIA_DESC,A unique reward for the player who created Flyffipedia. Thanks Swaight!,创建Flyffipedia的玩家专属奖励。感谢Swaight！
 ACHIEVEMENT_FLYFFIPEDIA_TITLE,Flyffipedia,Flyff百科
 ACHIEVEMENT_TRANSLATOR_NAME,Translator Reward,翻译组奖励
-ACHIEVEMENT_TRANSLATOR_DESC,A unique reward for players who help translate the game.,为帮助制作游戏翻译的玩家们提供独特奖励。
+ACHIEVEMENT_TRANSLATOR_DESC,A unique reward for players who help translate the game.,协助翻译游戏的玩家专属奖励。
 ACHIEVEMENT_TRANSLATOR_TITLE,Translator,汉化组
 ACHIEVEMENT_MASTER60_NAME,Master 60 - 70,大师 60 - 70 级
 ACHIEVEMENT_MASTER60_DESC,Complete the first Master Quest.,完成第一个大师任务。
@@ -1015,7 +1015,7 @@ ACHIEVEMENT_RAINBOWRACE_WINS_NAME,Rainbow Race Champion,彩虹竞赛冠军
 ACHIEVEMENT_RAINBOWRACE_WINS_DESC,Unique rewards based on the number of Rainbow Race wins!,依彩虹竞赛获胜场次，领取专属奖励！
 ACHIEVEMENT_RAINBOWRACE_WINS_TITLE,Rainbow God,彩虹大神
 ACHIEVEMENT_MASTER110_TITLE,Master,大师
-ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用额外在线奖励券（可用 fCoins 购买）解锁每个每日在线时长阶段的额外奖励。
+ACHIEVEMENT_DAILY_PLAY_TIME_PREMIUM_DESC,Use a Bonus Playtime Coupon (purchasable with fCoins) to unlock bonus rewards at each daily playtime milestone.,使用额外在线奖励券(可用fCoins购买)，在每日在线时长达到各阶段时解锁额外奖励。
 ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_NAME,Bonus Login Rewards,额外登录奖励
 ACHIEVEMENT_TOTAL_CONNECTION_PREMIUM_DESC,"Use a Bonus Login Coupon (purchasable with fCoins) to unlock bonus rewards for each day you log in. After completion, you can use another coupon to start over.",使用额外签到奖励券(可用fCoins购买)解锁每日登录的额外奖励。完成后，你可以再使用一张券重新开始。
 ACHIEVEMENT_FWC_2024_BEGINNER_NAME,2024 FWC Beginner,2024 FWC 新手
@@ -1061,8 +1061,8 @@ ACHIEVEMENT_COUPLE_MOTION_DESC,Use couple emotes.,使用情侣动作。
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_NAME,Great Success!,大功告成！
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE01,Bonus Obtained,已获得奖励
 ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_TITLE02,Bonus-full,奖励已领满
-ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,以生活技艺铸就非凡成就。
-ACHIEVEMENT_LIFE_MASTERY_POINTS_NAME,Earn mastery points.,获得熟练度点数。
+ACHIEVEMENT_LIFE_MASTERY_GREAT_SUCCESS_DESC,Achieve a great success with a lifestyle skill.,使用生活技能达成大成功。
+ACHIEVEMENT_LIFE_MASTERY_POINTS_NAME,Earn mastery points.,获得精通点数。
 ACHIEVEMENT_LIFE_MASTERY_TITLE01,Lifestyle Beginner,生活技艺初始者
 ACHIEVEMENT_LIFE_MASTERY_TITLE02,Lifestyle Newbie,生活技艺学徒
 ACHIEVEMENT_LIFE_MASTERY_TITLE03,Lifestyle Expert,生活技艺专家
@@ -1073,7 +1073,7 @@ ACHIEVEMENT_HERB_GATHERING_TITLE01,Newbie Gatherer,采集新手
 ACHIEVEMENT_HERB_GATHERING_TITLE02,Gatherer,采集者
 ACHIEVEMENT_HERB_GATHERING_TITLE03,Expert Gatherer,采集专家
 ACHIEVEMENT_HERB_GATHERING_TITLE04,Master Gatherer,采集大师
-ACHIEVEMENT_HERB_GATHERING_POINTS_DESC,Raise your Herb Gathering mastery.,提升你的采药精通等级。
+ACHIEVEMENT_HERB_GATHERING_POINTS_DESC,Raise your Herb Gathering mastery.,提升你的草药采集精通等级。
 ACHIEVEMENT_WOOD_CUTTING_POINTS_NAME,Master of Woodcutting,伐木大师
 ACHIEVEMENT_WOOD_CUTTING_TITLE01,Newbie Lumberjack,伐木新手
 ACHIEVEMENT_WOOD_CUTTING_TITLE02,Lumberjack,伐木工
@@ -1091,7 +1091,7 @@ ACHIEVEMENT_FISHING_TITLE01,Newbie Fisher,垂钓新手
 ACHIEVEMENT_FISHING_TITLE02,Fisher,垂钓者
 ACHIEVEMENT_FISHING_TITLE03,Expert Fisher,垂钓专家
 ACHIEVEMENT_FISHING_TITLE04,Master Fisher,垂钓大师
-ACHIEVEMENT_FISHING_POINTS_DESC,Raise your Fishing mastery.,提升你的垂钓精通等级。
+ACHIEVEMENT_FISHING_POINTS_DESC,Raise your Fishing mastery.,提升你的钓鱼精通等级。
 ACHIEVEMENT_COOKING_POINTS_NAME,Master of Cooking,烹饪大师
 ACHIEVEMENT_COOKING_TITLE01,Newbie Cook,烹饪新手
 ACHIEVEMENT_COOKING_TITLE02,Cook,厨师
@@ -1239,7 +1239,7 @@ ACHIEVEMENT_FWC_2025_SAVIOR_DESC,Reach level 140 in the 2025 Flyff World Champio
 ACHIEVEMENT_FWC_2025_OVERLORD_NAME,2025 FWC Overlord,2025 FWC 霸主
 ACHIEVEMENT_FWC_2025_OVERLORD_DESC,Reach level 150 in the 2025 Flyff World Championship.,在2025年Flyff世界锦标赛中达到150级。
 ACHIEVEMENT_FWC_2025_MASTER_NAME,2025 FWC Master,2025 FWC 尊者
-ACHIEVEMENT_FWC_2025_DAILY_PLAY_DESC,Use an FWC Bonus Playtime Coupon to earn rewards.\nYou can obtain the item from the 2025 FWC Championship Pass free rewards!,使用FWC额外在线奖励券以获得奖励。\n你可以从2025 FWC锦标赛通行证的免费奖励中获得该道具！
+ACHIEVEMENT_FWC_2025_DAILY_PLAY_DESC,Use an FWC Bonus Playtime Coupon to earn rewards.\nYou can obtain the item from the 2025 FWC Championship Pass free rewards!,使用FWC额外在线奖励券以获得奖励。\n你可以从 2025 FWC 锦标赛通行证的免费奖励中获得该物品！
 ACHIEVEMENT_FWC_2025_PVE_1ST_NAME,2025 FWC Colosseum Champion,2025 FWC 斗兽场冠军
 ACHIEVEMENT_FWC_2025_PVE_1ST_DESC,Win the 2025 Flyff World Championship PvE Competition.,在2025年Flyff世界锦标赛PvE比赛中获得第一名。
 ACHIEVEMENT_FWC_2025_PVE_2ND_NAME,2025 FWC Colosseum 2nd,2025 FWC 斗兽场亚军
@@ -1372,7 +1372,7 @@ ACHIEVEMENT_155UPDATE_MAINQUEST_NAME,Meet the Euphresia Dungeon,初识尤芙蕾�
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON,Love from Goddess and Demon,女神与恶魔的爱
 ACHIEVEMENT_155UPDATE_GODDESSANDDEMON_DESC,Use Blessing of the Goddess or Blessing of the Demon to receive special rewards!,使用女神的祝福或恶魔的祝福来获得特别奖励！
 ACHIEVEMENT_155UPDATE_PROLUMBERJACK,Pro Lumberjack,伐木专长
-ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,在活动期间一定次数猎杀新地下城BOSS ，领取奖励！
+ACHIEVEMENT_155UPDATE_PROLUMBERJACK_DESC,Hunt the new dungeon boss a set number of times during the event period to receive rewards!,在活动期间猎杀新副本Boss达到指定次数，即可获得奖励！
 ACHIEVEMENT_FWC_2026_JACKPOTWINNER_NAME,FWC 2026 Jackpot Winner,FWC 2026 头奖得主
 ACHIEVEMENT_FWC_2026_FORTUNECHASER_NAME,FWC 2026 Fortune Chaser,FWC 2026 财运追逐者
 ACHIEVEMENT_FWC_2026_ALLIN_NAME,FWC 2026 All-In,FWC 2026 梭哈
@@ -1405,9 +1405,9 @@ ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_NAME,FWC 2026 Partner Streamer,2026 FWC 合
 ACHIEVEMENT_FWC_2026_PARTNERSTREAMER_DESC,Awarded to partner streamers during the 2026 Flyff World Championship.,2026年Flyff世界锦标赛期间的合作主播奖励称号。
 ACHIEVEMENT_YEAROFTHESHEEP,Year of the Sheep,羊年
 ACHIEVEMENT_16UPDATE_ATTENDANCE_NAME,1.6 Update Attendance,1.6版本满勤？
-ACHIEVEMENT_16UPDATE_ATTENDANCE_DESC,Login each day for 40 minutes and receive rewards!,每天登录40分钟即可获得奖励！
+ACHIEVEMENT_16UPDATE_ATTENDANCE_DESC,Login each day for 40 minutes and receive rewards!,每天在线40分钟即可获得奖励！
 ACHIEVEMENT_FWC_2026_COMMENTATOR_NAME,FWC 2026 Commentator,2026 FWC 解说
-ACHIEVEMENT_FWC_2026_COMMENTATOR_DESC,Awarded to commentators during the 2026 Flyff World Championship.,颁发给2026年飞飞世界锦标赛期间的评论员。
+ACHIEVEMENT_FWC_2026_COMMENTATOR_DESC,Awarded to commentators during the 2026 Flyff World Championship.,授予2026年Flyff世界锦标赛的解说员。
 ACHIEVEMENT_LEFTORRIGHT_SCORE_NAME,Left or Right Score Challenge,[左还是右？] 挑战
 ACHIEVEMENT_LEFTORRIGHT_SCORE_DESC,Play Left or Right and add up your scores to receive rewards!,挑战[左还是右？]，累积得分可获得奖励！
 ACHIEVEMENT_LEFTORRIGHT_SCORE_LVL1,"1,500 Points","1,500分"

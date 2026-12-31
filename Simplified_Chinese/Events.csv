@@ -3,14 +3,14 @@ UI_EVENT_EXPBOOST,EXP Boost!,经验提升！
 UI_EVENT_ACCESSORYUPGRADE,Accessory Upgrading!,首饰精炼！
 UI_EVENT_WEAPONPIERCING,Weapon Piercing!,武器穿洞！
 UI_EVENT_PARTYEXPBOOST,Party EXP Boost!,剧团经验增加！
-UI_EVENT_GOLDENAIBATT,Find the Golden Aibatt!,寻找黄金独眼蝙蝠!
+UI_EVENT_GOLDENAIBATT,Find the Golden Aibatt!,寻找黄金独眼蝠！
 UI_EVENT_GOLDENAIBATT_DESC,Kill the Golden Aibatt in dungeons and get drop bonuses!,击杀副本中的黄金独眼蝠以获得掉率加成！
 UI_EVENT_NIGHTBOOST,Night Boost!,夜间增益！
 UI_EVENT_NIGHTBOOST_DESC,+30% EXP when it's night in-game!,游戏内夜间时段，经验值+30%！
-UI_EVENT_NIGHTBOOST_NIGHT,It's night! x1.3 EXP!,夜幕降临！经验值 ×1.3 倍！
+UI_EVENT_NIGHTBOOST_NIGHT,It's night! x1.3 EXP!,夜幕降临！经验值 x1.3！
 UI_EVENT_NIGHTBOOST_DAY,"The sun is up, x1.3 EXP has ended...",太阳升起，1.3 倍经验效果已结束……
 UI_EVENT_EASTER,Easter Event,复活节活动
-UI_EVENT_EASTER_DESC,Complete Eggcellent's Meadow to get Pink Easter Eggs!,通关彩蛋仙境，即可获得粉色复活节彩蛋！
+UI_EVENT_EASTER_DESC,Complete Eggcellent's Meadow to get Pink Easter Eggs!,通关彩蛋草原，即可获得粉色复活节彩蛋！
 UI_EVENT_SPRING,Spring Event!,春季活动！
 UI_EVENT_DIAMONDINTHESKY,Diamond in the Sky,天空之钻
 UI_EVENT_DIAMONDINTHESKY_DESC,Destroy the stars in the night sky to obtain star fragments!,击破夜空星辰，获取星之碎片！
@@ -18,15 +18,15 @@ UI_EVENT_DIAMONDINTHESKY_NIGHT,Night has come! The stars are coming out. Find th
 UI_EVENT_DIAMONDINTHESKY_DAY,"Nighttime has passed, the stars are disappearing.",夜幕褪去，星辰消失。
 UI_EVENT_DUNGEONCOINS,Dungeon Coins Discount!,副本币消耗减少！
 UI_EVENT_DUNGEONCOINS_DESC,Spend fewer Dungeon Coins when taking on missions or entering dungeons!,接受任务、进入副本时，消耗的副本币更少！
-UI_EVENT_ANNIVERSARY,1st Anniversary!,一周年！
+UI_EVENT_ANNIVERSARY,1st Anniversary!,1周年！
 UI_EVENT_ANNIVERSARY_DESC,Flyff Universe is turning 1! A huge thank you to all of our players who made this milestone possible!,Flyff Universe 迎来1周年！真诚感谢每一位助力达成这一里程碑的玩家！
-UI_EVENT_ANNIVERSARY_ATTENDANCE,1st Anniversary Playtime Event,周年庆在线时间活动
+UI_EVENT_ANNIVERSARY_ATTENDANCE,1st Anniversary Playtime Event,1周年庆在线时间活动
 UI_EVENT_ANNIVERSARY_ATTENDANCE_DESC,Log in each day for 40 minutes to receive rewards!,每日登录满40分钟，即可领取奖励！
 UI_EVENT_FWC,Flyff World Championship,Flyff世界锦标赛
 UI_EVENT_FWC_LEVELREACH,FWC Level Reach,FWC等级达成
 UI_EVENT_FWC_LEVELREACH_DESC,Reach new levels during the event period and receive rewards! Only on the Flyff World Championship server!,活动期间冲级达标即可领取奖励！仅限FWC服务器。
 UI_EVENT_FWC_GEAREXCHANGE_DESC,Exchange FWC Gear with [FWC Manager] Ava to get more rewards!,与 [FWC管理员] 艾娃交谈兑换FWC装备，赢取更多奖励！
-UI_EVENT_FWC_DESC,The #bFlyff World Championship#nb is a global competition. Join this server with boosted EXP and Drops and compete for exceptional prizes!,#bFWC世界锦标赛#nb 。参与其中，享经验与掉率加成，争夺丰厚大奖！
+UI_EVENT_FWC_DESC,The #bFlyff World Championship#nb is a global competition. Join this server with boosted EXP and Drops and compete for exceptional prizes!,#bFlyff世界锦标赛#nb是一项全球性赛事。加入本服务器，享经验与掉率加成，争夺丰厚大奖！
 UI_EVENT_MOCOMOCHI,Mocomochi!,摩可摩奇！
 UI_EVENT_UPGRADING,Upgrading!,精炼！
 UI_EVENT_LUCKYCAPSULE,Lucky Draw!,幸运抽奖！
@@ -38,10 +38,10 @@ UI_EVENT_MUSICFESTIVAL_DESC,Collect Music Notes and Music Score Scrolls from mon
 UI_EVENT_EXPBOOST_DESC_30,+30% Experience!,经验值+30%！
 UI_EVENT_PARTYEXPBOOST_DESC_30,+30% Party Experience!,剧团经验+30%！
 UI_EVENT_SECRETBOOST,Secret Boost!,秘密加成！
-UI_EVENT_RESCUE,Rescue Private Leo!,营救列兵Leo!
+UI_EVENT_RESCUE,Rescue Private Leo!,营救列兵里奥！
 UI_EVENT_STONERAIN,Stone Rain!,宝石雨！
 UI_EVENT_STONERAIN_DESC,Monsters drop upgrade stone pieces!,击杀怪物可获得各种宝石碎片！
-UI_EVENT_LUCKYRPS,Lucky RPS Event,猜拳活动
+UI_EVENT_LUCKYRPS,Lucky RPS Event,石头剪刀布活动
 UI_EVENT_SERVICEMIGRATION,September Connect,九月联动
 UI_EVENT_SURVEY,Player Survey! Aim for special rewards!,玩家问卷调查！赢取特别奖励！
 UI_EVENT_SURVEY_DESC,Visit https://linktr.ee/flyffuniverse,访问 https://linktr.ee/flyffuniverse
@@ -49,36 +49,36 @@ UI_EVENT_OKTOBERFEST,Oktoberfest!,啤酒节！
 UI_EVENT_TIME_TO_HUNT,Time to Hunt,狩猎开始
 UI_EVENT_TIME_TO_HUNT_DIALOG,"It's been a bumper year, so there are a lot of monsters out to get crops.\nIt's time to hunt them down! Can you help?",今年丰收，好多怪物跑来抢庄稼。\n是时候狩猎它们了！你能来帮忙吗？
 UI_EVENT_TRICKORTREAT,Trick or Treat,不给糖就捣蛋！
-UI_EVENT_HALLOWEEN_WORLDBOSS,Halloween World Bosses,万圣节世界首领
+UI_EVENT_HALLOWEEN_WORLDBOSS,Halloween World Bosses,万圣节世界Boss
 UI_EVENT_CATCHTHETHIEFSANTA,Catch the Thief Santa,捉拿圣诞老贼！
 UI_EVENT_NEWYEAR,New Year,新年
-UI_EVENT_BOSSDROPBOOST,Boss Drop Boost!,BOSS 掉率提升！
-UI_EVENT_BOSSDROPBOOST_DESC_20,Dungeon Boss Drop Rate +20%!,副本 BOSS 掉率 + 20%！
+UI_EVENT_BOSSDROPBOOST,Boss Drop Boost!,Boss掉率提升！
+UI_EVENT_BOSSDROPBOOST_DESC_20,Dungeon Boss Drop Rate +20%!,副本Boss掉率+20%！
 UI_EVENT_WEATHERBOOST,Weather Boost!,天气加成！
 UI_EVENT_13SURVEY,1.3 Update Survey! Aim for special rewards!,1.3版本问卷调查！赢取特别奖励！
 UI_EVENT_ATTACK_OF_THE_SNOW_CLONES,Attack of the Snow Clones,冰雪分身来袭！
 UI_EVENT_LETTER_COLLECTION,2024 Valentine's Day,2024情人节
-UI_EVENT_LETTER_COLLECTION_DESC,Exchange letters with a loved one or friend to complete the phrases below!,与心爱之人或挚友互通信件，参与活动补全活动情话！
+UI_EVENT_LETTER_COLLECTION_DESC,Exchange letters with a loved one or friend to complete the phrases below!,与心爱之人或挚友交换字母，拼出下方的短语！
 UI_EVENT_LETTER_COLLECTION_PT50,50 points,50点
 UI_EVENT_LETTER_COLLECTION_PT100,100 points,100点
 UI_EVENT_LETTER_COLLECTION_PT150,150 points,150点
 UI_EVENT_LETTER_COLLECTION_PT200,200 points,200点
 UI_EVENT_CANDYEVENT,Candy Event,糖果活动
-UI_EVENT_GRAND_SPRING_HIDE_HUNT,Spring 2024 Event,春日活动
+UI_EVENT_GRAND_SPRING_HIDE_HUNT,Spring 2024 Event,2024春日活动
 UI_EVENT_ATTACK_OF_THE_HUNGRY_MONSTERS,Attack of the Hungry Monsters,饥饿的怪物来袭
 UI_EVENT_2ND_ANNIVERSARY_CONNECTION,Daily Login,每日登录
 UI_EVENT_2ND_ANNIVERSARY_CONNECTION_DESC,Let's celebrate the 2nd anniversary of Flyff Universe!,让我们一起庆祝 Flyff Universe 2周年！
 UI_EVENT_ANNIVERSARY2,2nd Anniversary!,2周年！
-UI_EVENT_ANNIVERSARY2_DESC,Flyff Universe is turning 2! A huge thank you to all of our players who made this milestone possible!,Flyff Universe 1周年啦！真诚的感谢每一位助力达成这一里程碑的玩家！
+UI_EVENT_ANNIVERSARY2_DESC,Flyff Universe is turning 2! A huge thank you to all of our players who made this milestone possible!,Flyff Universe 迎来2周年！真诚感谢每一位助力达成这一里程碑的玩家！
 UI_EVENT_ANNIVERSARY2_CAKE,Cake,蛋糕
 UI_EVENT_COUPLE_RING_OF_LEGEND,Couple Ring from the Legend,传奇情侣对戒
 UI_EVENT_EXPBOOST_DESC_100,Experience x2!,经验值翻倍！
-UI_EVENT_DROPBOOST_DESC_100,Drop Chance x2!,掉落概率翻倍！
+UI_EVENT_DROPBOOST_DESC_100,Drop Chance x2!,掉落几率翻倍！
 UI_EVENT_INSTANCE_DUNGEON_COOLDOWN,Instance Dungeon Cooldown,副本冷却
 UI_EVENT_UPGRADEBOOST,Upgrade Boost!,精炼加成！
 UI_EVENT_UPGRADEBOOST_DESC_100,Upgrade Chance x2!,精炼成功率翻倍！
-UI_EVENT_2024_VACANCE,2024 Vacance Event,夏季暑期限时活动
-UI_EVENT_2024_VACANCE_DESC,Obtain EXP and event items in the dungeon to earn a permanent costume!,进入活动限定副本赢取经验及加成道具，最高可获永久服装！
+UI_EVENT_2024_VACANCE,2024 Vacance Event,2024夏季暑期限时活动
+UI_EVENT_2024_VACANCE_DESC,Obtain EXP and event items in the dungeon to earn a permanent costume!,进入活动副本获取经验和活动物品，即可赢取永久时装！
 UI_EVENT_ROLL_DICE,Roll your Lucky Dice!,幸运大富翁！
 UI_EVENT_ROLL_DICE_DESC,"Complete Daily Quests to earn dice, then roll them for rewards!",完成每日任务即可获得骰子，投掷骰子领取丰厚奖励！
 UI_EVENT_20_ANNIVERSARY,Flyff's 20th Anniversary,Flyff IP 20周年
@@ -87,34 +87,34 @@ UI_EVENT_PIRATESHIP,Plunder treasure from the Pirate Ship!,从海盗船上掠夺
 UI_EVENT_THANKSGIVING,Thanksgiving Event,感恩节活动
 UI_EVENT_FISHINGCHAMPION,1.4.1 Update Celebration,1.4.1版本更新活动
 UI_EVENT_145_ATTENDANCE,Playtime Event,累计在线领奖励
-UI_EVENT_145_ATTENDANCE_DESC,Log in each day for 30 minutes to receive rewards!,每日登录并在线满 30 分钟即可领取奖励！
-UI_EVENT_LIFEGATHERINGMASTERY,Life Gathering Mastery Event,采集熟练度加成活动
+UI_EVENT_145_ATTENDANCE_DESC,Log in each day for 30 minutes to receive rewards!,每日登录满30分钟，即可领取奖励！
+UI_EVENT_LIFEGATHERINGMASTERY,Life Gathering Mastery Event,采集精通活动
 UI_EVENT_LIFEGATHERINGMASTERY_DESC_20,Increase your life gathering mastery gain by 20%!,生活采集精通获取效率提升20%！
-UI_EVENT_LIFEPRODUCTIONMASTERY,Life Production Mastery Event,生产制作熟练度活动
+UI_EVENT_LIFEPRODUCTIONMASTERY,Life Production Mastery Event,生产制作精通活动
 UI_EVENT_LIFEPRODUCTIONMASTERY_DESC_20,Increase your life production mastery gain by 20%!,生活制作精通获取效率提升20%！
-UI_EVENT_LIFEMASTERY,Life Mastery Event,生活技能熟练度活动
+UI_EVENT_LIFEMASTERY,Life Mastery Event,生活技能精通活动
 UI_EVENT_LIFEMASTERY_DESC_20,Increase all life mastery gains by 20%!,所有生活技能精通获取效率提升20%！
 UI_EVENT_LIFEGATHERINGSPEED,Life Gathering Speed Event,生活采集速度提升活动
 UI_EVENT_LIFEGATHERINGSPEED_DESC_20,Increase your life gathering speed by 20%!,生活采集速度提升20%！
 UI_EVENT_LIFEPRODUCTIONSPEED,Life Production Speed Event,生活制作速度活动
 UI_EVENT_LIFEPRODUCTIONSPEED_DESC_20,Increase your life production speed by 20%!,生活制作速度提升20%！
 UI_EVENT_LIFEGATHERINGDURABILITY,Life Gathering Durability Discount Event!,采集工具耐久消耗折扣活动！
-UI_EVENT_LIFEGATHERINGDURABILITY_DESC_1,Reduces durability cost by 1 when gathering!,采集时耐久消耗降低 1 点！
+UI_EVENT_LIFEGATHERINGDURABILITY_DESC_1,Reduces durability cost by 1 when gathering!,采集时耐久消耗减少1点！
 UI_EVENT_LIFEWANDERINGMERCHANTRENEWAL,Life Wandering Merchant Early Refresh Event!,生活系流浪商人提前刷新活动！
 UI_EVENT_LIFEWANDERINGMERCHANTRENEWAL_DESC_30,The Wandering Merchant's inventory refreshes 30 minutes earlier during the event!,活动期间，流浪商人的商品库存将提前30分钟刷新！
 UI_EVENT_LIFEGATHERINGSPAWN,Life Gathering Spawn Boost Event!,采集资源刷新加速活动！
 UI_EVENT_LIFEGATHERINGSPAWN_DESC_20,20% more gathering objects spawn during the event!,活动期间，采集目标刷新数量增加20%！
 UI_EVENT_LIFEWANDERINGMERCHANTITEMS,Life Wandering Merchant Extra Stock Event!,流浪商人额外库存活动！
 UI_EVENT_LIFEWANDERINGMERCHANTITEMS_DESC_2,The Wandering Merchant offers 2 additional items for sale during the event!,活动期间，流浪商人额外上架2件商品！
-UI_EVENT_3RD_ANNIV_FIELDBOSS,3rd Anniversary Field Boss Event,周年庆 Boss 活动
+UI_EVENT_3RD_ANNIV_FIELDBOSS,3rd Anniversary Field Boss Event,3周年庆世界Boss活动
 UI_EVENT_FWC_PREDICTION,FWC Prediction Event,FWC竞猜活动
 UI_EVENT_FWC_PREDICTION_DESC,FWC Prediction Event!,FWC竞猜活动！
 UI_EVENT_TIMETOUPGRADE,It's Time to Upgrade!,是时候开始精炼了！
-UI_EVENT_TIMETOUPGRADE_DESC,Successfully upgrade an item to each level from +1 to +10 during the event to receive rewards. Complete all 10 stages to receive an Ultimate Accessory Selection Box.,活动期间，成功将一件装备从 + 1 精炼至 + 10 的每个等级，均可领取对应奖励。完成全部 10 个阶段，即可获得终极饰品选择箱。
+UI_EVENT_TIMETOUPGRADE_DESC,Successfully upgrade an item to each level from +1 to +10 during the event to receive rewards. Complete all 10 stages to receive an Ultimate Accessory Selection Box.,活动期间，将物品成功精炼至+1到+10的每个等级，均可领取对应奖励。完成全部10个阶段，即可获得终极首饰选择箱。
 UI_EVENT_PTS,Public Test Server,这是测试服务器
 UI_EVENT_PTS_DESC,"Rates are increased, dungeon cooldowns are reduced, and more! Visit the Discord for more information.",倍率提升，副本冷却时间缩短，更多详情请访问Discord！
 UI_EVENT_LETTER_COLLECTION_2026,2026 Valentine's Day,2026情人节
-UI_EVENT_LETTER_COLLECTION_2026_DESC,"During the 2026 Valentine's Day Event, I♥YOU items can be obtained from the Valentine's Day Letter, which drops from defeated monsters; only monsters up to 10 levels below your character's level are eligible to drop the item.",2026年情人节活动期间，击杀怪物后有概率掉落情人节信函，从中可获得I♥YOU系列道具；仅低于角色等级10级以内的怪物才会掉落。
-UI_EVENT_LOGIN,Login Event,累计在线
+UI_EVENT_LETTER_COLLECTION_2026_DESC,"During the 2026 Valentine's Day Event, I♥YOU items can be obtained from the Valentine's Day Letter, which drops from defeated monsters; only monsters up to 10 levels below your character's level are eligible to drop the item.",2026年情人节活动期间，击杀怪物后有几率掉落情人节信件，从中可获得I♥YOU系列物品；仅比角色等级低10级以内的怪物才会掉落。
+UI_EVENT_LOGIN,Login Event,登录活动
 UI_EVENT_ULTIMATE_UPGRADING,Ultimate Upgrading!,终极精炼！
 UI_EVENT_ZOMBIEDEFENSE,Zombie Defense,抵御丧尸
