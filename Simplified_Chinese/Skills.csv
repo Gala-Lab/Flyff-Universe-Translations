@@ -282,8 +282,8 @@ PROPSKILL_TXT_000284,Triple Shot,三连强射
 PROPSKILL_TXT_000285,Fires a volley of arrows that stuns the target.,同时发射出三支弓箭，威力大大加强的攻击，并击晕目标。
 PROPSKILL_TXT_000286,Flash,闪光弹
 PROPSKILL_TXT_000287,Blinded by the flash of light.,被闪光弹击中后无法睁开眼睛。
-PROPSKILL_TXT_000288,Single Stun,单体晕眩
-PROPSKILL_TXT_000290,Stun Group,群体晕眩
+PROPSKILL_TXT_000288,Single Stun,单体眩晕
+PROPSKILL_TXT_000290,Stun Group,群体眩晕
 PROPSKILL_TXT_000291,You are stunned and cannot move.,暂时处于击晕状态，无法移动。
 PROPSKILL_TXT_000292,Damage,波及
 PROPSKILL_TXT_000294,Atk. Counter,伺机而动
@@ -294,7 +294,7 @@ PROPSKILL_TXT_000298,Burningfield,炼狱火海
 PROPSKILL_TXT_000299,"Ignites the ground, creating a burning field that deals damage over time to enemies standing on it.",将指定的地区变成火海，对敌人施加持续攻击。
 PROPSKILL_TXT_000300,Poison,中毒
 PROPSKILL_TXT_000301,"You are poisoned, suffering damage over time and reduced HP Restoration.",一定时间内受持续的毒伤害。
-PROPSKILL_TXT_000302,Stun,晕眩
+PROPSKILL_TXT_000302,Stun,眩晕
 PROPSKILL_TXT_000303,You are stunned and cannot move.,你被击晕了，无法移动。
 PROPSKILL_TXT_000304,Bleeding,流血
 PROPSKILL_TXT_000305,"You are bleeding, suffering damage over time and reduced Attack Speed and Casting Speed.",对敌人造成持续流血伤害，并降低其攻击速度。
@@ -313,7 +313,7 @@ PROPSKILL_TXT_000326,Protective Tree Bark,坚甲术
 PROPSKILL_TXT_000327,Reduces incoming damage by wrapping your body in tree bark.,用坚硬的树皮缠绕整个身体增加防御力。
 PROPSKILL_TXT_000328,Buff Break,清除
 PROPSKILL_TXT_000330,Buff Break X,洁净
-PROPSKILL_TXT_000350,Burn,灼烧
+PROPSKILL_TXT_000350,Burn,燃烧
 PROPSKILL_TXT_000351,Damages the target continuously over time.,在一定时间内，受到持续性的伤害。
 PROPSKILL_TXT_000380,Shield Bash,盾牌猛击
 PROPSKILL_TXT_000381,"Strikes the target with your shield, with a chance to stun. Requires a shield.",使用盾牌攻击目标，有一定几率击晕敌人。需要装备盾牌。
@@ -406,9 +406,9 @@ PROPSKILL_TXT_100057,Chill of the Ghostly Emperor,冰封亡灵的寒意
 PROPSKILL_TXT_100058,The dungeon is covered in patches of ice that slow you down. Increased drop rate.,副本会被能使人减速的冰霜领域覆盖，但掉率增加。
 PROPSKILL_TXT_100059,Webbed,蛛网
 PROPSKILL_TXT_100060,A sticky web slows your movement.,减缓移速的黏糊糊的蛛网。
-PROPSKILL_TXT_100061,Battered,磨损
+PROPSKILL_TXT_100061,Battered,重创
 PROPSKILL_TXT_100062,A brutal strike has shattered your defenses. You take more damage than usual.,残酷的打击摧毁了你的防御，受到伤害增加。
-PROPSKILL_TXT_100063,Poisoned,毒污染
+PROPSKILL_TXT_100063,Poisoned,中毒
 PROPSKILL_TXT_100064,Reduces your HP Restoration.,所受治疗量降低。
 PROPSKILL_TXT_100065,Misty Touch,障目
 PROPSKILL_TXT_100066,Reduces your accuracy.,降低命中率。
@@ -440,19 +440,19 @@ PROPSKILL_TXT_100091,Bubble's Bulwark,波卜尔的庇护
 PROPSKILL_TXT_100092,"Bubble is a legendary god of joy and purity, and they grant this buff to players by creating a powerful shield that provides an extra layer of defense against enemy attacks.",波卜尔是一位传奇的欢乐与纯洁之神，祂通过制造一个强大的护盾来赐予此增益，这个护盾为玩家提供额外的防御层，以抵御敌人的攻击。
 PROPSKILL_TXT_100093,Guild's Enhancement,公会增益
 PROPSKILL_TXT_100094,Donate G-Tokens to your guild and upgrade this enhancement's level!,向公会捐赠G-代币，提升本次强化等级！
-PROPSKILL_TXT_100095,Spiritual Overcharge,精神充能几率
-PROPSKILL_TXT_100096,Healing Grace,神圣祈祷几率
-PROPSKILL_TXT_100097,Prankster's Escape,王牌小丑几率
-PROPSKILL_TXT_100098,Last Stand,最后一战几率
-PROPSKILL_TXT_100099,Aura Burst,爆破光环几率
+PROPSKILL_TXT_100095,Spiritual Overcharge,精神充能
+PROPSKILL_TXT_100096,Healing Grace,神圣祈祷
+PROPSKILL_TXT_100097,Prankster's Escape,王牌小丑
+PROPSKILL_TXT_100098,Last Stand,最后一战
+PROPSKILL_TXT_100099,Aura Burst,爆破光环
 PROPSKILL_TXT_100100,Supercharged,超载
 PROPSKILL_TXT_100101,Crackling energy envelops the target. Increases the Drop Chance and Experience of this monster by 10%.,噼啪的能量包裹目标。该怪物的掉落率与经验值提升 10%。
 PROPSKILL_TXT_100102,Static,静电
 PROPSKILL_TXT_100103,Sparks of power drain your strength. Run away to prevent it from spreading!,能量火花正在侵蚀你的力量。迅速远离，阻止其蔓延！
 PROPSKILL_TXT_100104,Tethered,被束缚
 PROPSKILL_TXT_100105,You are bound by a tether! Create distance to break it!,你已被束缚！拉开距离以挣脱连接！
-PROPSKILL_TXT_100106,Slowed,缓速
-PROPSKILL_TXT_100107,Waterbomb,水弹几率
+PROPSKILL_TXT_100106,Slowed,减速
+PROPSKILL_TXT_100107,Waterbomb,水弹
 PROPSKILL_TXT_100108,Jungle Fever,丛林热
 PROPSKILL_TXT_100109,"A disease spreads through your body. Hopefully, the fever breaks.",疾病通过你的身体传播。希望能尽快解除。
 PROPSKILL_TXT_100110,PlayPark's Launch Buff,PlayPark开启增益
@@ -463,10 +463,10 @@ PROPSKILL_TXT_100114,Kalgas Poison,卡尔加斯之毒
 PROPSKILL_TXT_100115,Poison spreads through your body.,剧毒在你体内蔓延。
 PROPSKILL_TXT_100116,Kalgas' Dominance,卡尔加斯的统治
 PROPSKILL_TXT_100117,The enemy team has claimed total dominance! Your team cannot damage Kalgas until an artifact is reclaimed.,敌方队伍已取得完全压制！在夺回神器之前，你的队伍无法对卡尔加斯造成伤害。
-PROPSKILL_TXT_100118,2nd Anniversary Guild's Enhancement,二周年公会增益
+PROPSKILL_TXT_100118,2nd Anniversary Guild's Enhancement,2周年公会增益
 PROPSKILL_TXT_100119,Donate 2nd Anniversary Tokens to your guild and upgrade this enhancement's level!,向公会捐赠2周年纪念币，提升本次强化等级！
 PROPSKILL_TXT_100120,Poison (From Weapon),中毒(来自武器)
-PROPSKILL_TXT_100121,Stun (From Weapon),晕眩 (来自武器)
+PROPSKILL_TXT_100121,Stun (From Weapon),眩晕(来自武器)
 PROPSKILL_TXT_100122,Bleeding (From Weapon),流血(来自武器)
 PROPSKILL_TXT_100123,Increases FP and MP Restoration by 10% for you and your partner for 10 minutes.,为你和同伴提升10% FP与MP恢复速度，持续10分钟。
 PROPSKILL_TXT_100124,Madrigal Stroll,瑞加漫步
@@ -477,7 +477,7 @@ PROPSKILL_TXT_100128,Party Together,合团共演
 PROPSKILL_TXT_100129,Increases party experience by 10% for 30 minutes while you and your partner are in the same party.,当你与情侣处于同一剧团时，剧团经验获取提升10%，持续30分钟。
 PROPSKILL_TXT_100130,Golden Luck,鸿运当头
 PROPSKILL_TXT_100131,Increases drop rate and Penya gained by 5% for you and your partner for 10 minutes.,为你和情侣提升5%掉率与5%金币获取量，持续10分钟。
-PROPSKILL_TXT_100132,Stamina Boost,体力增幅
+PROPSKILL_TXT_100132,Stamina Boost,体质增幅
 PROPSKILL_TXT_100133,Increases all stats by 5 for you and your partner for 10 minutes.,为你和情侣提升全属性+5，持续10分钟。
 PROPSKILL_TXT_100134,Sky's Blessing,天空的祝福
 PROPSKILL_TXT_100135,Increases flight speed by 3 km/h for you and your partner for 5 minutes.,为你和情侣提升3km/h飞行速度，持续5分钟。
@@ -490,13 +490,13 @@ PROPSKILL_TXT_100141,Herb Gathering,草药采集
 PROPSKILL_TXT_100142,Gather various herbs.,采集各类草药。
 PROPSKILL_TXT_100143,Wood Cutting,伐木
 PROPSKILL_TXT_100144,Cut down trees.,砍树。
-PROPSKILL_TXT_100145,Mining,挖矿
+PROPSKILL_TXT_100145,Mining,采矿
 PROPSKILL_TXT_100146,Mine various ores and gems.,开采各类矿石与宝石。
 PROPSKILL_TXT_100147,Fishing,钓鱼
 PROPSKILL_TXT_100148,Catch various fish.,抓住各种鱼类。
-PROPSKILL_TXT_100149,Cooking,厨艺
+PROPSKILL_TXT_100149,Cooking,烹饪
 PROPSKILL_TXT_100150,Cook various foods.,烹饪各类食物。
-PROPSKILL_TXT_100151,Alchemy,炼金术
+PROPSKILL_TXT_100151,Alchemy,炼金
 PROPSKILL_TXT_100152,Produce various potions.,制作各类药水。
 PROPSKILL_TXT_100153,Carpentry,木工
 PROPSKILL_TXT_100154,Craft furniture and other items.,制作家具及其他物品。
@@ -568,7 +568,7 @@ PROPSKILL_TXT_150066,Successful Debuff,减益生效
 PROPSKILL_TXT_150067,Additional Shield,额外护盾
 PROPSKILL_TXT_150069,Chimera's Curse,奇美拉的诅咒
 PROPSKILL_TXT_150070,"Use Chimera's spirit to curse your target, dealing damage and mutating them into an Aibatt. While mutated, they cannot attack. When fully charged, this skill has a 30% higher chance of success.",以奇美拉之灵诅咒目标，对其造成伤害并将其变异为独眼蝙蝠。变异期间目标无法攻击。该技能在完全蓄力后，成功概率将提升30%。
-PROPSKILL_TXT_150071,Full charge duration increase,完全蓄力持续时间增加
+PROPSKILL_TXT_150071,Full charge duration increase,完全蓄力持续时间延长
 PROPSKILL_TXT_150072,Full charge debuff increase,完全蓄力减益效果提升
 PROPSKILL_TXT_150073,Malefic Detonation,灾厄迸发
 PROPSKILL_TXT_150074,"Track the number of Disable type debuffs you apply, multiplying the bonuses given.",根据你施加的控制类减益效果数量，以此倍增其效果。
@@ -622,9 +622,9 @@ PROPSKILL_TXT_150124,Increased HP Recovery,HP恢复提升
 PROPSKILL_TXT_150125,Gain additional HP recovery when restoring it with items or skills.,通过物品或技能恢复生命值时，获得额外生命恢复效果。
 PROPSKILL_TXT_150126,Undying,不死
 PROPSKILL_TXT_150127,"Gain stacks of Undying, protecting you from going below 1 HP. If a stack is consumed, HP, FP, and MP are all reduced to 1. Once all stacks are consumed, you are no longer protected.",累积不死层数，可保护你的生命值不低于1点。当层数被消耗时，HP、FP与MP均将降至1点。所有层数耗尽后，此保护效果消失。
-PROPSKILL_TXT_150128,Enhanced HP Recovery,强化生命恢复
+PROPSKILL_TXT_150128,Enhanced HP Recovery,强化HP恢复
 PROPSKILL_TXT_150129,Improve the effectiveness of healing received when low on health.,低生命值时受到的治疗效果提升。
-PROPSKILL_TXT_150130,Increased HP Regeneration,生命再生提升
+PROPSKILL_TXT_150130,Increased HP Regeneration,HP再生提升
 PROPSKILL_TXT_150131,Increases the amount of natural HP recovery.,提升HP自然恢复量。
 PROPSKILL_TXT_150132,One-handed Mastery,单手精通
 PROPSKILL_TXT_150133,Increase your damage when using one-handed weapons.,提升使用单手武器时的伤害。
@@ -636,9 +636,9 @@ PROPSKILL_TXT_150138,Enhanced Physical Defense,物理防御提升
 PROPSKILL_TXT_150139,Increases defense when HP is low.,HP较低时提升物理防御力。
 PROPSKILL_TXT_150140,Enhanced Magical Defense,魔法防御提升
 PROPSKILL_TXT_150141,Increases magic defense when HP is low.,HP较低时提升魔法防御力。
-PROPSKILL_TXT_140000,Asylum HP Low Bless,庇护所・生命微弱祝福
+PROPSKILL_TXT_140000,Asylum HP Low Bless,庇护所・HP微弱祝福
 PROPSKILL_TXT_140001,"The Asylum bestows a 5% hp boost, filling you with eerie strength.",庇护所赐予你诡异之力，生命值提升5%。
-PROPSKILL_TXT_140002,Asylum HP High Bless,庇护所・生命强化祝福
+PROPSKILL_TXT_140002,Asylum HP High Bless,庇护所・HP强化祝福
 PROPSKILL_TXT_140003,A hp increase of 10% wraps around you like a spectral embrace.,幽魂般的庇护环绕着你，生命值提升10%。
 PROPSKILL_TXT_140004,Asylum DEF Low Bless,庇护所・防御微弱祝福
 PROPSKILL_TXT_140005,"The Asylum bestows a 2% def boost, filling you with eerie strength.",庇护所赐予你诡异之力，防御力提升2%。
@@ -656,21 +656,21 @@ PROPSKILL_TXT_140016,Asylum Attack Low Bless,庇护所・攻击微弱祝福
 PROPSKILL_TXT_140017,The Asylum sharpens your resolve as your attack power increases by 5% with otherworldly force.,庇护所磨砺你的意志，在异界之力加持下，攻击力提升5%。
 PROPSKILL_TXT_140018,Asylum Attack High Bless,庇护所・攻击强化祝福
 PROPSKILL_TXT_140019,"The Asylum bestows a 10% attack boost, filling you with eerie strength.",庇护所赐予你攻击力提升10%，让你充满诡异的力量。
-PROPSKILL_TXT_140020,Asylum Boss DMG Low Bless,庇护所・首领增伤微弱祝福
+PROPSKILL_TXT_140020,Asylum Boss DMG Low Bless,庇护所・Boss增伤微弱祝福
 PROPSKILL_TXT_140021,"Empowered by the Asylum’s presence, your strikes deal 5% more damage to bosses.",在庇护所之力的加持下，你对首领造成的伤害提升5%。
-PROPSKILL_TXT_140022,Asylum Boss DMG High Bless,庇护所・首领增伤祝福
+PROPSKILL_TXT_140022,Asylum Boss DMG High Bless,庇护所・Boss增伤祝福
 PROPSKILL_TXT_140023,An intense force surges through you! Bosses now suffer 10% more damage from your wrath.,一股狂暴之力在你体内汹涌！首领受到你的攻击时，所受伤害增加10%。
 PROPSKILL_TXT_140024,Asylum All Stats Low Bless,庇护所・全属性微弱祝福
 PROPSKILL_TXT_140025,The Asylum grants unnatural harmony. Your base stats increase by 5 as if guided by unseen forces.,庇护所赐予你非自然的调和之力。你的基础属性提升5点，仿佛被无形之力所指引。
 PROPSKILL_TXT_140026,Asylum All Stats High Bless,庇护所・全属性强化祝福
 PROPSKILL_TXT_140027,"The Asylum bestows a +10 boost to all base stats, filling you with eerie strength.",庇护所赐予你全属性+10的提升，让你充满诡异的力量。
-PROPSKILL_TXT_140028,Asylum Boss Incoming Bless,庇护所・首领减伤祝福
+PROPSKILL_TXT_140028,Asylum Boss Incoming Bless,庇护所・Boss减伤祝福
 PROPSKILL_TXT_140029,The Asylum veils you in shadow. Damage taken from bosses is reduced by 5%.,庇护所用阴影将你遮蔽。来自首领的伤害降低5%。
-PROPSKILL_TXT_140030,Asylum Boss Incoming Bless,庇护所・首领大减伤祝福
+PROPSKILL_TXT_140030,Asylum Boss Incoming Bless,庇护所・Boss大减伤祝福
 PROPSKILL_TXT_140031,A protective force from the Asylum dampens the fury of bosses. You receive 10% less damage from them.,来自庇护所的守护之力压制了首领的狂怒。你受到来自首领的伤害降低10%。
-PROPSKILL_TXT_140032,Asylum HP Low Curse,庇护所・生命值弱化诅咒
+PROPSKILL_TXT_140032,Asylum HP Low Curse,庇护所・HP弱化诅咒
 PROPSKILL_TXT_140033,A curse from the Asylum weakens your vitality. Your max HP is reduced by 5%.,来自庇护所的诅咒削弱了你的生命力。最大生命值降低5%。
-PROPSKILL_TXT_140034,Asylum HP High Curse,庇护所・生命值强力诅咒
+PROPSKILL_TXT_140034,Asylum HP High Curse,庇护所・HP强力诅咒
 PROPSKILL_TXT_140035,The Asylum drains your life force. You suffer a 10% reduction in max HP.,庇护所汲取你的生命力。最大生命值降低10%。
 PROPSKILL_TXT_140036,Asylum DEF Low Curse,庇护所・防御弱化诅咒
 PROPSKILL_TXT_140037,Your defense falters under the weight of the Asylum's curse. It is reduced by 2%.,在庇护所诅咒的重压下，你的防御摇摇欲坠。防御力降低2%。
@@ -688,17 +688,17 @@ PROPSKILL_TXT_140048,Asylum Attack Low Curse,庇护所・攻击力弱化诅咒
 PROPSKILL_TXT_140049,The curse dulls your strength. Attack power reduced by 5% under the Asylum's shadow.,诅咒削弱了你的力量。在庇护所的阴影下，攻击力降低5%。
 PROPSKILL_TXT_140050,Asylum Attack High Curse,庇护所・攻击力强力诅咒
 PROPSKILL_TXT_140051,The Asylum saps your aggression. Attack power falls by 10%.,庇护所汲取了你的战意。攻击力降低10%。
-PROPSKILL_TXT_140052,Asylum Boss DMG Low Curse,庇护所・首领伤害弱化诅咒
+PROPSKILL_TXT_140052,Asylum Boss DMG Low Curse,庇护所・Boss伤害弱化诅咒
 PROPSKILL_TXT_140053,The Asylum twists your strikes. Damage dealt to bosses is reduced by 5%.,庇护所扭曲了你的攻击。对首领造成的伤害降低5%。
-PROPSKILL_TXT_140054,Asylum Boss DMG High Curse,庇护所・首领伤害强力诅咒
+PROPSKILL_TXT_140054,Asylum Boss DMG High Curse,庇护所・Boss伤害强力诅咒
 PROPSKILL_TXT_140055,Your blows grow weaker against the mighty. Boss damage drops by 10% under the curse.,面对强者时你的攻击愈发无力。在诅咒影响下，对首领造成的伤害降低10%。
 PROPSKILL_TXT_140056,Asylum All Stats Low Curse,庇护所・全属性弱化诅咒
 PROPSKILL_TXT_140057,The curse fractures your inner balance. All base stats fall by 5.,诅咒撕裂了你内在的平衡。所有基础属性降低5点。
 PROPSKILL_TXT_140058,Asylum All Stats High Curse,庇护所・全属性强力诅咒
 PROPSKILL_TXT_140059,The Asylum crushes your essence. All base stats are reduced by 10.,庇护所碾碎了你的本源。所有基础属性降低10点。
-PROPSKILL_TXT_140060,Asylum Boss Incoming Curse,庇护所・首领诅咒
+PROPSKILL_TXT_140060,Asylum Boss Incoming Curse,庇护所・Boss诅咒
 PROPSKILL_TXT_140061,The Asylum exposes your weaknesses. Damage received from bosses is increased by 5%.,庇护所揭露了你的弱点。受到首领造成的伤害提高5%。
-PROPSKILL_TXT_140062,Asylum Boss Incoming Curse,庇护所・首领降临诅咒
+PROPSKILL_TXT_140062,Asylum Boss Incoming Curse,庇护所・Boss降临诅咒
 PROPSKILL_TXT_140063,Your defenses falter under the Asylum's curse. Bosses deal 10% more damage to you.,在庇护所的诅咒之下，你的防御开始动摇。首领级敌人对你造成的伤害提高10%。
 PROPSKILL_TXT_140064,Trap: Debuff,陷阱：减益
 PROPSKILL_TXT_140065,Deploy a trap that deals damage with a 15% chance to slow down targets.,部署一个陷阱，造成伤害并有15%的概率使目标减速。
@@ -712,7 +712,7 @@ PROPSKILL_TXT_140073,Proficient Traps,陷阱专精
 PROPSKILL_TXT_140076,Trap: AoE,陷阱：范围
 PROPSKILL_TXT_140077,Deploy a trap that deals damage in the designated area.,在指定区域部署一个陷阱，对范围内的敌人造成伤害。
 PROPSKILL_TXT_140078,Proficient Traps,陷阱专精
-PROPSKILL_TXT_140081,Trap: Binding,陷阱: 致盲
+PROPSKILL_TXT_140081,Trap: Binding,陷阱：束缚
 PROPSKILL_TXT_140082,Deploy a trap that immobilizes the target.,部署一个陷阱，使目标陷入定身状态。
 PROPSKILL_TXT_140083,Skilled Installation,熟练部署
 PROPSKILL_TXT_140086,Trap: Blast,陷阱：爆裂
@@ -730,7 +730,7 @@ PROPSKILL_TXT_140099,Feeble Arms,虚弱之臂
 PROPSKILL_TXT_140100,Monsters take less damages from you but have higher drop rates.,怪物对你造成的伤害降低，但掉落物品的概率提升。
 PROPSKILL_TXT_150142,Five Strikes,连击四式
 PROPSKILL_TXT_150143,"Your auto attacks apply stacks, which pop at 5 stacks to deal extra damage.",你的普通攻击会叠加层数，达到4层时自动引爆，造成额外伤害。
-PROPSKILL_TXT_150144,Auto Attack Stacks,普攻叠层
+PROPSKILL_TXT_150144,Auto Attack Stacks,普通攻击叠层
 PROPSKILL_TXT_150145,Execution of Justice,正义处决
 PROPSKILL_TXT_150146,"Leap forward, knocking nearby enemies towards you and reducing their movement speed.",向前跃起，将附近敌人拉向你身前并降低其移动速度。
 PROPSKILL_TXT_150147,Leap of Faith,信仰之跃
@@ -742,7 +742,7 @@ PROPSKILL_TXT_150152,Sure Gaze,坚定凝视
 PROPSKILL_TXT_150153,Slowing,减速
 PROPSKILL_TXT_150155,Cimetiere's Scream,西梅泰尔的尖啸
 PROPSKILL_TXT_150156,"Invoke the spirit of Cimetiere for a short period on the target area, dealing damage to the vicinity with a chance to silence.",在目标区域短暂召唤西梅泰尔之灵，对周围敌人造成伤害并有概率施加沉默效果。
-PROPSKILL_TXT_150158,Debuff Chance,减益概率
+PROPSKILL_TXT_150158,Debuff Chance,减益几率
 PROPSKILL_TXT_150160,Aether Rend,以太撕裂
 PROPSKILL_TXT_150161,Remove a number of Disable and Weaken debuffs from your target up to the number of Malefic Detonation and Damnation Surge stacks available. This skill consumes all stacks of both skills. The damage of this skill scales with Debuff and Weaken effect on you.,移除目标身上的若干控制与虚弱减益效果，移除数量取决于【邪能爆裂】与【诅咒奔涌】的当前叠层数。此技能将消耗上述两种技能的所有叠层，其伤害随你身上的减益与虚弱效果强度提升。
 PROPSKILL_TXT_150162,Additional Buffs,增益追加
@@ -750,7 +750,7 @@ PROPSKILL_TXT_150163,Additional Damage,额外伤害
 PROPSKILL_TXT_150165,Yo-Yo Storm,轮舞飓风
 PROPSKILL_TXT_150166,Spin your yo-yos in place to continuously attack all nearby enemies.,原地旋转飞轮，持续攻击周围所有敌人。
 PROPSKILL_TXT_150167,Extended Range,距离增加
-PROPSKILL_TXT_150169,CC Attack,控场打击
+PROPSKILL_TXT_150169,CC Attack,控场攻击
 PROPSKILL_TXT_150170,Toxic Cloud,毒雾
 PROPSKILL_TXT_150171,"Throw a vial of toxins at an area, creating a mist of poison which inflicts damage and has a chance to poison targets nearby.",向目标区域投掷毒瓶，生成一片毒雾，对范围内敌人造成伤害并有概率使其中毒。
 PROPSKILL_TXT_150172,Extended Range,距离增加
@@ -830,7 +830,7 @@ PROPSKILL_TXT_150263,"Unleash all your Nen to enter overflow. While in Nen overf
 PROPSKILL_TXT_150264,Form Enhancement,形态强化
 PROPSKILL_TXT_150265,Mind Enhancement,心智强化
 PROPSKILL_TXT_150266,Aura Enhancement,灵气强化
-PROPSKILL_TXT_150267,Skill Damage Up,伤害提升
+PROPSKILL_TXT_150267,Skill Damage Up,技能伤害提升
 PROPSKILL_TXT_150268,Nen Afterimage,念气残影
 PROPSKILL_TXT_150270,Power Palm,劲掌
 PROPSKILL_TXT_150271,"Attack your target, gaining Nen stacks. \n\n[Nen Enhancement]: This skill has a chance to knock the enemy down. If used during the duration of Force Grip, you will strike multiple times.",攻击目标，获得念气层数。[念气强化]：该技能有几率击倒敌人；若在强制抓取期间使用，将进行多次打击。
@@ -866,7 +866,7 @@ PROPSKILL_TXT_150306,Casts an aura that increases allies' Critical Damage and At
 PROPSKILL_TXT_150309,Range Extension,射程提升
 PROPSKILL_TXT_150310,Touch of Rhisis,莱斯神之触
 PROPSKILL_TXT_150311,Casts an aura that increases nearby allies’ defense and incoming healing. Cannot be used with other auras at the same time. Can be re-cast to cancel.,施放光环，提升附近友军的防御力与受到的治疗效果。无法与其他光环同时使用。可再次施放取消。
-PROPSKILL_TXT_150315,Ire of Iblis,伊普利之怒
+PROPSKILL_TXT_150315,Ire of Iblis,依普利之怒
 PROPSKILL_TXT_150316,Casts an aura that increases allies’ critical resistance. Can be re-cast to cancel.,生成一道光环，提升友方暴击抵抗。可再次施放取消。
 PROPSKILL_TXT_150320,Meditate,冥想
 PROPSKILL_TXT_150321,"Enter a meditative state that reduces damage taken, shortens natural HP recovery time, and increases healing effects. Can be re-cast to cancel.",进入冥想状态，降低所受伤害、缩短自然 HP 恢复间隔，并提升治疗效果。可再次施放来取消。
@@ -887,7 +887,7 @@ PROPSKILL_TXT_150335,Nen Acquisition,念气汲取
 PROPSKILL_TXT_150336,Increases your chance to gain an additional Nen stack when using Concentration.,使用专注技能时，额外获得一层念气的概率提高。
 PROPSKILL_TXT_150337,Toxic Assault,剧毒强袭
 PROPSKILL_TXT_150338,Perform a multi-hit combo on the target. Each hit has a chance to inflict poison.,对目标发动多段连击，每次命中均有概率施加中毒效果。
-PROPSKILL_TXT_150339,Increased Chance,概率提升
+PROPSKILL_TXT_150339,Increased Chance,几率提升
 PROPSKILL_TXT_150341,Increased Toxins,毒素伤害增强
 PROPSKILL_TXT_150342,Toxic Fury,剧毒狂怒
 PROPSKILL_TXT_150343,Inflict poison on yourself to increase your power at the cost of defense.,使自身中毒，以牺牲防御为代价换取能力提升。
@@ -918,11 +918,11 @@ PROPSKILL_TXT_150371,Increased Recovery,恢复能力提升
 PROPSKILL_TXT_150373,Fire Counter,火焰反击
 PROPSKILL_TXT_150374,Aqua Veil,水之屏障
 PROPSKILL_TXT_150375,Gale,狂风
-PROPSKILL_TXT_150376,Increased Suffocate Chance,窒息概率提升
+PROPSKILL_TXT_150376,Increased Suffocate Chance,窒息几率提升
 PROPSKILL_TXT_150377,Earth Counter,大地反击
 PROPSKILL_TXT_150378,Stormveil Cloak,风暴帷幕
 PROPSKILL_TXT_150379,EVA Storm,暴风领域
-PROPSKILL_TXT_150380,Increased Shock Chance,触电概率提升
+PROPSKILL_TXT_150380,Increased Shock Chance,触电几率提升
 PROPSKILL_TXT_150381,Thunder Strike,雷霆之怒
 PROPSKILL_TXT_150382,Water Counter,水之反制
 PROPSKILL_TXT_150383,Voltguard,伏特卫盾
@@ -932,7 +932,7 @@ PROPSKILL_TXT_150386,Swampy Area,沼泽区域
 PROPSKILL_TXT_150387,Electric Counter,雷电反击
 PROPSKILL_TXT_150388,"Incinerate your target, dealing damage and burning them. If used on a burning target, they take extra damage. Burned enemies also hurt nearby enemies, but do not burn them.",焚烧你的目标，造成伤害并使其灼烧。对已灼烧目标使用时，目标会受到额外伤害。被灼烧的敌人还会对附近敌人造成伤害，但不会使其灼烧。
 PROPSKILL_TXT_150389,Suffocation,窒息
-PROPSKILL_TXT_150390,Sleeping,沉睡
+PROPSKILL_TXT_150390,Sleeping,睡眠
 PROPSKILL_TXT_150391,Paralyzed,麻痹
 PROPSKILL_TXT_150392,"You are sleeping, and will be awaken once you take damage.",你陷入睡眠状态，受到伤害时会苏醒。
 PROPSKILL_TXT_150393,"You are paralyzed, physical damage is increased and magical damage is decreased.",你陷入麻痹状态，物理伤害提高，魔法伤害降低。
@@ -1134,7 +1134,7 @@ PROPSKILL_TXT_150597,Intelligent Scaling,智力加成
 PROPSKILL_TXT_150598,"Skill duration scales with INT instead of STA, with increased duration, reduced penalty, and improved casting efficiency as it levels.",技能不再受体力加成，改为受智力加成。
 PROPSKILL_TXT_150599,Reduced Penalty,惩罚降低
 PROPSKILL_TXT_150600,Attack penalty is reduced.,攻击惩罚降低。
-PROPSKILL_TXT_150601,Reduced Duration,持续时间缩短
+PROPSKILL_TXT_150601,Reduced Duration,持续时间减少
 PROPSKILL_TXT_150602,Skill duration is reduced.,技能持续时间缩短。
 PROPSKILL_TXT_150603,Improved Scaling,成长系数提升
 PROPSKILL_TXT_150604,"Skill damage scaling is improved, but cooldown is increased.",技能伤害成长系数提升，但冷却时间增加。
@@ -1187,7 +1187,7 @@ PROPSKILL_TXT_100165,Toxic Impact,剧毒冲击
 PROPSKILL_TXT_100166,"Poisoned by the toxic impact, taking periodic damage.",被毒性冲击毒害，受到周期性伤害。
 PROPSKILL_TXT_100167,Frost Impact,霜冻冲击
 PROPSKILL_TXT_100168,"Slowed by the chilling impact, reducing movement and attack speed.",被寒性冲击减速，降低移动和攻击速度。
-PROPSKILL_TXT_100169,Shock Impact,感电冲击
+PROPSKILL_TXT_100169,Shock Impact,触电冲击
 PROPSKILL_TXT_100170,"Struck by a powerful impact, taking additional fixed damage.",受到强力冲击，承受额外固定伤害。
 PROPSKILL_TXT_100171,Bleeding,流血
 PROPSKILL_TXT_100172,Taking continuous damage from bleeding wounds.,因流血伤口受到持续伤害。
@@ -1203,7 +1203,7 @@ PROPSKILL_TXT_100181,Slow,减速
 PROPSKILL_TXT_100182,Reduces the target's movement speed for a short time.,短时间内降低目标的移动速度。
 PROPSKILL_TXT_100183,Stun,眩晕
 PROPSKILL_TXT_100184,You are stunned and cannot move.,你被眩晕，无法移动。
-PROPSKILL_TXT_100185,Groggy Weakness,虚弱
+PROPSKILL_TXT_100185,Groggy Weakness,失衡
 PROPSKILL_TXT_100186,"While groggy, the target receives increased damage from all attacks.",受到的所有攻击伤害增加。
 PROPSKILL_TXT_100187,Slow On Water,水中减速
 PROPSKILL_TXT_100188,Reduces movement speed while standing in water.,在水中站立时降低移动速度。
@@ -1217,7 +1217,7 @@ PROPSKILL_TXT_100195,Overlap Freeze,叠加冰冻
 PROPSKILL_TXT_100196,Applies a stacking chill effect that eventually freezes the target at full stacks.,施加可叠加的寒冷效果，叠满时最终冰冻目标。
 PROPSKILL_TXT_100197,Freeze,冰冻
 PROPSKILL_TXT_100198,"Freezes the target, preventing movement and actions for a short duration.",冰冻目标，短时间内阻止其移动与动作。
-PROPSKILL_TXT_100199,Max HP Reduction,最大生命值降低
+PROPSKILL_TXT_100199,Max HP Reduction,最大HP降低
 PROPSKILL_TXT_100200,Reduces the target's maximum HP for a short duration.,短时间内降低目标的最大生命值。
 PROPSKILL_TXT_100201,Grabbed by Tentacle,触手缠绕
 PROPSKILL_TXT_100202,"The target is restrained by a tentacle, unable to move and taking continuous damage.",目标被触手束缚，无法移动并受到持续伤害。
@@ -1227,6 +1227,6 @@ PROPSKILL_TXT_100205,Sand Shield,沙之护盾
 PROPSKILL_TXT_100206,Incoming damage is reduced to 1 for 5 seconds.,5秒内受到的伤害降低至1。
 PROPSKILL_TXT_150642,Wave Defense Buff,波次防守增益
 PROPSKILL_TXT_150643,"Reinforced by your fellow defenders. Increases Attack, Speed, Defense, and Max HP based on the number of defenders present.",由你的防御者同伴提供强化。根据在场防御者的数量，提升攻击力、速度、防御力和最大生命值。
-PROPSKILL_TXT_150644,FWC 2026 Winner Buff,2026FWC冠军加成
+PROPSKILL_TXT_150644,FWC 2026 Winner Buff,2026 FWC 冠军增益
 PROPSKILL_TXT_150645,You got Astral's power. This effect lasts for 60 minutes.,你获得了Astral的力量。此效果持续60分钟。
-PROPSKILL_TXT_150646,FWC 2026 Manila Buff,2026FWC马尼拉加成
+PROPSKILL_TXT_150646,FWC 2026 Manila Buff,2026 FWC 马尼拉增益

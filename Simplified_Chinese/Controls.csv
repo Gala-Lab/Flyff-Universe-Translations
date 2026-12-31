@@ -6,7 +6,7 @@ PROPCTRL_TXT_000006,FlDungeon Gate,副本出入口
 PROPCTRL_TXT_000008,Keakoon Prison,奇昆监狱
 PROPCTRL_TXT_000010,Chimeradon Prison,变种蝙蝠兽监狱
 PROPCTRL_TXT_000012,Meteonyker Prison,地炎飞龙监狱
-PROPCTRL_TXT_000014,Pink Roach Egg,粉毒花虫的蛋
+PROPCTRL_TXT_000014,Pink Roach Egg,粉红毒花虫的蛋
 PROPCTRL_TXT_000016,Blue Roach Egg,蓝毒花虫的蛋
 PROPCTRL_TXT_000028,Warp Machine,传送器
 PROPCTRL_TXT_000030,Warp Board 1,传送滑板
@@ -128,7 +128,7 @@ PROPCTRL_TXT_000148,Royal Sofa,皇室沙发
 PROPCTRL_TXT_000149,Royal Bed,皇室床
 PROPCTRL_TXT_000150,Royal Drawer,皇室抽屉柜
 PROPCTRL_TXT_000151,Royal Bookcase,皇室书柜
-PROPCTRL_TXT_000152,Royal Desk,皇室桌
+PROPCTRL_TXT_000152,Royal Desk,皇室书桌
 PROPCTRL_TXT_000153,Royal Bath,皇室浴缸
 PROPCTRL_TXT_000154,Golden Royal Chair,金色皇家椅
 PROPCTRL_TXT_000155,Golden Royal Table,金色皇家桌
@@ -138,7 +138,7 @@ PROPCTRL_TXT_000158,Golden Royal Sofa,金色皇家沙发
 PROPCTRL_TXT_000159,Golden Royal Bed,金色皇家床
 PROPCTRL_TXT_000160,Golden Royal Drawer,金色皇家抽屉柜
 PROPCTRL_TXT_000161,Golden Royal Bookcase,金色皇家书柜
-PROPCTRL_TXT_000162,Golden Royal Desk,金色皇家桌
+PROPCTRL_TXT_000162,Golden Royal Desk,金色皇家书桌
 PROPCTRL_TXT_000163,Golden Royal Bath,金色皇家浴缸
 PROPCTRL_TXT_000164,Design Black Chair,富有设计的黑色椅子
 PROPCTRL_TXT_000165,Design White Chair,富有设计的白色椅子
@@ -156,7 +156,7 @@ PROPCTRL_TXT_000176,Flaris Anvil,帕里铁砧
 PROPCTRL_TXT_000177,Flaris Bench,帕里长椅
 PROPCTRL_TXT_000178,Flaris Chariot,帕里板车
 PROPCTRL_TXT_000179,Flaris Fence 1,帕里篱笆 1
-PROPCTRL_TXT_000180,Flaris Floor Lamp,帕里路灯
+PROPCTRL_TXT_000180,Flaris Floor Lamp,帕里落地灯
 PROPCTRL_TXT_000181,Flaris Wall Lamp,帕里壁灯
 PROPCTRL_TXT_000182,Flaris Pot 1,帕里陶罐 1
 PROPCTRL_TXT_000183,Flaris Small Sign,帕里指示牌(小)
@@ -283,7 +283,7 @@ PROPCTRL_TXT_000303,Tree Floor,树木地面
 PROPCTRL_TXT_000304,Royal Carpet Floor,皇家地毯地面
 PROPCTRL_TXT_000305,Rhisis Floor,莱斯地面
 PROPCTRL_TXT_000306,Dirt Floor,泥土地面
-PROPCTRL_TXT_000307,Flarine Floor,弗拉林地面
+PROPCTRL_TXT_000307,Flarine Floor,帕里地面
 PROPCTRL_TXT_000308,Gravel Floor,沙砾地面
 PROPCTRL_TXT_000309,Bordered Plank Floor,带边框的木板地面
 PROPCTRL_TXT_000310,Basic Ceiling,普通天花板
@@ -338,7 +338,7 @@ PROPCTRL_TXT_000358,Tree Ceiling,树木天花板
 PROPCTRL_TXT_000359,Royal Carpet Ceiling,皇家地毯天花板
 PROPCTRL_TXT_000360,Rhisis Ceiling,莱斯天花板
 PROPCTRL_TXT_000361,Dirt Ceiling,泥土天花板
-PROPCTRL_TXT_000362,Flarine Ceiling,弗拉林天花板
+PROPCTRL_TXT_000362,Flarine Ceiling,帕里天花板
 PROPCTRL_TXT_000363,Gravel Ceiling,沙砾天花板
 PROPCTRL_TXT_000364,Bordered Plank Ceiling,带边框的木板天花板
 PROPCTRL_TXT_000365,Common Green Tree 2,寻常的绿树 2
@@ -557,18 +557,18 @@ PROPCTRL_TXT_000577,Luxury Chair,豪华椅
 PROPCTRL_TXT_000578,Luxury Bed,豪华床
 PROPCTRL_TXT_000579,Ordinary Herb,低级草药
 PROPCTRL_TXT_000580,Regular Herb,普通草药
-PROPCTRL_TXT_000581,Unique Herb,稀有草药
-PROPCTRL_TXT_000582,Rare Herb,珍稀草药
+PROPCTRL_TXT_000581,Unique Herb,史诗草药
+PROPCTRL_TXT_000582,Rare Herb,稀有草药
 PROPCTRL_TXT_000583,Legendary Herb,传说草药
 PROPCTRL_TXT_000584,Ordinary Tree,低级树木
 PROPCTRL_TXT_000585,Regular Tree,普通树木
-PROPCTRL_TXT_000586,Unique Tree,稀有树木
-PROPCTRL_TXT_000587,Rare Tree,珍稀树木
+PROPCTRL_TXT_000586,Unique Tree,史诗树木
+PROPCTRL_TXT_000587,Rare Tree,稀有树木
 PROPCTRL_TXT_000588,Legendary Tree,传说树木
 PROPCTRL_TXT_000589,Ordinary Rock,低级岩石
 PROPCTRL_TXT_000590,Regular Rock,普通岩石
-PROPCTRL_TXT_000591,Unique Rock,稀有岩石
-PROPCTRL_TXT_000592,Rare Rock,珍稀岩石
+PROPCTRL_TXT_000591,Unique Rock,史诗岩石
+PROPCTRL_TXT_000592,Rare Rock,稀有岩石
 PROPCTRL_TXT_000593,Legendary Rock,传说岩石
 PROPCTRL_TXT_000594,Alchemy Desk,炼金桌
 PROPCTRL_TXT_000595,Hearth,火炉
