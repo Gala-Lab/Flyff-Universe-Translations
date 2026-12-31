@@ -1,10 +1,10 @@
 ﻿Key,English,Simplified_Chinese
-PROPQUEST_REQUESTBOX_INC_000354,A request for $QUEST_END_ITEM_NAME$s has gone out. Will you accept this quest?,医务神官为了治疗受伤的人，委托了搜集制作绷带材料的“$QUEST_END_ITEM_NAME$”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000359,A request for Grrr Bandages has gone out.,医务神官为了制造绷带，委托了搜集野人绷带。
-PROPQUEST_REQUESTBOX_INC_000370,A request for Amperes has gone out,矮人族为了制造手电筒，委托了搜集制作手电筒材料的“动力核心”。
-PROPQUEST_REQUESTBOX_INC_000453,A request has gone out for Boopoison to make an antidote. Will you help?,医务神官为了制造麻醉药，委托了搜集麻醉药的材料“花兽毒剂”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000458,A request has gone out for $QUEST_END_ITEM_NAME$.,医务神官为了制造麻醉药，委托了搜集麻醉药的材料“$QUEST_END_ITEM_NAME$”。
-PROPQUEST_REQUESTBOX_INC_000519,A request has gone out for Rootioe to be used as woodworking material. Will you help?,木工所的材料极度缺发，木工所的员工委托了搜集“树精的根”，您要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000354,A request for $QUEST_END_ITEM_NAME$s has gone out. Will you accept this quest?,医务神官为了治疗受伤的人，委托了收集制作绷带材料的$QUEST_END_ITEM_NAME$，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000359,A request for Grrr Bandages has gone out.,医务神官为了制造绷带，委托了收集野人绷带。
+PROPQUEST_REQUESTBOX_INC_000370,A request for Amperes has gone out,矮人族为了制造手电筒，委托了收集制作手电筒材料的动力核心
+PROPQUEST_REQUESTBOX_INC_000453,A request has gone out for Boopoison to make an antidote. Will you help?,医务神官为了制造麻醉药，委托了收集麻醉药的材料花兽毒剂，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000458,A request has gone out for $QUEST_END_ITEM_NAME$.,医务神官为了制造麻醉药，委托了收集麻醉药的材料$QUEST_END_ITEM_NAME$。
+PROPQUEST_REQUESTBOX_INC_000519,A request has gone out for Rootioe to be used as woodworking material. Will you help?,木工所的材料极度缺乏，木工所的员工委托了收集树精的根，你要接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000366,You can get $QUEST_END_ITEM_NAME$ from any type of $QUEST_END_ITEM_MON$.,你可以从任意一种$QUEST_END_ITEM_MON$身上获取$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000322,You can collect $QUEST_END_ITEM_NAME$ from all types of $QUEST_END_ITEM_MON$.,你可以从所有类型的$QUEST_END_ITEM_MON$身上收集$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000014,You can collect $QUEST_END_ITEM_NAME$ near a bridge in north.,你可以在北方的桥附近收集到$QUEST_END_ITEM_NAME$。
@@ -15,7 +15,7 @@ PROPQUEST_REQUESTBOX_INC_000301,You do not want to collect them? Okay.,你不想
 PROPQUEST_REQUESTBOX_INC_000369,You need more $QUEST_END_ITEM_NAME$.,$QUEST_END_ITEM_NAME$的数量不够啦~数量要正确喔！
 PROPQUEST_REQUESTBOX_INC_000303,You do not have enough $QUEST_END_ITEM_NAME$.,$QUEST_END_ITEM_NAME$的数量不够哟！
 PROPQUEST_REQUESTBOX_INC_000049,Well done. You have successfully completed the quest.,很好。你已经成功完成任务了。
-PROPQUEST_REQUESTBOX_INC_000357,Good Job! You successfully completed the quest. Take this for your trouble.,做得好！任务完成了
+PROPQUEST_REQUESTBOX_INC_000357,Good Job! You successfully completed the quest. Take this for your trouble.,做得好！你成功完成了任务。这是给你的酬劳。
 PROPQUEST_REQUESTBOX_INC_000362,$QUEST_END_NPC_NAME$ was happy that the quest was completed.,$QUEST_END_NPC_NAME$很开心任务已经完成了。
 PROPQUEST_REQUESTBOX_INC_000307,$QUEST_END_NPC_NAME$ was happy to see the quest completed.,$QUEST_END_NPC_NAME$ 很开心见证到了任务的完成。
 PROPQUEST_REQUESTBOX_INC_000582,$QUEST_END_NPC_NAME$ is very grateful to you for completing this quest.,$QUEST_END_NPC_NAME$非常感谢你完成此任务。
@@ -30,18 +30,18 @@ PROPQUEST_REQUESTBOX_INC_000034,Flying Board,滑板~飞吧~
 PROPQUEST_REQUESTBOX_INC_000035,Dior needs you to collect Peakyrinds. Will you help?,迪奥为了大量的制造飞行滑板，所以委托本中心去收集硬壳，你要接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000040,Dior wants you to collect Peakyrinds.,迪奥为了大量制造滑板而拜托委托中心收集滑板的材料硬壳。
 PROPQUEST_REQUESTBOX_INC_000045,Fresh Start for Mop,熊娃娃新生活
-PROPQUEST_REQUESTBOX_INC_000046,House of Children needs you to collect Mop for their children. Will you help?,瑞加大陆唯一的孤儿院“遗失的天使”想要准备一些礼物送给院童，因此委托本中心去收集丹丹的娃娃。您要接受吗？
-PROPQUEST_REQUESTBOX_INC_000051,House of Children wants you to collect 3 Mop.,孤儿院“遗失的天使”请委托中心收集小熊玩偶
+PROPQUEST_REQUESTBOX_INC_000046,House of Children needs you to collect Mop for their children. Will you help?,孤儿院想请你为孩子们收集小熊玩偶。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000051,House of Children wants you to collect 3 Mop.,孤儿院遗失的天使请你收集3个小熊玩偶。
 PROPQUEST_REQUESTBOX_INC_000056,Gems for Wands,法杖的宝石
 PROPQUEST_REQUESTBOX_INC_000057,Madrigal Magician Union wants you to collect Poporam for their wands. Will you help?,瑞加大陆世界的魔导士协会为了制造新法杖，所以请委托中心去收集紫晶球。你要接受吗？
-PROPQUEST_REQUESTBOX_INC_000062,Madrigal Magician Union wants you to collect 4 Poporam.,瑞加大陆的魔导士协会为了制造新法杖，特别请委托中心收集紫晶球
+PROPQUEST_REQUESTBOX_INC_000062,Madrigal Magician Union wants you to collect 4 Poporam.,瑞加大陆的魔导士协会请你收集4个紫晶球。
 PROPQUEST_REQUESTBOX_INC_000067,"Cookie Machine, Valin Baget",饼干制造器
-PROPQUEST_REQUESTBOX_INC_000068,Valin needs you to collect Slain to fuel his Cookie Machine. Will you help?,巴陵为了制造面包，需要一些饼干制造机的燃料，所以委托本中心去收集“狼指甲”。您要接受吗？
-PROPQUEST_REQUESTBOX_INC_000073,Valin needs you to collect Slain for his cookie machine.,巴陵需要饼干制造器的燃料，所以请委托中心收集狼指甲
+PROPQUEST_REQUESTBOX_INC_000068,Valin needs you to collect Slain to fuel his Cookie Machine. Will you help?,巴陵为了制造面包，需要一些饼干制造机的燃料，所以委托本中心去收集狼趾甲。你要接受吗？
+PROPQUEST_REQUESTBOX_INC_000073,Valin needs you to collect Slain for his cookie machine.,巴陵需要饼干制造器的燃料，所以请委托中心收集狼趾甲。
 PROPQUEST_REQUESTBOX_INC_000078,Magic Quill,神秘的魔法笔
 PROPQUEST_REQUESTBOX_INC_000079,Mule wants you to collect Tarin roots so he can make a new magic quill. Will you help?,穆勒为了写一本小说，所以需要一支魔法笔，他委托本中心去收集塔林根茎，你要接受吗？
 PROPQUEST_REQUESTBOX_INC_000084,Mule needs you to collect Tarin roots.,穆勒为了写小说，需要用塔林根茎来制作魔法笔。
-PROPQUEST_REQUESTBOX_INC_000089,Lyangglatang,娘娘果浓汤
+PROPQUEST_REQUESTBOX_INC_000089,Lyangglatang,彩色野果浓汤
 PROPQUEST_REQUESTBOX_INC_000090,Rooney wants you to collect Nyanyangs for her party. Will you help?,鲁尼想要为哥哥煮一锅彩色野果浓汤，所以请本中心去收集彩色野果。你要接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000095,Rooney needs you to collect Nyanyangs.,鲁尼需要用彩色野果煮一锅彩色野果浓汤给哥哥喝。
 PROPQUEST_REQUESTBOX_INC_000100,10 Year anniversary gift,开店10周年庆的赠品
@@ -52,17 +52,17 @@ PROPQUEST_REQUESTBOX_INC_000112,Dunkan needs you to collect Golden Wings to make
 PROPQUEST_REQUESTBOX_INC_000117,Dunkan wants Golden Wings.,多肯要用黄金翅膀酿新品酒。
 PROPQUEST_REQUESTBOX_INC_000122,Sweet Dessert,甜美的点心－蓝蜜派
 PROPQUEST_REQUESTBOX_INC_000123,Damian needs you to collect Blue Honey to make a new dessert. Will you help?,顽童迪米想要制作美味点心，所以请委托本中心去收集点心材料蓝蜜。你要接受吗？
-PROPQUEST_REQUESTBOX_INC_000128,Damian needs Blue Honey,顽童迪米需要蓝色蜂蜜制作美味的点心。
+PROPQUEST_REQUESTBOX_INC_000128,Damian needs Blue Honey,顽童迪米需要蓝蜜制作美味的点心
 PROPQUEST_REQUESTBOX_INC_000133,Blessed Doll,得到祝福的娃娃
-PROPQUEST_REQUESTBOX_INC_000134,House of Children needs you to collect Mia Dolls as presents for the children. Will you help?,孤儿院“遗失的天使”需要一些可以送给院童的礼物，因此委托本中心去收集米娅的娃娃。您要接受吗？
-PROPQUEST_REQUESTBOX_INC_000139,House of Children wants Mia Dolls.,孤儿院“遗失的天使”请委托中心收集米娅的娃娃。
+PROPQUEST_REQUESTBOX_INC_000134,House of Children needs you to collect Mia Dolls as presents for the children. Will you help?,孤儿院遗失的天使需要一些可以送给院童的礼物，因此委托本中心去收集米娅的玩偶。你要接受吗？
+PROPQUEST_REQUESTBOX_INC_000139,House of Children wants Mia Dolls.,孤儿院遗失的天使请委托中心收集米娅的玩偶。
 PROPQUEST_REQUESTBOX_INC_000144,Lost Documents,遗失的文件
 PROPQUEST_REQUESTBOX_INC_000145,Julia needs you to collect office documents stolen by the Mias. Will you help?,茱丽亚委托本中心去收集被米娅娃娃偷走的文件，你要接受吗？
-PROPQUEST_REQUESTBOX_INC_000150,Julia wants the office documents that the mia stole.,茱丽亚请委托中心去米娅姊姊的栖息地寻找被偷的文件
+PROPQUEST_REQUESTBOX_INC_000150,Julia wants the office documents that the mia stole.,茱丽亚想要找回被米娅娃娃偷走的文件。
 PROPQUEST_REQUESTBOX_INC_000155,Brightly Burning Flame,燃烧吧~火柴！
-PROPQUEST_REQUESTBOX_INC_000156,Bozman needs you to collect furious matches to use at his blast furnace. Will you help?,波兹曼需要你收热能火柴来在他的镕炉使用。你会帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000156,Bozman needs you to collect furious matches to use at his blast furnace. Will you help?,波兹曼需要你收集热能火柴，用在他的熔炉里。你会帮忙吗？
 PROPQUEST_REQUESTBOX_INC_000161,Bozman wants furious matches,波兹曼想要热能火柴
-PROPQUEST_REQUESTBOX_INC_000166,Unknown Situation (2),诡异的现象 –下–
+PROPQUEST_REQUESTBOX_INC_000166,Unknown Situation (2),未知情况 (2)
 PROPQUEST_REQUESTBOX_INC_000167,Flaris Pang needs you to collect unknown letters.,帕里胖胖委托本中心去收集诡异的信件，你要接受吗？
 PROPQUEST_REQUESTBOX_INC_000172,Flaris Pang needs unknown letters again.,帕里胖胖请委托中心收集诡异的信件。
 PROPQUEST_REQUESTBOX_INC_000177,Delicious Sauce,美味的螳螂调味料
@@ -74,108 +74,108 @@ PROPQUEST_REQUESTBOX_INC_000194,Martin wants Hammarbles.,马丁为了制作魔�
 PROPQUEST_REQUESTBOX_INC_000199,Mark of Bill,比尔的成功时代 ─比尔的纹章─
 PROPQUEST_REQUESTBOX_INC_000200,Bill needs you to collect Gigglande so that he can make his mark. Will you help?,比尔为了制作自己品牌的纹章，特别请我们委托中心去收集压箱宝石。你要接受这项委托事项吗？
 PROPQUEST_REQUESTBOX_INC_000205,Bill wants Gigglande.,比尔想要用压箱宝石制作自己的纹章，所以请委托中心收集。
-PROPQUEST_REQUESTBOX_INC_000210,Repair Work on Saint Hall,晨光市厅修护工程
-PROPQUEST_REQUESTBOX_INC_000211,Helena needs you to collect Crescent Stones to repair Saint Hall. Will you help?,海伦娜为了晨光市厅的维护工程，特别请我们委托中心去收集月长石。
+PROPQUEST_REQUESTBOX_INC_000210,Repair Work on Saint Hall,圣教堂修护工程
+PROPQUEST_REQUESTBOX_INC_000211,Helena needs you to collect Crescent Stones to repair Saint Hall. Will you help?,海伦娜需要你收集月长石来修复圣教堂。你愿意帮忙吗？
 PROPQUEST_REQUESTBOX_INC_000216,Helena wants $QUEST_END_ITEM_NAME$.,海伦娜希望委托你，能够帮她收集$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000221,Helping injured animals,关怀残障犬活动
-PROPQUEST_REQUESTBOX_INC_000222,Madrigal Animal Association needs you to collect Bobands to help their injured animals. Will you help?,瑞加大陆的残障犬保护团体想要举行爱心救助活动，因此请我们委托中心去帮忙收集浪人眼罩。您要接受这委托吗？
-PROPQUEST_REQUESTBOX_INC_000227,Madrigal Animal Association wants Bobands.,瑞加大陆的残障犬保护团体请委托中心收集浪人眼罩。
-PROPQUEST_REQUESTBOX_INC_000232,Strange Collector,诡异的搜集家
-PROPQUEST_REQUESTBOX_INC_000233,Strange Collector needs you to collect Dumblings for his collection. Will you help?,"有一位不知名的搜藏家委托了搜集牛鼻环的任务,你要接受这个任务吗?"
+PROPQUEST_REQUESTBOX_INC_000222,Madrigal Animal Association needs you to collect Bobands to help their injured animals. Will you help?,瑞加大陆的动物保护团体需要你收集剑士腰带，帮助受伤的动物。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000227,Madrigal Animal Association wants Bobands.,瑞加大陆的动物保护团体委托收集剑士腰带。
+PROPQUEST_REQUESTBOX_INC_000232,Strange Collector,诡异的收藏家
+PROPQUEST_REQUESTBOX_INC_000233,Strange Collector needs you to collect Dumblings for his collection. Will you help?,有一位诡异的收藏家委托了收集牛鼻环的任务，你要接受这个任务吗？
 PROPQUEST_REQUESTBOX_INC_000243,For the Wife,为了妻子的祝福
-PROPQUEST_REQUESTBOX_INC_000244,Mayer needs Kalin to make a present for his wife. Will you help?,"镇长为了制造胸针送给妻子,委托了搜集火红胸花的任务,你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000249,Mayer wants Kalin.,"镇长为了制造胸针送给妻子,委托了搜集“火红胸花”的任务"
+PROPQUEST_REQUESTBOX_INC_000244,Mayer needs Kalin to make a present for his wife. Will you help?,镇长为了制造胸针送给妻子，委托了收集火红胸花的任务，你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000249,Mayer wants Kalin.,镇长为了制造胸针送给妻子，委托了收集火红胸花的任务。
 PROPQUEST_REQUESTBOX_INC_000254,Weak Heart,软弱的心脏
-PROPQUEST_REQUESTBOX_INC_000255,Helena needs clock hearts to make a new heart for her sick brother. Will you help?,"海伦娜为了帮妹妹移植心脏手术,委托了搜集“发条心脏”的任务"
+PROPQUEST_REQUESTBOX_INC_000255,Helena needs clock hearts to make a new heart for her sick brother. Will you help?,海伦娜需要发条心脏，为她生病的弟弟制作一颗新的心脏。你愿意帮忙吗？
 PROPQUEST_REQUESTBOX_INC_000265,Devil Marble,恶魔的大理石
-PROPQUEST_REQUESTBOX_INC_000266,Bill needs Tomb Marbles to make the Devil Marble. Will you help?,"比尔为了制造最优等的大理石,委托了搜集石柱碎片的任务,你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000271,Bill wants Tomb Marbles.,"比尔为了制造优等的大里石,委托了搜集“大理石快”"
+PROPQUEST_REQUESTBOX_INC_000266,Bill needs Tomb Marbles to make the Devil Marble. Will you help?,比尔为了制造最优等的大理石，委托了收集大理石块的任务，你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000271,Bill wants Tomb Marbles.,比尔为了制造优等的大理石，委托了收集大理石块。
 PROPQUEST_REQUESTBOX_INC_000276,Dream of the Fighter,格斗家的期望
-PROPQUEST_REQUESTBOX_INC_000277,Fighter needs you to collect Golden Fists to make a golden glove. Will you help?,"格斗家为了强化他们的全套,委托了搜集黄金拳头,你要接受委托吗?"
-PROPQUEST_REQUESTBOX_INC_000282,Fighter wants Golden Fists.,"格斗家为了制造强化的全套,委托了搜集“黄金拳头”"
+PROPQUEST_REQUESTBOX_INC_000277,Fighter needs you to collect Golden Fists to make a golden glove. Will you help?,格斗家需要你收集黄金拳头来制作黄金拳套。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000282,Fighter wants Golden Fists.,格斗家委托收集黄金拳头。
 PROPQUEST_REQUESTBOX_INC_000287,Marbles for the Son,宝宝玩的弹珠
-PROPQUEST_REQUESTBOX_INC_000288,Mayer needs orbin to make marbles for his son. Will you help?,"镇长为了送儿子生日礼物,想制造一些弹珠,所以委托了搜集破裂魔石，请问你要接受吗?"
-PROPQUEST_REQUESTBOX_INC_000293,Mayer wants orbin.,"镇长为了送儿子生日礼物,想制造一些弹珠,所以委托了搜集破裂魔石"
-PROPQUEST_REQUESTBOX_INC_000298,Strange Collector (2),诡异的搜集家2
-PROPQUEST_REQUESTBOX_INC_000299,Strange Collector needs you to collect $QUEST_END_ITEM_NAME$ for his collection. Will you help?,"有一位诡异的搜集家委托搜集$QUEST_END_ITEM_NAME$,请问你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000304,Strange Collector wants $QUEST_END_ITEM_NAME$.,有一位诡异的搜集家委托搜集$QUEST_END_ITEM_NAME$。
-PROPQUEST_REQUESTBOX_INC_000309,Lens of Olien,席琳娜的隐形眼镜
-PROPQUEST_REQUESTBOX_INC_000310,Olien needs you to collect steam tears to make a new lens. Will you help?,"席琳娜为了制造隐形眼镜,委托了搜集蒸汽机结晶,你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000315,Olien wants steam tears.,"席琳娜为了制造隐形眼镜,委托了搜集蒸汽机结晶"
+PROPQUEST_REQUESTBOX_INC_000288,Mayer needs orbin to make marbles for his son. Will you help?,镇长为了送儿子生日礼物，想制造一些弹珠，所以委托了收集破裂魔石，请问你要接受吗？
+PROPQUEST_REQUESTBOX_INC_000293,Mayer wants orbin.,镇长为了送儿子生日礼物，想制造一些弹珠，所以委托了收集破裂魔石。
+PROPQUEST_REQUESTBOX_INC_000298,Strange Collector (2),诡异的收藏家 (2)
+PROPQUEST_REQUESTBOX_INC_000299,Strange Collector needs you to collect $QUEST_END_ITEM_NAME$ for his collection. Will you help?,有一位诡异的收藏家委托收集$QUEST_END_ITEM_NAME$，请问你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000304,Strange Collector wants $QUEST_END_ITEM_NAME$.,有一位诡异的收藏家委托收集$QUEST_END_ITEM_NAME$。
+PROPQUEST_REQUESTBOX_INC_000309,Lens of Olien,欧利恩的隐形眼镜
+PROPQUEST_REQUESTBOX_INC_000310,Olien needs you to collect steam tears to make a new lens. Will you help?,欧利恩为了制造隐形眼镜，委托了收集蒸汽机结晶，你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000315,Olien wants steam tears.,欧利恩为了制造隐形眼镜，委托了收集蒸汽机结晶。
 PROPQUEST_REQUESTBOX_INC_000320,Red Muffler,红色围巾
-PROPQUEST_REQUESTBOX_INC_000321,Soldier needs you to collect knightlers to make a new scarf. Will you help?,"军人为了制造围巾,委托了搜集“骑士围巾”,你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000326,Soldier wants knightler.,"军人为了制造围巾,委托了搜集“骑士围巾”"
+PROPQUEST_REQUESTBOX_INC_000321,Soldier needs you to collect knightlers to make a new scarf. Will you help?,军人为了制造围巾，委托了收集骑士围巾，你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000326,Soldier wants knightler.,军人为了制造围巾，委托了收集骑士围巾。
 PROPQUEST_REQUESTBOX_INC_000331,Dwarpet Festival,矮人节
-PROPQUEST_REQUESTBOX_INC_000332,The Dwarpet needs you to collect wheeshoes for their festival. Will you help?,"矮人族要制作活动时穿的鞋子,委托了搜集皮靴,请问你要接受任务吗?"
-PROPQUEST_REQUESTBOX_INC_000337,The Dwarpet wants wheesoes.,"矮人族要制作活动时穿的鞋子,委托了搜集皮靴"
+PROPQUEST_REQUESTBOX_INC_000332,The Dwarpet needs you to collect wheeshoes for their festival. Will you help?,矮人族要制作活动时穿的鞋子，委托了收集皮靴，请问你要接受任务吗？
+PROPQUEST_REQUESTBOX_INC_000337,The Dwarpet wants wheesoes.,矮人族要制作活动时穿的鞋子，委托了收集皮靴。
 PROPQUEST_REQUESTBOX_INC_000342,Crane Repair,停止的轮子
-PROPQUEST_REQUESTBOX_INC_000343,The Erons Industrial Manager needs Droil to repair their crane. Will you help?,"绿磷石开采集团为了修复开采起重机,委托了搜集润滑油的任务,你要接受吗?"
-PROPQUEST_REQUESTBOX_INC_000348,Erons want Droils.,"绿磷石开采集团为了修复开采起重机,委托了搜集润滑油的任务"
-PROPQUEST_REQUESTBOX_INC_000353,Urgently looking for a Bandage,搜集绷带
+PROPQUEST_REQUESTBOX_INC_000343,The Erons Industrial Manager needs Droil to repair their crane. Will you help?,绿磷石开采集团为了修复开采起重机，委托了收集润滑油的任务，你要接受吗？
+PROPQUEST_REQUESTBOX_INC_000348,Erons want Droils.,绿磷石开采集团为了修复开采起重机，委托了收集润滑油的任务。
+PROPQUEST_REQUESTBOX_INC_000353,Urgently looking for a Bandage,收集绷带
 PROPQUEST_REQUESTBOX_INC_000364,Portable Power,携带用的发光器
-PROPQUEST_REQUESTBOX_INC_000375,Strange Collector (3),诡异的搜集家3
+PROPQUEST_REQUESTBOX_INC_000375,Strange Collector (3),诡异的收藏家 (3)
 PROPQUEST_REQUESTBOX_INC_000386,Replacement Tires,再生轮胎
-PROPQUEST_REQUESTBOX_INC_000387,The Dwarpet needs you to collect Dumptires to replace his flat tires. Will you help?,矮人族为了制造可以长久使用的轮胎，委托了搜集制作轮胎材料的“火焰轮胎”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000392,The Dwarpet wants Dumptire.,矮人族为了制造可以长久使用的轮胎，委托了搜集制作轮胎材料的“火焰轮胎”
-PROPQUEST_REQUESTBOX_INC_000397,Strange Collector (4),诡异的搜集家4
-PROPQUEST_REQUESTBOX_INC_000398,Mysterious collector needs Garbageton for his collection. Will you help?,诡异的搜集家委托了搜集混合结晶，您要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000387,The Dwarpet needs you to collect Dumptires to replace his flat tires. Will you help?,矮人族为了制造可以长久使用的轮胎，委托了收集制作轮胎材料的火焰轮胎，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000392,The Dwarpet wants Dumptire.,矮人族为了制造可以长久使用的轮胎，委托了收集制作轮胎材料的火焰轮胎。
+PROPQUEST_REQUESTBOX_INC_000397,Strange Collector (4),诡异的收藏家 (4)
+PROPQUEST_REQUESTBOX_INC_000398,Mysterious collector needs Garbageton for his collection. Will you help?,诡异的收藏家委托了收集混合结晶，你要接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000408,Relics of a Husband,丈夫的遗物
-PROPQUEST_REQUESTBOX_INC_000409,A widow has asked that you collect Eronior so that she can re-make the ring of her husband. Will you help?,有一个流浪人，遗失了老公戒指上的一个宝石，为了制造宝石，流浪人委托了搜集制造宝石材料的“沉积宝石”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000414,A widow wants some Eronior.,有一个流浪人为了制造宝石，委托了搜集制造宝石材料的“沉积宝石”
+PROPQUEST_REQUESTBOX_INC_000409,A widow has asked that you collect Eronior so that she can re-make the ring of her husband. Will you help?,有一位寡妇想重新制作丈夫的戒指，委托收集沉积宝石。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000414,A widow wants some Eronior.,有一位寡妇委托收集沉积宝石。
 PROPQUEST_REQUESTBOX_INC_000419,Disguise of Remina,雷米娜的变身
-PROPQUEST_REQUESTBOX_INC_000420,Remina needs you to collect repygle to make a pair of disguising sunglasses. Will you help?,雷米娜为了制造一副墨镜，委托了搜集制造墨镜的材料“夜视镜”，你要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000425,Remina wants $QUEST_END_ITEM_NAME$.,雷米娜为了制造一副墨镜，委托了搜集制造墨镜的材料“$QUEST_END_ITEM_NAME$”.
+PROPQUEST_REQUESTBOX_INC_000420,Remina needs you to collect repygle to make a pair of disguising sunglasses. Will you help?,雷米娜为了制造一副墨镜，委托了收集制造墨镜的材料夜视镜，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000425,Remina wants $QUEST_END_ITEM_NAME$.,雷米娜为了制造一副墨镜，委托了收集制造墨镜的材料$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_000430,Beautiful Keil Wallpaper,美丽的蓝光壁纸
-PROPQUEST_REQUESTBOX_INC_000431,Haven needs you to collect Sycale to re-model the Magic Shop. Will you help?,哈本为了整修魔法商店，委托了搜集制造壁纸用的“绿鳞片”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000436,Heaven wants Sycale.,海音为了整修魔法商店，委托了搜集制造壁纸用的“绿鳞片”
-PROPQUEST_REQUESTBOX_INC_000441,Strange Collector (5),诡异的搜集家5
-PROPQUEST_REQUESTBOX_INC_000442,Strange Collector needs $QUEST_END_ITEM_NAME$ for his collection. Will you help?,诡异的搜集家想委托您搜集“$QUEST_END_ITEM_NAME$”，您接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000447,Strange collector want Mong Tear,诡异的搜集家想委托您搜集“泥液”。
-PROPQUEST_REQUESTBOX_INC_000452,Anesthetic Needs,缺发麻醉药剂
+PROPQUEST_REQUESTBOX_INC_000431,Haven needs you to collect Sycale to re-model the Magic Shop. Will you help?,哈本为了整修魔法商店，委托了收集制造壁纸用的绿鳞片，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000436,Heaven wants Sycale.,哈本为了整修魔法商店，委托收集制造壁纸用的绿鳞片。
+PROPQUEST_REQUESTBOX_INC_000441,Strange Collector (5),诡异的收藏家 (5)
+PROPQUEST_REQUESTBOX_INC_000442,Strange Collector needs $QUEST_END_ITEM_NAME$ for his collection. Will you help?,诡异的收藏家想委托你收集$QUEST_END_ITEM_NAME$，你接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000447,Strange collector want Mong Tear,诡异的收藏家想委托你收集泥液
+PROPQUEST_REQUESTBOX_INC_000452,Anesthetic Needs,缺乏麻醉药剂
 PROPQUEST_REQUESTBOX_INC_000463,New Kind of Firework,制作新的鞭炮
-PROPQUEST_REQUESTBOX_INC_000464,The Fireworks Producer needs Bomb Timers to make a new kind of firework. Will you help?,鞭炮商要制造新品种的鞭炮，委托了搜集鞭炮材料“计时装置”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000465,You get bombtimers from any type of Carrierbomb.,你可以在爆破者的所有类型搜集得到喔！
-PROPQUEST_REQUESTBOX_INC_000469,The Firework Producer wants Bomb Timers.,鞭炮商要制造新品种的鞭炮，委托了搜集鞭炮材料“计时装置”
+PROPQUEST_REQUESTBOX_INC_000464,The Fireworks Producer needs Bomb Timers to make a new kind of firework. Will you help?,鞭炮商要制造新品种的鞭炮，委托了收集鞭炮材料计时装置，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000465,You get bombtimers from any type of Carrierbomb.,你可以在爆破者的所有类型收集得到喔！
+PROPQUEST_REQUESTBOX_INC_000469,The Firework Producer wants Bomb Timers.,鞭炮商要制造新品种的鞭炮，委托了收集鞭炮材料计时装置。
 PROPQUEST_REQUESTBOX_INC_000474,Snack for the Children,孩子的零食
-PROPQUEST_REQUESTBOX_INC_000475,Bolpor needs Prewing to make some snacks for the children. Will you help?,沃尔波尔为了制作孩子们的零食，委托了搜集零食的材料依蛾翅膀，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000480,Bolpor wants Prewing.,沃尔波尔为了制作孩子们的零食，委托了搜集零食的材料依蛾翅膀。
-PROPQUEST_REQUESTBOX_INC_000485,Mushroom Farm of Chitller,维德的香菇农场
-PROPQUEST_REQUESTBOX_INC_000486,Chitller needs you to collect Poiespore for his mushroom farm will you help?,维德为的在农场里种香菇，委托了搜集“魔菇孢子”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000491,Chitller wants Poiespore.,维德为的在农场里种香菇，委托了搜集“魔菇孢子”
+PROPQUEST_REQUESTBOX_INC_000475,Bolpor needs Prewing to make some snacks for the children. Will you help?,沃尔波尔为了制作孩子们的零食，委托了收集零食的材料依蛾翅膀，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000480,Bolpor wants Prewing.,沃尔波尔为了制作孩子们的零食，委托了收集零食的材料依蛾翅膀。
+PROPQUEST_REQUESTBOX_INC_000485,Mushroom Farm of Chitller,杰拉的香菇农场
+PROPQUEST_REQUESTBOX_INC_000486,Chitller needs you to collect Poiespore for his mushroom farm will you help?,杰拉的香菇农场需要你收集魔菇孢子。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000491,Chitller wants Poiespore.,杰拉的香菇农场委托收集魔菇孢子。
 PROPQUEST_REQUESTBOX_INC_000496,New Yo-Yo,制作新的飞轮
-PROPQUEST_REQUESTBOX_INC_000497,An Acrobat master needs you to gather Renyken to make a new Yo-Yo. Will you help?,杂技师集团人员要制造新的飞轮，委托了搜集制造溜刃的材料“刀尾刃”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000502,An Acrobat master wants Renyken.,杂技师集团人员要制造新的飞轮，委托了搜集制造溜刃的材料“刀尾刃”
+PROPQUEST_REQUESTBOX_INC_000497,An Acrobat master needs you to gather Renyken to make a new Yo-Yo. Will you help?,弓箭手大师需要你收集刀尾刃来制作新的飞轮。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000502,An Acrobat master wants Renyken.,弓箭手大师为了制作新的飞轮，委托收集刀尾刃。
 PROPQUEST_REQUESTBOX_INC_000507,Disguise of a Native,原住民的大变身
-PROPQUEST_REQUESTBOX_INC_000508,Darkon natives need you to collect Tangkask. Will you help?,原住民为了逃离哇当卡，委托了搜集“土著面具”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000513,Darkon natives want Tankask.,原住民为了逃离哇当卡，委托了搜集“土著面具”
-PROPQUEST_REQUESTBOX_INC_000518,Woodworking Material,木工所氾滥
+PROPQUEST_REQUESTBOX_INC_000508,Darkon natives need you to collect Tangkask. Will you help?,达肯的原住民需要你收集土著面具。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000513,Darkon natives want Tankask.,达肯的原住民委托收集土著面具。
+PROPQUEST_REQUESTBOX_INC_000518,Woodworking Material,木工材料
 PROPQUEST_REQUESTBOX_INC_000529,The Best Shield,顶级盾牌
-PROPQUEST_REQUESTBOX_INC_000530,Remina needs Luchest to make the strongest shield in the world. Will you help?,雷米娜为了制造强化盾牌，委托了搜集“火鸟胸甲”，您要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000530,Remina needs Luchest to make the strongest shield in the world. Will you help?,雷米娜为了制造强化盾牌，委托了收集火鸟胸甲，你要接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000540,Beauty Contest Award,美少女选拔赛的奖品
-PROPQUEST_REQUESTBOX_INC_000541,The Madrigal Beauty Contest needs Eronsimint for making an award. Will you help?,瑞加大陆为了制造美少女选拔赛要使用的奖杯，委托了搜集材料“绿方石”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000546,The Madrigal Beauty Contest sponsor wants Eronsimint.,瑞加大陆为了制造美少女选拔赛要使用的奖杯，委托了搜集材料“绿方石”
-PROPQUEST_REQUESTBOX_INC_000551,Lucky Tool,卢尼的烟囱
-PROPQUEST_REQUESTBOX_INC_000552,Lucky needs Hammamer to make a lucky hammer. Will you help?,卢尼为了制作一个新的烟囱，委托了搜集制作烟囱的材料“象槌”，您要接受委托吗？
-PROPQUEST_REQUESTBOX_INC_000557,Lucky wants Hammamer.,卢尼为了制作一个新的烟囱，委托了搜集制作烟囱的材料“象槌”
-PROPQUEST_REQUESTBOX_INC_000562,Strange Collector (6),诡异的搜集家6
+PROPQUEST_REQUESTBOX_INC_000541,The Madrigal Beauty Contest needs Eronsimint for making an award. Will you help?,瑞加大陆为了制造美少女选拔赛要使用的奖杯，委托了收集材料绿方石，你要接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000546,The Madrigal Beauty Contest sponsor wants Eronsimint.,瑞加大陆为了制造美少女选拔赛要使用的奖杯，委托了收集材料绿方石。
+PROPQUEST_REQUESTBOX_INC_000551,Lucky Tool,卢尼的工具
+PROPQUEST_REQUESTBOX_INC_000552,Lucky needs Hammamer to make a lucky hammer. Will you help?,卢尼需要象槌来制作一把幸运锤。你愿意帮忙吗？
+PROPQUEST_REQUESTBOX_INC_000557,Lucky wants Hammamer.,卢尼委托收集象槌。
+PROPQUEST_REQUESTBOX_INC_000562,Strange Collector (6),诡异的收藏家 (6)
 PROPQUEST_REQUESTBOX_INC_000573,Request of Lurif,皮姬的委托
 PROPQUEST_REQUESTBOX_INC_000574,Could you do me a favor? I need Phanbubble. Can you help me please?,我想拜托你一件事情，我需要鱼皮珠，可以接受我的委托吗？
-PROPQUEST_REQUESTBOX_INC_000579,Lurif needs many Phanbubbles.,皮姬委托了搜集“鱼皮珠”不知道什么原因噎～
+PROPQUEST_REQUESTBOX_INC_000579,Lurif needs many Phanbubbles.,皮姬需要很多鱼皮珠。
 PROPQUEST_REQUESTBOX_INC_000815,Mysterious Magic Material,神秘的魔法材料
-PROPQUEST_REQUESTBOX_INC_000816,Magician Master requested you to collect Merahook which is a magic material. Will you accept this request?,魔法大师委托你去收集能作为魔法材料的变种蝙蝠的指甲。你愿意接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000816,Magician Master requested you to collect Merahook which is a magic material. Will you accept this request?,魔导士大师委托你去收集能作为魔法材料的变种蝙蝠的指甲。你愿意接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000817,You can collect them from the group of Chimeradon in the Deadwallderness.,你能从龙息荒野的变种蝙蝠群中收集这些物品。
 PROPQUEST_REQUESTBOX_INC_000826,Avenge Nerky,报复独眼野熊
-PROPQUEST_REQUESTBOX_INC_000827,Krinton's pet Bearnerky got killed by the other Bearnerky. Krinton requested you to collect NerkyMane for revenge. Will you accept this request?,宠物驯兽师的独眼野熊宠物被另一只独眼野熊杀死了，宠物驯兽师为了报仇想委托你去收集野熊指甲。你愿意接受委托吗？
+PROPQUEST_REQUESTBOX_INC_000827,Krinton's pet Bearnerky got killed by the other Bearnerky. Krinton requested you to collect NerkyMane for revenge. Will you accept this request?,克林特的宠物独眼野熊被其他独眼野熊杀死了。克林特为了报仇，委托你收集野熊指甲。你愿意接受委托吗？
 PROPQUEST_REQUESTBOX_INC_000828,You can collect them from the group of Bearnerky in the Deadwallderness.,你可以从龙息荒野的独眼野熊群处收集到这些物品。
 PROPQUEST_REQUESTBOX_INC_000837,Bolpor's favor,沃尔波尔的善行
 PROPQUEST_REQUESTBOX_INC_000838,Bolpor requested you to collect Rincruet for making some special food. Will you accept this request?,沃尔波尔委托你去收集麻普调味桶来制作一些特别的食物。你要接收这个委托吗？
 PROPQUEST_REQUESTBOX_INC_000839,You can collect them from the group of Muffrin in the Deadwallderness.,你可以从龙息荒野的麻普厨师收集到这些物品。
 PROPQUEST_REQUESTBOX_INC_000848,Toy Materials,玩具的制作材料
-PROPQUEST_REQUESTBOX_INC_000849,A toy merchant requested you to collect Popshift for making fancy toys. Will you accept this request?,玩具商人委托你去收集回转控制杆来制作花式蜡质玩具。你要接受这个委托吗？
+PROPQUEST_REQUESTBOX_INC_000849,A toy merchant requested you to collect Popshift for making fancy toys. Will you accept this request?,玩具商人委托你收集回转控制杆来制作精美的玩具。你要接受这个委托吗？
 PROPQUEST_REQUESTBOX_INC_000850,You can collect them from the group of Popcrank in the Deadwallderness.,你可以从龙息荒野的魔盒小丑群处收集这些物品。
 PROPQUEST_REQUESTBOX_INC_000859,Evil Eyed Red Dragon,恶眼红龙
 PROPQUEST_REQUESTBOX_INC_000860,Can you please go find Dragon Tooth of the Meteonyker Dragon for me? The Arena Manager Lay requested 5 of them.,竞技场管理员雷需要5个飞龙的牙齿，可以请你帮忙去获取吗？
-PROPQUEST_REQUESTBOX_INC_000861,"You can collect them from Meteonyker. I heard it's in Dekane Dungeon. Be careful, the Meteonyker is very strong! It's  best if you go with a party!",你可以从达肯矿洞里的飞龙处获取这些物品。但是请小心，飞龙非常强大！
+PROPQUEST_REQUESTBOX_INC_000861,"You can collect them from Meteonyker. I heard it's in Dekane Dungeon. Be careful, the Meteonyker is very strong! It's  best if you go with a party!",你可以从飞龙处获取这些物品。听说它在达肯矿洞里。请小心，飞龙非常强大！最好组队前往！
 PROPQUEST_REQUESTBOX_INC_010000,Moth Infestation,蜂蛾的侵袭
 PROPQUEST_REQUESTBOX_INC_010001,Tina asked for help with reducing the Mothbee population as they're causing problems with transport. Could you kill 15 of them?,蒂娜请求帮她减少苍翼蜂蛾的数量，因为它们给运输带来了问题。你能杀15只苍翼蜂蛾吗？
 PROPQUEST_REQUESTBOX_INC_010002,You can find Mothbee flying inbetween Northern Saint City & Flaris.,你能在晨光北部和帕里镇之间看到苍翼蜂蛾。
@@ -191,11 +191,11 @@ PROPQUEST_REQUESTBOX_INC_010011,Flybrigen Brigade,飞翼魔灯大部队
 PROPQUEST_REQUESTBOX_INC_010012,Tina asked for help with reducing the Flybrigen population as they're causing problems with transport. Could you kill 15 of them?,蒂娜请求减少飞翼魔灯的数量，因为它们给运输带来了问题。你能杀15只飞翼魔灯吗？
 PROPQUEST_REQUESTBOX_INC_010013,You can find Flybrigen flying between Saint Morning and Garden of Rhisis continents.,你可以发现飞翼魔灯在晨光大陆和莱斯庭院之间飞行。
 PROPQUEST_REQUESTBOX_INC_010014,Moth Infestation (2),蜂蛾的侵袭 (2)
-PROPQUEST_REQUESTBOX_INC_010015,Tina is asking for further help regarding the Mothbee infestation. Could you get rid of the Lord Mothbee?,蒂娜正在寻求关于应对蜂蛾侵扰的进一步帮助。你能除掉苍翼蜂蛾之王吗？
-PROPQUEST_REQUESTBOX_INC_010016,You can find the Lord Mothbee flying inbetween Northern Saint City & Flaris.,你可以在晨光和帕里上空找到苍翼蜂蛾之王。
+PROPQUEST_REQUESTBOX_INC_010015,Tina is asking for further help regarding the Mothbee infestation. Could you get rid of the Lord Mothbee?,蒂娜正在寻求关于应对蜂蛾侵扰的进一步帮助。你能除掉蜂之王吗？
+PROPQUEST_REQUESTBOX_INC_010016,You can find the Lord Mothbee flying inbetween Northern Saint City & Flaris.,你可以在晨光北部和帕里之间的上空找到蜂之王。
 PROPQUEST_REQUESTBOX_INC_010017,Mutated Aibatts (2),变异的独眼蝠 (2)
-PROPQUEST_REQUESTBOX_INC_010018,Tina is asking for further help regarding the Zendros threat. Could you get rid of the Lord Zendros?,蒂娜正在就变异独眼蝠的威胁寻求进一步的帮助。你能除掉变异独眼蝠之王吗？
-PROPQUEST_REQUESTBOX_INC_010019,You can find the Lord Zendros flying between Flaris and Saint morning continents.,你可以在帕里和晨光大陆间的上空找到变异独眼蝠之王。
+PROPQUEST_REQUESTBOX_INC_010018,Tina is asking for further help regarding the Zendros threat. Could you get rid of the Lord Zendros?,蒂娜正在就变异独眼蝠的威胁寻求进一步的帮助。你能除掉恶魔之眼吗？
+PROPQUEST_REQUESTBOX_INC_010019,You can find the Lord Zendros flying between Flaris and Saint morning continents.,你可以在帕里和晨光大陆间的上空找到恶魔之眼。
 PROPQUEST_REQUESTBOX_INC_010020,Dragonflies (2),蜻蜓 (2)
 PROPQUEST_REQUESTBOX_INC_010021,Tina is asking for further help regarding the Neparuba threat. Could you get rid of the Lord Neparuba?,蒂娜正在就变异刀尾蚊的威胁寻求进一步帮助。你能除掉变异刀尾蚊之王吗？
 PROPQUEST_REQUESTBOX_INC_010022,You can find the Lord Neparuba flying between Flaris and Saint morning continents.,你可以在帕里和晨光大陆间的上空找到变异刀尾蚊之王。
@@ -210,7 +210,7 @@ PROPQUEST_REQUESTBOX_INC_010030,Almani asked for help with reducing the Zenma po
 PROPQUEST_REQUESTBOX_INC_010031,You can find Zenma flying above Gouthan Mountains.,你会发现变异巨眼怪在永恒森林的上方飞来飞去。
 PROPQUEST_REQUESTBOX_INC_010032,"Hey look, a flying rat!",嗨！看呐！一只会飞的老鼠！
 PROPQUEST_REQUESTBOX_INC_010033,"Almani asked for Longwings to be exterminated, as they have been attacking civilians. Could you kill 15 of them?",亚尔玛尼要求消灭魔翼兵，因为它们一直在攻击平民。你能杀掉15个魔翼兵吗？
-PROPQUEST_REQUESTBOX_INC_010034,You can find Longwings flying South-East of the Clockworks Cage in the mountains.,你会发现魔翼兵在山区的囚禁之地东南方向飞来飞去。
+PROPQUEST_REQUESTBOX_INC_010034,You can find Longwings flying South-East of the Clockworks Cage in the mountains.,你会发现魔翼兵在山区的时空毁灭者巢穴东南方向飞来飞去。
 PROPQUEST_REQUESTBOX_INC_010035,Baby Meteonyker,小飞龙
 PROPQUEST_REQUESTBOX_INC_010036,"Almani asked for Fafnirs to be exterminated, before they grow into Dragons! Please could you kill 15 of them?",亚尔玛尼要求在龙宝宝成长为恶龙之前将其消灭！请你杀15只龙宝宝好吗？
 PROPQUEST_REQUESTBOX_INC_010037,"You can find Fafnirs flying near the Volcano in Darkon 3, Brekin.",你会发现龙宝宝在靠近火山地区的达肯3-铸炼之地飞来飞去。
@@ -221,17 +221,17 @@ PROPQUEST_REQUESTBOX_INC_010041,Flying Circus (2),飞行马戏团 (2)
 PROPQUEST_REQUESTBOX_INC_010042,Dior asked for further help regarding the Rockepeller threat. Could you get rid of the Lord Rockepeller?,迪奥就螺旋飞行人的威胁寻求进一步的帮助。你能除掉螺旋飞行人之王吗？
 PROPQUEST_REQUESTBOX_INC_010043,You can find the Lord Rockepeller flying between Flaris and Darkon continents.,你可以在帕里和达肯大陆间的上空找到螺旋飞行人之王。
 PROPQUEST_REQUESTBOX_INC_010044,"Hey look, a flying rat! (2)",嗨！看呐！一只会飞的老鼠！(2)
-PROPQUEST_REQUESTBOX_INC_010045,Almani asked for further help regarding the Longwings threat. Could you get rid of the Lord Longwing?,艾米莉就魔翼兵的威胁寻求进一步的帮助。你能除掉魔翼兵之王吗？
-PROPQUEST_REQUESTBOX_INC_010046,You can find the Lord Longwing flying South-East of the Clockworks Cage in the mountains.,你可以在时空牢房的东南方上空找到魔翼兵之王。
+PROPQUEST_REQUESTBOX_INC_010045,Almani asked for further help regarding the Longwings threat. Could you get rid of the Lord Longwing?,亚尔玛尼就魔翼兵的威胁寻求进一步的帮助。你能除掉魔翼兵之王吗？
+PROPQUEST_REQUESTBOX_INC_010046,You can find the Lord Longwing flying South-East of the Clockworks Cage in the mountains.,你可以在时空毁灭者巢穴东南方的山区上空找到魔翼兵之王。
 PROPQUEST_REQUESTBOX_INC_010047,Baby Meteonyker (2),小飞龙 (2)
-PROPQUEST_REQUESTBOX_INC_010048,Almani asked for further help regarding the Fafnir threat. Could you get rid of the Lord Fafnir?,艾米莉要求就龙宝宝的威胁提供进一步帮助。你能除掉龙宝宝之王吗？
-PROPQUEST_REQUESTBOX_INC_010049,"You can find the Lord Fafnir flying near the Volcano in Darkon 3, Brekin.",你可以在达肯3熔岩地带附近找到龙宝宝之王。
+PROPQUEST_REQUESTBOX_INC_010048,Almani asked for further help regarding the Fafnir threat. Could you get rid of the Lord Fafnir?,亚尔玛尼就龙宝宝的威胁寻求进一步的帮助。你能除掉龙宝宝之王吗？
+PROPQUEST_REQUESTBOX_INC_010049,"You can find the Lord Fafnir flying near the Volcano in Darkon 3, Brekin.",你可以在达肯3铸炼之地的火山附近上空找到龙宝宝之王。
 PROPQUEST_REQUESTBOX_INC_010050,Prehistoric Birds (2),史前鸟禽 (2)
-PROPQUEST_REQUESTBOX_INC_010051,Almani asked for further help regarding the Gorruda threat. Could you get rid of the Lord Gorruda?,艾米莉要求就魔翼龙的威胁提供进一步帮助。你能除掉魔翼龙之王吗？
+PROPQUEST_REQUESTBOX_INC_010051,Almani asked for further help regarding the Gorruda threat. Could you get rid of the Lord Gorruda?,亚尔玛尼就魔翼龙的威胁寻求进一步的帮助。你能除掉魔翼龙之王吗？
 PROPQUEST_REQUESTBOX_INC_010052,"You can find the $QUEST_END_KILL_NAME$ flying West of the Deadwallderness, over the mountains.",你会发现$QUEST_END_KILL_NAME$在龙息荒野的西部山区中飞来飞去。
 PROPQUEST_REQUESTBOX_INC_010053,Zenma Hunting (2),猎杀变异巨眼怪 (2)
-PROPQUEST_REQUESTBOX_INC_010054,Almani asked for further help regarding the Zenma threat. Could you get rid of the Lord Zenma?,艾米莉就变异巨眼怪的威胁寻求进一步的帮助。你能除掉变异巨眼怪之王吗？
-PROPQUEST_REQUESTBOX_INC_010055,You can find the Lord Zenma flying above Gouthan Mountains.,你可以在达肯山脉上空找到变异巨眼怪之王。
+PROPQUEST_REQUESTBOX_INC_010054,Almani asked for further help regarding the Zenma threat. Could you get rid of the Lord Zenma?,亚尔玛尼就变异巨眼怪的威胁寻求进一步的帮助。你能除掉变异巨眼怪之王吗？
+PROPQUEST_REQUESTBOX_INC_010055,You can find the Lord Zenma flying above Gouthan Mountains.,你可以在永恒森林上空找到变异巨眼怪之王。
 PROPQUEST_REQUESTBOX_INC_020000,You can get $QUEST_END_ITEM_NAME$ from any type of Chimeradon.,你可以从任何类型的变种蝙蝠获得$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020001,You can get $QUEST_END_ITEM_NAME$ from any type of Bearnerky.,你可以从任何类型的独眼野熊得到$QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020002,You can get $QUEST_END_ITEM_NAME$ from any type of Muffrin.,你可以从任何类型的麻普厨师获得$QUEST_END_ITEM_NAME$。
@@ -248,20 +248,20 @@ PROPQUEST_REQUESTBOX_INC_020012,You can get $QUEST_END_ITEM_NAME$ from any type 
 PROPQUEST_REQUESTBOX_INC_020013,You can get $QUEST_END_ITEM_NAME$ from any type of Augu.,你可以从任何类型的尖角蜥中获得 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020014,You can get $QUEST_END_ITEM_NAME$ from any type of Ghost of the Forgotten.,你可以从任何类型的冰封亡灵中获得 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020015,You can get $QUEST_END_ITEM_NAME$ from any type of Mammoth.,你可以从任何类型的猛犸象中获得 $QUEST_END_ITEM_NAME$。
-PROPQUEST_REQUESTBOX_INC_020016,You did it! Hooray! Here's your reward. Come back soon!,你做到了！万岁！这是你的奖励。
+PROPQUEST_REQUESTBOX_INC_020016,You did it! Hooray! Here's your reward. Come back soon!,你做到了！万岁！这是你的奖励。要快点再来哦！
 PROPQUEST_REQUESTBOX_INC_020017,More! More!,还远远不够！
 PROPQUEST_REQUESTBOX_INC_020018,Bring Broken Wings,带回破损翅膀
 PROPQUEST_REQUESTBOX_INC_020019,Tigar Bites,虎袭
 PROPQUEST_REQUESTBOX_INC_020020,Googly-Eyed Gogloo,海盗眼镜
 PROPQUEST_REQUESTBOX_INC_020021,Nippy Waters,凛冽海域
-PROPQUEST_REQUESTBOX_INC_020022,Hard Shell of the Creper,螃蟹的硬壳
+PROPQUEST_REQUESTBOX_INC_020022,Hard Shell of the Creper,巨钳蟹的硬壳
 PROPQUEST_REQUESTBOX_INC_020023,Crumbly Purple Essence,脆紫精华
 PROPQUEST_REQUESTBOX_INC_020024,A Gray Picture of Dorian,变异枪鱼的肖像
 PROPQUEST_REQUESTBOX_INC_020025,King of Coral Island,珊瑚岛的王
 PROPQUEST_REQUESTBOX_INC_020026,Letter in a Bottle,瓶中信笺
 PROPQUEST_REQUESTBOX_INC_020027,Hello adventurer... would you bring me $QUEST_END_ITEM_NAME$ from the Atrox? I want to build giant wings I can soar the skies with! Bring me all you can find...,你好，冒险者……能帮我从巨齿蛉那弄些 $QUEST_END_ITEM_NAME$ 来吗？我想制作巨大的翅膀，用它翱翔天空！把你找到的都给我……
 PROPQUEST_REQUESTBOX_INC_020028,Tigars are known to have some of the strongest teeth in all of Madrigal. If you come across $QUEST_END_ITEM_NAME$ could you bring me a few? I'm crafting a giant dagger... it'll be HUGE!,众所周知，热带虎拥有瑞加大陆所有地区最坚固的牙齿。如果你有弄到 $QUEST_END_ITEM_NAME$，可以带几个给我吗？我正在制作一把巨大的匕首……很大！
-PROPQUEST_REQUESTBOX_INC_020029,The glass inside a Meral's $QUEST_END_ITEM_NAME$ can enhance a person's vision thrice their normal spotting distance. Collect me enough and I could build a telescope to peer halfway across the globe!,强袭海盗的 $QUEST_END_ITEM_NAME$ 里的镜片，能让人的视力达到平常的三倍。帮我干够一票，我就能攒出望远镜，望穿半片瑞加大陆！
+PROPQUEST_REQUESTBOX_INC_020029,The glass inside a Meral's $QUEST_END_ITEM_NAME$ can enhance a person's vision thrice their normal spotting distance. Collect me enough and I could build a telescope to peer halfway across the globe!,强袭海盗的 $QUEST_END_ITEM_NAME$ 里的镜片，能让人的视力达到平常的三倍。帮我收集足够的数量，我就能造出一架望远镜，看到半个世界以外！
 PROPQUEST_REQUESTBOX_INC_020030,"All this inventing has me famished! Could you go get me some of the Kingster's $QUEST_END_ITEM_NAME$? We'll eat like kings! Don't worry, I'll share...",搞了这么多发明，可把我饿坏了！你能去给我弄点金斯特的霸王虾的 $QUEST_END_ITEM_NAME$ 吗？咱们就能吃得像王一样！别担心，我会分你一点的……
 PROPQUEST_REQUESTBOX_INC_020031,"After all that seafood I couldn't eat another bite! For this next invention, I need $QUEST_END_ITEM_NAME$ from the large crabs called Creper. From their hard carapace I will craft the strongest of armors. I forsee a fate in which doning this armor will save Coral Island!",吃了那么多海鲜，我一口也吃不下了！还是继续下一个发明。我需要那种叫巨钳蟹身上的 $QUEST_END_ITEM_NAME$。用它们坚硬的甲壳，我可以打造出最坚固的铠甲。我预见到，穿上这副铠甲将拯救珊瑚岛！
 PROPQUEST_REQUESTBOX_INC_020032,"The Naga are powerful warriors of the sea... their $QUEST_END_ITEM_NAME$ are said to hold magical powers that can be used to harness purple energy. I have a healthy fear of Purple Magic, but what doesn't kill you only makes you stronger.",那伽是强大的海中战士……据说它们的 $QUEST_END_ITEM_NAME$ 蕴含着能驾驭紫色能量的魔力。我对紫色魔法心存敬畏，但杀不死你的，只会让你更强大。
@@ -270,7 +270,7 @@ PROPQUEST_REQUESTBOX_INC_020034,"The $QUEST_END_ITEM_NAME$ of the Okean must be 
 PROPQUEST_REQUESTBOX_INC_020035,"With the $QUEST_END_ITEM_NAME$ from the Kraken, I could finally write to all my friends across the oceans. There's never enough time to keep up with everyone...",有了北海巨妖的 $QUEST_END_ITEM_NAME$，我终于可以给大洋彼岸的朋友们写信了。哎，总觉得时间不够，没法跟每个人都保持联系呢……
 PROPQUEST_REQUESTBOX_INC_020036,You may find $QUEST_END_ITEM_NAME$ from any of the Atrox crawling around the island.,你可以在岛上的任何一只巨齿蛉身上找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020037,You may find $QUEST_END_ITEM_NAME$ from Tigars around the island.,你可以在岛上的任何一只热带虎身上找到 $QUEST_END_ITEM_NAME$。
-PROPQUEST_REQUESTBOX_INC_020038,You may find $QUEST_END_ITEM_NAME$ from the Meral patroling the beaches.,你可以在岛上的任何一只强袭海盗身上找到 $QUEST_END_ITEM_NAME$ 。
+PROPQUEST_REQUESTBOX_INC_020038,You may find $QUEST_END_ITEM_NAME$ from the Meral patroling the beaches.,你可以在沙滩上巡逻的强袭海盗身上找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020039,You may find delicious $QUEST_END_ITEM_NAME$ from Kingsters in shallow waters around the island.,你可以在岛上的任何一只霸王虾身上找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020040,You may find tough $QUEST_END_ITEM_NAME$ from Creper around the beach area.,你可以在岛上的任何一只巨钳蟹身上找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020041,You may find $QUEST_END_ITEM_NAME$ from Naga around Coral Island.,你可以在岛上的任何一只那伽身上找到 $QUEST_END_ITEM_NAME$。
@@ -279,12 +279,12 @@ PROPQUEST_REQUESTBOX_INC_020043,"You may find magnificient $QUEST_END_ITEM_NAME$
 PROPQUEST_REQUESTBOX_INC_020044,You may find $QUEST_END_ITEM_NAME$ inside the bellies of the deep-sea Kraken.,你可以在岛深海区的任何一只北海巨妖那找到 $QUEST_END_ITEM_NAME$。
 PROPQUEST_REQUESTBOX_INC_020045,"Please, don't make me go collect $QUEST_END_ITEM_NAME$ all on my own... I'm too busy dreaming up new inventions!",拜托了，别让我独自去收集 $QUEST_END_ITEM_NAME$ ……我正忙着构思新发明呢！
 PROPQUEST_REQUESTBOX_INC_020046,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be soaring the skies with ease. See you at the Rainbow Race!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！很快我就能轻松翱翔天空了。彩虹竞赛上见！
-PROPQUEST_REQUESTBOX_INC_020047,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have the biggest dagger in Madrigal. Hehehe, catch me showing off to the Demians!","谢谢你收集了足够的 $QUEST_END_ITEM_NAME$, 冒险者！很快我就会拥有瑞加大陆最大的匕首了。嘿嘿，看我去德米安人面前炫耀！"
+PROPQUEST_REQUESTBOX_INC_020047,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have the biggest dagger in Madrigal. Hehehe, catch me showing off to the Demians!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！很快我就会拥有瑞加大陆最大的匕首了。嘿嘿，看我去迪米们面前炫耀！
 PROPQUEST_REQUESTBOX_INC_020048,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll be able to see the sights without ever leaving my home!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！很快我就能足不出户看遍风景了！
 PROPQUEST_REQUESTBOX_INC_020049,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! We're going to be so full! Eat up, it's time to feast!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！我们要撑坏啦！吃吧，是时候大吃一顿了！
 PROPQUEST_REQUESTBOX_INC_020050,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll have armor enough to defend Coral Island against all evil!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！很快我就会有足够的铠甲来保卫珊瑚岛抵御一切邪恶了！
 PROPQUEST_REQUESTBOX_INC_020051,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Soon I'll know more about this Purple Magic... Perhaps one day enough to stop its evil from taking over Coral Island.",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！很快我会对紫色魔法了解更多……也许有一天足以阻止它的邪恶接管珊瑚岛。
-PROPQUEST_REQUESTBOX_INC_020052,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Those fishy creatures have a strange power that makes them age slower than others. Perhaps studying their teeth can give us insight to the Dorian's special powers.","谢谢你收集了足够的 $QUEST_END_ITEM_NAME$, 冒险者！那些鱼一样的生物有种奇怪的力量，能让它们比别的生物衰老得慢。也许研究它们的牙齿能让我们洞察多里安的特殊力量。"
+PROPQUEST_REQUESTBOX_INC_020052,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! Those fishy creatures have a strange power that makes them age slower than others. Perhaps studying their teeth can give us insight to the Dorian's special powers.",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！那些鱼一样的生物有种奇怪的力量，能让它们比别的生物衰老得慢。也许研究它们的牙齿能让我们洞察变异枪鱼的特殊力量。
 PROPQUEST_REQUESTBOX_INC_020053,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! It's just a dream... but I hope to one day greet you again as King of Coral Island.",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！这只是个梦想……但我希望有一天能以珊瑚岛国王的身份再次迎接你。
 PROPQUEST_REQUESTBOX_INC_020054,"Thank you for collecting all those $QUEST_END_ITEM_NAME$, adventurer! I've decided to write these letters and deliver them myself. Thank you for everything... I hope to see you again one day!",谢谢你收集了足够的 $QUEST_END_ITEM_NAME$，冒险者！我决定亲手写这些信并亲自送出去。谢谢你做的一切……希望有一天能再见到你！
 PROPQUEST_REQUESTBOX_INC_020055,That isn't nearly enough $QUEST_END_ITEM_NAME$ for me to build one of my grand inventions... come back with more!,这点 $QUEST_END_ITEM_NAME$ 远远不够我建造我的伟大发明……带更多回来！
