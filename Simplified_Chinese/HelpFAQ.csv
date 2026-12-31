@@ -1,24 +1,24 @@
 ﻿Key,English,Simplified_Chinese
 CLIENT_FAQ_INC_000000,How can I be resurrected?,死亡了如何复活？
-CLIENT_FAQ_INC_000001,"You can revive in the nearest town by choosing 'Lodestar' in the revive window. If you have a 'Scroll of Resurrection' or a resurrection skill is cast on you, you can revive instantly on the place you died.",点击[城镇之星]即可复活在最近的城市中。如果你有复活卷轴，或者圣职者用技能捞你，你可以原地复活。
+CLIENT_FAQ_INC_000001,"You can revive in the nearest town by choosing 'Lodestar' in the revive window. If you have a 'Scroll of Resurrection' or a resurrection skill is cast on you, you can revive instantly on the place you died.",点击'城镇之星'即可复活在最近的城市中。如果你有'复活卷轴'，或者圣职者用技能捞你，你可以原地复活。
 CLIENT_FAQ_INC_000002,Where are the monsters?,怪物分布在哪里？
-CLIENT_FAQ_INC_000003,They are out in the fields. Make sure to fight only those that you can handle.,怪物分布在地图各处，确定你打的怪物与你的实力相匹。
+CLIENT_FAQ_INC_000003,They are out in the fields. Make sure to fight only those that you can handle.,怪物分布在地图各处，请确保你打的怪物与你的实力相匹配。
 CLIENT_FAQ_INC_000004,How can I designate a target and deselect it?,如何选定一个目标和取消选定？
-CLIENT_FAQ_INC_000005,"Double click a target with your mouse to attack it, click once just to target it, and click ESC to deselect it.",双击怪物即可攻击，单机目标则为选定，按下[ESC]即可取消锁定。
+CLIENT_FAQ_INC_000005,"Double click a target with your mouse to attack it, click once just to target it, and click ESC to deselect it.",双击怪物即可攻击，单击目标则为选定，按下[ESC]即可取消选定。
 CLIENT_FAQ_INC_000006,How can I attack continuously?,如何连续攻击？
 CLIENT_FAQ_INC_000007,Ensure that the Auto Attack setting in checked in the Option Window.,确保在选项窗口中勾选自动攻击的设置。
 CLIENT_FAQ_INC_000008,How do you use the skills?,如何使用技能？
 CLIENT_FAQ_INC_000009,Press K for the Skills menu and drag skill icons that you want to use into the action slot on the lower right side of your screen.,按[K]打开技能菜单，将技能拖入连续技能栏内即可。
 CLIENT_FAQ_INC_000010,How do you use the skills continuously?,如何连续使用技能？
-CLIENT_FAQ_INC_000011,Place skills in the action slot and press C when targeting something to use those skills. Moves that are shaped like puzzle pieces need to be placed together.,将技能放置连续技能栏里，当选中目标按C键使用这些技能。移动形状像拼图块的技能需要把它们放置在一起。
+CLIENT_FAQ_INC_000011,Place skills in the action slot and press C when targeting something to use those skills. Moves that are shaped like puzzle pieces need to be placed together.,将技能放入连续技能栏，选中目标后按C键即可使用这些技能。形状像拼图块的技能需要放在一起。
 CLIENT_FAQ_INC_000012,How do I gain my health back?,如何回血？
-CLIENT_FAQ_INC_000013,Food and certain other items will restore your health when you double click them. The amount of HP each item restores is noted in the item description.,使用食物或者其他特定物品可以恢复血量，物品恢复血量的最大值会在物品上标注。
+CLIENT_FAQ_INC_000013,Food and certain other items will restore your health when you double click them. The amount of HP each item restores is noted in the item description.,双击食物和某些其他物品可以恢复生命值。每件物品恢复的HP数值会标注在物品说明中。
 CLIENT_FAQ_INC_000014,How do I get a Job?,如何转职？
-CLIENT_FAQ_INC_000015,"When you reach level 15, talk to Julia in Flarine to get your job transfer quests. The Mercenary and Assist quests start in Flaris, the Magician quest starts in Saint Morning, and the Acrobat quest starts in Darken.",当你15级时，到帕里镇茱莉娅那接取转职任务。战士和圣职者的转职在帕里镇，魔导士在晨光，弓箭手在达肯。
+CLIENT_FAQ_INC_000015,"When you reach level 15, talk to Julia in Flarine to get your job transfer quests. The Mercenary and Assist quests start in Flaris, the Magician quest starts in Saint Morning, and the Acrobat quest starts in Darken.",当你15级时，到帕里镇茱丽亚那接取转职任务。战士和圣职者的转职在帕里镇，魔导士在晨光，弓箭手在达肯。
 CLIENT_FAQ_INC_000016,How come I do not gain anymore experience at level 15.,为什么我在15级之后就不增加经验了。
-CLIENT_FAQ_INC_000017,"When you reach level 15 and you can't gain Exp anymore, you have to complete your 1st job transfer quest to gain Exp again. Go see the job trainer and complete the quest for the job you want when you reach level 15.",当你达到15级之后你不能获得经验了，你必须完成一转任务才能再次获得经验。当你15级时去找职业训练师并完成你想完成的一转职业任务。
+CLIENT_FAQ_INC_000017,"When you reach level 15 and you can't gain Exp anymore, you have to complete your 1st job transfer quest to gain Exp again. Go see the job trainer and complete the quest for the job you want when you reach level 15.",达到15级后，你将无法再获得经验，必须完成一转任务才能再次获得经验。当你达到15级时，去找职业训练师，完成你想转职的职业任务。
 CLIENT_FAQ_INC_000018,,
-CLIENT_FAQ_INC_000019,"In case you cannot acquire a skill, check your character level and the preceding skill to make sure you meet the requirements for that skill.",当你不能学习一个技能时，检查一下技能所需要求和你的等级。
+CLIENT_FAQ_INC_000019,"In case you cannot acquire a skill, check your character level and the preceding skill to make sure you meet the requirements for that skill.",无法学习某个技能时，请检查你的等级和前置技能是否满足该技能的要求。
 CLIENT_FAQ_INC_000020,How do I fly?,我怎样才可以飞行？
 CLIENT_FAQ_INC_000021,When you reach level 20 you can buy a board or broomstick from a player or NPC. Then equip the by double-clicking on it and you can fly.,当你达到20级你就可以从玩家或NPC购买滑板或者扫帚，然后双击装备即可飞行。
 CLIENT_FAQ_INC_000022,How do I move the camera.,如何移动视角？
@@ -26,17 +26,17 @@ CLIENT_FAQ_INC_000023,There are two main ways to move the camera. Old Version: P
 CLIENT_FAQ_INC_000024,How do I return to my default camera position?,如何回到默认视角？
 CLIENT_FAQ_INC_000025,Old Version: Double click the mouse wheel. New Version: Double click the right mouse button.,双击鼠标滚轮或者双击鼠标右键。
 CLIENT_FAQ_INC_000026,"While flying, the camera is hard to move.",飞行时，视角一般是固定的。
-CLIENT_FAQ_INC_000027,"While flying, double click on the right mouse button or use the arrow keys",飞行时，可以双击鼠标右键打开光标
+CLIENT_FAQ_INC_000027,"While flying, double click on the right mouse button or use the arrow keys",飞行时，可以双击鼠标右键，或使用方向键
 CLIENT_FAQ_INC_000028,How can I use Emoticons?,如何使用表情？
-CLIENT_FAQ_INC_000029,Click 'F9' to take a rest and click 'F9' again to stand up. You can also press 'O' and choose the sit emote and drag it to the bar.,点击[F9]坐下休息，你也可以按下[O]选择“坐下”动作。
-CLIENT_FAQ_INC_000030,How do you trade with other characters?,如何与其他玩家交易
+CLIENT_FAQ_INC_000029,Click 'F9' to take a rest and click 'F9' again to stand up. You can also press 'O' and choose the sit emote and drag it to the bar.,点击'F9'坐下休息，再次点击'F9'即可站起来。你也可以按下'O'选择坐下动作，并将其拖到快捷栏。
+CLIENT_FAQ_INC_000030,How do you trade with other characters?,如何与其他玩家交易？
 CLIENT_FAQ_INC_000031,"Left click on a character while holding down Alt and choose the Trade menu. Using items as well as dropping items, along with NPC shops, are not available while trading.",按住[Alt]点击想要交易的任何人物，选择[交易]即可。
 CLIENT_FAQ_INC_000032,Where can I get a quest?,如何接取任务？
-CLIENT_FAQ_INC_000033,If you want to find out about taking on a quest you can do so by talking with the NPCs.,找NPC头像上有光标的。
+CLIENT_FAQ_INC_000033,If you want to find out about taking on a quest you can do so by talking with the NPCs.,与头顶有标记的NPC对话即可接取任务。
 CLIENT_FAQ_INC_000034,What is a duel?,什么是对战？
-CLIENT_FAQ_INC_000035,"It means a duel between players, or PvP (Player Vs Player) by mutual consent. There is no penalty for dueling.",玩家与玩家之间的PK，决斗无金钱。
+CLIENT_FAQ_INC_000035,"It means a duel between players, or PvP (Player Vs Player) by mutual consent. There is no penalty for dueling.",对战是玩家之间经双方同意后进行的PvP(玩家对玩家)战斗。对战没有惩罚。
 CLIENT_FAQ_INC_000036,How can I become famous?,如何获得声望？
-CLIENT_FAQ_INC_000037,The more you win tournament the more famous you become. If you become a high level player people will recognize you no matter where you are.,决斗的数据影响声望值。
+CLIENT_FAQ_INC_000037,The more you win tournament the more famous you become. If you become a high level player people will recognize you no matter where you are.,对战胜利越多，声望越高。
 CLIENT_FAQ_INC_000038,Why are some player names red? Can I attack everyone?,为什么有的玩家名字是红色的？我可以肆意攻击所有玩家吗？
 CLIENT_FAQ_INC_000039,"PK and Karma increase as you kill other players. Your character will be penalized as your PK and Karma increase. A PK character's name is displayed in red. Your PK rate can be redeemed by completing a Confession quest, and your Karma lowers as you kill monsters and / or get killed.",如果你随意杀人，你的罪恶值就会增加，罪恶值到达一定数量，就会红名。只有做忏悔任务才可以消除罪恶值。
 CLIENT_FAQ_INC_000040,"If I encounter a bug, what can I do?",如果我遇到一个bug，该怎么做？
@@ -46,6 +46,6 @@ CLIENT_FAQ_INC_000043,"A Guild is a community that is much larger than a Party. 
 CLIENT_FAQ_INC_000044,Where can we form a guild?,如何申请建立一个公会？
 CLIENT_FAQ_INC_000045,"To make a Guild, your character's level should be 40 or higher. Once you are level 40 go talk to NPC Helena in Saint Morning and complete the guild quest she gives you.",当你等级达到最少四十级，就可以到晨光海伦娜那里接取创建公会的任务。
 CLIENT_FAQ_INC_000046,How about a Party?,剧团是什么？
-CLIENT_FAQ_INC_000047,You can form a party to casually join together with other players.,你可以随时和其他玩家发出邀请，组成一个剧团。
+CLIENT_FAQ_INC_000047,You can form a party to casually join together with other players.,你可以随时向其他玩家发出邀请，组成一个剧团。
 CLIENT_FAQ_INC_000048,How to invite other players?,如何邀请其他玩家？
 CLIENT_FAQ_INC_000049,Click on another player and select Invite to join party.,点击一个玩家，选择邀请加入剧团。

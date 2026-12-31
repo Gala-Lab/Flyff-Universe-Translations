@@ -83,7 +83,7 @@ CHARACTER_INC_000318,Kablloc,卡布洛
 CHARACTER_INC_000324,Chenbing,查宾
 CHARACTER_INC_000330,Jinitte,杰奴塔
 CHARACTER_INC_000336,Tandy,丹狄
-CHARACTER_INC_000338,Blinkwing,传送卷
+CHARACTER_INC_000338,Blinkwing,传送翅膀
 CHARACTER_INC_000339,Class Goods,职业用品
 CHARACTER_INC_000342,[Acrobat Drillmaster] Hent,[弓箭手教官] 亨特
 CHARACTER_INC_000344,[Acrobat Master] Pyre,[弓箭手大师] 飞蕊
@@ -96,7 +96,7 @@ CHARACTER_INC_000356,[High-Dwarpet] Liekyen,[高阶矮人族] 利绮安
 CHARACTER_INC_000358,[Ranger Priest] Rupim,[游侠祭司] 芦苹
 CHARACTER_INC_000360,[Ranger Guardian] Kailreard,[游侠护侍] 卡伊雷雅德
 CHARACTER_INC_000362,Santa,圣诞老人
-CHARACTER_INC_000364,Priest,华伦泰神父
+CHARACTER_INC_000364,Priest,牧师
 CHARACTER_INC_000366,Hans,杰佛瑞
 CHARACTER_INC_000368,Guardian Master,城镇警卫队长
 CHARACTER_INC_000372,Shun,顺
@@ -119,15 +119,15 @@ CHARACTER_INC_000420,Guild Siege Merchant,公会混战商人
 CHARACTER_INC_000430,Furan,后兰
 CHARACTER_INC_000434,[Guild Siege Manager] Frankie,[公会混战管理员] 法兰奇
 CHARACTER_INC_000436,[Guild Siege Manager] Donaris,[公会混战管理员] 多拿里斯
-CHARACTER_INC_000438,[Santa] Buruto,[圣诞]布鲁托
-CHARACTER_INC_000440,[Santa] Aramy,[圣诞]亚罗梅
-CHARACTER_INC_000442,[Santa] Atto,[圣诞]亚妥
+CHARACTER_INC_000438,[Santa] Buruto,[圣诞] 布鲁托
+CHARACTER_INC_000440,[Santa] Aramy,[圣诞] 亚罗梅
+CHARACTER_INC_000442,[Santa] Atto,[圣诞] 亚妥
 CHARACTER_INC_000444,[Probationer Cook] Juglin,[试用厨师] 笛林亚特
 CHARACTER_INC_000454,Hachal,哈查尔
 CHARACTER_INC_000458,[Great Magician] Laola,[大魔导士] 拉宇
-CHARACTER_INC_000460,[Dreadpet Manager] Himadel,赫玛顿尔
-CHARACTER_INC_000462,[Dreadpet Manager] Gornus,勾勒努斯
-CHARACTER_INC_000464,[Dreadpet Manager] Kanane,卡哪内
+CHARACTER_INC_000460,[Dreadpet Manager] Himadel,[德莱德管理者] 赫玛顿尔
+CHARACTER_INC_000462,[Dreadpet Manager] Gornus,[德莱德管理者] 勾勒努斯
+CHARACTER_INC_000464,[Dreadpet Manager] Kanane,[德莱德管理者] 卡哪内
 CHARACTER_INC_000466,[Mercenary Drillmaster] Mustang,[战士教官] 玛斯滕
 CHARACTER_INC_000468,[Mercenary Master] Andy,[战士大师] 安迪凯
 CHARACTER_INC_000470,[High-Dwarpet] Langdrong,[高阶矮人族] 克罗
@@ -149,11 +149,11 @@ CHARACTER_INC_000500,[Magician Instructor] Lopaze,[魔导士训练助教] 洛帕
 CHARACTER_INC_000502,Helgar,海格乐
 CHARACTER_INC_000504,Heltung,哈顿
 CHARACTER_INC_000506,Strange Collector,诡异的收藏家
-CHARACTER_INC_000508,[BowlMerchant] Bowler,保罗克
+CHARACTER_INC_000508,[BowlMerchant] Bowler,[碗店商人] 保罗克
 CHARACTER_INC_000510,JeongHwa,吉哈娃
 CHARACTER_INC_000512,Porgo,柏洛格
 CHARACTER_INC_000514,[Mayor of Saint City],[晨光镇长]
-CHARACTER_INC_000516,[Chairman of History Society] Gothante,[历史研究会长] 扎森特
+CHARACTER_INC_000516,[Chairman of History Society] Gothante,[历史协会会长] 扎森特
 CHARACTER_INC_000518,[Manager of Ancient Document] Rovanett,[档案管理员] 鲁巴迦丽
 CHARACTER_INC_000520,Colar,凯乐拉
 CHARACTER_INC_000522,Amadolka,艾玛都卡
@@ -164,9 +164,9 @@ CHARACTER_INC_000530,Loyah,乐亚
 CHARACTER_INC_000532,Mayun,马润
 CHARACTER_INC_000534,Sotta,苏丹
 CHARACTER_INC_000536,[Knight Master] Karandur,[骑士首领] 卡朗杜
-CHARACTER_INC_000538,[Knight Wise-man] Hormes,[骑士贤者] 霍鲁美斯.凯德
+CHARACTER_INC_000538,[Knight Wise-man] Hormes,[骑士贤者] 霍鲁美斯·凯德
 CHARACTER_INC_000540,Kurmin,库鲁米．韩森
-CHARACTER_INC_000542,[Knight Priest] Lobiet,[骑士祭司] 拉薇特.黎
+CHARACTER_INC_000542,[Knight Priest] Lobiet,[骑士祭司] 拉薇特·黎
 CHARACTER_INC_000544,[Knight Guardian] Boneper,[骑士护侍] 波内佩拉
 CHARACTER_INC_000546,[Blade Master] Corel,[刀锋战士首领] 科瑞尔
 CHARACTER_INC_000548,[Blade Wise-man] Guabrill,[刀锋战士贤者] 加布里
@@ -218,8 +218,8 @@ CHARACTER_INC_000708,[Arena Store] Deek,[竞技场商人] 迪克
 CHARACTER_INC_000712,[Arena Manager] Lay,[竞技场管理员] 雷
 CHARACTER_INC_000736,Lord Manager,领主管理员
 CHARACTER_INC_000738,Card Master,卡片大师
-CHARACTER_INC_000742,[Jewel Manager] Peach,[珠宝大师]皮奇
-CHARACTER_INC_000951,[Rock Scissor Paper NPC] Demian,[石头剪刀布活动NPC]迪米
+CHARACTER_INC_000742,[Jewel Manager] Peach,[珠宝大师] 皮奇
+CHARACTER_INC_000951,[Rock Scissor Paper NPC] Demian,[石头剪刀布活动NPC] 迪米
 CHARACTER_INC_000847,[Mentor] Inisis,[导师] 伊内瑟丝
 CHARACTER_INC_001067,Reonan,瑞尔南
 CHARACTER_INC_001069,Nerco,尼尔科
@@ -260,7 +260,7 @@ CHARACTER_INC_100024,Polar Bear,北极熊
 CHARACTER_INC_100025,Fu Lion King,狮王
 CHARACTER_INC_100026,Cupid,丘比特
 CHARACTER_INC_100027,[Master Quests] Leila,[大师进阶] 蕾拉
-CHARACTER_INC_000722,Secret Room Manager,深渊之塔管理员
+CHARACTER_INC_000722,Secret Room Manager,秘密房间管理员
 CHARACTER_INC_000723,Leren Chasm Guard,乐雅裂痕守卫
 CHARACTER_INC_000724,Rhisis Catacombs Guard,莱斯神之墓守卫
 CHARACTER_INC_000725,Envy Depths Guard,渴望深渊守卫
@@ -269,18 +269,18 @@ CHARACTER_INC_000727,Storm Peak Guard,风暴之巅守卫
 CHARACTER_INC_000728,Rankashin,小小草儿
 CHARACTER_INC_100028,Kebaras Pang,卡巴拉斯胖胖
 CHARACTER_INC_100029,Pink Easter Bunny,粉色复活节兔子
-CHARACTER_INC_100030,Galaxy Scout,银河侦察兵
+CHARACTER_INC_100030,Galaxy Scout,银河斥候
 CHARACTER_INC_100031,Birthday Baker,生日面包师
 CHARACTER_INC_100032,[FWC Manager] Ava,[FWC管理员] 艾娃
 CHARACTER_INC_100033,Gacha Machine,扭蛋机
 CHARACTER_INC_100034,Bach,巴赫
-CHARACTER_INC_100035,Private Leo,列兵 里奥
+CHARACTER_INC_100035,Private Leo,列兵里奥
 CHARACTER_INC_100036,Noah,诺亚
 CHARACTER_INC_100037,Conch,海螺
-CHARACTER_INC_100038,Traveling Merchant,流浪商人
+CHARACTER_INC_100038,Traveling Merchant,旅行商人
 CHARACTER_INC_400000,[Token Merchant] Andrew,[代币商人] 安德鲁
 CHARACTER_INC_100039,Molu,莫鲁
-CHARACTER_INC_100040,Costume Box,外观箱子
+CHARACTER_INC_100040,Costume Box,时装箱
 CHARACTER_INC_100041,Pragas,普拉加斯
 CHARACTER_INC_100042,Beltung,贝尔通
 CHARACTER_INC_100043,Gujane,古贾内
@@ -313,7 +313,7 @@ CHARACTER_INC_003211,[Personal House NPC] Sevil,[个人小屋 NPC] Sevil
 CHARACTER_INC_003212,[Personal House NPC] Lala,[个人小屋 NPC] Lala
 CHARACTER_INC_003213,[Personal House NPC] Tino,[个人小屋 NPC] Tino
 CHARACTER_INC_003214,[Personal House NPC] Cachu,[个人小屋 NPC] Cachu
-CHARACTER_INC_003215,[Personal House NPC] Pang,[个人小屋 NPC] Pang
+CHARACTER_INC_003215,[Personal House NPC] Pang,[个人小屋 NPC] 胖胖
 CHARACTER_INC_003216,[Guild Ship NPC] Gira,[公会飞船 NPC] Gira
 CHARACTER_INC_003217,[Guild Ship NPC] Affe,[公会飞船 NPC] Affe
 CHARACTER_INC_003218,[Guild Ship NPC] Sham,[公会飞船 NPC] Sham
@@ -344,7 +344,7 @@ CHARACTER_INC_003242,[Guild Ship NPC] Asa,[公会飞船 NPC] Asa
 CHARACTER_INC_003243,[Guild Ship NPC] Alyn,[公会飞船 NPC] Alyn
 CHARACTER_INC_003244,[Guild Ship NPC] Lane,[公会飞船 NPC] Lane
 CHARACTER_INC_003245,[Guild Ship NPC] Runni,[公会飞船 NPC] Runni
-CHARACTER_INC_003246,[Guild Ship NPC] Pang,[公会飞船 NPC] Pang
+CHARACTER_INC_003246,[Guild Ship NPC] Pang,[公会飞船 NPC] 胖胖
 CHARACTER_INC_000774,Orphanage Keeper,孤儿院看守人
 CHARACTER_INC_003247,Guest Book,访客留言簿
 CHARACTER_INC_003248,Bomida,波米达
@@ -377,7 +377,7 @@ CHARACTER_INC_100193,Smithing,锻造
 CHARACTER_INC_100106,Sovann,索万
 CHARACTER_INC_100107,[Event] Mr.Kang,[活动] 康先生
 CHARACTER_INC_100108,Hyuna,泫雅
-CHARACTER_INC_100109,[Event] Boss Pang,[活动] Boss 胖胖
+CHARACTER_INC_100109,[Event] Boss Pang,[活动] Boss胖胖
 CHARACTER_INC_100110,Wounded Revolutionary,受伤的变革者
 CHARACTER_INC_100111,[Event] Mr.Pumpkin,[活动] 南瓜先生
 CHARACTER_INC_150001,[Airport Guard] Doran,[机场守卫] 多兰
@@ -427,10 +427,10 @@ CHARACTER_INC_150044,[Mysterious] ??? ,[未知] ???
 CHARACTER_INC_150045,[Expedition] Beck,[远征队] 贝克
 CHARACTER_INC_150046,Asylum Guard,庇护所守卫
 CHARACTER_INC_150047,Mysterious Adventurer,神秘冒险者
-CHARACTER_INC_150048,Jarl (Dying),[族长] 雅尔 (濒死)
-CHARACTER_INC_150049,[PTS Manager] Mewdev,[PTS 管理员] 缪德维
+CHARACTER_INC_150048,Jarl (Dying),[族长] 雅尔(濒死)
+CHARACTER_INC_150049,[PTS Manager] Mewdev,[PTS管理员] 缪德维
 CHARACTER_INC_150050,Miorang,米奥朗
-CHARACTER_INC_150051,Cheirang,[事务所] 琪朗
+CHARACTER_INC_150051,Cheirang,[城镇服务处] 琪朗
 CHARACTER_INC_150052,[Village Chief] Huntrang,[村长] 亨特朗
 CHARACTER_INC_150053,[Arena Manager] Aerin,[竞技场管理员] 艾琳
 CHARACTER_INC_150100,[Event] Getcha,[活动] Getcha
